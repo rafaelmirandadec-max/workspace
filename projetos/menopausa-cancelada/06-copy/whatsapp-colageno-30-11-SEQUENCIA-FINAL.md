@@ -2,7 +2,7 @@
 
 Copie só o que está dentro de cada bloco. *texto* = negrito no WhatsApp.
 
-## 1. 18h15 — É daqui a pouco
+## 1. 17h00 — É daqui a pouco
 
 ```
 🍳🤔 *VOCÊ COME BEM E A PELE CONTINUA CEDENDO? ÀS 19H30 EU TE CONTO POR QUÊ!!!* 🖤
