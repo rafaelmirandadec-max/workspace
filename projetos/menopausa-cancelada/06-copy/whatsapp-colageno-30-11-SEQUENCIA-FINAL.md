@@ -22,6 +22,34 @@ Eu não quero que você se acostume com uma versão apagada de você. Por isso, 
 📲 O link da live chega *AQUI às 19h30*. Põe o alarme agora. ⏰
 ```
 
+## 1-B. 17h00 — É daqui a pouco (alternativa à mensagem 1; usar uma ou outra)
+
+Base do número: estudo de Brincat e colegas (anos 1980) mostra perda de cerca de 30% do colágeno da pele nos 5 primeiros anos após a menopausa; a perda antes disso é estimada em cerca de 1% ao ano a partir dos 25. É estimativa de literatura, não dado do produto.
+
+```
+⏳📉 *EM 5 ANOS, A MENOPAUSA TIRA DA SUA PELE MAIS COLÁGENO QUE OS 25 ANOS ANTES DELA!!!* 🔥
+
+Não é força de expressão, minha linda. 📉
+
+Dos 25 aos 50 anos, a pele perde colágeno devagar: mais ou menos 1% por ano.
+
+Nos 5 primeiros anos da menopausa, essa conta dispara. Os estudos falam em perto de *30% a menos*. 😮‍💨
+
+É por isso que parece que foi tudo de uma vez: o rosto cedeu, o cabelo afinou, a pele ficou fina.
+
+Não foi descuido seu. Foi o relógio da menopausa correndo mais rápido.
+
+Hoje, na *última live de colágeno da Black*, eu te mostro:
+
+🍽️ Por que só o prato não dá conta de repor
+
+🕗 Qual é a melhor hora do dia pra tomar
+
+🖤 E a condição da Black do colágeno, que eu abro pela última vez
+
+📲 O link da live chega *AQUI às 19h30*. Põe o alarme agora. ⏰
+```
+
 ## 2. 18h45 — Falta menos de 1 hora
 
 ```
