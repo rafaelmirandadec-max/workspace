@@ -2,36 +2,16 @@
 
 Copie só o que está dentro de cada bloco. *texto* = negrito no WhatsApp.
 
-## 1. 17h00 — É daqui a pouco (só se a fala da cliente for real)
+A mensagem 1 já foi enviada (registro abaixo). As outras foram ajustadas para não repetir o que ela já disse (o número dos 30%, a lista de temas da live e o "parece que foi tudo de uma vez") e para retomar o número na oferta.
+
+## 1. 17h00 — É daqui a pouco (ENVIADA)
 
 ```
-🪞🖤 *O SEU ESPELHO NÃO TÁ MENTINDO. MAS TÁ TE CONTANDO SÓ METADE DA HISTÓRIA!!!* 💜
-
-_"Não me reconheço mais no espelho."_ Uma de vocês me escreveu isso, minha linda. E eu sei que ela não é a única.
-
-A pele perdeu o viço, o cabelo afinou, e parece que foi tudo de uma vez. Não foi descuido seu: na menopausa o corpo passa a produzir menos colágeno, e o espelho é o primeiro a mostrar. 😮‍💨
-
-Eu não quero que você se acostume com uma versão apagada de você. Por isso, hoje, na *última live de colágeno da Black*, eu te mostro:
-
-🍽️ Por que só o prato não dá conta do colágeno na menopausa
-
-🕗 Qual é a melhor hora do dia pra tomar
-
-🖤 E a condição da Black do colágeno, que eu abro pela última vez
-
-📲 O link da live chega *AQUI às 19h30*. Põe o alarme agora. ⏰
-```
-
-## 1-B. 17h00 — É daqui a pouco (alternativa à mensagem 1; usar uma ou outra)
-
-Base do número: estudo de Brincat e colegas (anos 1980) mostra perda de cerca de 30% do colágeno da pele nos 5 primeiros anos após a menopausa; a perda antes disso é estimada em cerca de 1% ao ano a partir dos 25. É estimativa de literatura, não dado do produto.
-
-```
-⏳📉 *EM 5 ANOS, A MENOPAUSA TIRA DA SUA PELE MAIS COLÁGENO QUE OS 25 ANOS ANTES DELA!!!* 🔥
+⏳📉 *EM 5 ANOS, A MENOPAUSA TIRA DA SUA PELE MAIS COLÁGENO QUE OS 25 ANOS ANTERIORES A ELA!!!* 🔥
 
 Não é força de expressão, minha linda. 📉
 
-Dos 25 aos 50 anos, a pele perde colágeno devagar: mais ou menos 1% por ano.
+Dos 25 aos 50 anos, a pele perde colágeno devagar:
 
 Nos 5 primeiros anos da menopausa, essa conta dispara. Os estudos falam em perto de *30% a menos*. 😮‍💨
 
@@ -57,17 +37,13 @@ Hoje, na *última live de colágeno da Black*, eu te mostro:
 
 Você passa o creme e, meia hora de ar-condicionado depois, o rosto já tá repuxando de novo, minha linda. 😮‍💨
 
-Creme cuida de fora. A pele também depende do que você entrega pra ela por dentro. 💜
+Creme cuida de fora. Os 30% que a menopausa leva, ele não alcança. 💜
 
-Às 19h30, na *última live de colágeno da Black*, eu te mostro:
+Daqui a menos de 1 hora eu entro ao vivo. E tem uma parte da live que eu quero muito que você veja:
 
-🧬 O que precisa ter no pote pra o colágeno fazer o trabalho dele
+🥄 O erro de quem toma colágeno todo dia e não vê diferença
 
-🕗 Qual é a melhor hora do dia pra tomar
-
-🖤 E a condição da Black do colágeno, que eu abro pela última vez
-
-📲 O link da live chega *AQUI às 19h30*. Já deixa o grupo aberto. 💜
+📲 O link sai *AQUI às 19h30*. Já deixa o grupo aberto.
 ```
 
 ## 3. 19h35 — Ao vivo
@@ -102,7 +78,7 @@ Daqui a pouco eu abro a *condição da Black do colágeno*. 🖤
 ```
 🔓💥 *ABRIU: VOCÊ PAGA O COLÁGENO E EU MANDO O SHOT DA LIBIDO JUNTO!!!* 🖤
 
-Agora você entendeu, minha linda: o prato ajuda, mas sozinho não dá conta. O pote é a parte que falta. 🧬
+Lembra da conta de hoje à tarde, minha linda? *30% a menos em 5 anos.* O prato ajuda, mas sozinho não repõe. O pote é a parte que falta. 🧬
 
 Colágeno hidrolisado com *vitamina C, zinco e ácido hialurônico*, no mesmo pote:
 
@@ -119,7 +95,7 @@ Colágeno hidrolisado com *vitamina C, zinco e ácido hialurônico*, no mesmo po
 ⏰ Fechou a Black, volta o preço normal. 🖤
 ```
 
-## 6. 21h30 — 3 coisas pra olhar no rótulo
+## 6. 21h30 — Rótulo
 
 ```
 🔍🖤 *O COLÁGENO QUE NÃO FUNCIONOU PRA VOCÊ FALHOU NO RÓTULO, NÃO EM VOCÊ!!!* 🔥
@@ -141,7 +117,7 @@ O nosso tem os três, e ainda leva zinco, biotina e silício. ✨
 ⏳ Metade do preço só até hoje à noite.
 ```
 
-## 7. 22h15 — Foto com os netos (só se a fala da cliente for real; senão, usar a mensagem 6 de whatsapp-live-colageno-30-11-copia-e-cola.md)
+## 7. 22h15 — Foto do Natal (só se a fala da cliente for real)
 
 ```
 👵📸 *A FOTO MAIS IMPORTANTE DO SEU NATAL É A QUE VOCÊ TÁ FUGINDO DE TIRAR!!!* 🖤
@@ -163,6 +139,22 @@ Eu quero você nas fotos desse fim de ano, de cabeça erguida.
 ⏳ Amanhã o colágeno volta pro preço normal.
 ```
 
+Se a fala não for real, usar no lugar:
+
+```
+🎄📸 *DEZEMBRO É MÊS DE FOTO DE FAMÍLIA. ESSE ANO VOCÊ VAI FICAR NA FRENTE?!!!* 🖤
+
+Você conhece o movimento, minha linda: alguém levanta o celular e você vai pro fundo. Atrás do marido, do neto, de quem estiver na frente. 😮‍💨
+
+Não é promessa de milagre até o Natal. É começar agora, pra entrar em 2027 *cuidando de você*, e não se escondendo.
+
+🖤 No combo de 6, cada pote de colágeno sai por *R$99,90*, com o Shot da Libido, a calculadora e o agente de presente
+
+👉 *Garante o seu aqui:* https://link.menopausacancelada.com.br/of-grupos
+
+Na foto desse ano, eu quero você na frente. 💜
+```
+
 ## 8. 23h10 — Último chamado
 
 ```
@@ -180,4 +172,3 @@ Hoje ainda dá:
 
 Te vejo em dezembro, *firme e forte*. 💜
 ```
-
