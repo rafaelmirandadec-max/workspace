@@ -112,23 +112,29 @@ Prefere começar menor?
 ## 6. 21h30 — Rótulo
 
 ```
-🔍🖤 *O COLÁGENO QUE NÃO FUNCIONOU PRA VOCÊ FALHOU NO RÓTULO, NÃO EM VOCÊ!!!* 🔥
+🔍🖤 *VAI NO ARMÁRIO E PEGA O SEU POTE DE COLÁGENO. EU ESPERO!!!* ⏳
 
-Já tomou colágeno por meses e não viu diferença, minha linda? O erro não foi seu: ninguém te ensinou a ler o rótulo. 💜
+Pegou, minha linda? Agora vira o pote e procura 3 coisas no rótulo: 👇
 
-1️⃣ *É hidrolisado?* É o colágeno em pedaços menores, mais fácil de o corpo aproveitar
+1️⃣ *Hidrolisado.* É o colágeno quebrado em pedaços menores, mais fácil de o corpo aproveitar
 
-2️⃣ *Tem vitamina C junto?* Ela participa da formação do colágeno no seu corpo
+2️⃣ *Vitamina C.* Ela participa da formação do colágeno no seu corpo
 
-3️⃣ *Tem ácido hialurônico?* Ele ajuda a pele a segurar água
+3️⃣ *Ácido hialurônico.* É a molécula que segura a água na sua pele
+
+Faltou alguma? Então esse era o erro que eu mostrei na live. Não era você que falhava: era o pote. 💜
+
+E se você nunca tomou, agora já sabe o que procurar.
 
 O nosso tem os três, e ainda leva zinco, biotina e silício. ✨
 
-💥 *6 potes por R$99,90 cada*, com Shot da Libido, calculadora e agente de presente
+💥 *6 potes por R$99,90 cada* + Shot da Libido + calculadora + agente de presente
+
+🚚 *Sedex FULL por minha conta*
 
 👉 *Garante o seu aqui:* https://link.menopausacancelada.com.br/of-grupos
 
-⏳ Metade do preço só até hoje à noite.
+⏳ À meia-noite a Black do colágeno fecha.
 ```
 
 ## 7. 22h15 — Foto do Natal (só se a fala da cliente for real)
