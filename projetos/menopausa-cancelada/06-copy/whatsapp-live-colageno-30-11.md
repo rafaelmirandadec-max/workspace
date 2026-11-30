@@ -14,7 +14,7 @@ Sequência da noite, depois da mensagem das 13h58 que já saiu. Escrita no padr�
 
 ## A confirmar antes de disparar
 
-- Os valores e presentes do combo repetem a semana do colágeno (03 a 05/11): 6 por R$99,90 cada, com Shot da Libido, calculadora e agente; 4 por R$119,90; 2 por R$139,90 (o valor de 2 potes foi deduzido das outras semanas). Se a oferta de hoje for outra, trocar nas mensagens 4, 5, 6 e 7.
+- Oferta confirmada em 30/11: é a mesma da semana do colágeno (03 a 05/11). 6 por R$99,90 cada, com Shot da Libido, calculadora e agente; 4 por R$119,90. Falta conferir só o combo de 2 (R$139,90), que não aparece por inteiro nas mensagens daquela semana e foi deduzido das outras.
 - Se a condição fecha mesmo hoje à noite (as mensagens 6 e 7 dizem que sim).
 - A hora em que o link da oferta abre na live (a mensagem 4 está marcada para 20h45).
 
