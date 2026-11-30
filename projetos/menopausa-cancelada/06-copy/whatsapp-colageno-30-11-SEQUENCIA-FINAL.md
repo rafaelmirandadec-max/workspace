@@ -2,14 +2,16 @@
 
 Copie só o que está dentro de cada bloco. *texto* = negrito no WhatsApp.
 
-## 1. 17h00 — É daqui a pouco
+## 1. 17h00 — É daqui a pouco (só se a fala da cliente for real)
 
 ```
-🍳🤔 *VOCÊ COME BEM E A PELE CONTINUA CEDENDO? ÀS 19H30 EU TE CONTO POR QUÊ!!!* 🖤
+🪞🖤 *"NÃO ME RECONHEÇO MAIS NO ESPELHO": SE VOCÊ JÁ PENSOU ISSO, A LIVE DE HOJE, ÀS 19H30, É PRA VOCÊ!!!* 💜
 
-Ovo no café, frango no almoço, até gelatina de sobremesa. E mesmo assim o cabelo afina e a pele vai cedendo, minha linda. 😮‍💨
+Uma de vocês me escreveu essa frase, minha linda. E eu sei que ela não é a única.
 
-Não é falta de capricho seu. Hoje, na *última live de colágeno da Black*, eu explico:
+A pele perdeu o viço, o cabelo afinou, e parece que foi tudo de uma vez. Não foi descuido seu: na menopausa o corpo passa a produzir menos colágeno, e o espelho é o primeiro a mostrar. 😮‍💨
+
+Eu não quero que você se acostume com uma versão apagada de você. Por isso, hoje, na *última live de colágeno da Black*, eu te mostro:
 
 🍽️ Por que só o prato não dá conta do colágeno na menopausa
 
@@ -17,7 +19,7 @@ Não é falta de capricho seu. Hoje, na *última live de colágeno da Black*, eu
 
 🖤 E a condição da Black do colágeno, que eu abro pela última vez
 
-📲 O link da live chega *AQUI às 19h30*. Deixa o celular por perto. 💜
+📲 O link da live chega *AQUI às 19h30*. Põe o alarme agora. ⏰
 ```
 
 ## 2. 19h35 — Ao vivo
