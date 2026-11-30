@@ -76,23 +76,37 @@ Daqui a pouco eu abro a *condição da Black do colágeno*. 🖤
 ## 5. 20h45 (quando o link abrir na live) — Oferta liberada
 
 ```
-🔓💥 *ABRIU: VOCÊ PAGA O COLÁGENO E EU MANDO O SHOT DA LIBIDO JUNTO!!!* 🖤
+🔓💥 *ABRIU: METADE DO PREÇO NO COLÁGENO E UM SHOT DA LIBIDO QUE VOCÊ NÃO PAGA!!!* 🖤
 
-Lembra da conta de hoje à tarde, minha linda? *30% a menos em 5 anos.* O prato ajuda, mas sozinho não repõe. O pote é a parte que falta. 🧬
+Lembra da conta de hoje à tarde, minha linda? *30% a menos em 5 anos.* O prato ajuda, mas sozinho não repõe. 🧬
 
-Colágeno hidrolisado com *vitamina C, zinco e ácido hialurônico*, no mesmo pote:
+Por isso eu coloquei no mesmo pote o colágeno hidrolisado e quem ajuda a montar ele: *vitamina C, zinco e ácido hialurônico*.
 
-💥 *6 potes por R$99,90 cada* + 1 Shot da Libido + calculadora de alimentos + agente de nutrição, *tudo de graça*
+*NO COMBO DE 6 VOCÊ LEVA:*
+
+🧬 6 potes de colágeno, em morango, tangerina ou uva
+
+❤️ 1 Shot da Libido
+
+📸 Calculadora de alimentos: tira foto do prato e vê os nutrientes na hora
+
+📲 Agente pessoal de nutrição: te lembra de cada dose no WhatsApp
+
+🚚 Sedex FULL por minha conta
+
+*VOCÊ PAGA:* R$99,90 por pote. Os presentes, nada. 🎁
+
+Faz a conta comigo: o combo de 4 sai R$479,60. Por *só R$119,80 a mais*, você leva 2 potes a mais e os 3 presentes. 💡
+
+Prefere começar menor?
 
 🔥 *4 potes* por R$119,90 cada
 
 🌸 *2 potes* por R$139,90 cada
 
-🚚 *Sedex FULL por minha conta* em todos
-
 👉 *Garante o seu aqui:* https://link.menopausacancelada.com.br/of-grupos
 
-⏰ Fechou a Black, volta o preço normal. 🖤
+⏰ À meia-noite a Black fecha e o colágeno volta pro preço normal. 🖤
 ```
 
 ## 6. 21h30 — Rótulo
