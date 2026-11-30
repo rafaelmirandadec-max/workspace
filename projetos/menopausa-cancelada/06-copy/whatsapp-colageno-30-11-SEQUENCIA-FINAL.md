@@ -22,7 +22,7 @@ Eu não quero que você se acostume com uma versão apagada de você. Por isso, 
 📲 O link da live chega *AQUI às 19h30*. Põe o alarme agora. ⏰
 ```
 
-## 1b. 18h45 — Falta menos de 1 hora
+## 2. 18h45 — Falta menos de 1 hora
 
 ```
 🧴⏰ *A SUA PELE TÁ COM SEDE. E NÃO É DE CREME!!!* 🖤
@@ -42,7 +42,7 @@ Creme cuida de fora. A pele também depende do que você entrega pra ela por den
 📲 O link da live chega *AQUI às 19h30*. Já deixa o grupo aberto. 💜
 ```
 
-## 2. 19h35 — Ao vivo
+## 3. 19h35 — Ao vivo
 
 ```
 🔴🥄 *VOCÊ PODE ESTAR TOMANDO COLÁGENO NA HORA ERRADA. TÔ AO VIVO EXPLICANDO AGORA!!!* 💪
@@ -57,7 +57,7 @@ https://link.menopausacancelada.com.br/live-grupos
 É a última live de colágeno da Black. Te espero lá! 🖤
 ```
 
-## 3. 20h05 — Reforço durante a live
+## 4. 20h05 — Reforço durante a live
 
 ```
 👀🔴 *COMER BEM NÃO REPÕE COLÁGENO. TÔ MOSTRANDO O PORQUÊ AGORA, AO VIVO!!!* 💬
@@ -69,7 +69,7 @@ Daqui a pouco eu abro a *condição da Black do colágeno*. 🖤
 📲 *Corre:* https://link.menopausacancelada.com.br/live-grupos
 ```
 
-## 4. 20h45 (quando o link abrir na live) — Oferta liberada
+## 5. 20h45 (quando o link abrir na live) — Oferta liberada
 
 ```
 🔓💥 *ABRIU: VOCÊ PAGA O COLÁGENO E EU MANDO O SHOT DA LIBIDO JUNTO!!!* 🖤
@@ -91,7 +91,7 @@ Colágeno hidrolisado com *vitamina C, zinco e ácido hialurônico*, no mesmo po
 ⏰ Fechou a Black, volta o preço normal. 🖤
 ```
 
-## 5. 21h30 — 3 coisas pra olhar no rótulo
+## 6. 21h30 — 3 coisas pra olhar no rótulo
 
 ```
 🔍🖤 *O COLÁGENO QUE NÃO FUNCIONOU PRA VOCÊ FALHOU NO RÓTULO, NÃO EM VOCÊ!!!* 🔥
@@ -113,7 +113,7 @@ O nosso tem os três, e ainda leva zinco, biotina e silício. ✨
 ⏳ Metade do preço só até hoje à noite.
 ```
 
-## 6. 22h15 — Foto com os netos (só se a fala da cliente for real; senão, usar a mensagem 6 de whatsapp-live-colageno-30-11-copia-e-cola.md)
+## 7. 22h15 — Foto com os netos (só se a fala da cliente for real; senão, usar a mensagem 6 de whatsapp-live-colageno-30-11-copia-e-cola.md)
 
 ```
 👵📸 *A FOTO MAIS IMPORTANTE DO SEU NATAL É A QUE VOCÊ TÁ FUGINDO DE TIRAR!!!* 🖤
@@ -135,7 +135,7 @@ Eu quero você nas fotos desse fim de ano, de cabeça erguida.
 ⏳ Amanhã o colágeno volta pro preço normal.
 ```
 
-## 7. 23h10 — Último chamado
+## 8. 23h10 — Último chamado
 
 ```
 🗓️⏳ *À MEIA-NOITE O MESMO POTE FICA MAIS CARO. NADA MUDA NELE, SÓ O CALENDÁRIO!!!* 🖤
