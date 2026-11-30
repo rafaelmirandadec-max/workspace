@@ -160,19 +160,19 @@ E dá tempo de começar hoje, com a Black do colágeno:
 ## 8. 23h10 — Último chamado
 
 ```
-🗓️⏳ *À MEIA-NOITE O MESMO POTE FICA MAIS CARO. NADA MUDA NELE, SÓ O CALENDÁRIO!!!* 🖤
+⏳💜 *A MULHER QUE VOCÊ VAI SER EM 2027 TÁ ESPERANDO UMA DECISÃO SUA.* 🖤
 
-Essa é a minha última mensagem do colágeno na Black, minha linda.
+Essa é a minha última mensagem do colágeno na Black, minha linda. À meia-noite, ela fecha.
 
 Hoje você viu que a menopausa leva perto de *30% do colágeno da pele em 5 anos*. Que o prato sozinho não repõe. E que colágeno não é só vaidade: é o seu joelho também. 🧬
 
-Agora a conta é simples:
+A conta é simples:
 
 ✅ *HOJE:* R$99,90 o pote no combo de 6, com Shot da Libido, calculadora, agente e Sedex FULL por minha conta
 
 ❌ *AMANHÃ:* preço normal e nenhum presente
 
-Você não precisa decidir a sua vida inteira hoje. Só precisa decidir os próximos 6 meses. 💜
+Ela não precisa que você decida a sua vida inteira hoje. Só os próximos 6 meses. 💜
 
 👉 *Garante o seu aqui:* https://link.menopausacancelada.com.br/of-grupos
 
