@@ -131,42 +131,30 @@ Cuidar disso não é vaidade. É você daqui a 10, 20 anos fazendo tudo sozinha,
 ⏳ À meia-noite a Black do colágeno fecha.
 ```
 
-## 7. 22h15 — Foto do Natal (só se a fala da cliente for real)
+## 7. 22h15 — Fotos do Natal (a fala da cliente precisa ser real)
 
 ```
-👵📸 *A FOTO MAIS IMPORTANTE DO SEU NATAL É A QUE VOCÊ TÁ FUGINDO DE TIRAR!!!* 🖤
+🎄🖤 *VAI FUGIR DAS FOTOS NO NATAL DE NOVO? ESSE ANO, NÃO!!!* 📸
 
-_"Evito tirar foto perto dos meus netos."_ Uma de vocês me escreveu isso, minha linda. Li e fiquei pensando em quantas fotos ela já deixou de tirar. 💜
+Você se arruma toda, mas na hora da foto em família bate aquela insegurança: a pele sem viço, o cabelo ralo. E você vai pro canto, minha linda. 😮‍💨
 
-Neto cresce rápido. A foto que não foi tirada não volta.
+_"Não me reconheço mais no espelho."_ Uma de vocês me escreveu isso. Podia ser você. 💜
 
-Eu quero você nas fotos desse fim de ano, de cabeça erguida.
+Você não precisa se aceitar apagada na menopausa. Eu quero te ver nas festas de fim de ano no meio da foto, sorrindo pra câmera.
 
-💥 *6 potes por R$99,90 cada* + Shot da Libido + calculadora + agente de presente
+E dá tempo de começar hoje, com a Black do colágeno:
+
+💥 *6 potes por R$99,90 cada* + Shot da Libido + calculadora de alimentos + agente de nutrição, *de presente*
 
 🔥 *4 potes* por R$119,90 cada
 
 🌸 *2 potes* por R$139,90 cada
 
-👉 *Escolhe o seu sabor aqui:* https://link.menopausacancelada.com.br/of-grupos
+🚚 *Sedex FULL por minha conta*
 
-⏳ Amanhã o colágeno volta pro preço normal.
-```
+👉 *Escolhe o seu sabor e garante pela metade do preço:* https://link.menopausacancelada.com.br/of-grupos
 
-Se a fala não for real, usar no lugar:
-
-```
-🎄📸 *DEZEMBRO É MÊS DE FOTO DE FAMÍLIA. ESSE ANO VOCÊ VAI FICAR NA FRENTE?!!!* 🖤
-
-Você conhece o movimento, minha linda: alguém levanta o celular e você vai pro fundo. Atrás do marido, do neto, de quem estiver na frente. 😮‍💨
-
-Não é promessa de milagre até o Natal. É começar agora, pra entrar em 2027 *cuidando de você*, e não se escondendo.
-
-🖤 No combo de 6, cada pote de colágeno sai por *R$99,90*, com o Shot da Libido, a calculadora e o agente de presente
-
-👉 *Garante o seu aqui:* https://link.menopausacancelada.com.br/of-grupos
-
-Na foto desse ano, eu quero você na frente. 💜
+⏳ À meia-noite fecha. Não deixa pra amanhã o cuidado que você já tá precisando hoje. 🖤
 ```
 
 ## 8. 23h10 — Último chamado
