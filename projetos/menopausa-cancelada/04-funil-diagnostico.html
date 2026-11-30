@@ -1,0 +1,300 @@
+<title>Diagnóstico do funil</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Figtree:wght@400;500;600;700;800&display=swap">
+<style>
+/* Layout: relatório de rolagem única; abre com o resumo e uma faixa das 4 etapas + pós-compra com o estado de cada uma; depois um bloco por etapa em cartões (existe, funciona, trava, medir, correção); fecha com as pontes, a ordem de trabalho e a lista do que pedir à Giovanna */
+:root {
+  --bg: #fbf7fb; --card: #ffffff; --ink: #2b1530; --muted: #6f5a72; --line: #eadbe8;
+  --plum: #6d0f73; --pink: #d61f78; --soft: #f6eefa;
+  --fato: #1f6f4a; --fato-bg: #e3f4ea;
+  --pista: #8a5a00; --pista-bg: #fff1cc;
+  --sup: #4a4fa8; --sup-bg: #e8e9fb;
+  --medir: #8f1f3d; --medir-bg: #fde4ea;
+  --good: #1f7a4d; --warn: #c27400; --bad: #c4302f; --gap: #6f5a72;
+  --display: "Fraunces", Georgia, serif; --body: "Figtree", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #160d18; --card: #221526; --ink: #f6ecf5; --muted: #c4afc2; --line: #3e2a42;
+    --plum: #c77bd0; --pink: #ff5fa6; --soft: #2a1b2f;
+    --fato: #7fe0ad; --fato-bg: #163527; --pista: #ffd36b; --pista-bg: #3a2e0b;
+    --sup: #b6baff; --sup-bg: #23264d; --medir: #ff9db7; --medir-bg: #45182a;
+    --good: #5fd39a; --warn: #ffb547; --bad: #ff7a70; --gap: #c4afc2; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #160d18; --card: #221526; --ink: #f6ecf5; --muted: #c4afc2; --line: #3e2a42;
+  --plum: #c77bd0; --pink: #ff5fa6; --soft: #2a1b2f;
+  --fato: #7fe0ad; --fato-bg: #163527; --pista: #ffd36b; --pista-bg: #3a2e0b;
+  --sup: #b6baff; --sup-bg: #23264d; --medir: #ff9db7; --medir-bg: #45182a;
+  --good: #5fd39a; --warn: #ffb547; --bad: #ff7a70; --gap: #c4afc2; color-scheme: dark;
+}
+body { background: var(--bg); color: var(--ink); font: 400 16.5px/1.6 var(--body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: max(28px, env(safe-area-inset-top, 0px)) 72px; }
+main { max-width: 980px; margin: 0 auto; display: grid; gap: 48px; }
+h1, h2 { font-family: var(--display); line-height: 1.1; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(32px, 6vw, 52px); font-weight: 800; }
+h2 { font-size: clamp(24px, 4vw, 34px); font-weight: 800; }
+h3 { font-size: 15px; letter-spacing: .08em; text-transform: uppercase; margin: 0; color: var(--muted); }
+p { margin: 0; }
+.eyebrow { font: 800 12.5px var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--pink); }
+.stack > * + * { margin-top: 14px; }
+.muted { color: var(--muted); }
+.meta { font-size: 14px; color: var(--muted); }
+
+.tag { display: inline-block; font: 800 11px var(--body); letter-spacing: .06em; text-transform: uppercase; border-radius: 5px; padding: 2px 7px; margin-right: 6px; vertical-align: 1px; white-space: nowrap; }
+.t-fato { color: var(--fato); background: var(--fato-bg); }
+.t-pista { color: var(--pista); background: var(--pista-bg); }
+.t-sup { color: var(--sup); background: var(--sup-bg); }
+.t-medir { color: var(--medir); background: var(--medir-bg); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 14px; color: var(--muted); }
+
+.alert { background: var(--card); border: 1.5px dashed var(--line); border-radius: 14px; padding: 14px 18px; font-size: 15px; }
+
+.summary { display: grid; gap: 10px; counter-reset: s; list-style: none; padding: 0; margin: 0; }
+.summary li { counter-increment: s; background: var(--card); border: 1.5px solid var(--line); border-radius: 14px; padding: 14px 16px 14px 56px; position: relative; }
+.summary li::before { content: counter(s); position: absolute; left: 16px; top: 13px; width: 28px; height: 28px; border-radius: 50%; background: var(--plum); color: var(--card); font: 800 14px/28px var(--body); text-align: center; }
+
+/* faixa do funil */
+.funnel { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+@media (max-width: 760px) { .funnel { grid-template-columns: 1fr; } }
+.stage { background: var(--card); border: 1.5px solid var(--line); border-top: 6px solid var(--c); border-radius: 14px; padding: 14px; display: grid; gap: 6px; align-content: start; text-decoration: none; color: inherit; min-width: 0; }
+.stage:hover { border-color: var(--c); }
+.stage .n { font: 800 12px var(--body); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.stage .name { font: 800 20px var(--display); }
+.stage .st { font: 800 13px var(--body); color: var(--c); }
+.stage p { font-size: 14px; color: var(--muted); }
+.stage.extra { border-style: dashed; border-top-style: solid; }
+.c-good { --c: var(--good); } .c-warn { --c: var(--warn); } .c-bad { --c: var(--bad); } .c-gap { --c: var(--gap); }
+
+/* blocos de etapa */
+.block { display: grid; gap: 16px; scroll-margin-top: 16px; }
+.block-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; border-bottom: 3px solid var(--c); padding-bottom: 10px; }
+.pill { font: 800 13px var(--body); color: var(--c); border: 1.5px solid var(--c); border-radius: 999px; padding: 3px 10px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.card { background: var(--card); border: 1.5px solid var(--line); border-radius: 16px; padding: 16px 18px; display: grid; gap: 10px; align-content: start; min-width: 0; }
+.card ul { margin: 0; padding-left: 0; list-style: none; display: grid; gap: 8px; }
+.card li { font-size: 15.5px; }
+.card.trava { border-left: 5px solid var(--bad); }
+.fix { background: var(--soft); border-radius: 16px; padding: 16px 18px; display: grid; gap: 6px; }
+.fix b { font-family: var(--body); color: var(--plum); font-size: 13px; letter-spacing: .1em; text-transform: uppercase; }
+
+.leaks { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; counter-reset: l; }
+.leaks li { counter-increment: l; background: var(--card); border: 1.5px solid var(--line); border-left: 5px solid var(--bad); border-radius: 12px; padding: 12px 14px 12px 50px; position: relative; font-size: 15.5px; }
+.leaks li::before { content: counter(l); position: absolute; left: 14px; top: 11px; width: 24px; height: 24px; border-radius: 50%; background: var(--bad); color: var(--card); font: 800 13px/24px var(--body); text-align: center; }
+
+.timeline { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.timeline div { background: var(--card); border: 1.5px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+.timeline b { display: block; font: 800 22px var(--display); color: var(--pink); }
+
+.bridges { display: grid; gap: 10px; }
+.bridge { background: var(--card); border: 1.5px solid var(--line); border-radius: 14px; padding: 14px 16px; display: grid; gap: 4px; }
+.bridge .path { font: 800 15px var(--body); color: var(--plum); }
+
+.order { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; counter-reset: o; }
+.order li { counter-increment: o; display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 12px; align-items: start; background: var(--card); border: 1.5px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+.order li::before { content: counter(o); width: 40px; height: 40px; border-radius: 12px; background: var(--pink); color: var(--card); font: 800 18px/40px var(--body); text-align: center; }
+.order b { display: block; }
+.order span { font-size: 15px; color: var(--muted); }
+
+.checklist { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 8px 16px; }
+.checklist li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 10px; font-size: 15.5px; }
+.checklist li::before { content: ""; width: 16px; height: 16px; border: 2px solid var(--plum); border-radius: 4px; margin-top: 4px; }
+
+a:focus-visible { outline: 3px solid var(--pink); outline-offset: 2px; }
+footer { font-size: 13.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 16px; }
+</style>
+
+<main>
+
+<header class="stack">
+  <p class="eyebrow">Menopausa Cancelada · Diagnóstico de funil · Versão 1</p>
+  <h1>A máquina inteira, etapa por etapa</h1>
+  <p class="muted" style="max-width:62ch">O resultado de vendas é decidido pela etapa mais fraca da máquina, não pela melhor peça. Este diagnóstico olha as quatro etapas (conhece, gosta, confia, compra) e o que vem depois da compra.</p>
+  <p class="meta">30/11/2026 · Rafael Miranda</p>
+  <div class="legend">
+    <span><span class="tag t-fato">Fato</span>o que eu vi</span>
+    <span><span class="tag t-pista">Pista</span>alguém disse, falta conferir</span>
+    <span><span class="tag t-sup">Suposição</span>minha leitura, precisa de número</span>
+    <span><span class="tag t-medir">Medir</span>dado que falta</span>
+  </div>
+  <p class="alert">Ainda não temos nenhum número de funil (tráfego, conversão, recompra, reembolso). As avaliações são provisórias. O que dá para afirmar já é onde estão os vazamentos visíveis.</p>
+</header>
+
+<!-- FAIXA -->
+<section class="stack" aria-label="Estado de cada etapa">
+  <h2>Onde cada etapa está hoje</h2>
+  <div class="funnel">
+    <a class="stage c-warn" href="#conhece"><span class="n">Etapa 1</span><span class="name">Conhece</span><span class="st">Em risco</span><p>Alcance existe, mas anúncio com promessa de efeito pode derrubar a conta.</p></a>
+    <a class="stage c-good" href="#gosta"><span class="n">Etapa 2</span><span class="name">Gosta</span><span class="st">Forte</span><p>Voz da Giovanna e fã-base da Cátia. Falta rotina própria.</p></a>
+    <a class="stage c-warn" href="#confia"><span class="n">Etapa 3</span><span class="name">Confia</span><span class="st">Material bom, sem captura</span><p>Rótulo aberto e estudos, mas nada que guarde o contato.</p></a>
+    <a class="stage c-bad" href="#compra"><span class="n">Etapa 4</span><span class="name">Compra</span><span class="st">Vazamento visível</span><p>Foto errada, juros escondidos, duas garantias, dois nomes.</p></a>
+    <a class="stage c-gap extra" href="#depois"><span class="n">Depois</span><span class="name">Recompra</span><span class="st">Não encontrada</span><p>Suplemento de 30 dias sem sequência pós-compra visível.</p></a>
+  </div>
+</section>
+
+<!-- RESUMO -->
+<section class="stack">
+  <h2>Resumo em cinco linhas</h2>
+  <ol class="summary">
+    <li>A marca é forte onde muita marca é fraca: <strong>gosta</strong>. A Giovanna tem voz própria, e a parceria com a Cátia traz uma fã-base pronta.</li>
+    <li>O vazamento mais visível e mais barato de consertar está na <strong>compra</strong>: a loja mostra o produto errado, cobra juros que a página não anuncia e tem duas regras de garantia.</li>
+    <li><strong>Confia</strong> tem material bom, mas espalhado. Ainda não funciona como etapa, com começo e fim.</li>
+    <li>O que mais pesa no lucro de um suplemento mensal vem <strong>depois da compra</strong>: a recompra. Não aparece em nenhuma peça que vi.</li>
+    <li>As promessas de efeito nas páginas são risco para a máquina inteira, porque podem derrubar o anúncio que alimenta tudo.</li>
+  </ol>
+</section>
+
+<!-- CONHECE -->
+<section class="block c-warn" id="conhece">
+  <div class="block-head"><h2>1 · Conhece</h2><span class="pill">Em risco</span><span class="muted">objetivo: alcance</span></div>
+  <div class="cards">
+    <div class="card"><h3>O que existe</h3><ul>
+      <li><span class="tag t-fato">Fato</span>Anúncios, VSL e stories da Giovanna são os canais do briefing.</li>
+      <li><span class="tag t-fato">Fato</span>Vídeo de seguidoras com os produtos e gravações em estúdio com a roleta de brindes.</li>
+      <li><span class="tag t-pista">Pista</span>Canal oficial no YouTube e o canal da Cátia, com mais de 11 milhões de inscritos.</li>
+      <li><span class="tag t-pista">Pista</span>"Mais de 1 milhão de mulheres" no movimento, sem fonte informada.</li>
+    </ul></div>
+    <div class="card"><h3>O que funciona</h3><ul>
+      <li><span class="tag t-sup">Suposição</span>O alcance emprestado da Cátia é provavelmente o ativo mais barato da marca: público pronto, mesmo tema, mesma idade.</li>
+    </ul></div>
+    <div class="card trava"><h3>O que trava</h3><ul>
+      <li><span class="tag t-sup">Suposição</span>Anúncio de suplemento com promessa de efeito ("desliga os calorões", "elimina até 80% dos sintomas") corre risco de reprovação na Meta. Se a conta cair, cai o topo inteiro.</li>
+      <li><span class="tag t-medir">Medir</span>Quanto vem de anúncio, do orgânico da Giovanna e da Cátia; custo por clique e alcance por canal.</li>
+    </ul></div>
+  </div>
+  <div class="fix"><b>Primeira correção</b><p>Separar os anúncios em duas linhas. Uma de alcance (receita, cena da menopausa, Giovanna na cozinha), longe de promessa de efeito, que protege a conta. Outra de remarketing, para quem já assistiu à VSL.</p></div>
+</section>
+
+<!-- GOSTA -->
+<section class="block c-good" id="gosta">
+  <div class="block-head"><h2>2 · Gosta</h2><span class="pill">Forte</span><span class="muted">objetivo: afinidade</span></div>
+  <div class="cards">
+    <div class="card"><h3>O que existe</h3><ul>
+      <li><span class="tag t-fato">Fato</span>A voz da Giovanna: "mulher", próxima, de cozinha. "A nutricionista das mil receitas" e "a receita estava certa; o que não cabia era o dia".</li>
+      <li><span class="tag t-fato">Fato</span>"By Cátia Damasceno" no rótulo do Shot: é atrelar a marca a algo de que o público já é fã.</li>
+      <li><span class="tag t-fato">Fato</span>O vídeo das seguidoras mostrando o kit em casa, a "enxurrada de elogios".</li>
+      <li><span class="tag t-pista">Pista</span>Aula ao vivo toda terça.</li>
+    </ul></div>
+    <div class="card"><h3>O que funciona</h3><ul>
+      <li><span class="tag t-sup">Suposição</span>É a etapa mais forte da marca: personalidade, tribo (mulheres 40+ que ouvem "é da idade") e inimigo comum ("precisa se acostumar").</li>
+    </ul></div>
+    <div class="card trava"><h3>O que trava</h3><ul>
+      <li><span class="tag t-sup">Suposição</span>O "gosta" depende da presença das duas, e não há sinal de rotina editorial com esse objetivo. Quem chega por anúncio direto na página de venda pula a etapa.</li>
+      <li><span class="tag t-medir">Medir</span>Quantas compradoras já seguiam a Giovanna ou a Cátia. Uma pergunta no pós-compra resolve: "Como você conheceu a Gi?"</li>
+    </ul></div>
+  </div>
+  <div class="fix"><b>Primeira correção</b><p>Uma linha de conteúdo só de afinidade, sem botão de comprar: receitas que cabem no dia, bastidores com a Cátia, respostas às seguidoras.</p></div>
+</section>
+
+<!-- CONFIA -->
+<section class="block c-warn" id="confia">
+  <div class="block-head"><h2>3 · Confia</h2><span class="pill">Material bom, sem captura</span><span class="muted">objetivo: prova e contato</span></div>
+  <div class="cards">
+    <div class="card"><h3>O que existe</h3><ul>
+      <li><span class="tag t-fato">Fato</span>Rótulo com composição completa e alegações aprovadas pela Anvisa (zinco e B6 no Shot; vitamina E no Femme).</li>
+      <li><span class="tag t-fato">Fato</span>Provas e estudos dos ingredientes, com prints, preparados para a VSL.</li>
+      <li><span class="tag t-fato">Fato</span>Guia-amostra "A receita que cabe no dia" em rascunho, ainda não publicado.</li>
+      <li><span class="tag t-pista">Pista</span>Nota 5.0 no Mercado Livre e na loja própria, sem número de avaliações. Treinamento da Libido com 8 aulas.</li>
+    </ul></div>
+    <div class="card"><h3>O que funciona</h3><ul>
+      <li><span class="tag t-sup">Suposição</span>O material de confiança é melhor que a média do nicho. Composição aberta e estudo com fonte são raros em suplemento.</li>
+    </ul></div>
+    <div class="card trava"><h3>O que trava</h3><ul>
+      <li><span class="tag t-sup">Suposição</span>Falta uma peça que capte o contato: não vi isca, lista ou entrada no grupo de WhatsApp com sequência. Quem não compra na primeira visita se perde.</li>
+      <li><span class="tag t-sup">Suposição</span>O guia-amostra tem caixa de oferta em todo capítulo. Para quem chega frio, pode soar como venda antes da hora.</li>
+      <li><span class="tag t-medir">Medir</span>Entradas no grupo de WhatsApp por mês e quantas delas compram.</li>
+    </ul></div>
+  </div>
+  <div class="fix"><b>Primeira correção</b><p>Usar o guia-amostra como isca de cadastro (WhatsApp ou e-mail). Uma versão com oferta só no fim, para tráfego frio, e a versão com caixas em cada capítulo para seguidoras.</p></div>
+</section>
+
+<!-- COMPRA -->
+<section class="block c-bad" id="compra">
+  <div class="block-head"><h2>4 · Compra</h2><span class="pill">Vazamento visível</span><span class="muted">objetivo: conversão</span></div>
+  <div class="cards">
+    <div class="card"><h3>O que existe</h3><ul>
+      <li><span class="tag t-fato">Fato</span>VSL do Shot: kits de 2, 4 e 6 potes (R$ 289, R$ 548 e R$ 789), avulso por R$ 187,90, garantia de 30 dias.</li>
+      <li><span class="tag t-fato">Fato</span>Página do Femme Healthy: pote por R$ 98,90, 3 potes por R$ 296,70, Kit 3 em 1 por R$ 329, garantia de 7 dias.</li>
+      <li><span class="tag t-fato">Fato</span>Loja própria e SAC por WhatsApp e e-mail.</li>
+      <li><span class="tag t-medir">Medir</span>Conversão da página, abandono de carrinho, divisão entre avulso e kits, porcentagem de compras parceladas.</li>
+    </ul></div>
+  </div>
+  <h3>Os vazamentos que já dá para ver</h3>
+  <ol class="leaks">
+    <li><span class="tag t-fato">Fato</span><strong>A página do Femme Healthy na loja mostra a foto do Libid Shot.</strong> Quem clica em "comprar Femme" e vê outro pote desconfia ou desiste.</li>
+    <li><span class="tag t-fato">Fato</span><strong>O 12x tem juros que a página não avisa.</strong> O pote de R$ 98,90 sai por R$ 122,08 no total. A surpresa aparece no checkout, o pior lugar, e o Código de Defesa do Consumidor exige informar.</li>
+    <li><span class="tag t-fato">Fato</span><strong>Duas garantias na mesma marca.</strong> Shot com 30 dias, Femme com 7. No kit e no combo de 4 produtos, a regra fica confusa.</li>
+    <li><span class="tag t-fato">Fato</span><strong>Dois nomes para o mesmo produto.</strong> "Shot da Libido" na página e na VSL, "Libid Shot" no pote. Quem procura um acha o outro.</li>
+    <li><span class="tag t-sup">Suposição</span><strong>Promessas de efeito aumentam o risco de reembolso</strong> quando a experiência não bate com o texto. Ganha a venda e perde o cliente.</li>
+  </ol>
+  <div class="fix"><b>Primeira correção</b><p>Os vazamentos 1 a 4 não dependem de copy nova: corrigir a foto, informar os juros, unificar ou explicar a garantia e escolher um nome só. É provavelmente o maior retorno por hora de trabalho de toda a máquina.</p></div>
+</section>
+
+<!-- DEPOIS -->
+<section class="block c-gap" id="depois">
+  <div class="block-head"><h2>Depois da compra · Recompra</h2><span class="pill">Não encontrada</span><span class="muted">onde está o lucro de um suplemento mensal</span></div>
+  <div class="cards">
+    <div class="card"><h3>O que sabemos</h3><ul>
+      <li><span class="tag t-fato">Fato</span>Cada pote dura 30 dias.</li>
+      <li><span class="tag t-fato">Fato</span>O próprio discurso da Giovanna diz que as rotinas caem na terceira semana.</li>
+      <li><span class="tag t-pista">Pista</span>O Treinamento da Libido vem de presente nos kits e pode servir de acompanhamento.</li>
+    </ul></div>
+    <div class="card trava"><h3>O que falta</h3><ul>
+      <li><span class="tag t-sup">Suposição</span>Não vi sequência pós-compra: boas-vindas, lembrete de uso, aviso de fim do pote, oferta de recompra.</li>
+      <li><span class="tag t-medir">Medir</span>Clientes que compram de novo em 60 dias e o tempo médio entre compras.</li>
+    </ul></div>
+  </div>
+  <h3>Sequência sugerida (WhatsApp ou e-mail)</h3>
+  <div class="timeline">
+    <div><b>Dia 1</b>Como tomar.</div>
+    <div><b>Dia 7</b>A ficha da semana, aproveitando a do guia.</div>
+    <div><b>Dia 21</b>"A terceira semana", tema da própria Giovanna.</div>
+    <div><b>Dia 25</b>Aviso de fim do pote, com oferta de recompra.</div>
+  </div>
+</section>
+
+<!-- PONTES -->
+<section class="stack">
+  <h2>Onde as etapas se encaixam mal</h2>
+  <div class="bridges">
+    <div class="bridge"><span class="path">Anúncio → página</span><p>A promessa do anúncio precisa ser a mesma da página. Se o anúncio for mais contido para passar na Meta e a página prometer efeito, a leitora percebe a troca.</p></div>
+    <div class="bridge"><span class="path">Página → checkout</span><p>É onde estão os vazamentos 1 e 2: a pessoa decidiu comprar e encontra outra foto e outro preço.</p></div>
+    <div class="bridge"><span class="path">Shot → Femme → combo</span><p>A VSL do Shot vende kits com o Femme de bônus, e a página do Femme vende o combo com o Shot. As peças se citam, mas com nomes, garantias e regras diferentes.</p></div>
+  </div>
+</section>
+
+<!-- ORDEM -->
+<section class="stack">
+  <h2>Ordem recomendada</h2>
+  <p class="muted">Primeiro o que está quebrado e é barato de consertar, depois o que precisa de número, por último o que exige produção.</p>
+  <ol class="order">
+    <li><div><b>Esta semana, sem custo de copy</b><span>Foto da loja, aviso de juros, regra única de garantia, nome único do produto.</span></div></li>
+    <li><div><b>Medir a cascata</b><span>Com os números abaixo, dá para apontar o gargalo com dado, não com leitura.</span></div></li>
+    <li><div><b>Recompra</b><span>Sequência pós-compra de quatro mensagens.</span></div></li>
+    <li><div><b>Confia</b><span>Guia-amostra como isca de cadastro, com versão para tráfego frio.</span></div></li>
+    <li><div><b>Gosta</b><span>Linha editorial sem oferta, com a Giovanna e a Cátia.</span></div></li>
+    <li><div><b>Conhece</b><span>Separar anúncio de alcance e de remarketing, e reduzir a promessa de efeito para proteger a conta.</span></div></li>
+  </ol>
+</section>
+
+<!-- PEDIDOS -->
+<section class="stack">
+  <h2>O que precisamos da Giovanna para a versão 2</h2>
+  <ul class="checklist">
+    <li>Vendas por produto e por kit, nos últimos 90 dias.</li>
+    <li>Visitas, carrinhos iniciados e pedidos pagos na loja.</li>
+    <li>Porcentagem de compras parceladas e em quantas vezes.</li>
+    <li>Pedidos de reembolso e troca, com o motivo.</li>
+    <li>Clientes que compraram mais de uma vez e o intervalo entre as compras.</li>
+    <li>Investimento em anúncio por mês e custo por compra.</li>
+    <li>Tamanho do grupo de WhatsApp e da lista de e-mail.</li>
+    <li>Fonte do "1 milhão de mulheres" e da nota 5.0, com o número de avaliações.</li>
+  </ul>
+</section>
+
+<footer>Base: framework Conhece → Gosta → Confia → Compra (A Odisseia, Pathos, aula 1). Diagnóstico feito com o material visto até 30/11/2026: rótulos, loja, páginas, VSL, vídeo e documentos da Giovanna. Nenhum dado de lead ou cliente foi usado.</footer>
+
+</main>
