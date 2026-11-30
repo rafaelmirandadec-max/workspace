@@ -49,11 +49,11 @@ Daqui a menos de 1 hora eu entro ao vivo. E tem uma parte da live que eu quero m
 ## 3. 19h35 — Ao vivo
 
 ```
-🔴🥄 *VOCÊ PODE ESTAR TOMANDO COLÁGENO NA HORA ERRADA. TÔ AO VIVO EXPLICANDO AGORA!!!* 💪
+🔴🥄 *TÔ AO VIVO: TEM UM ERRO QUE FAZ O COLÁGENO NÃO APARECER NO ESPELHO!!!* 💪
 
-Tem gente que toma em jejum, tem gente que toma antes de dormir. E tem quem compra o pote e esquece no armário, minha linda. 😅
+Você toma, toma, toma... e o espelho continua igual, minha linda? 😮‍💨
 
-Hoje eu te mostro o jeito certo, ao vivo, na live *FIRME E FORTE*. 🧬
+Não é falta de disciplina sua. Eu tô mostrando agora, na live *FIRME E FORTE*, onde esse erro acontece. 🧬
 
 👉 *Vem comigo:*
 https://link.menopausacancelada.com.br/live-grupos
