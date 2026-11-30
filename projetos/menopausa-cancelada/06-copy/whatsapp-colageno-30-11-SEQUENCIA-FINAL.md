@@ -109,24 +109,18 @@ Prefere começar menor?
 ⏰ À meia-noite a Black fecha e o colágeno volta pro preço normal. 🖤
 ```
 
-## 6. 21h30 — Rótulo
+## 6. 21h30 — Colágeno não é só vaidade
 
 ```
-🔍🖤 *VAI NO ARMÁRIO E PEGA O SEU POTE DE COLÁGENO. EU ESPERO!!!* ⏳
+🦵🖤 *COLÁGENO NÃO É SÓ VAIDADE. PERGUNTA PRO SEU JOELHO!!!* 💪
 
-Pegou, minha linda? Agora vira o pote e procura 3 coisas no rótulo: 👇
+Quando a gente fala de colágeno, você pensa em ruga, minha linda. Mas ele também tá no joelho, no osso, no tendão. É ele que dá sustentação pro corpo. 🧬
 
-1️⃣ *Hidrolisado.* É o colágeno quebrado em pedaços menores, mais fácil de o corpo aproveitar
+A escada que parece mais comprida. O chão que ficou mais longe na hora de levantar. O "ai" baixinho quando você se abaixa pra pegar alguma coisa. 😮‍💨
 
-2️⃣ *Vitamina C.* Ela participa da formação do colágeno no seu corpo
+Por isso a live de hoje se chama *FIRME E FORTE*: firme na pele, forte no corpo.
 
-3️⃣ *Ácido hialurônico.* É a molécula que segura a água na sua pele
-
-Faltou alguma? Então esse era o erro que eu mostrei na live. Não era você que falhava: era o pote. 💜
-
-E se você nunca tomou, agora já sabe o que procurar.
-
-O nosso tem os três, e ainda leva zinco, biotina e silício. ✨
+Cuidar disso não é vaidade. É você daqui a 10, 20 anos fazendo tudo sozinha, do seu jeito. 💜
 
 💥 *6 potes por R$99,90 cada* + Shot da Libido + calculadora + agente de presente
 
