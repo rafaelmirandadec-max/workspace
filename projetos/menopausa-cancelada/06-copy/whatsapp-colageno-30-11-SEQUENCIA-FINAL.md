@@ -5,7 +5,7 @@ Copie só o que está dentro de cada bloco. *texto* = negrito no WhatsApp.
 ## 1. 17h00 — É daqui a pouco (só se a fala da cliente for real)
 
 ```
-🪞🖤 *"NÃO ME RECONHEÇO MAIS NO ESPELHO": SE VOCÊ JÁ PENSOU ISSO, A LIVE DE HOJE, ÀS 19H30, É PRA VOCÊ!!!* 💜
+🪞🖤 *O SEU ESPELHO NÃO TÁ MENTINDO. MAS TÁ TE CONTANDO SÓ METADE DA HISTÓRIA!!!* 💜
 
 Uma de vocês me escreveu essa frase, minha linda. E eu sei que ela não é a única.
 
@@ -25,7 +25,7 @@ Eu não quero que você se acostume com uma versão apagada de você. Por isso, 
 ## 1b. 18h45 — Falta menos de 1 hora
 
 ```
-🧴⏰ *CREME CARO NÃO CHEGA ONDE A "PELE DE PAPEL" COMEÇA: FALTA MENOS DE 1 HORA PRA LIVE DO COLÁGENO!!!* 🖤
+🧴⏰ *A SUA PELE TÁ COM SEDE. E NÃO É DE CREME!!!* 🖤
 
 Você passa o creme e, meia hora de ar-condicionado depois, o rosto já tá repuxando de novo, minha linda. 😮‍💨
 
@@ -45,7 +45,7 @@ Creme cuida de fora. A pele também depende do que você entrega pra ela por den
 ## 2. 19h35 — Ao vivo
 
 ```
-🔴🥄 *COMEÇOU! MANHÃ OU NOITE: QUAL A MELHOR HORA PRO COLÁGENO? A RESPOSTA TÁ NA LIVE AGORA!!!* 💪
+🔴🥄 *VOCÊ PODE ESTAR TOMANDO COLÁGENO NA HORA ERRADA. TÔ AO VIVO EXPLICANDO AGORA!!!* 💪
 
 Tem gente que toma em jejum, tem gente que toma antes de dormir. E tem quem compra o pote e esquece no armário, minha linda. 😅
 
@@ -60,7 +60,7 @@ https://link.menopausacancelada.com.br/live-grupos
 ## 3. 20h05 — Reforço durante a live
 
 ```
-👀🔴 *CHEGOU A PARTE QUE VOCÊS MAIS PERGUNTAM: VEM PRA LIVE, TÁ ACONTECENDO AGORA!!!* 💬
+👀🔴 *COMER BEM NÃO REPÕE COLÁGENO. TÔ MOSTRANDO O PORQUÊ AGORA, AO VIVO!!!* 💬
 
 Tô explicando agora por que tanta mulher come bem e mesmo assim sente a pele e as juntas mudarem, minha linda.
 
@@ -72,7 +72,7 @@ Daqui a pouco eu abro a *condição da Black do colágeno*. 🖤
 ## 4. 20h45 (quando o link abrir na live) — Oferta liberada
 
 ```
-🔓💥 *ABRIU! O COLÁGENO NA BLACK PELA ÚLTIMA VEZ, COM MAIS DE 50% OFF!!!* 🖤
+🔓💥 *ABRIU: VOCÊ PAGA O COLÁGENO E EU MANDO O SHOT DA LIBIDO JUNTO!!!* 🖤
 
 Agora você entendeu, minha linda: o prato ajuda, mas sozinho não dá conta. O pote é a parte que falta. 🧬
 
@@ -94,7 +94,7 @@ Colágeno hidrolisado com *vitamina C, zinco e ácido hialurônico*, no mesmo po
 ## 5. 21h30 — 3 coisas pra olhar no rótulo
 
 ```
-🔍🖤 *ANTES DE COMPRAR QUALQUER COLÁGENO, OLHA ESSAS 3 COISAS NO RÓTULO!!!* 🔥
+🔍🖤 *O COLÁGENO QUE NÃO FUNCIONOU PRA VOCÊ FALHOU NO RÓTULO, NÃO EM VOCÊ!!!* 🔥
 
 Já tomou colágeno por meses e não viu diferença, minha linda? O erro não foi seu: ninguém te ensinou a ler o rótulo. 💜
 
@@ -116,7 +116,7 @@ O nosso tem os três, e ainda leva zinco, biotina e silício. ✨
 ## 6. 22h15 — Foto com os netos (só se a fala da cliente for real; senão, usar a mensagem 6 de whatsapp-live-colageno-30-11-copia-e-cola.md)
 
 ```
-👵📸 *"EVITO TIRAR FOTO PERTO DOS MEUS NETOS": HOJE É O ÚLTIMO DIA DO COLÁGENO COM 50% OFF!!!* 🖤
+👵📸 *A FOTO MAIS IMPORTANTE DO SEU NATAL É A QUE VOCÊ TÁ FUGINDO DE TIRAR!!!* 🖤
 
 Uma de vocês me escreveu isso, minha linda. Li e fiquei pensando em quantas fotos ela já deixou de tirar. 💜
 
@@ -138,7 +138,7 @@ Eu quero você nas fotos desse fim de ano, de cabeça erguida.
 ## 7. 23h10 — Último chamado
 
 ```
-🗓️⏳ *FALTA MENOS DE 1 HORA PRA VIRAR DEZEMBRO, E A BLACK DO COLÁGENO FICA EM NOVEMBRO!!!* 🖤
+🗓️⏳ *À MEIA-NOITE O MESMO POTE FICA MAIS CARO. NADA MUDA NELE, SÓ O CALENDÁRIO!!!* 🖤
 
 Quando o relógio passar da meia-noite, minha linda, a condição da Black do colágeno fecha.
 
