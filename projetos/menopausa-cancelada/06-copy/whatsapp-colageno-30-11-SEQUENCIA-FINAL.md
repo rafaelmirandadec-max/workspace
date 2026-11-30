@@ -7,7 +7,7 @@ Copie só o que está dentro de cada bloco. *texto* = negrito no WhatsApp.
 ```
 🪞🖤 *O SEU ESPELHO NÃO TÁ MENTINDO. MAS TÁ TE CONTANDO SÓ METADE DA HISTÓRIA!!!* 💜
 
-Uma de vocês me escreveu essa frase, minha linda. E eu sei que ela não é a única.
+_"Não me reconheço mais no espelho."_ Uma de vocês me escreveu isso, minha linda. E eu sei que ela não é a única.
 
 A pele perdeu o viço, o cabelo afinou, e parece que foi tudo de uma vez. Não foi descuido seu: na menopausa o corpo passa a produzir menos colágeno, e o espelho é o primeiro a mostrar. 😮‍💨
 
@@ -118,7 +118,7 @@ O nosso tem os três, e ainda leva zinco, biotina e silício. ✨
 ```
 👵📸 *A FOTO MAIS IMPORTANTE DO SEU NATAL É A QUE VOCÊ TÁ FUGINDO DE TIRAR!!!* 🖤
 
-Uma de vocês me escreveu isso, minha linda. Li e fiquei pensando em quantas fotos ela já deixou de tirar. 💜
+_"Evito tirar foto perto dos meus netos."_ Uma de vocês me escreveu isso, minha linda. Li e fiquei pensando em quantas fotos ela já deixou de tirar. 💜
 
 Neto cresce rápido. A foto que não foi tirada não volta.
 
