@@ -22,6 +22,26 @@ Eu não quero que você se acostume com uma versão apagada de você. Por isso, 
 📲 O link da live chega *AQUI às 19h30*. Põe o alarme agora. ⏰
 ```
 
+## 1b. 18h45 — Falta menos de 1 hora
+
+```
+🧴⏰ *CREME CARO NÃO CHEGA ONDE A "PELE DE PAPEL" COMEÇA: FALTA MENOS DE 1 HORA PRA LIVE DO COLÁGENO!!!* 🖤
+
+Você passa o creme e, meia hora de ar-condicionado depois, o rosto já tá repuxando de novo, minha linda. 😮‍💨
+
+Creme cuida de fora. A pele também depende do que você entrega pra ela por dentro. 💜
+
+Às 19h30, na *última live de colágeno da Black*, eu te mostro:
+
+🧬 O que precisa ter no pote pra o colágeno fazer o trabalho dele
+
+🕗 Qual é a melhor hora do dia pra tomar
+
+🖤 E a condição da Black do colágeno, que eu abro pela última vez
+
+📲 O link da live chega *AQUI às 19h30*. Já deixa o grupo aberto. 💜
+```
+
 ## 2. 19h35 — Ao vivo
 
 ```
