@@ -1,6 +1,6 @@
 # Grupo de WhatsApp — Live Firme e Forte (Colágeno), 30/11/2026
 
-Sequência da noite, depois da mensagem das 13h58 que já saiu. Escrita no padrão das mensagens do grupo de 03/11 a 30/11.
+Sequência da noite, depois da mensagem das 13h58 que já saiu. Escrita no padrão das mensagens do grupo de 03/11 a 30/11. Versão 2: ganchos, cenas e estruturas que ainda não foram usados no grupo (a versão 1 repetia frases de 11/11, 12/11 e 19/11). Só a lista da oferta, os links e o "👉 Garante o seu aqui" repetem de propósito.
 
 ## Padrão do grupo (o que foi seguido)
 
@@ -22,68 +22,56 @@ Sequência da noite, depois da mensagem das 13h58 que já saiu. Escrita no padr�
 
 ## 1. É daqui a pouco — 18h15
 
-⏰💪 É DAQUI A POUCO, ÀS 19H30: A ÚLTIMA LIVE DE COLÁGENO DA BLACK!!! 🖤
+🍳🤔 VOCÊ COME BEM E A PELE CONTINUA CEDENDO? ÀS 19H30 EU TE CONTO POR QUÊ!!! 🖤
 
-Você toma colágeno e não vê diferença, minha linda? Ou nunca tomou porque acha que, comendo bem, já resolve? 😮‍💨
+Ovo no café, frango no almoço, até gelatina de sobremesa. E mesmo assim o cabelo afina e a pele vai cedendo, minha linda. 😮‍💨
 
-As duas dúvidas têm resposta hoje à noite:
+Não é falta de capricho seu. Hoje, na última live de colágeno da Black, eu explico:
 
-🍳 Por que comer bem não repõe colágeno
+🍽️ Por que só o prato não dá conta do colágeno na menopausa
 
-🥄 O melhor horário de tomar, e por que ele faz diferença
+🕗 Qual é a melhor hora do dia pra tomar
 
-🧱 O que precisa ir junto no pote pra o colágeno fazer o trabalho dele
+🖤 E a condição da Black do colágeno, que eu abro pela última vez
 
-🖤 E a última promoção de colágeno da Black, que eu só mostro ao vivo
-
-📲 Às 19h30 o link sai AQUI no grupo. Fixa o grupo no topo pra não perder.
-
-Avisa em casa: hoje às 19h30 o compromisso é com você. 💜
+📲 O link da live chega AQUI às 19h30. Deixa o celular por perto. 💜
 
 ---
 
 ## 2. Ao vivo — 19h35
 
-🔴💪 TÔ AO VIVO! COMEÇOU A LIVE FIRME E FORTE, A ÚLTIMA DO COLÁGENO NA BLACK: VEM AGORA!!! 🖤
+🔴🥄 COMEÇOU! MANHÃ OU NOITE: QUAL A MELHOR HORA PRO COLÁGENO? A RESPOSTA TÁ NA LIVE AGORA!!! 💪
 
-O rosto que cedeu, o cabelo no ralo, o joelho que reclama na escada. Hoje você entende por que tudo isso aparece na mesma época, minha linda. 😮‍💨
+Tem gente que toma em jejum, tem gente que toma antes de dormir. E tem quem compra o pote e esquece no armário, minha linda. 😅
 
-🍳 Por que comer bem não repõe colágeno
+Hoje eu te mostro o jeito certo, ao vivo, na live FIRME E FORTE. 🧬
 
-🥄 O melhor horário de tomar
-
-🖤 A última promoção de colágeno da Black, que eu abro aqui dentro
-
-👉 Toca aqui e entra AGORA:
+👉 Vem comigo:
 https://link.menopausacancelada.com.br/live-grupos
 
-Quem perder essa live vai se arrepender. ⏰
+É a última live de colágeno da Black. Te espero lá! 🖤
 
 ---
 
 ## 3. Reforço durante a live — 20h05
 
-⏳🔴 JÁ COMEÇOU, MAS AINDA DÁ TEMPO: ENTRA AGORA NA LIVE FIRME E FORTE!!! 💪
+👀🔴 CHEGOU A PARTE QUE VOCÊS MAIS PERGUNTAM: VEM PRA LIVE, TÁ ACONTECENDO AGORA!!! 💬
 
-Não precisa ter visto desde o começo, minha linda. Entrando agora, você ainda pega:
+Tô explicando agora por que tanta mulher come bem e mesmo assim sente a pele e as juntas mudarem, minha linda.
 
-✅ O erro de quem toma colágeno e não vê efeito
+Daqui a pouco eu abro a condição da Black do colágeno. 🖤
 
-✅ O melhor horário de tomar
-
-✅ A última promoção de colágeno da Black, que eu ainda vou abrir 🤫
-
-👉 Entra agora: https://link.menopausacancelada.com.br/live-grupos
+📲 Corre: https://link.menopausacancelada.com.br/live-grupos
 
 ---
 
 ## 4. Oferta liberada — 20h45 (quando o link abrir na live)
 
-🖤💥 A ÚLTIMA BLACK DO COLÁGENO TÁ VALENDOOOO: MAIS DE 50% OFF!!! 🔥
+🔓💥 ABRIU! O COLÁGENO NA BLACK PELA ÚLTIMA VEZ, COM MAIS DE 50% OFF!!! 🖤
 
-Lembra do tijolo, minha linda? O colágeno é o tijolo. A vitamina C e o zinco são o pedreiro. 🧱
+Agora você entendeu, minha linda: o prato ajuda, mas sozinho não dá conta. O pote é a parte que falta. 🧬
 
-Tijolo sem pedreiro não vira parede. Por isso o nosso pote leva os dois juntos, com ácido hialurônico.
+Colágeno hidrolisado com vitamina C, zinco e ácido hialurônico, no mesmo pote:
 
 💥 6 potes por R$99,90 cada + 1 Shot da Libido + calculadora de alimentos + agente de nutrição, tudo de graça
 
@@ -93,39 +81,31 @@ Tijolo sem pedreiro não vira parede. Por isso o nosso pote leva os dois juntos,
 
 🚚 Sedex FULL por minha conta em todos
 
-🍓 Morango, tangerina ou uva: o sabor é você que escolhe.
-
 👉 Garante o seu aqui: https://link.menopausacancelada.com.br/of-grupos
 
-⏰ É a última promoção de colágeno da Black. Depois, só no preço normal.
+⏰ Fechou a Black, volta o preço normal. 🖤
 
 ---
 
-## 5. Perguntas da oferta — 21h30
+## 5. Rotina e combo — 21h30
 
-💬🖤 COLÁGENO NA ÚLTIMA BLACK: TUDO O QUE VOCÊ PERGUNTOU NA LIVE, NUMA MENSAGEM SÓ!!! 🔥
+☕🍓 UM COPO D'ÁGUA, O SEU SABOR E PRONTO: É ASSIM QUE O COLÁGENO ENTRA NA SUA ROTINA!!! 🖤
 
-O que vem no combo de 6?
-🧬 6 potes de colágeno com vitamina C, zinco e ácido hialurônico
+"Eu não tenho tempo pra mais uma coisa." Eu sei, minha linda. Por isso ele é em pó: mistura na água e toma. 🥤
 
-❤️ 1 Shot da Libido de presente
+E pra não esquecer, o agente de nutrição te chama no WhatsApp na hora da dose. 📲
 
-📸 A calculadora de alimentos, que lê a foto do seu prato
+NA SUA CAIXA DO COMBO DE 6 VAI:
 
-📲 O agente de nutrição, que te lembra de cada dose no WhatsApp
+🧬 6 potes de colágeno, em morango, tangerina ou uva
 
-Quanto custa?
-R$99,90 cada pote. Os presentes vão de graça.
+❤️ 1 Shot da Libido
 
-Posso levar menos?
-Pode, sem os presentes:
+📸 A calculadora que lê a foto do seu prato
 
-🔥 4 potes por R$119,90 cada
+📲 O agente de nutrição
 
-🌸 2 potes por R$139,90 cada
-
-E o frete?
-🚚 Sedex FULL por minha conta em todos os combos.
+Você paga só os potes: R$99,90 cada, com Sedex FULL por minha conta. 🚚
 
 👉 Garante o seu aqui: https://link.menopausacancelada.com.br/of-grupos
 
@@ -133,34 +113,32 @@ E o frete?
 
 ## 6. Mensagem emocional — 22h15
 
-⏳💪 DAQUI A 10 ANOS, COMO VOCÊ QUER ESTAR? A ÚLTIMA BLACK DO COLÁGENO FECHA HOJE!!! 🖤
+🎄📸 DEZEMBRO É MÊS DE FOTO DE FAMÍLIA. ESSE ANO VOCÊ VAI FICAR NA FRENTE?!!! 🖤
 
-Na live eu falei muito de pele, minha linda. Mas a pergunta que mais me pega é outra: como você quer estar daqui a 10 anos? 😮‍💨
+Você conhece o movimento, minha linda: alguém levanta o celular e você vai pro fundo. Atrás do marido, do neto, de quem estiver na frente. 😮‍💨
 
-Subindo a escada sem segurar no corrimão. Sentando no chão e levantando sem apoio. Usando a blusa sem manga sem pensar duas vezes.
+Não é promessa de milagre até o Natal. É começar agora, pra entrar em 2027 cuidando de você, e não se escondendo.
 
-Isso não se decide em janeiro. Se cuida um dia de cada vez, e o primeiro pode ser hoje. 💜
-
-🖤 No combo de 6, cada pote sai por R$99,90, com o Shot da Libido, a calculadora e o agente de presente
+🖤 No combo de 6, cada pote de colágeno sai por R$99,90, com o Shot da Libido, a calculadora e o agente de presente
 
 👉 Garante o seu aqui: https://link.menopausacancelada.com.br/of-grupos
 
-É a última promoção de colágeno da Black. Decide hoje, por você. ⏳
+Na foto desse ano, eu quero você na frente. 💜
 
 ---
 
 ## 7. Último chamado — 23h10
 
-🚨🖤 ÚLTIMO CHAMADO: A BLACK DO COLÁGENO FECHA HOJE. AMANHÃ JÁ É DEZEMBRO!!! ⏳
+🗓️⏳ FALTA MENOS DE 1 HORA PRA VIRAR DEZEMBRO, E A BLACK DO COLÁGENO FICA EM NOVEMBRO!!! 🖤
 
-Essa é a minha última mensagem de hoje, minha linda.
+Quando o relógio passar da meia-noite, minha linda, a condição da Black do colágeno fecha.
 
-Você já sabe o que vem no combo e quanto custa. Agora só falta uma decisão, e ela é pequena:
+Amanhã o pote volta pro preço normal, sem Shot da Libido, sem calculadora e sem agente de presente. ❌
 
-🍓 Morango, tangerina ou uva?
+Hoje ainda dá:
 
-É só escolher o sabor. O desconto, o Sedex FULL e os presentes já estão no link.
+💥 6 potes por R$99,90 cada, com os 3 presentes e Sedex FULL por minha conta
 
-👉 Escolhe o seu sabor aqui: https://link.menopausacancelada.com.br/of-grupos
+👉 Garante o seu aqui: https://link.menopausacancelada.com.br/of-grupos
 
-Quando o dia virar, essa condição sai do ar. Decide antes de dormir. 💜
+Te vejo em dezembro, firme e forte. 💜
