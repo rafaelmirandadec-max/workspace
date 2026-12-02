@@ -21,10 +21,15 @@ Versão 1 — 02/12/2026. Aberto pela conversa principal a partir do pedido do R
 ## Bloco 2 — Serviço e promessa
 
 - **O que é:** advocacia e consultoria jurídica com base na área cível. FATO (respostas de 02/12/2026).
-  - **Atendimento online** ou **presencial em Campinas (São José/SC)**. Local exato e se é posto fixo: [A PREENCHER].
+  - **Atendimento online** ou **presencial no bairro Campinas, em São José (SC)**, com hora marcada. O endereço é informado quando o atendimento é agendado. FATO (02/12/2026).
+  - **Consequência no Google:** o perfil fica como área de atendimento, com o endereço oculto. Na comunicação: "atendimento presencial em Campinas, São José (SC), com hora marcada".
+  - **Dias de atendimento:** segunda a sexta. FATO (02/12/2026).
+  - **Retorno:** em até 24 horas úteis. FATO (02/12/2026). Pode ser comunicado como informação, porque é compromisso real dela. O `revisor` liberou desde que seja verdade.
 - **Áreas que entram:** Direito Civil (contratos, seguros, imobiliário, responsabilidade civil, saúde/direito médico), consumidor e trabalhista. FATO (02/12/2026).
-  - **Trabalhista:** de que lado ela atua (trabalhador, empresa ou os dois)? [A PREENCHER]
-  - **Previdenciário e criminal:** não foram perguntados. Confirmar. [A PREENCHER]
+  - **Trabalhista:** atende os dois lados, trabalhador e empresa. FATO (02/12/2026). Por isso, o conteúdo trabalhista também precisa ser neutro.
+  - **Previdenciário e criminal:** entram, em atuação conjunta com um advogado parceiro. FATO (02/12/2026). A parceria não é citada em nenhuma comunicação pública (decisão da cliente).
+  - **Na vitrine:** essas duas áreas aparecem só como "também atendo". Não viram porta de entrada, porque a concorrência é forte (dossiê, Gap 6).
+  - **Controle interno dela, fora da comunicação:** o cliente precisa saber quem atua no caso (procuração e contrato) e a divisão de honorários tem de seguir o CED.
 - **Área que não entra:** família e sucessões (divórcio, pensão, guarda, inventário). FATO (02/12/2026).
 - **Saúde:** atua dos dois lados, com pacientes e com médicos e clínicas. FATO (02/12/2026).
   - **Consequência para a comunicação:** o conteúdo de saúde tem de ser neutro e informativo, sem tom de "processe seu médico". Precisa servir aos dois públicos sem contradizer nenhum.
@@ -33,7 +38,7 @@ Versão 1 — 02/12/2026. Aberto pela conversa principal a partir do pedido do R
   - **Conformidade:** valor, abatimento e qualquer forma de pagamento **não podem aparecer em publicidade** (site, bios, Google, posts, anúncios), pelo Provimento 205, art. 3º, I. Essas informações só podem ser dadas em conversa privada, quando a pessoa perguntar, e no contrato.
   - **O que pode aparecer em público:** o processo de atendimento. Por exemplo: "envie os documentos antes", "consulta online ou presencial em São José (SC)".
 - **Especialização:** tem título de especialista em Direito Imobiliário. FATO (resposta de 02/12/2026); falta conferir o certificado. **Não é foco da comunicação**, por decisão de 02/12/2026. Pode constar como título acadêmico (CED art. 44, §1º). "Especialista" só pode ser usado ligado a Direito Imobiliário, nunca às outras áreas.
-- **Promessa:** não se promete resultado em advocacia. O que se comunica é forma de atendimento: a pessoa fala direto com a advogada e ela explica cada etapa (ajustado pelo `revisor`; "entende cada passo" foi vetado) (`brand-architect`, 02/12/2026, ver `05-voz.md`). Prazo de retorno que ela consegue cumprir e horário de atendimento: [A PREENCHER].
+- **Promessa:** não se promete resultado em advocacia. O que se comunica é forma de atendimento: a pessoa fala direto com a advogada e ela explica cada etapa (ajustado pelo `revisor`; "entende cada passo" foi vetado) (`brand-architect`, 02/12/2026, ver `05-voz.md`). Retorno em até 24 horas úteis, de segunda a sexta (02/12/2026).
 - **Prova disponível:**
   - 12 avaliações no Google, nota 5,0. FATO (lido em 02/12/2026). Elogios recorrentes: agilidade, atenção, competência, explicação clara. Os nomes dos avaliadores não entram no repositório.
   - **Mais de 15 anos de advocacia na área cível.** FATO (resposta de 02/12/2026); substitui os "14+" de abril. Conferir com a data da inscrição na OAB antes de publicar. Formação na UNIVALI: PISTA (briefing de abril).
