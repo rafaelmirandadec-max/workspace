@@ -439,13 +439,13 @@ Cada gancho tem a força da evidência e o limite de uso.
 
 **Granizo de agosto e setembro de 2026 e seguro residencial ou de carro**
 - Evidência: emergência decretada em Florianópolis e Biguaçu (PISTA, notícias pelo resumo da busca) e uma reclamação de sinistro de granizo ainda sem solução em outubro (FATO, dossiê cível 3.1 e 3.3).
-- Uso: pautas 15 e 16 do banco ("Seguradora não quer pagar o sinistro" e "Depois de um temporal: o que registrar antes de acionar o seguro"). Em janeiro, o verão costuma trazer temporais (SUPOSIÇÃO), o que mantém o tema atual.
+- Uso: pautas 21 e 22 do banco ("Seguradora não quer pagar o sinistro" e "Depois de um temporal ou granizo: o que registrar antes de acionar o seguro"). Em janeiro, o verão costuma trazer temporais (SUPOSIÇÃO), o que mantém o tema atual.
 - **Condição:** só depois de confirmado que ela atua pelo segurado e que não há restrição vinda do escritório `[A PREENCHER]`. Até lá, o tema não entra no calendário.
 - Limite: sem nome de seguradora, sem "processe a seguradora", sem impulsionamento para moradores atingidos.
 
 **Troca de plano de saúde no meio do tratamento (UFSC–Unimed, sem segmentar)**
 - Evidência: o contrato emergencial UFSC–Unimed vigorou por 12 meses desde 02/12/2025 (FATO, comunicado oficial); a não participação na nova licitação vem de uma reclamação (PISTA) (dossiê cível 3.1).
-- Uso: pauta 22 do banco, **genérica**: "Plano de saúde vai mudar no meio do tratamento: o que perguntar e o que guardar". O post não cita UFSC, Unimed, servidores nem licitação.
+- Uso: pauta 12 do banco, **genérica**: "Plano de saúde vai mudar no meio do tratamento: o que perguntar e o que guardar". O post não cita UFSC, Unimed, servidores nem licitação.
 - Limite: sem abordagem ao grupo, sem impulsionamento, sem publicar "em cima" de notícia sobre o contrato (avatar, cartão C1; parecer do `revisor`, A15). A situação pode ter mudado até janeiro: conferir antes.
 
 **Recesso forense (20 de dezembro a 20 de janeiro)**
@@ -515,7 +515,7 @@ Nenhuma tem histórico, e os dossiês não trazem referência confiável para pe
   - impulsionar post segmentado por saúde, empregador ou grupo afetado.
 
 **Normas citadas**
-- Conferidas por mim no texto oficial em 02/12/2026: Lei 9.099/1995, arts. 3º, I e §2º, 8º, 9º e 41, §2º; Lei 8.245/1991, arts. 4º e parágrafo único, 37, 48 e 62, I, II e parágrafo único; Lei 8.036/1990, art. 15; Código Civil, arts. 108, 1.245 e 1.336, §1º; CLT, arts. 445, parágrafo único, 468, 477, §6º, 843, §§1º e 3º, e 844; CPC, arts. 220 e 784, VIII e X; CDC, art. 43, §1º (Planalto). Cartilha "Relacionamento com o consumidor" da ANS (setembro de 2025), sobre a RN 623/2024 (gov.br/ans).
+- Conferidas por mim no texto oficial em 02/12/2026: Lei 9.099/1995, arts. 3º, I, III e §2º, 8º, caput e §1º, 9º e 41, §2º; Lei 8.245/1991, arts. 4º e parágrafo único, 37, 48 e 62, I, II e parágrafo único; Lei 8.036/1990, art. 15; Código Civil, arts. 108, 1.245 e 1.336, §1º; CLT, arts. 445, parágrafo único, 468, 477, §6º, 843, §§1º e 3º, e 844; CPC, arts. 220 e 784, VIII e X; CDC, art. 43, §1º (Planalto). Cartilha "Relacionamento com o consumidor" da ANS (setembro de 2025), sobre a RN 623/2024 (gov.br/ans).
 - Conferidas por outros agentes em 02/12/2026, sem reconferência minha: CED, arts. 7º, 35, 39, 41, 42, I, 43 e 44; Prov. 205/2021, arts. 2º, VIII, 3º (I, III, IV e §1º), 5º, §3º, 6º, 7º e 8º, e Anexo Único; cartilha do CFOAB (itens 01, 02 e 04); Estatuto, art. 34, IV; LGPD, art. 5º, II.
 
 **Quem aprova:** Jhuliana Domingos, depois do `revisor`.
@@ -528,7 +528,7 @@ Nenhuma tem histórico, e os dossiês não trazem referência confiável para pe
 - **Lado em seguros** `[A PREENCHER]`. Sem ele, seguros fica fora do calendário, da bio (troca pronta na seção 8) e do destaque "Áreas".
 - **Dizer em público "pacientes e profissionais" e "trabalhadores e empresas"** `[A PREENCHER]`. Muda uma tela do destaque "Áreas" e uma lâmina do P3.
 - **Quem monta as artes e publica** `[A PREENCHER]`. Sem isso, a frequência da seção 7 não tem dono.
-- **Página de saúde no ar no Dia D** `[A PREENCHER pelo Rafael]`. Se não estiver, o P8 troca de lugar com o P11 (o calendário já traz a troca).
+- **Página de saúde no ar no Dia D** `[A PREENCHER pelo Rafael]`. Se não estiver, o P8 troca de lugar com o P10 (o calendário já traz a troca).
 - **Disponibilidade do @** em Instagram, TikTok e YouTube `[conferir]`.
 - **Destino do @acondominialista** `[A PREENCHER]`. Se ela quiser um aviso apontando para o novo perfil, o texto é do `copywriter`, depois do Dia D.
 - **Frente bancária no consumidor** `[A PREENCHER]`. Libera a pauta de golpe e Pix.
