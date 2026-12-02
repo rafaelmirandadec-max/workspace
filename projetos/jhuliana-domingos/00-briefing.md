@@ -134,6 +134,7 @@ Pesquisa local feita em 02/12/2026 pelo `researcher`. Detalhes em `01-pesquisa/d
   - **@acondominialista:** continua existindo (briefing de abril). Destino [A PREENCHER]: manter parado, arquivar ou postar aviso apontando para o novo perfil. O aviso só deve sair depois da saída do escritório, em janeiro.
 - **LinkedIn:** canal dos indicadores (corretores, síndicos, contadores, clínicas, empresas, colegas). Copywriting sai do perfil já em dezembro; título e "Sobre" novos no dia da saída (`funnel-architect`, 02/12/2026).
 - **TikTok:** @ reservado, sem publicação na fase 1. Teste sem rosto (carrossel de fotos ou voz sobre texto) avaliado aos 90 dias (`funnel-architect`, 02/12/2026).
+- **Conteúdo** (`content-strategist`, 02/12/2026, detalhes em `07-conteudo/`): plano sem depender de vídeo (carrossel de texto, Stories de texto, Reels sem rosto opcionais); teste opcional de 3 vídeos em dezembro, sem publicar. Seis pilares ligados às portas. Ritmo: 2 posts por semana no feed, Stories em 3 dias, 1 postagem semanal no Google, LinkedIn a cada duas semanas, com modo mínimo. Sem impulsionamento nos primeiros 90 dias. Grade de lançamento P1 a P9 e LinkedIn L1 a L5 prontos para o `revisor`. Quem monta as artes e publica: [A PREENCHER].
 
 ### Mapa de ativos
 

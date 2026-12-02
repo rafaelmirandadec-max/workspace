@@ -290,7 +290,7 @@ Seis pilares. Cada um tem uma porta do avatar, uma página do site como destino 
 - **Consumidor, seguros, contratos e indenizações:** carrossel (Conhece); Reels de texto no Juizado (Conhece).
 - **Como funciona o atendimento:** carrossel fixado e destaques (Confia); Story de texto mensal repetindo o passo a passo (Confia).
 - **Bastidores:** Stories (Gosta).
-- **LinkedIn:** texto corrido de 1.000 a 1.500 caracteres, sem imagem ou com uma imagem off-white com o título; o PDF do carrossel pode ser reaproveitado como documento. Etapa Confia para indicadores.
+- **LinkedIn:** texto corrido de 800 a 1.500 caracteres, sem imagem ou com uma imagem off-white com o título; o PDF do carrossel pode ser reaproveitado como documento. Etapa Confia para indicadores.
 - **Google:** foto ou arte off-white + 2 a 4 frases + "Saiba mais".
 
 ### 6.3 Teste opcional de 3 vídeos, sem publicar
