@@ -35,6 +35,8 @@ Versão 1 — 02/12/2026. Aberto pela conversa principal a partir do pedido do R
   - **Consequência para a comunicação:** o conteúdo de saúde tem de ser neutro e informativo, sem tom de "processe seu médico". Precisa servir aos dois públicos sem contradizer nenhum.
   - **Conflito de interesse:** o mesmo caso nunca pode ter os dois lados. Isso é controle interno dela; não é tema de comunicação.
 - **Primeira consulta:** R$ 350, online ou presencial em Campinas. Pede o envio prévio dos documentos do caso, se houver. O valor é abatido dos honorários se o contrato for fechado. FATO (02/12/2026).
+  - **Bloqueio (`revisor`, 02/12/2026):** o piso da OAB/SC para consulta é R$ 475,20 por hora, presencial ou por videochamada (Resolução 03/2026, de 02/07/2026). Cobrar abaixo do piso é aviltamento de honorários (CED, art. 48, §6º). R$ 350 coincide com a tabela antiga, sem atualização. Novo valor da consulta: [A PREENCHER pela Jhuliana].
+  - **Abatimento:** só pode ser feito se o que sobrar dos honorários do serviço continuar acima do piso daquele serviço.
   - **Conformidade:** valor, abatimento e qualquer forma de pagamento **não podem aparecer em publicidade** (site, bios, Google, posts, anúncios), pelo Provimento 205, art. 3º, I. Essas informações só podem ser dadas em conversa privada, quando a pessoa perguntar, e no contrato.
   - **O que pode aparecer em público:** o processo de atendimento. Por exemplo: "envie os documentos antes", "consulta online ou presencial em São José (SC)".
 - **Especialização:** tem título de especialista em Direito Imobiliário. FATO (resposta de 02/12/2026); falta conferir o certificado. **Não é foco da comunicação**, por decisão de 02/12/2026. Pode constar como título acadêmico (CED art. 44, §1º). "Especialista" só pode ser usado ligado a Direito Imobiliário, nunca às outras áreas.
@@ -101,7 +103,7 @@ Pesquisa local feita em 02/12/2026 pelo `researcher`. Detalhes em `01-pesquisa/d
 
 ## Bloco 5 — Oferta
 
-- Consulta individual online de R$ 350 por 50 minutos, no briefing de abril. PISTA, pode ter mudado.
+- Consulta de R$ 350 (abril e 02/12/2026): abaixo do piso vigente da OAB/SC. Ver Bloco 2.
 - Honorários e formato da primeira consulta: [A PREENCHER].
 - Atenção de conformidade: o briefing de abril comparava o preço com o da OAB-SP ("56% abaixo"). Comparar preço e divulgar valor como chamariz não é permitido na publicidade da advocacia. Esse material não deve ser reaproveitado.
 
