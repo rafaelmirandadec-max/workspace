@@ -214,3 +214,26 @@
 @media (prefers-reduced-motion: reduce) {
   .jd * { transition: none !important; }
 }
+
+/* Páginas de área */
+.jd .jd-hero--area .jd-selo { max-width: 300px; }
+.jd .jd-cartao .jd-pergunta { font-style: italic; color: var(--cobre-texto); font-size: 15px; margin-bottom: 10px; flex: 0; }
+.jd .jd-lista-check { display: grid; gap: 10px; margin: 18px 0; max-width: 760px; }
+.jd .jd-lista-check li { position: relative; padding-left: 30px; }
+.jd .jd-lista-check li::before {
+  content: ""; position: absolute; left: 2px; top: .55em; width: 14px; height: 8px;
+  border-left: 2px solid var(--cobre-1); border-bottom: 2px solid var(--cobre-1); transform: rotate(-45deg);
+}
+.jd .jd-aviso {
+  border-left: 3px solid var(--cobre-1); background: var(--branco); border-radius: 0 var(--raio) var(--raio) 0;
+  padding: 24px 28px; max-width: 820px;
+}
+.jd .jd-aviso h2 { font-size: 28px; margin-bottom: 10px; }
+.jd .jd-veja { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; font-size: 15px; }
+.jd .jd-veja a { text-decoration: none; border: 1px solid var(--linha); border-radius: 999px; padding: 8px 16px; background: var(--branco); }
+.jd .jd-veja a:hover { border-color: var(--cobre-1); }
+.jd .jd-texto { max-width: 760px; }
+.jd .jd-texto h3 { margin-top: 28px; }
+.jd .jd-texto ul { margin: 12px 0; }
+.jd .jd-texto ul li { position: relative; padding-left: 20px; margin-top: 6px; }
+.jd .jd-texto ul li::before { content: ""; position: absolute; left: 2px; top: .7em; width: 6px; height: 6px; border-radius: 50%; background: var(--cobre-1); }
