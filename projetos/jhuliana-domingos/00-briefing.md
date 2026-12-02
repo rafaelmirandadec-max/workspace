@@ -34,7 +34,13 @@ Versão 1 — 02/12/2026. Aberto pela conversa principal a partir do pedido do R
 
 ## Bloco 4 — Mercado e concorrência
 
-[A PREENCHER pelo `researcher`]: advogados e escritórios da Grande Florianópolis que aparecem no Google Maps por causa e cidade; o que as pessoas pesquisam; como descrevem o problema.
+Pesquisa local feita em 02/12/2026 pelo `researcher`. Detalhes em `01-pesquisa/dossie-local.md`.
+
+- **Como buscam:** as pessoas procuram por causa + cidade ou pelo problema, nunca por "generalista". "advogado são josé" sem "SC" leva para outros estados. FATO (autocompletar).
+- **Causas com mais variações de busca:** trabalhista (nas quatro cidades), previdenciário, família, criminal e imobiliário. "Gratuito" e Defensoria aparecem em todas. Sem volume medido.
+- **Google Maps:** quase todos têm nota de 4,8 a 5,0. O 10º colocado das buscas genéricas tem pelo menos 21 avaliações (São José), 40 (Florianópolis), 58 (Biguaçu) ou 92 (Palhoça). Nas buscas por área, há perfis de 1 a 10 avaliações no top 10. Em São José, família, inventário, consumidor e cível não têm dono claro. Ela não apareceu em nenhuma das 11 buscas e o perfil está sem endereço. FATO.
+- **Redes:** canais locais pequenos (até 2,4 mil inscritos), vários parados. Anúncios locais na Meta concentrados em previdenciário. Instagram e TikTok bloquearam a leitura de posts.
+- **O que o público elogia nos concorrentes:** tirar dúvidas, atenção e rapidez. A reclamação lida foi de robô no WhatsApp.
 
 ## Bloco 5 — Oferta
 
@@ -53,7 +59,10 @@ Versão 1 — 02/12/2026. Aberto pela conversa principal a partir do pedido do R
   - **Site novo:** jhulianadomingos.adv.br, decisão do Rafael em 02/12/2026.
     - O domínio foi registrado em 02/12/2026, está ativo e vence em 02/12/2027. FATO (RDAP do Registro.br).
     - Ainda usa os servidores DNS padrão do Registro.br, então não aponta para nenhuma hospedagem.
-    - A plataforma do site está [A PREENCHER].
+    - **Hospedagem:** Full Funnel, que o Rafael vai configurar. Decisão de 02/12/2026.
+    - **Construção:** site em HTML feito nesta conversa (Rafael, 02/12/2026), com código em `projetos/jhuliana-domingos/site/`.
+    - **Ordem de produção:** posicionamento e voz (`brand-architect`), depois mapa de páginas e textos (`copywriter`), depois `revisor`, depois HTML. A identidade visual do Bloco 7 é a base do design.
+    - **Antes de publicar:** confirmar como a Full Funnel recebe HTML próprio (arquivo único, pasta com imagens, ou blocos de código colados no editor) [A PREENCHER].
     - O ".adv.br" é exclusivo de advogados inscritos na OAB e reforça a credibilidade.
 - **Instagram:**
   - **Perfil novo,** decisão do Rafael em 02/12/2026. O @ será proposto pelo `brand-architect` a partir do nome da marca ("Jhuliana Domingos Advocacia"). Conferir se o @ está livre antes de fechar.
