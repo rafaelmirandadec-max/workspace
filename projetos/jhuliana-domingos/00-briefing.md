@@ -203,3 +203,8 @@ Estão marcadas acima com [A PREENCHER].
   - **Inscrição na OAB/SC:** agosto de 2011. FATO. São 15 anos e 4 meses em dezembro de 2026, o que sustenta "mais de 15 anos de advocacia".
   - **Especialização em Direito Imobiliário:** confirmada. FATO. Aparece só na formação (Sobre do site e LinkedIn), nunca em manchete, bio, Google ou cartão.
   - **Por que atua por conta própria:** não há frase dela. A história de origem fica sem motivo declarado: "Hoje atendo por conta própria", sem "por isso" e sem explicação inventada.
+  - **Valor da consulta:** a cliente mantém R$ 350, ciente de que está abaixo do piso da OAB/SC (R$ 475,20, item 1.1 da Resolução 03/2026, conferida pela conversa principal no PDF oficial em 02/12/2026). É decisão dela, como advogada responsável, e o risco ético é dela (CED, art. 48, §6º).
+    - O squad **não escreve o valor** em nenhuma peça, nem na resposta privada de WhatsApp. O modelo do `05-voz.md` fica com o campo do valor em branco para ela preencher.
+    - Nada muda na comunicação pública: valor nunca aparece em público.
+  - **Previdenciário e criminal:** ela atua no processo junto com o parceiro. FATO. Fica liberado "também atendo", sem citar o parceiro.
+  - **Aviso contra golpe ("nunca peço pagamento para liberar valores"):** não será usado (decisão de 02/12/2026). Sai das peças; a objeção 5 do avatar fica sem esse aviso.
