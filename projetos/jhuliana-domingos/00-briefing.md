@@ -132,11 +132,18 @@ Pesquisa local feita em 02/12/2026 pelo `researcher`. Detalhes em `01-pesquisa/d
 - **Instagram:**
   - **Perfil novo,** decisão do Rafael em 02/12/2026. O @ será proposto pelo `brand-architect` a partir do nome da marca ("Jhuliana Domingos Advocacia"). Conferir se o @ está livre antes de fechar.
   - **@acondominialista:** continua existindo (briefing de abril). Destino [A PREENCHER]: manter parado, arquivar ou postar aviso apontando para o novo perfil. O aviso só deve sair depois da saída do escritório, em janeiro.
-- **LinkedIn, TikTok:** [A PREENCHER].
+- **LinkedIn:** canal dos indicadores (corretores, síndicos, contadores, clínicas, empresas, colegas). Copywriting sai do perfil já em dezembro; título e "Sobre" novos no dia da saída (`funnel-architect`, 02/12/2026).
+- **TikTok:** @ reservado, sem publicação na fase 1. Teste sem rosto (carrossel de fotos ou voz sobre texto) avaliado aos 90 dias (`funnel-architect`, 02/12/2026).
 
 ### Mapa de ativos
 
-[A PREENCHER pelo `funnel-architect`.]
+Definido pelo `funnel-architect` em 02/12/2026. Detalhes em `04-funil.md`.
+
+- **Funil:** serviço local por busca e confiança. Google/Maps, busca orgânica, Instagram, LinkedIn e indicação → página da área → WhatsApp (sem robô) → retorno em até 24 horas úteis → consulta paga → contrato → pedido de avaliação a todos, sem contrapartida → indicação.
+- **Google:** categoria principal "Advogado(a) civil"; secundárias "Advogado imobiliário", "Advogado trabalhista" e "Advogado"; "Advogado de seguros" só depois de confirmado o lado. Área de atendimento com dez cidades a confirmar; endereço oculto. Uma postagem por semana.
+- **Site, fase 1 (oito páginas, sem formulário):** `/`, `/imobiliario-sao-jose-sc`, `/plano-de-saude-sao-jose-sc`, `/trabalhista-sao-jose-sc`, `/areas-civis`, `/sobre`, `/contato`, `/politica-de-privacidade`. Botão de WhatsApp com mensagem pronta que identifica a página.
+- **Documentos:** só depois do agendamento, pelo canal definido por ela [A PREENCHER]; nada de laudo no primeiro contato.
+- **Calendário:** dezembro prepara com o site fora do índice e as redes sem publicação; tudo liga no dia da saída [A PREENCHER a data].
 
 ## Bloco 7 — Marca e voz
 
