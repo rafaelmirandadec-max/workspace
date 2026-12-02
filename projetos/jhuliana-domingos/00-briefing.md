@@ -49,7 +49,12 @@ Versão 1 — 02/12/2026. Aberto pela conversa principal a partir do pedido do R
 - **Perfil da Empresa no Google:** categoria Advogado, 12 avaliações (nota 5,0), 2 fotos, horário até 18h.
   - **Problema:** o pino aparece no centro geográfico do Brasil (coordenadas próximas de -14,4 / -51,3) e o Maps não acha o perfil sem cidade na busca. É sinal de perfil sem endereço e sem área de atendimento bem definida, o que prejudica a busca local. FATO (leitura do Maps em 02/12/2026); a causa é SUPOSIÇÃO.
   - **Telefone:** vai mudar (Rafael). O número atual não é registrado aqui.
-  - **Site:** acondominialista.com.br, vai mudar (Rafael). Não abriu deste ambiente em 02/12/2026.
+  - **Site atual:** acondominialista.com.br, vai ser substituído. Não abriu deste ambiente em 02/12/2026.
+  - **Site novo:** jhulianadomingos.adv.br, decisão do Rafael em 02/12/2026.
+    - O domínio foi registrado em 02/12/2026, está ativo e vence em 02/12/2027. FATO (RDAP do Registro.br).
+    - Ainda usa os servidores DNS padrão do Registro.br, então não aponta para nenhuma hospedagem.
+    - A plataforma do site está [A PREENCHER].
+    - O ".adv.br" é exclusivo de advogados inscritos na OAB e reforça a credibilidade.
 - **Instagram:**
   - **Perfil novo,** decisão do Rafael em 02/12/2026. O @ será proposto pelo `brand-architect` a partir do nome da marca ("Jhuliana Domingos Advocacia"). Conferir se o @ está livre antes de fechar.
   - **@acondominialista:** continua existindo (briefing de abril). Destino [A PREENCHER]: manter parado, arquivar ou postar aviso apontando para o novo perfil. O aviso só deve sair depois da saída do escritório, em janeiro.
