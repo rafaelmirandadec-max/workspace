@@ -67,7 +67,9 @@ Botão: **Agendar consulta pelo WhatsApp**
 
 ## Plano de saúde
 
-*Cirurgia negada pelo plano de saúde · Plano de saúde não cobre exame · Plano cancelado no meio do tratamento*
+*(Nota de montagem, não publicar: a linha em itálico abaixo traz buscas do público, não falas de clientes.)*
+
+*Cirurgia negada pelo plano de saúde · Plano de saúde não cobre exame · Plano de saúde cancelado com cirurgia marcada*
 
 - Negativa ou demora na autorização de cirurgia, exame, terapia ou home care
 - Cancelamento ou troca do plano durante um tratamento
