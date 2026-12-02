@@ -223,3 +223,4 @@ Estão marcadas acima com [A PREENCHER].
   - **Documentos:** pelo e-mail contato@jhulianadomingos.adv.br, depois do agendamento. Saúde nunca pelo WhatsApp. O prazo de descarte na Política de privacidade fica "pelo tempo necessário ao atendimento e aos prazos legais".
   - **Cidades da área de atendimento:** a lista de dez sugerida no `04-funil.md`.
   - **E-mail de contato:** contato@jhulianadomingos.adv.br. FATO (Rafael).
+- **Artes e publicação:** o Rafael monta as artes no Canva (02/12/2026). Depois da revisão, os textos dos posts são entregues também em planilha (CSV) para a "Criação em massa" do Canva, com especificação de formato (1080×1350), fontes (Cormorant Garamond e Montserrat, ambas no Canva) e cores (#22100E, #F4F3F2 e o cobre).
