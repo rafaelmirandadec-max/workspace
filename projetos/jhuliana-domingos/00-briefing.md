@@ -152,12 +152,14 @@ Pesquisa local feita em 02/12/2026 pelo `researcher`. Detalhes em `01-pesquisa/d
 - **Linha "COPYWRITER":** existe uma segunda linha da marca, com o mesmo monograma e "COPYWRITER" no lugar de "ADVOCACIA". A publicidade da advocacia não pode ser feita junto com outra atividade (Código de Ética da OAB). As duas marcas devem ficar em perfis, site e materiais separados. Confirmar na revisão de conformidade.
 - **Ponto a avaliar:** o visual é escuro, cobre e de ar sofisticado. Pode soar caro para parte do público generalista (trabalhista, consumidor, previdenciário). SUPOSIÇÃO, a ser avaliada pelo `brand-architect` no tom de voz e nas fotos, sem mexer no logo.
 - **Tom de abril:** 70% formal, 75% sério, 65% acessível, "autoridade sem arrogância". PISTA, revisado abaixo.
-- **Decidido pelo `brand-architect` em 02/12/2026** (detalhes em `05-voz.md`, a validar com a Jhuliana):
-  - **Posicionamento:** "Advogada em São José (SC) para os problemas jurídicos do dia a dia, com quem você fala direto e entende cada passo." Generalista no atendimento, específica na vitrine.
-  - **Nome público único:** Jhuliana Domingos Advocacia (Google, site, cartão). Nas redes: "Jhuliana Domingos | Advogada".
+- **Decidido pelo `brand-architect` em 02/12/2026, versão 2** (detalhes em `05-voz.md`; a v1 está em `05-voz-v1-arquivo.md` e não vale mais; tudo a validar com a Jhuliana):
+  - **Posicionamento:** "Advogada civil em São José (SC), com mais de 15 anos de advocacia na área cível. Você fala direto comigo, e eu explico cada etapa." "Entende cada passo" foi vetado pelo `revisor`. Família e sucessões só aparecem como "não atuo".
+  - **Nome:** Jhuliana Domingos Advocacia (Google, site, cartão). Nas redes: "Jhuliana Domingos | Advogada". O Google permitiria "Advogada" no nome; a escolha por "Advocacia" segue o logo.
   - **@ proposto:** jhulianadomingos.adv (reservas: jhulianadomingosadv, adv.jhulianadomingos). Disponibilidade não conferida.
-  - **Tom:** clara, próxima, sóbria. Régua nova: 50% formal, 70% sério, 85% acessível, 60% amigável.
-  - **Visual:** logo mantido; off-white como base, cobre só em detalhe, fotos reais com luz do dia. Linha "Copywriter" fora de todos os canais da advocacia.
+  - **Tom:** clara no jeito de explicar, próxima, sóbria e neutra em saúde e trabalhista. Régua: 50% formal, 70% sério, 85% acessível, 60% amigável.
+  - **Visual:** logo mantido; off-white como base, cobre só em detalhe, fotos reais com luz do dia. Linha "Copywriter" fora de todos os canais da advocacia, **inclusive do LinkedIn inteiro** (Prov. 205, art. 8º, caput). Identidade própria para a linha de copywriting a decidir.
+  - **Google:** campo de horário vazio (diretriz para quem atende só com hora marcada); dias e retorno em até 24 horas úteis ficam na descrição.
+  - **Preço:** resposta-padrão de WhatsApp só para conversa privada, a pedido (`05-voz.md`, seção 7).
 
 ## Bloco 8 — Metas
 

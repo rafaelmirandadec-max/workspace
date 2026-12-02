@@ -1,113 +1,153 @@
 # Voz e posicionamento — Jhuliana Domingos, advocacia
 
-Versão 1 — 02/12/2026 · Responsável: @brand-architect
-Base: `00-briefing.md` (v1, 02/12/2026) e `01-pesquisa/dossie-local.md` (02/12/2026). Ainda não existem `02-avatar.md` nem amostras reais de fala ou texto dela no repositório. Por isso, tudo o que é sobre o jeito dela de falar está marcado como SUPOSIÇÃO até chegarem as amostras (seção 6).
+Versão 2 — 02/12/2026 · Responsável: @brand-architect
+A versão 1 está guardada em `05-voz-v1-arquivo.md` e não vale mais.
 
-Nicho regulado (OAB). As regras da seção 5 do dossiê foram lidas na fonte pelo `researcher` em 02/12/2026. Não as reconferi no texto oficial. Este documento não é parecer jurídico: quem aprova é a própria Jhuliana.
+Base desta versão: `00-briefing.md` (Blocos 1, 2, 3 e 7 atualizados em 02/12/2026), `02-avatar.md` (v2, em especial a seção 7), `01-pesquisa/dossie-civel.md`, `01-pesquisa/dossie-local.md` e o parecer `revisoes/2026-12-02-05-voz.md`. Li o `PROTOCOLO.md` e a skill `conformidade`.
+
+Nicho regulado (OAB). As normas citadas foram conferidas no texto oficial pelo `revisor` e pelo `researcher` em 02/12/2026. Eu reconferi só as diretrizes do Google sobre nome, horário e descrição (support.google.com/business/answer/3038177, lida em 02/12/2026). Este documento não é parecer jurídico. Quem aprova é a própria Jhuliana.
+
+Ainda não há nenhuma amostra real da fala ou da escrita dela no repositório. Tudo o que é sobre o jeito dela de falar continua SUPOSIÇÃO (seção 6).
 
 ---
 
-## Decisões em cinco linhas
+## O que mudou desta versão
 
-1. **Posicionamento recomendado:** advogada em São José (SC) para os problemas jurídicos do dia a dia, com quem a pessoa fala direto e entende cada passo. Ela atende várias áreas, mas aparece por área: cada página, categoria e post trata de um problema.
-2. **Nome público único:** **Jhuliana Domingos Advocacia**, igual ao logo. É o mesmo no Google, no site, no cartão e nas redes. A palavra "advogada" vai na descrição e nas bios, nunca no nome do Google.
+**Bloqueios do parecer, resolvidos**
+- **B1, história de origem.** Reescrita sem escritório anterior, sem colegas e sem nenhum contraste. Saiu a frase sobre pessoas que "saem sem entender o próprio caso". O escritório também não aparece na mesma frase que o motivo do trabalho autônomo (seção 4).
+- **B2, LinkedIn.** Saiu a opção de manter o copywriting como item de histórico. O LinkedIn passa a ser só da advocacia, e o copywriting sai do perfil inteiro. O item foi para vermelho no Registro de conformidade, com as três normas: Prov. 205, art. 8º, caput; Estatuto, art. 1º, §3º; CED, art. 40, IV (seção 5).
+
+**Avisos do parecer, aplicados**
+- "Entende cada passo" virou "explico cada etapa" em todo uso público (A1).
+- Descrição do Google: sem "clara", toda em 3ª pessoa, "consulta" no lugar de "primeira conversa". O horário segue a diretriz do Google para quem atende só com hora marcada: o campo de horário fica vazio (A2).
+- Modelo de WhatsApp com o prazo real: retorno em até 24 horas úteis, de segunda a sexta (A3).
+- O fecho "vale conversar com uma advogada" deixou de ser fórmula única. Há fechos alternados (A4).
+- "Sobre" do LinkedIn sem contraste com escritório (A5).
+- Identidade visual própria para a linha de copywriting, como decisão a tomar com ela (A6).
+- Cartão de visita sem foto e sem cargo (A7).
+- A justificativa do nome no Google foi corrigida: a diretriz permite "Advogada" ou "Adv." no nome. A escolha por "Advocacia" segue o logo (A8). O item 2 das Decisões não contradiz mais a seção 2 (A9).
+- Fatos corrigidos: temas das avaliações dos concorrentes (A10), "única reclamação" (A11), Rossi retirado e Bublitz como PISTA (A12), cidade da "advocacia humanizada" (A13), texto exato do LR Advogados (A15). O A14 era sobre família em São José e saiu junto com a área.
+- Marcas de texto de IA apontadas no A16 reescritas.
+
+**Áreas novas**
+- Família e sucessões saíram de todas as peças. Agora só aparecem como "não atuo", com encaminhamento a colegas.
+- Ela passa a se apresentar como **advogada civil**, que é a palavra que o público busca. "Cível" fica para "área cível" na frase de experiência.
+- Áreas: imóveis, contratos, seguros, plano de saúde e direito médico, indenizações, consumidor e trabalhista. Previdenciário e criminal só como "também atendo". O parceiro não é citado em lugar nenhum.
+- Saúde e trabalhista com linguagem neutra, que sirva aos dois lados.
+- "Especialista em Direito Imobiliário" aparece só no "Sobre" do LinkedIn, em linha própria. Não está em bio, manchete nem Google.
+- Mensagem principal: "mais de 15 anos de advocacia na área cível".
+- Atendimento: online ou presencial em Campinas, São José (SC), com hora marcada.
+- Nova resposta-padrão de WhatsApp para quando perguntam o preço (seção 7).
+
+**Contagem de caracteres:** este agente não tem terminal nesta sessão. Contei as bios à mão, caractere por caractere, com as quebras de linha. Na versão 1, as contagens feitas à mão bateram uma a uma com a contagem do `revisor` em Python. Mesmo assim, convém conferir com Bash antes de colar (seção 7).
+
+---
+
+## Decisões em seis linhas
+
+1. **Posicionamento:** advogada civil em São José (SC), com mais de 15 anos de advocacia na área cível. A pessoa fala direto com ela, e ela explica cada etapa. A marca aparece por área: cada página, categoria e post trata de um problema.
+2. **Nome:** **Jhuliana Domingos Advocacia** no Google, no site, no cartão e no papel timbrado, igual ao logo. Nas redes, o campo de nome é **Jhuliana Domingos | Advogada**.
 3. **@ recomendado:** **jhulianadomingos.adv**, que repete o domínio sem o ".br". A disponibilidade não foi conferida.
-4. **Tom:** clara, próxima e sóbria. Em relação a abril, fica menos formal e bem mais acessível.
-5. **Visual:** o logo não muda. Para não parecer caro, o fundo claro (off-white) vira a base, o cobre fica só nos detalhes e as fotos são reais, com luz do dia, nela ouvindo e explicando. A marca "Jhuliana Domingos Copywriter" não aparece em nenhum canal da advocacia.
+4. **Tom:** clara no jeito de explicar, próxima e sóbria. Neutra nos temas de saúde e trabalho, que ela atende dos dois lados.
+5. **Visual:** o logo não muda. O off-white é a base, o cobre fica no detalhe e as fotos são reais, com luz do dia. A linha "Copywriter" não aparece em nenhum canal da advocacia, inclusive no LinkedIn.
+6. **Dinheiro:** valor da consulta e abatimento nunca aparecem em público. Só em conversa privada, quando a pessoa pergunta (seção 7).
 
 ---
 
 ## 1. Posicionamento
 
-### A frase
+### A frase pública
 
-> **Advogada em São José (SC) para os problemas jurídicos do dia a dia, com quem você fala direto e entende cada passo.**
+> **Advogada civil em São José (SC), com mais de 15 anos de advocacia na área cível. Você fala direto comigo, e eu explico cada etapa.**
 
-### A explicação
+Versão curta, para bio e rodapé: "Advogada civil em São José (SC). Você fala direto comigo."
 
-Ninguém procura "advogado generalista". Quem tem um problema busca causa + cidade ("advogado trabalhista são josé sc") ou descreve o problema ("meu ex não paga pensão"). FATO (autocompletar, dossiê 1.5 e 4). Por isso o generalismo não aparece como rótulo. Ele vira duas coisas:
+### Por que esta frase
 
-- **Na vitrine, específica:** cada área que ela atende ganha página própria no site com "São José (SC)", categoria secundária no Google e posts sobre um problema por vez. É o "generalista no atendimento, específica na vitrine" do dossiê.
-- **No atendimento, a mesma promessa em qualquer área:** a pessoa fala com a própria advogada, recebe explicação em linguagem simples e não fica sem retorno. É isso que dá unidade à marca, já que a área muda de caso para caso.
+**"Advogada civil" é o que o público digita.** Existem sugestões de busca para "advogado civil sao jose sc", "advogado civil florianopolis" e "advogado civil palhoça". Para "advogado cível" com cidade não aparece nenhuma. O público também pergunta "advogado civil o que faz" e "advogada civil e trabalhista". FATO (autocompletar de 02/12/2026, dossiê cível 1.2 e 1.3).
 
-Por que esse diferencial e não outro:
+**Ninguém ocupa com clareza "a advogada civil de São José".** Na busca "advogado cível São José SC", só um perfil do top 10 usa a categoria "Advogado(a) civil", e ele tem 21 avaliações. FATO (Maps, dossiê cível 2.1). Que esse espaço continue livre no Instagram e nos sites é SUPOSIÇÃO, porque nenhum dos dois foi lido.
 
-- É o que o público da região mais elogia nos concorrentes: "dúvidas" e "atenção" são os temas mais citados nas avaliações de 5 dos 10 perfis abertos. FATO (Maps, dossiê 4, tema E).
-- A única reclamação lida foi de atendimento por robô no WhatsApp. FATO (dossiê 4).
-- As 12 avaliações dela já elogiam agilidade, atenção, competência e explicação clara. FATO (briefing, Bloco 2). Ela já tem prova do que vai comunicar.
-- Como autônoma, sem equipe, quem atende é ela de fato. A promessa se sustenta na operação. SUPOSIÇÃO, que deixa de valer se um dia ela contratar alguém para fazer a triagem. Nesse caso a frase precisa ser revista.
-- É forma de atendimento, não resultado, e por isso cabe na publicidade "meramente informativa" (CED art. 39; Prov. 205 art. 3º). Ela não pode virar "resolvo rápido" nem "ganho a causa".
+**"Mais de 15 anos de advocacia na área cível"** responde à objeção "advogada de várias áreas não entende do meu caso" (avatar, objeção 8). FATO pela resposta dela de 02/12/2026 (briefing, Bloco 2). Antes de publicar, conferir com a data de inscrição na OAB `[A PREENCHER]`.
 
-**O que ela precisa sustentar na prática:** um prazo de retorno real e escrito, por exemplo "respondo em até 1 dia útil" `[A PREENCHER com ela]`. Sem esse prazo, a marca não usa "resposta rápida". Fala só de "você fala direto comigo".
+**"Você fala direto comigo"** descreve quem atende. É informação sobre o exercício profissional (Prov. 205, art. 3º, §1º). O `revisor` classificou como verde, com uma condição: tem de ser verdade na operação, sem secretária, robô ou triagem por terceiros. Se um dia ela contratar alguém para a triagem, a frase sai.
 
-### Declaração de posicionamento (uso interno)
+**"Eu explico cada etapa"** descreve o que ela faz, não o que o cliente vai sentir. Substitui "entende cada passo", vetada pelo `revisor` (A1) porque prometia um efeito.
 
-- **Para quem:** pessoas e famílias de São José (SC) e da Grande Florianópolis com um problema jurídico concreto (trabalho, família e herança, consumidor e banco, imóvel). Talvez também pequenos negócios `[A PREENCHER]`. A definição fina é do `avatar-strategist`.
-- **Que precisa de:** entender o que está acontecendo e o que fazer, e ter alguém que responda.
-- **A marca é:** uma advogada autônoma, sem estrutura de escritório grande, que atende online e em encontro marcado na região.
-- **Que entrega:** orientação e atuação jurídica com explicação clara de cada etapa e contato direto com ela.
-- **Diferente de:** escritórios com triagem por equipe ou robô e de páginas "de fora" que só têm cidade no título. **Essa comparação é só para uso interno.** Em público ela não pode aparecer (Prov. 205, art. 3º, IV: vedada a comparação).
-- **Porque:** é ela quem atende do primeiro contato ao fim, e as avaliações dela já registram explicação clara e atenção.
+**O retorno em até 24 horas úteis, de segunda a sexta,** é compromisso real dela. FATO (briefing, Bloco 2). Entra como informação no site, no Google e no WhatsApp, nunca como "resposta rápida" ou "resposta imediata".
 
-### Alternativas testadas
+**De onde vem a escolha pela forma de atendimento:**
+- Nas avaliações dos concorrentes, o Google agrupa "dúvidas" entre os temas de 5 perfis e "atenção" em outros 5. FATO (dossiê local, tema E).
+- A única reclamação com motivo explícito foi o atendimento por robô no WhatsApp. FATO (dossiê local). Uma segunda avaliação negativa era genérica.
+- Em saúde, as avaliações de escritórios valorizam "esclareceram todas as minhas duvidas" e "sensibilidade", e a avaliação negativa reclama de "meses esquecido e não davam retorno". FATO (dossiê cível 2.3).
+- As 12 avaliações dela citam agilidade, atenção, competência e explicação clara. FATO (briefing, Bloco 2). Reproduzi-las em público ainda depende de decisão dela (briefing, Bloco 10).
 
-**A. Forma de atendimento: "fala direto e entende cada passo"** — RECOMENDADA
-- Evidência: boa (avaliações de 10 concorrentes, 12 dela, reclamação de robô).
-- Risco: "clareza" não é exclusiva dela. A bio da Bublitz diz "resolvendo problemas jurídicos com clareza" e a de uma advogada de São José diz "advocacia humanizada" (PISTA, resumo do buscador). Por isso a frase se apoia mais em "fala direto com a advogada" do que em "clareza".
-- Serve a todas as áreas e não depende de ela gravar vídeo.
+### Declaração de posicionamento (uso interno, não publicar)
 
-**B. Área carro-chefe: família e herança em São José (SC)**
-- Evidência: média. É a busca sem dono claro em São José, com perfis de 1 a 30 avaliações no top 10 (dossiê 2.4).
-- Por que não é o posicionamento: vai contra a decisão do Rafael de ser generalista e prende a marca a uma área antes de saber quais ela domina `[A PREENCHER]`.
-- Uso recomendado: uma das primeiras portas na vitrine (página do site, categoria do Google, série de posts).
+- **Para quem:** pessoas e pequenas empresas de São José (SC) e região com um problema cível concreto: imóvel, contrato, seguro, plano de saúde, indenização, consumo ou trabalho. Também profissionais de saúde e os indicadores (corretores, síndicos, contadores, clínicas e colegas). Detalhes no `02-avatar.md`, seções 2 e 3.
+- **Que precisa de:** saber qual é o caminho e ter quem responda.
+- **A marca é:** uma advogada civil autônoma, com mais de 15 anos de advocacia na área cível, que atende online ou presencialmente em Campinas, São José (SC), com hora marcada.
+- **Que entrega:** atendimento feito por ela do primeiro contato ao fim, explicação de cada etapa e retorno em até 24 horas úteis.
+- **Porque:** é ela quem atende (operação de autônoma), o prazo de retorno é dela e as avaliações já citam atenção e explicação.
+- **Comparação com outros escritórios:** não existe nesta marca, nem como argumento interno que possa vazar para uma peça (Prov. 205, art. 3º, IV; CED, art. 43).
 
-**C. Educadora: "direitos do dia a dia explicados"**
-- Evidência: média. O vídeo curto local está quase vazio e os temas concretos rendem mais (dossiê, gap 3).
-- Por que não é o posicionamento: depende de ela gravar `[A PREENCHER]`, e o perfil mais parecido na região, o de Lucas Zilli em Florianópolis, já usa quase a mesma frase.
-- Uso recomendado: formato do conteúdo, não frase da marca.
+### Alternativas avaliadas
 
-**D. Imobiliário e condomínio, a história mais documentada (ex-"A Condominialista")**
-- Evidência: fraca para a busca ("advogado condominial florianópolis" existe, sem volume medido).
-- Foi substituída por decisão do Rafael. Fica como porta secundária, se ela quiser continuar atendendo a área.
+**A. Advogada civil + forma de atendimento.** RECOMENDADA.
+- Evidência boa: "civil" é a palavra buscada e a categoria tem pouco dono em São José. O que o público elogia e cobra é atenção e retorno.
+- Serve a todas as áreas e aos dois lados de saúde e trabalhista.
+- Não depende de ela gravar vídeo.
 
-**E. "Advogada da família", no sentido de médico de família** — DESCARTADA
-- Parece boa para um generalista, mas confunde com "Direito de Família". Quem busca "advogada de família" quer divórcio e pensão, não uma advogada para tudo. SUPOSIÇÃO, apoiada nas buscas do dossiê 1.2.
+**B. Imobiliário como marca, com o título de especialista na manchete.** NÃO, por decisão de 02/12/2026.
+- É a área cível com mais evidência de busca: há sugestão nas quatro cidades, e no Maps de São José o 1º colocado tem 16 avaliações. FATO (dossiê cível 1.2 e 2.1).
+- O avatar recomenda imobiliário como **porta de busca** (categoria e páginas), sem o título na manchete `[decisão do Rafael]`. Esta versão segue isso. O título aparece só no "Sobre" do LinkedIn, em linha própria.
 
-### Território que a marca quer ocupar
+**C. Saúde como marca.** NÃO.
+- Ela atende os dois lados, então uma marca "de saúde" puxaria para um lado.
+- É a área de maior risco de conformidade (dossiê cível 4.1).
+- Em Florianópolis já há seis perfis dedicados, quatro deles com "especialista" no nome. FATO (dossiê cível 2.1).
+- Fica como porta de conteúdo e página do site.
 
-**"A advogada daqui, com quem você fala direto."** São três peças juntas: local (São José, SC), acesso direto à advogada e explicação.
+**D. Educadora ("Direito do dia a dia explicado").** Como formato, sim. Como frase da marca, não.
+- Ela está indecisa sobre vídeo e sente que aparece cansada e sem carisma. FATO (briefing, Bloco 2). O formato funciona em carrossel e texto, sem vídeo.
 
-Evidência de que está livre, com a força de cada uma:
-- **Local + várias áreas:** só um perfil da região se declara "diversas áreas, São José" (LR Advogados, PISTA). Ninguém se apresenta como a advogada do dia a dia de São José. Força média: o Instagram dos concorrentes não pôde ser lido.
-- **Acesso direto à advogada:** nenhum perfil lido usa esse argumento. Os grandes da região mostram equipe (Bublitz e Rossi são elogiados pela equipe nas avaliações). Força fraca a média, pelo mesmo motivo.
-- **Explicação:** já é disputada ("clareza", "humanizada"). Não é livre. Por isso não pode ser o argumento sozinho.
+### Território
+
+**"A advogada civil de São José (SC), com quem você fala direto."** Três peças juntas, com a força de cada uma:
+
+- **Advogada civil + São José.** Só um perfil do top 10 de "advogado cível São José SC" usa a categoria civil. FATO. Força média: Instagram e sites dos concorrentes não foram lidos.
+- **Saúde no continente.** Nenhum perfil de São José é dedicado a saúde. Os seis da região ficam na Ilha. FATO (dossiê cível 2.1). Força média, porque São José não tem busca local de saúde medida.
+- **Acesso direto à advogada.** Nenhum perfil lido usa esse argumento. Força fraca a média: a amostra é só Maps, com as descrições invisíveis sem login. A equipe grande da Bublitz aparece nas avaliações como PISTA (dossiê local, cartão 1).
+- **Explicação não é território livre.** A bio da Bublitz diz "resolvendo problemas jurídicos com clareza" (PISTA, resumo do buscador). A de Gabriela Barreto, advogada da região (cidade não verificada), diz "Advocacia artesanal, personalizada e humanizada". FATO quanto ao texto (dossiê local). Por isso "explico cada etapa" acompanha o acesso direto, mas não é o argumento sozinho.
+- **"Várias áreas" em São José.** Um perfil já se apresenta assim: "Advocacia e Consultoria Jurídica em diversas áreas. São José - Santa Catarina" (LR Advogados, dossiê local). É mais um motivo para a marca dizer "civil" e listar as áreas, em vez de "várias áreas".
 
 ---
 
 ## 2. Nome público e @
 
-### Nome único
+### Nome
 
-**Jhuliana Domingos Advocacia**
+**Jhuliana Domingos Advocacia**, no Google, no título do site, no rodapé, no cartão, no papel timbrado e em diretórios (JusBrasil, listas locais).
 
-- É exatamente o que o logo diz ("JHULIANA DOMINGOS / ADVOCACIA"), o que resolve a exigência do Google de usar o nome "do mundo real" (placa, cartão, site). FATO quanto ao logo (briefing, Bloco 7).
-- Não leva área nem cidade. Nomes com palavra-chave funcionam hoje e podem levar à suspensão do perfil (dossiê 2.2).
-- Substitui "Jhuliana Domingos - Advocacia e Consultoria Jurídica". É mais curto e igual ao logo. Trocar o nome no Google pode pedir nova verificação. PISTA, comportamento comum da plataforma, não conferido. Convém trocar junto com a correção da área de atendimento.
-- **Onde aparece igual:** Perfil da Empresa no Google, título do site, rodapé, cartão de visita, papel timbrado, nome da página do LinkedIn (se houver página, além do perfil pessoal) e diretórios gratuitos (JusBrasil e listas locais).
-- **No perfil pessoal das redes** (campo "nome" do Instagram, TikTok e LinkedIn), use **Jhuliana Domingos | Advogada**. A palavra "advogada" ajuda na busca dentro das redes e é permitida ali. As diretrizes de nome do Google não valem para as redes.
-- **A conferir com ela:** se abrir sociedade individual de advocacia, a razão social é formada pelo nome dela mais "Sociedade Individual de Advocacia" (Estatuto da Advocacia, art. 16, §4º, não conferido no texto por mim). "Jhuliana Domingos Advocacia" continua servindo como nome de apresentação, mas ela confirma se a OAB/SC aceita essa forma no material com CNPJ. `[A PREENCHER]`
+- **É o que o logo diz.** "JHULIANA DOMINGOS / ADVOCACIA". FATO (briefing, Bloco 7). O Google aceita o nome usado de forma consistente em identidade visual, papelaria e site.
+- **O Google permite título no nome.** Para profissionais liberais, a diretriz diz que o perfil "pode incluir um título ou uma graduação (por exemplo, Dr., J.D., Adv. etc.)". FATO (diretriz lida pelo `revisor` e por mim em 02/12/2026). A escolha por "Advocacia" segue o logo, não uma proibição.
+- **Troca em relação ao dossiê.** O dossiê local (seção 7 e Gap 5) sugeria "Jhuliana Domingos Advogada", porque a busca "advogada + cidade" existe. A recomendação aqui é outra, pela coerência com o logo. A decisão final é da Jhuliana com o Rafael `[A PREENCHER]`.
+- **Sem área nem cidade no nome.** "Advogada Civil São José" no nome seria palavra-chave, o que as diretrizes vedam e pode levar à suspensão do perfil (dossiê local 2.2). A área vai na categoria e na descrição.
+- **A troca de nome no Google pode pedir nova verificação.** PISTA, não conferido. Convém trocar junto com a configuração da área de atendimento.
+- **Nas redes** (campo "nome" do Instagram, do TikTok e do LinkedIn): **Jhuliana Domingos | Advogada**, com 28 caracteres. As diretrizes de nome do Google não valem ali, e "advogada" ajuda na busca dentro das redes.
+- **Se ela abrir sociedade individual:** a denominação é o nome dela mais "Sociedade Individual de Advocacia" (Estatuto, art. 16, §4º, conferido pelo `revisor`). A OAB/SC precisa confirmar se aceita "Jhuliana Domingos Advocacia" como forma curta na publicidade, e o número de registro da sociedade passa a constar nas peças (CED, art. 44) `[A PREENCHER]`.
 
 ### Três opções de @ para Instagram e TikTok
 
-1. **jhulianadomingos.adv** (recomendada): repete o domínio jhulianadomingos.adv.br sem o ".br", e quem vê um lembra do outro. Cabe nos limites do Instagram (30 caracteres) e do TikTok (24), e o ponto no meio é aceito nos dois.
-2. **jhulianadomingosadv:** sem ponto, mais fácil de ditar por telefone ("tudo junto"). É a melhor reserva se a primeira estiver tomada.
-3. **adv.jhulianadomingos:** mantém o nome inteiro e o "adv". Começa pela área, o que atrapalha um pouco a lembrança do nome.
+1. **jhulianadomingos.adv** (recomendada, 20 caracteres): repete o domínio. Cabe no Instagram (30) e no TikTok (24).
+2. **jhulianadomingosadv** (19): sem ponto, mais fácil de ditar. É a reserva.
+3. **adv.jhulianadomingos** (20): começa por "adv", o que atrapalha um pouco a lembrança do nome.
 
-**A disponibilidade das três não foi conferida** (o Instagram exige login e não foi testado). Antes de fechar:
-- Confira as três no Instagram, no TikTok e no YouTube (handle).
-- Confira o endereço do LinkedIn: linkedin.com/in/jhulianadomingos.
-- Use o mesmo @ em todas as redes, mesmo que seja a opção 2.
-- Criar a conta só para guardar o @, sem publicar nada, não é divulgar a atuação autônoma. É SUPOSIÇÃO, e ela confere se o contrato com o escritório diz algo sobre isso `[A PREENCHER]`.
+Os limites de 30 e 24 caracteres são conhecidos das plataformas, mas não foram conferidos em página oficial. A disponibilidade não foi conferida, porque o Instagram exige login. Antes de fechar:
+- Conferir as três no Instagram, no TikTok e no YouTube.
+- Conferir linkedin.com/in/jhulianadomingos.
+- Usar o mesmo @ em todas as redes.
+- Criar a conta só para guardar o @, sem publicar nada, não é divulgar a atuação autônoma. SUPOSIÇÃO. Ela confere se o contrato com o escritório diz algo sobre isso `[A PREENCHER]`.
 
 ---
 
@@ -115,140 +155,173 @@ Evidência de que está livre, com a força de cada uma:
 
 ### Três adjetivos e os opostos
 
-**Clara, não rebuscada.** Fala como se explicasse para alguém da família. Troca o termo técnico pela explicação e, quando o termo importa, diz o termo e logo explica.
+**Clara no jeito de explicar, não rebuscada.** Troca o termo técnico pela explicação e, quando o termo importa, diz o termo e explica na mesma frase. "Clara" é regra de escrita, não adjetivo para usar em peça. Ela não escreve "explicação clara" sobre o próprio serviço (parecer, A2).
 
-**Próxima, não íntima.** Trata por "você", fala em primeira pessoa ("eu atendo", "eu explico") e escreve como gente. Não usa "amiga", gíria, "bora" nem piada sobre o problema de quem lê.
+**Próxima, não íntima.** Trata por "você", fala em primeira pessoa ("eu atendo", "eu explico") e escreve como gente. Sem "amiga", gíria, "bora" ou piada sobre o problema de quem lê.
 
-**Sóbria, não alarmista.** Dá a informação sem assustar e sem prometer. Nada de "CUIDADO!", "você está perdendo dinheiro" ou "garanta já seus direitos". A sobriedade também é exigência da OAB (CED art. 39: "discrição e sobriedade").
+**Sóbria e neutra, não alarmista.** Informa sem assustar, sem prometer e sem tomar partido. É exigência da OAB: "discrição e sobriedade" (CED, art. 39), sem "incitar diretamente ao litígio" (Prov. 205, art. 3º, §1º). E é necessidade da operação: em saúde e trabalhista ela atende os dois lados.
 
-### Régua revisada
+### Régua
 
-A régua de abril (70% formal, 75% sério, 65% acessível) foi pensada para síndicos e condôminos. Para um público popular de trabalhista, família e consumidor, ela fica distante. A revisão a seguir é SUPOSIÇÃO e precisa ser validada com amostras dela.
+Mantida da versão 1, porque o público continua sendo, na maior parte, pessoa física com um problema concreto. É SUPOSIÇÃO e precisa ser validada com amostras dela.
 
-- **Formal–casual: 50% / 50%** (era 70% formal). Usa "você" e frases curtas, sem gíria. A gramática continua correta.
-- **Sério–divertido: 70% sério** (era 75%). Pode ter leveza no jeito de contar, nunca no problema de quem lê.
-- **Técnico–acessível: 85% acessível** (era 65%). Termo técnico só com tradução na mesma frase.
-- **Autoritário–amigável: 60% amigável.** A autoridade vem da explicação bem feita, não do título. Mantém o "autoridade sem arrogância" de abril.
+- **Formal–casual:** 50% / 50% (em abril era 70% formal). Usa "você" e frases curtas, sem gíria, com gramática correta.
+- **Sério–divertido:** 70% sério (era 75%). Pode haver leveza no jeito de contar, nunca no problema de quem lê. Em saúde, 90% sério.
+- **Técnico–acessível:** 85% acessível (era 65%). Termo técnico só com tradução. Exceção: o paciente que já cita rol da ANS, STJ e NIP (dossiê cível 3.2, tema E) aceita mais termo técnico.
+- **Autoritário–amigável:** 60% amigável. A autoridade vem da explicação e dos 15 anos, não de título.
 
-**Variação por canal** (mesma voz, volume diferente):
-- **TikTok e Reels:** o mais casual (40% formal). Frase falada.
-- **Instagram (legenda e carrossel):** 50% formal.
+**Por canal** (a mesma voz, em volumes diferentes):
+- **TikTok e Reels,** se ela gravar: 40% formal.
+- **Instagram:** 50% formal.
 - **Site e Google:** 55% formal.
-- **LinkedIn:** 65% formal. O público é colega, empresa e indicação.
+- **LinkedIn:** 65% formal. Fala com corretores, síndicos, contadores, clínicas, empresas e colegas.
+
+### A regra dos dois lados (saúde e trabalhista)
+
+O conteúdo trata do tema e não toma partido. Serve ao paciente e ao profissional, ao trabalhador e à empresa.
+
+- **Serve aos dois:** o que é uma negativa e como pedi-la por escrito; o que é prontuário e quem pode pedir; para que serve o termo de consentimento; o que entra na rescisão e em que prazo; como conferir o FGTS; o que acontece numa audiência.
+- **Não entra:** "processe seu médico", "erro médico" como gancho, "seu patrão está te roubando", "como evitar que o funcionário te processe".
+- **Dizer em público "atendo trabalhadores e empresas" e "pacientes e profissionais de saúde"** é recomendação do avatar, e ela decide `[A PREENCHER]`. Se disser, é fato informado uma vez, na página ou no "Sobre". Não vira argumento nem tema de post.
 
 ### Certo e errado
 
-Em cada exemplo, o primeiro texto mostra como escrever e o segundo mostra o que evitar.
+Em cada exemplo, o primeiro texto é o modelo e o segundo é o que evitar. Os modelos foram escritos por mim e ainda não são a voz dela.
 
 **Bio**
-- Certo: "Advogada em São José (SC). Você fala direto comigo."
-- Errado: "Dra. Jhuliana Domingos, a melhor advogada da Grande Florianópolis. Especialista em todas as áreas." É autoengrandecimento ("a melhor"), "especialista" sem título e "todas as áreas" soa a quem não escolhe nada.
+- Certo: "Advogada civil em São José (SC). Você fala direto comigo."
+- Errado: "Dra. Jhuliana Domingos, especialista em imóveis, saúde e trabalho. A melhor da Grande Florianópolis." O "especialista" fica ligado a áreas em que ela não tem título (Prov. 205, art. 3º, III), e "a melhor" é autoengrandecimento (art. 3º, IV).
 
-**Título de post**
-- Certo: "Meu patrão não depositou o FGTS. E agora?"
-- Errado: "Saiba como ingressar com reclamação trabalhista em face do empregador inadimplente com os depósitos fundiários." É juridiquês.
-- Também errado: "Seu patrão está te roubando! Processe já!" É alarmista e fala com tom de captação.
+**Título de post (imobiliário)**
+- Certo: "Inquilino não paga o aluguel. E agora?"
+- Errado: "Saiba como ajuizar ação de despejo c/c cobrança em face do locatário inadimplente." É juridiquês.
 
-**Corpo de post**
-- Certo: "Quando a empresa deixa de depositar o FGTS, você pode conferir o extrato no aplicativo do FGTS. Cada situação tem detalhes que mudam o caminho, por isso vale conversar com uma advogada antes de decidir."
-- Errado: "Já ajudei dezenas de trabalhadores a receber tudo o que tinham direito. Chama no direct que eu resolvo o seu." Divulga resultado e número de casos, promete e faz captação.
+**Título de post (trabalhista, neutro)**
+- Certo: "FGTS: como conferir se os depósitos estão em dia."
+- Errado: "Seu patrão está te roubando! Processe já!" É alarmista, toma partido e incita o litígio.
+- Também errado: "Como se livrar de um processo trabalhista." Toma o outro partido.
 
-**Fechamento de post**
-- Certo: "Conteúdo informativo. Jhuliana Domingos, advogada, OAB/SC 31.877."
+**Corpo de post (saúde, neutro)**
+- Certo: "Quando o plano de saúde não autoriza um procedimento, você pode pedir que a resposta venha por escrito, com o motivo. Guarde o pedido médico e os números de protocolo. Cada situação tem detalhes que mudam o caminho." O que a norma da ANS diz sobre a resposta por escrito precisa ser conferido antes de publicar (dossiê cível 4.1).
+- Errado: "Consegui liminar em 24 horas para uma cliente com cirurgia negada. Chama no direct." Caso concreto, resultado, prazo e captação (Prov. 205, art. 6º).
+- Também errado: "Médico errou? Você tem direito a indenização." Incita o litígio, ataca uma classe e contradiz o lado dos profissionais que ela atende.
+
+**Fechamento de post.** Alternar, para que nenhum vire fórmula (parecer, A4):
+- "Conteúdo informativo. Jhuliana Domingos, advogada, OAB/SC 31.877."
+- "Cada caso tem detalhes. Se tiver dúvida, procure orientação de um profissional."
+- "Antes de qualquer passo, veja se o Procon, o Juizado ou a ouvidoria da empresa atendem o seu caso."
 - Errado: "Me contrate! Primeira consulta grátis, só esta semana." Pede contratação, oferece gratuidade e cria urgência falsa.
 
-**Resposta de WhatsApp a um primeiro contato** (com nome fictício)
-- Certo: "Oi, Ana. Aqui é a Jhuliana, advogada. Recebi sua mensagem e já li. Para eu entender o que aconteceu, me conta em poucas linhas: o que houve, quando e se você recebeu algum documento. Te respondo hoje até as 17h com os próximos passos e como funciona a consulta."
-- Errado: "Olá! Sou a assistente virtual. Digite 1 para Trabalhista, 2 para Família…" É o robô, a reclamação que apareceu na região.
-- Também errado: "Fica tranquila, esse caso é ganho! Pode deixar comigo." É promessa de resultado.
-
 **Resposta a comentário público pedindo opinião sobre um caso**
-- Certo: "Obrigada pela pergunta. Cada caso tem detalhes que mudam a resposta, por isso não consigo orientar por aqui. O tema geral eu explico no post fixado."
-- Errado: "No seu caso, você tem direito a receber em dobro, entra com o processo." Responder consulta jurídica com habitualidade em rede social é vedado (CED art. 42, I).
+- Certo: "Obrigada pela pergunta. Cada caso tem detalhes que mudam a resposta, por isso não consigo orientar por aqui. O tema geral está explicado no post fixado."
+- Errado: "No seu caso, o plano é obrigado a cobrir, entra com liminar." Responder consulta com habitualidade em rede social é vedado (CED, art. 42, I). Confirmar a doença de alguém em público também expõe dado sensível (LGPD, art. 5º, II).
+
+Os modelos de WhatsApp estão na seção 7.
 
 ### Palavras e expressões para usar
 
-- "atuo em…", "atendo…", "trabalho com…" (no lugar de "especialista")
-- "você fala direto comigo", "eu explico cada passo"
-- "São José (SC)", "Grande Florianópolis", "Florianópolis, Palhoça e Biguaçu"
-- "online, por videochamada" e "encontro presencial com hora marcada"
-- "cada caso é diferente", "depende dos detalhes", "vale conversar antes de decidir"
+- "advogada civil", "Direito Civil"
+- "mais de 15 anos de advocacia na área cível"
+- "atuo em…", "atendo…"
+- "também atendo previdenciário e criminal", sempre nessa forma e sem citar ninguém
+- "não atuo em família e sucessões; nesses casos, indico colegas da área"
+- "você fala direto comigo", "eu explico cada etapa", "informo cada etapa"
+- "retorno em até 24 horas úteis, de segunda a sexta"
+- "online, por videochamada", "presencial em Campinas, São José (SC), com hora marcada"
+- "consulta", "agendar consulta", "envie os documentos antes da consulta"
+- "cada caso é diferente", "depende dos detalhes"
 - "conteúdo informativo"
-- "consulta" e "agendar consulta", sem preço e sem "grátis"
-- frases do público como título: "meu patrão…", "meu ex não paga…", "fui enganado e fiz um Pix…" (dossiê 4, tema D)
+- as palavras do público nos títulos: "civil", "negada", "não cobre", "não quer pagar", "inquilino não paga", "bateram no meu carro" (dossiê cível 1.3)
 - "Jhuliana Domingos, advogada, OAB/SC 31.877" em toda peça
 
 ### Palavras e expressões proibidas
 
 **Vedadas ou de alto risco pela OAB:**
-- "especialista", "especializada", "especialidade em…", enquanto não houver título certificado `[A PREENCHER]` (Prov. 205, art. 3º, III)
-- "a melhor", "a mais…", "referência", "somos referência", "líder", "número 1", "a única que…", "diferente dos outros advogados" (art. 3º, IV)
-- "consulta grátis", "consulta gratuita", "avaliação gratuita", "análise sem custo", "parcelamos", "preço justo", "desconto", qualquer valor de honorários (art. 3º, I)
-- "garanto", "você vai ganhar", "causa ganha", "resolvo rápido", "em tempo recorde", "receba até R$…", "seu dinheiro de volta" (promessa de resultado, art. 6º)
-- "me contrate", "contrate", "procure seus direitos aqui", "foi lesado? posso ajudar", "chama no direct que eu resolvo" (cartilha do CFOAB, itens 02 e 04)
-- "ganhei", "consegui para um cliente", "mais de X casos", "X clientes atendidos", "decisão favorável" (resultado e caso concreto, art. 6º, parágrafo único). A proposta de liberar decisões favoráveis ainda não virou norma (dossiê 5.1).
-- "Advogada responde" como série que responde casos de seguidores (CED art. 42, I)
-- "últimas vagas", "só hoje", "corre" (mercantilização e urgência falsa)
-- "escritório completo", "estrutura moderna" (art. 6º: vedado falar da estrutura física na publicidade ativa)
+- "especialista", "especializada", "especialidade" ligados a qualquer área que não seja Direito Imobiliário: civil, cível, saúde, direito médico, plano de saúde, seguros, contratos, consumidor, trabalhista (Prov. 205, art. 3º, III). Também a categoria do Google "Advogado especialista em direito médico" (dossiê cível 4.2).
+- "especialista em Direito Imobiliário" fora do "Sobre" e do LinkedIn, ou na mesma frase que as outras áreas. Só depois de conferido o certificado `[A PREENCHER]`.
+- "a melhor", "referência", "líder", "número 1", "a única que…", "diferente dos outros advogados" (art. 3º, IV)
+- qualquer contraste com escritórios ou colegas: "sem intermediário", "não é com estagiário", "aqui você não fala com robô", "ao contrário de grandes escritórios" (art. 3º, IV; CED, art. 43)
+- valor da consulta, "R$", "abatido dos honorários", "consulta grátis", "gratuita", "acessível", "preço justo", "parcelamos", "desconto" (art. 3º, I)
+- "garanto", "causa ganha", "você vai ganhar", "resolvo rápido", "liminar em 24 horas", "seu dinheiro de volta" (art. 6º)
+- "resposta imediata", "atendimento 24 horas". O compromisso real é "em até 24 horas úteis".
+- "me contrate", "foi lesado? posso ajudar", "chama no direct que eu resolvo" (cartilha do CFOAB, itens 02 e 04)
+- "processe seu médico", "plano negou? entre na Justiça", "seu patrão está te roubando" (incitar o litígio, Prov. 205, art. 3º, §1º; CED, art. 41)
+- "ganhei", "consegui para um cliente", "mais de X casos", "decisão favorável" (art. 6º, parágrafo único)
+- "em parceria com", "atuação conjunta", nome do advogado parceiro (decisão da cliente, briefing, Bloco 2)
+- família e sucessões como área de atuação: "advogada de família", "divórcio", "pensão", "guarda", "inventário". Só aparecem em "não atuo".
+- "meu escritório", "escritório completo", "estrutura moderna" (art. 6º; ela não tem escritório aberto ao público)
+- "entende cada passo", "você vai entender tudo" (parecer, A1)
+- "explicação clara", "atendimento humanizado" como autoqualificação (art. 3º, IV, parecer A2)
+- "Advogada responde" como série que analisa casos de seguidores (CED, art. 42, I)
+- "últimas vagas", "só hoje", "corre"
 
 **Evitar por tom (não são vedadas):**
-- Juridiquês: "outrossim", "data venia", "em face de", "ingressar com demanda", "lide", "fundiário", "verbas rescisórias" sem explicação.
-- "Dra." como marca. Pode soar distante para o público popular e tecnicamente é título de doutorado. Fica a critério dela no trato pessoal. SUPOSIÇÃO de tom.
-- "Generalista" como rótulo público: ninguém busca, e para quem lê pode soar como "não sabe nada a fundo". Diga as áreas.
-- "Humanizada", "artesanal": já usadas na região e vazias. Mostre o atendimento em vez de dar adjetivo.
-- Emojis: no máximo um, funcional (um alfinete de local, por exemplo). Nunca estrelas de avaliação nem fogo.
+- Juridiquês sem tradução: "outrossim", "em face de", "lide", "c/c", "ajuizar", "verbas rescisórias".
+- "Dra." como marca. Fica a critério dela no trato pessoal. SUPOSIÇÃO de tom.
+- "Generalista" e "várias áreas" como rótulo. Liste as áreas.
+- "Cível" em título público. Use "civil". Em "área cível", na frase de experiência, pode ficar.
+- Caixa alta e indignação, mesmo quando o público escreve assim (dossiê cível 3.2). O tom dela não espelha a raiva de quem lê.
+- Emojis: no máximo um, funcional. Nunca estrelas nem fogo.
 
 ---
 
 ## 4. Personagem
 
-### História de origem possível
+### Os fatos, na ordem
 
-Ordem dos fatos, com o grau de confirmação de cada um:
+1. **Formação em Direito na UNIVALI.** PISTA (briefing de abril, citado no Bloco 2). Confirmar curso, campus e ano.
+2. **Inscrição na OAB/SC nº 31.877.** FATO (Rafael, briefing, Bloco 1). O ano está `[A PREENCHER]`, e o número não foi conferido no Cadastro Nacional dos Advogados.
+3. **Mais de 15 anos de advocacia na área cível.** FATO pela resposta dela de 02/12/2026 (briefing, Bloco 2). Substitui os "14+" de abril. Se forem 15 anos completos em 2026, a carreira começou em 2011 ou antes. Precisa bater com a data de inscrição.
+4. **Trabalho em escritório, com histórico em imobiliário e condomínio.** PISTA (material de abril, "A Condominialista"). Não entra em peça pública com nome nem com descrição que identifique o escritório.
+5. **Título de especialista em Direito Imobiliário.** FATO pela resposta dela de 02/12/2026. Certificado, instituição e ano `[A PREENCHER]`. A posição desse fato na linha do tempo depende do ano.
+6. **Janeiro de 2027: passa a atender por conta própria,** online ou presencialmente em Campinas, São José (SC), com hora marcada. FATO (Rafael e respostas de 02/12/2026, briefing, Blocos 2 e 9). Dia exato `[A PREENCHER]`.
+7. **O que ela valoriza no atendimento, nas palavras dela.** `[A PREENCHER]`. É a frase central da história, e não pode ser escrita por mim.
 
-1. **Formação em Direito na UNIVALI.** PISTA (briefing de abril). Confirmar curso, campus e ano.
-2. **Inscrição na OAB/SC nº 31.877.** FATO (Rafael). Ano da inscrição `[A PREENCHER]`.
-3. **Mais de 14 anos de advocacia.** PISTA (briefing de abril). Se forem 14 anos completos em 2026, a carreira começou por volta de 2012. Confirmar se conta a partir da inscrição ou inclui estágio.
-4. **Anos de trabalho em escritório, com experiência documentada em direito imobiliário e condominial.** PISTA (material de abril). Confirmar quais áreas ela atendeu de fato ao longo da carreira.
-5. **Janeiro de 2027: sai do escritório para atender as pessoas diretamente, como autônoma, sem escritório próprio, online e em encontro marcado.** FATO quanto à decisão e à forma (Rafael, 02/12/2026). Dia exato `[A PREENCHER]`.
-6. **Motivo da saída, contado como escolha positiva.** `[A PREENCHER com as palavras dela]`. A hipótese a confirmar: depois de anos dentro de uma estrutura maior, ela quis atender cada pessoa do começo ao fim, falando direto com quem tem o problema.
+**Ordem conferida:** 1, 2 e 3 seguem a cronologia normal da carreira. A ordem de 4 e 5 entre si não é conhecida. O 6 é o último fato. Nenhuma frase da história depende da ordem entre 4 e 5.
 
-**Versão curta, para validar com ela** (só com fatos e pistas acima; nada novo):
+### Versão curta, para validar com ela
 
-> "Sou advogada há mais de 14 anos [confirmar]. Durante esse tempo trabalhei em escritório [sem nome] e vi de perto quanto as pessoas chegam angustiadas e saem sem entender o próprio caso [confirmar se é a percepção dela]. Em 2027 passei a atender por conta própria, aqui na Grande Florianópolis, para que cada pessoa fale direto comigo e entenda o que está acontecendo em cada etapa."
+Só usa os fatos acima e não menciona escritório nem colegas:
 
-A segunda frase é a mais importante e também a que mais precisa ser confirmada: tem que ser a percepção real dela, nas palavras dela.
+> "Sou advogada civil, com mais de 15 anos de advocacia na área cível [conferir com a data de inscrição]. Com o tempo, aprendi que quem tem um problema jurídico quer, antes de tudo, entender o que está acontecendo [confirmar que é a percepção dela e trocar pelas palavras dela]. Hoje atendo por conta própria: quem me procura fala comigo do primeiro contato ao fim do trabalho, e eu explico cada etapa. O atendimento é online ou presencial em Campinas, São José (SC), com hora marcada."
+
+**Por que está escrita assim:**
+- A segunda frase fala do que ela aprendeu, não do que falta em outro lugar.
+- "Hoje atendo por conta própria" vem depois e sem "por isso". Assim a frase não sugere que antes o atendimento era pior (parecer, B1 e A5).
+- Não há "depois de anos em escritório", "saí para…" nem "diferente de…".
+
+**Se ela quiser contar o motivo de trabalhar por conta própria,** o motivo fala só do que ela escolheu ("quis atender cada pessoa do começo ao fim"), nunca do que deixou. Mesmo assim, vale testar a frase com o `revisor` antes de publicar.
 
 ### O que pode ser contado
 
-- Tempo de advocacia, formação, inscrição na OAB, cursos e títulos que ela de fato tenha (CED art. 44, §1º permite títulos acadêmicos e "especialidades a que se dedicar").
-- Que trabalhou em escritório antes, sem dizer qual.
-- As áreas em que atuou e atua.
-- Por que decidiu atender de forma direta, falando do que ela valoriza e sem criticar quem trabalha de outro jeito.
-- Como funciona o atendimento dela: online, encontro presencial marcado na região, quem responde, em que prazo.
-- Vida fora do trabalho, com moderação, se ela quiser (ver "Paralelismo"). O art. 7º do Provimento estende as regras a conteúdo pessoal que possa "atingir a reputação da classe".
+- Tempo de advocacia, formação, inscrição, cursos e o título de especialista em Direito Imobiliário, este em linha própria (CED, art. 44, §1º).
+- As áreas em que atua e as que não atende.
+- Como funciona o atendimento: quem responde, em que prazo, online ou presencial com hora marcada, documentos enviados antes.
+- Vida fora do trabalho, com moderação, se ela quiser. O art. 7º do Provimento estende as regras a conteúdo pessoal que possa "atingir a reputação da classe".
 
 ### O que não pode ser contado
 
-- **O nome do escritório atual.** O briefing cita um, como PISTA. Ele não aparece em nenhum material, nem como "ex-". Também não vale descrição que o identifique ("o maior escritório de São José", por exemplo).
-- **Casos concretos**, mesmo anônimos ("uma cliente que…"), e resultados, valores, número de causas e clientes (Prov. 205, art. 6º).
-- **Crítica ao escritório ou a colegas**, inclusive como motivo da saída (comparação vedada, art. 3º, IV, além do risco de conflito).
-- **Clientes do escritório:** não podem ser abordados nem recebem aviso da mudança pelas redes (briefing, Bloco 9).
-- **A formação e o trabalho como copywriter** (ver seção 5).
-- **Nada antes da saída.** Até janeiro, a história não é publicada. Os textos ficam prontos e guardados.
+- **Qualquer comparação ou crítica a escritório, a colegas ou ao jeito como outros atendem,** nem de forma implícita (Prov. 205, art. 3º, IV; CED, art. 43).
+- **O nome do escritório atual,** nem como "ex-", nem por descrição que o identifique.
+- **O advogado parceiro** de previdenciário e criminal.
+- **Casos concretos,** mesmo anônimos, e resultados, valores, número de causas ou de clientes (Prov. 205, art. 6º).
+- **Valor da consulta e abatimento** (art. 3º, I).
+- **Clientes do escritório:** não podem ser abordados nem avisados da mudança pelas redes (briefing, Bloco 9).
+- **A formação e o trabalho como copywriter** (seção 5).
+- **Nada antes da saída.** Até janeiro de 2027, os textos ficam prontos e guardados.
 
 ### Os outros elementos do personagem
 
-**Paralelismo (vida além do trabalho):** `[A PREENCHER]`. Perguntas para ela: mora em São José? É da região? O que faz fora do trabalho que ela topa mostrar? Um detalhe local verdadeiro (o bairro, um lugar da cidade) reforça o "alguém daqui", que o público pediu (dossiê 4, tema A). Ostentação fica fora (art. 6º).
+**Limite que ela admite (falha):** ela não atende família e sucessões e encaminha esses casos a colegas. FATO (briefing, Bloco 2). É o melhor sinal de franqueza disponível, e o avatar mostra que ele pesa na objeção "advogada de várias áreas" (objeção 8). As outras falhas estão `[A PREENCHER]`. Perguntas para ela: o que demorou a aprender sobre explicar o Direito a quem não é da área? O que achava difícil no começo?
 
-**Falhas (o que admite):** `[A PREENCHER]`. Sem material dela, não invento. Sugestões de perguntas: o que ela demorou a aprender sobre explicar o Direito para quem não é da área? O que achava difícil no começo? O que ela não faz bem e prefere indicar a um colega? A última pergunta conversa com as áreas que ela não quer pegar, e dizer "isso eu não atendo, procure um colega da área" também gera confiança.
+**Paralelismo (vida além do trabalho):** `[A PREENCHER]`. Mora em São José? É da região? Um detalhe local verdadeiro reforça o "alguém daqui". Ostentação fica fora (art. 6º).
 
-**Polaridade (posição que divide opinião, sem atacar colegas).** Três candidatas, todas SUPOSIÇÃO a validar:
-- "Você tem o direito de entender o seu próprio processo." Defende o cliente sem falar mal de ninguém.
-- "Nem todo problema precisa de processo." Ela explica quando o Procon, o cartório ou a Defensoria resolvem. Divide opinião porque parece contra o próprio interesse, e o público procura isso (dossiê 1.4: "divórcio no cartório sem advogado", "advogado gratuito").
-- "Juridiquês não protege ninguém." Laranja: pode soar como crítica à classe. Usar só se ela se sentir à vontade.
+**Polaridade (posição que divide opinião sem atacar ninguém).** As duas são SUPOSIÇÃO, para validar com ela:
+- "Você tem o direito de entender o seu próprio processo." Defende quem procura advogada sem falar de ninguém.
+- "Nem todo problema precisa de processo." Ela explica quando o Procon, a ouvidoria, o Juizado ou a Defensoria resolvem. Conversa com o dever de desaconselhar lides temerárias (CED, art. 2º, parágrafo único, VII) e com as buscas locais de Juizado e Procon (dossiê cível 1.2; avatar, objeção 10).
+- A candidata "Juridiquês não protege ninguém", da versão 1, saiu: pode ser lida como pronunciamento sobre o método de trabalho de colegas (CED, art. 43).
 
-**Arquétipo:** **professora**, a que traduz o Direito para a vida real. Combina com a explicação clara que as avaliações já citam e com o conteúdo de "problema do dia a dia" que funciona na região. Não é a "guerreira que luta pelos seus direitos", que puxa para promessa e tom de briga.
+**Arquétipo (uso interno):** **professora**, a que traduz o Direito para a vida real. Combina com o formato informativo, que funciona sem vídeo, e com a neutralidade exigida em saúde e trabalhista. Não é a "guerreira que luta pelos seus direitos", que puxaria para tomar partido e prometer.
 
 ---
 
@@ -256,246 +329,376 @@ A segunda frase é a mais importante e também a que mais precisa ser confirmada
 
 ### O que não muda
 
-O monograma JD, o nome em Argue, "ADVOCACIA" espaçado, a paleta marrom #22100E, off-white #F4F3F2 e cobre em gradiente, e a Montserrat de apoio. FATO (manual, briefing Bloco 7). O logo não cita área, então serve ao generalismo sem ajuste.
+O monograma JD, "JHULIANA DOMINGOS" em Argue, "ADVOCACIA" espaçado e a paleta: marrom #22100E, off-white #F4F3F2 e cobre em gradiente. A fonte de apoio é a Montserrat. FATO (manual, briefing, Bloco 7). O logo não cita área, então serve às áreas novas sem ajuste.
 
-### Como equilibrar sofisticação e proximidade
+**Fontes na prática** (briefing, Bloco 6): não há arquivo da Argue. O nome entra sempre como imagem do logo. Títulos em **Cormorant Garamond**, peso 500 ou 600, e corpo em **Montserrat**, as duas do Google Fonts. Vale para o site e para as artes.
 
-O risco descrito no briefing é real: escuro, cobre e serifa fina comunicam "caro" para parte do público de trabalhista e consumidor. SUPOSIÇÃO. A solução não está no logo, está na proporção e nas fotos:
+### Sofisticação e proximidade
 
-- **O claro como base.** Off-white #F4F3F2 no fundo de cerca de 70% das peças, com texto em marrom #22100E. O marrom de fundo entra em no máximo 1 de cada 3 posts, para frases de destaque ou capas de série. Fundo claro parece mais acessível e é mais fácil de ler no celular.
-- **Cobre só no detalhe.** Monograma, um fio ou filete, um número, um sublinhado. Nunca o fundo inteiro em gradiente nem texto pequeno em cobre.
-- **Tipografia.** Argue só no nome e em títulos curtos de até 6 palavras. Todo o resto em Montserrat, com tamanho grande: título de carrossel com pelo menos 60 px numa arte de 1080 px de largura; legenda na tela de Reels em Montserrat semibold, nunca em Argue.
-- **A fala do público no título.** "Meu ex não paga pensão. E agora?", em Montserrat sobre off-white, aproxima mais do que qualquer mudança de cor.
-- **Rodapé fixo em toda arte:** "Jhuliana Domingos · Advogada · OAB/SC 31.877", em Montserrat pequena e marrom. É a identificação obrigatória (CED art. 44) e também dá consistência à marca.
+Escuro, cobre e serifa fina podem soar caros para parte do público de consumidor e trabalhista. SUPOSIÇÃO. O logo continua como está. O ajuste fica na proporção de cor e nas fotos:
+
+- **Off-white como base,** em cerca de 70% das peças, com texto marrom. Fundo marrom em no máximo 1 de cada 3 posts, para frases e capas de série.
+- **Cobre só no detalhe:** monograma, filete, número. Nunca fundo inteiro nem texto pequeno.
+- **Tipografia:** Cormorant Garamond só em títulos curtos, de até 6 palavras. O resto em Montserrat, grande: título de carrossel com pelo menos 60 px numa arte de 1080 px; legenda de Reels em Montserrat semibold.
+- **A pergunta do público no título,** como "Inquilino não paga o aluguel. E agora?", em Montserrat sobre off-white.
+- **Rodapé fixo em toda arte:** "Jhuliana Domingos · Advogada · OAB/SC 31.877", em Montserrat pequena e marrom (CED, art. 44).
 
 ### Contraste (mínimo AA)
 
-- **Marrom #22100E sobre off-white #F4F3F2:** contraste de cerca de 16:1 pela fórmula WCAG, calculado por mim, não medido em ferramenta. Passa com folga em qualquer tamanho.
-- **Off-white sobre marrom:** o mesmo contraste. Passa.
-- **Cobre sobre qualquer fundo:** `[medir]`. O código do cobre não está no manual `[A PREENCHER com a designer]`. Até medir, cobre não é usado em texto de corpo. Em título grande (24 px ou mais, ou 19 px em negrito), precisa de pelo menos 3:1. Em texto normal, 4,5:1.
+- **Marrom #22100E sobre off-white #F4F3F2,** e o inverso: 16,5:1, recalculado pelo `revisor` com a fórmula WCAG. Passa em qualquer tamanho.
+- **Cobre:** `[medir]`. O código não está no manual `[A PREENCHER com a designer]`. Até medir, cobre não vai em texto de corpo. Título grande pede pelo menos 3:1, e texto normal, 4,5:1.
 
-### Briefing para o fotógrafo
+### Fotos
 
-**Objetivo:** fotos que digam "advogada de verdade, daqui, que escuta e explica", sem parecer escritório de luxo e sem parecer banco de imagem.
+**O que já existe** (briefing, Bloco 7): duas fotos profissionais, ambas com expressão séria e luz baixa.
+- **Foto 1, na mesa:** serve para "Sobre" e perfil. Não pode ser legendada como "meu escritório".
+- **Foto 2:** só existe com texto de condomínio por cima. Falta o arquivo original.
+- **Falta** ao menos uma foto com expressão aberta e luz clara, para a página inicial, o Google e o avatar das redes.
 
-**Quantidade sugerida (referência do método, não regra):** 40 a 60 fotos tratadas em uma sessão de meio período, em dois ou três locais.
+**Briefing para a próxima sessão**
+- **Objetivo:** "advogada de verdade, daqui, que escuta e explica", sem luxo e sem cara de banco de imagem.
+- **Quantidade** (referência do método, não regra): 40 a 60 fotos tratadas, em meio período.
+- **Cenas:**
+  - ela ouvindo alguém fora de foco, que deve ser uma pessoa com autorização de imagem e nunca um cliente;
+  - ela explicando com papel ou notebook;
+  - videochamada com a tela sem dados;
+  - retrato com sorriso leve;
+  - retrato sereno;
+  - um lugar reconhecível de São José (SC) `[confirmar com ela]`;
+  - detalhes como caneta, caderno e café.
+- **Locais:**
+  - **Local de atendimento em Campinas,** se ela puder fotografar lá. Sem logo, placa ou nome de outra empresa do espaço (Prov. 205, art. 8º, parágrafo único). O tipo de local está `[A PREENCHER]`.
+  - Café sem marca visível e área externa em São José.
+  - Nada que sugira escritório aberto ao público.
+- **Luz e cor:** natural, de dia, em tons quentes. Fundos neutros. Nada de estúdio escuro.
+- **Roupa:** a de atendimento, em tons do off-white ao caramelo, com uma peça marrom, vinho ou terracota. O vinho da foto 1 funciona. Joias discretas. No mínimo duas trocas.
+- **Evitar:**
+  - martelo de juiz, balança, estátua da Justiça e toga;
+  - carro, taça e sala de luxo;
+  - papel com dado legível;
+  - **hospital, jaleco, paciente ou maca,** por causa das regras de saúde (dossiê cível 4.1).
 
-**Cenas:**
-- Ela ouvindo alguém do outro lado da mesa, de costas ou fora de foco (pessoa contratada ou conhecida, com autorização de imagem; nunca um cliente real).
-- Ela explicando com papel, caneta ou notebook, apontando algo.
-- Ela em videochamada, notebook aberto e fone, com a tela sem dados visíveis.
-- Retrato olhando para a câmera, sorriso leve, para o Google, o LinkedIn e o avatar das redes.
-- Retrato sem sorriso, sereno, para o site e o LinkedIn.
-- Ela caminhando ou parada em um lugar reconhecível de São José (SC), como a orla da Beira-Mar de São José ou o centro histórico `[confirmar com ela o lugar]`. Isso reforça o "alguém daqui".
-- Detalhes: mãos com caneta e um documento genérico, caderno, xícara de café. Servem de fundo para posts.
+### Uso de cor por tipo de post
 
-**Locais:**
-- **Coworking**, se ela usar um. Atenção: logo, placa ou nome do coworking não pode aparecer, porque a publicidade da advocacia não pode ser feita junto com outra empresa do mesmo espaço (Prov. 205, art. 8º, parágrafo único).
-- **Café**, também sem marca visível.
-- **Externa** em São José (SC).
-- **Não montar um "escritório" de mentira:** ela não tem escritório aberto ao público, e a foto não pode sugerir o contrário.
+- **Carrossel informativo:** capa off-white com a pergunta do público em marrom e o monograma pequeno em cobre. Última lâmina com o rodapé e "conteúdo informativo".
+- **Frase ou princípio:** fundo marrom, texto off-white e um filete cobre. Usar com moderação.
+- **Reels e TikTok, se ela gravar:** a legenda vai em caixa off-white com texto marrom. O monograma aparece só no fim, com nome e OAB.
+- **Destaques do Instagram:** capas off-white com ícone de linha marrom. Sugestões: "Como atendo", "Áreas", "Onde atendo", "Quem sou". Nenhum com avaliações enquanto ela não decidir sobre esse uso.
 
-**Luz e cor:**
-- Luz natural de dia, tons quentes que conversem com o cobre e o marrom sem forçar filtro.
-- Fundos neutros: madeira, parede clara, verde de planta.
-- Nada de luz dramática ou estúdio escuro.
+### A linha "Copywriter" fica fora de todos os canais da advocacia
 
-**Roupa e acessórios:**
-- Roupas que ela usaria num atendimento: camisa ou blusa lisa, blazer leve opcional.
-- Tons do off-white ao caramelo, com uma peça em marrom ou terracota.
-- Joias discretas. Nada que pareça ostentação, que é vedada (art. 6º).
-- Duas trocas de roupa no mínimo.
+**A regra.** O monograma JD tem também uma versão com "COPYWRITER" (briefing, Bloco 7). Três normas impedem a divulgação conjunta. As três foram conferidas no texto oficial pelo `revisor` em 02/12/2026:
+- **Prov. 205, art. 8º, caput:** "Não é permitido vincular os serviços advocatícios com outras atividades ou divulgação conjunta de tais atividades, salvo a de magistério, ainda que complementares ou afins." O trecho "complementares ou afins" alcança o copywriting jurídico.
+- **Estatuto da Advocacia, art. 1º, §3º:** "É vedada a divulgação de advocacia em conjunto com outra atividade."
+- **CED, art. 40, IV:** veda "a divulgação de serviços de advocacia juntamente com a de outras atividades ou a indicação de vínculos entre uns e outras".
 
-**Evitar:**
-- Martelo de juiz (é símbolo do juiz, não da advogada), balança, estátua da Justiça, pilha de códigos encadernados, toga.
-- Carro, taça, sala de luxo, braços cruzados com cara de "durona".
-- Qualquer papel com nome, número de processo ou dado legível.
-- Pessoas reconhecíveis sem autorização de uso de imagem.
-
-### Uso de cor em posts, por tipo
-
-- **Carrossel informativo:** capa off-white com a pergunta do público em marrom e o monograma pequeno em cobre num canto. Miolo off-white. Última lâmina com o rodapé de identificação e "conteúdo informativo".
-- **Frase ou princípio** ("Você tem o direito de entender o seu processo"): fundo marrom, texto off-white, um filete cobre. É o post "sofisticado", usado com moderação.
-- **Reels e TikTok:** a cor está na roupa e no ambiente, não em moldura. A legenda na tela fica em caixa off-white com texto marrom. O monograma entra só no fim, por 1 a 2 segundos, com nome e OAB.
-- **Destaques do Instagram:** capas off-white com ícone de linha em marrom. Não usar o gradiente cobre (fica ilegível em tamanho pequeno).
-
-### A linha "Jhuliana Domingos Copywriter" não aparece junto da advocacia
-
-O monograma JD também tem uma versão com "COPYWRITER" (briefing, Bloco 7). A advocacia não pode ser divulgada junto com outra atividade (Estatuto da Advocacia, art. 1º, §3º, e CED art. 40, IV, citados de memória e não conferidos; o briefing, Bloco 7, já registra a regra. Confirmar na revisão de conformidade). Na prática:
-
-- Perfis, site, e-mail, cartão e papel timbrado da advocacia **sem nenhuma menção** a copywriting.
-- O site jhulianadomingos.adv.br não leva para a página de copywriter, e o inverso também não acontece.
-- **LinkedIn:** se ela mantiver o perfil pessoal com as duas atividades, há risco de mistura. Recomendo que o LinkedIn seja da advocacia e que o copywriting fique fora dele, ou que a experiência como copywriter apareça só como item de histórico, sem destaque. Decisão dela, a confirmar na revisão de conformidade `[A PREENCHER]`.
-- Nos arquivos da identidade visual, separar as pastas para ninguém usar a versão errada por engano.
+**Na prática:**
+- Perfis, site, e-mail, cartão e papel timbrado da advocacia ficam sem nenhuma menção a copywriting. Os dois sites não se ligam.
+- **LinkedIn: só advocacia.** O perfil pessoal é um só, e o título e o "Sobre" propostos fazem dele um meio de publicidade da advocacia. O copywriting sai do perfil inteiro:
+  - cargo atual e histórico de experiência;
+  - formação e cursos de copywriting;
+  - competências;
+  - recomendações que citem copywriting;
+  - posts e artigos antigos sobre o tema;
+  - links para o site ou para o perfil de copywriter.
+- **Se ela quiser divulgar o copywriting,** o canal é outro e não pode ter nenhuma referência à advocacia: nem OAB, nem "advogada", nem link para jhulianadomingos.adv.br.
+- **Identidade visual própria para o copywriting** (parecer, A6). O nome dela aparece nas duas marcas, e isso não tem como evitar. O símbolo idêntico pode ser trocado. Recomendo que a linha de copywriting ganhe outro símbolo ou só o nome escrito, sem o monograma JD. A decisão é dela com a designer `[A PREENCHER]`.
+- Nos arquivos da identidade visual, as pastas ficam separadas para evitar uso por engano.
 
 ---
 
 ## 6. Perfil de Comunicação — versão rápida
 
-**Versão:** rápida, e quase vazia de fatos. Nenhuma amostra real da fala ou da escrita dela está no repositório. Os únicos sinais são indiretos: os elogios das 12 avaliações (como os clientes a percebem) e o tom declarado em abril. Pela regra da skill, onde a amostra real divergir deste perfil, a amostra vence.
+**Versão:** rápida. Continua sem nenhuma amostra real da fala ou da escrita dela. Os sinais são indiretos: os elogios das 12 avaliações e as respostas dela de 02/12/2026, que vieram pelo Rafael. Onde uma amostra real divergir deste perfil, a amostra vence.
 
 **Identidade**
-- Quem é: advogada, OAB/SC 31.877, há mais de 14 anos `[confirmar]`, autônoma a partir de janeiro de 2027 em São José (SC). FATO e PISTA.
-- Diferencial: a pessoa fala direto com ela e entende cada passo. SUPOSIÇÃO apoiada nas avaliações.
-- Frase-resumo: "Advogada em São José (SC) para os problemas jurídicos do dia a dia, com quem você fala direto e entende cada passo."
+- **Quem é:** advogada civil, OAB/SC 31.877, com mais de 15 anos de advocacia na área cível. Autônoma a partir de janeiro de 2027, com atendimento online ou presencial em Campinas, São José (SC). FATO, com a ressalva da data de inscrição.
+- **Diferencial:** a pessoa fala direto com ela, ela explica cada etapa e retorna em até 24 horas úteis. FATO quanto ao prazo. O resto é SUPOSIÇÃO apoiada nas avaliações.
+- **Frase-resumo:** "Advogada civil em São José (SC), com mais de 15 anos de advocacia na área cível. Você fala direto comigo, e eu explico cada etapa."
 
 **Tom e estilo**
-- Tom predominante: didático e calmo. SUPOSIÇÃO (as avaliações citam "explicação clara" e "atenção").
-- Formalidade: média (50%). SUPOSIÇÃO, revisão da régua de abril (PISTA).
-- Densidade: frases curtas, um assunto por parágrafo. SUPOSIÇÃO.
-- Emojis: mínimos. SUPOSIÇÃO.
+- **Tom predominante:** didático e calmo. SUPOSIÇÃO, apoiada nas avaliações que citam explicação e atenção.
+- **Formalidade:** média (50%). SUPOSIÇÃO.
+- **Densidade:** frases curtas, um assunto por parágrafo. SUPOSIÇÃO.
+- **Emojis:** mínimos. SUPOSIÇÃO.
 
 **Vocabulário**
-- Jargões técnicos: `[A PREENCHER]` com os 10 termos que ela mais usa.
-- Expressões favoritas e tiques verbais: `[A PREENCHER]` (só saem de áudio e vídeo).
-- Palavras proibidas: as da seção 3.
+- **Termos técnicos que ela mais usa:** `[A PREENCHER]`.
+- **Expressões favoritas:** `[A PREENCHER]`. Só saem de áudio ou vídeo.
+- **Palavras proibidas:** as da seção 3.
 
 **Estrutura**
-- Abertura: pergunta na voz de quem tem o problema. SUPOSIÇÃO (formato que funciona na região, dossiê 3).
-- Desenvolvimento: o que a lei diz em geral, o que costuma mudar de caso para caso, onde procurar. SUPOSIÇÃO.
-- Fechamento: "cada caso tem detalhes", seguido da identificação com OAB. SUPOSIÇÃO.
-- Recurso didático preferido: `[A PREENCHER]` (exemplo, analogia ou passo a passo?).
+- **Abertura:** a pergunta na voz de quem tem o problema. SUPOSIÇÃO.
+- **Desenvolvimento:** o que a regra diz em geral, o que muda de caso para caso e onde procurar. SUPOSIÇÃO.
+- **Fechamento:** um dos fechos alternados da seção 3.
+- **Recurso didático preferido:** `[A PREENCHER]`.
 
-**Público**
-- Perfil, dor e jeito de motivar: aguardando o `02-avatar.md`. Ponto de partida no dossiê 4 (urgência, angústia, dinheiro).
+**Público:** ver `02-avatar.md` v2. São quatro portas (imobiliário, advogada civil, saúde e trabalhista), mais os indicadores no LinkedIn.
 
-**Valores e crenças**
-- As três candidatas de polaridade da seção 4. SUPOSIÇÃO, validar.
-- Indignação: `[A PREENCHER]`.
+**Valores:** as duas polaridades da seção 4 (SUPOSIÇÃO). O que a indigna está `[A PREENCHER]`.
 
-**Exemplos de saída (referência literal):** vazio. A skill exige trechos literais, e não há nenhum. Os exemplos da seção 3 são modelos escritos por mim, não a voz dela.
+**Exemplos literais:** nenhum. Os exemplos da seção 3 são modelos meus.
 
-**O que falta para a versão completa:**
-- **Questionário de 22 perguntas** (skill `extracao-comunicacao`, seção 3), de preferência respondido em áudio.
-- **Pelo menos 3 vídeos ou áudios.** Servem áudios de WhatsApp em que ela explica algo a um cliente, sem dados que identifiquem o cliente e sem guardar o arquivo no repositório (só a transcrição limpa), ou uma gravação de 10 minutos explicando três temas do dossiê 4.
-- **Pelo menos 5 textos.** Servem mensagens ou e-mails explicativos sem dados de cliente, e posts antigos do @acondominialista, que são a amostra pública mais fácil de pegar (o Rafael exporta ou manda prints, já que o Instagram bloqueia a leitura).
+**O que falta para a versão completa**
+- O questionário de 22 perguntas da skill `extracao-comunicacao`, de preferência respondido em áudio.
+- **Pelo menos 3 áudios ou vídeos.** Servem áudios de WhatsApp explicando algo, sem dado de cliente. Só a transcrição limpa entra no repositório. Como ela se sente insegura em vídeo, áudio é o caminho mais leve.
+- **Pelo menos 5 textos:** mensagens ou e-mails explicativos sem dado de cliente, ou posts antigos do @acondominialista.
 - **Validação:** 5 textos de teste que ela lê, marcando o que não soa como ela.
 
-**O que a falta muda:** sem amostras, os textos do `copywriter` e do `content-strategist` vão soar corretos, mas genéricos, e sem expressões dela. Para bios e Google o impacto é pequeno. Para vídeo e legenda em primeira pessoa é grande.
+**O que a falta muda:** as bios e o Google quase não mudam. Legendas em primeira pessoa, o "Sobre" e as respostas de WhatsApp vão soar corretas, mas sem as expressões dela. O impacto é maior se ela decidir gravar.
 
 ---
 
-## 7. Bios prontas (rascunho)
+## 7. Bios e textos prontos (rascunho para ela aprovar)
 
-Todas são rascunho para ela aprovar. As áreas entre colchetes dependem da lista que ela confirmar `[A PREENCHER]`. Contagens de caracteres feitas à mão: conferir ao colar.
+Nada disso é publicado antes da saída do escritório, em janeiro de 2027.
+
+**Contagem:** feita à mão, caractere por caractere, com espaços, pontuação e quebras de linha. Letra acentuada conta como um caractere. Não houve terminal disponível nesta sessão: **conferir com Bash** (por exemplo, com `wc -m` ou `python3 -c "print(len(open('x').read()))"`) antes de colar.
 
 ### Instagram
 
-- **Nome (campo de busca):** Jhuliana Domingos | Advogada
+- **Nome:** Jhuliana Domingos | Advogada (28 caracteres)
 - **@:** jhulianadomingos.adv (disponibilidade a conferir)
-- **Bio (144 de 150 caracteres):**
+- **Bio (148 de 150 caracteres):**
 
 ```
-Advogada | OAB/SC 31.877
-Família, trabalho, consumidor e imóveis
-São José (SC) e Grande Florianópolis | Online
-Atendimento direto com a advogada
+Advogada civil · OAB/SC 31.877
+Imóveis, contratos, saúde, seguros, consumidor e trabalho
+Online ou presencial, São José (SC)
+Você fala direto comigo
 ```
 
+As linhas têm 30, 57, 35 e 23 caracteres, mais 3 quebras de linha.
+
+- **O que ficou de fora por falta de espaço:** "indenizações" e "com hora marcada". Os dois entram no site, no Google e no destaque "Como atendo".
+- **"Saúde" e não "plano de saúde"** na bio: é neutro para os dois lados.
+- **A margem é de 2 caracteres.** Se a contagem no Bash der mais de 150, troque "Online ou presencial, São José (SC)" por "São José (SC) · Online" (22 caracteres).
 - **Link:** jhulianadomingos.adv.br
-- **Botão de contato:** WhatsApp com o número novo. O botão é permitido; a chamada não pode ser "me contrate" (cartilha, itens 02 e 04).
-- **Destaques sugeridos:** "Como atendo", "Áreas", "Onde atendo", "Quem sou". Nenhum com avaliações enquanto ela não decidir sobre esse uso (briefing, Bloco 10).
+- **Botão de contato:** WhatsApp com o número novo, com chamada neutra ("Enviar mensagem"). Nada de "me contrate".
 
 ### TikTok
 
+Só faz sentido se ela decidir gravar `[A PREENCHER]`. Ela está indecisa (briefing, Bloco 2). Se não gravar, o @ fica só reservado.
+
 - **Nome:** Jhuliana Domingos | Advogada
-- **Bio (61 de 80 caracteres):**
+- **Bio (69 de 80 caracteres):**
 
 ```
-Advogada OAB/SC 31.877 | São José (SC) | Conteúdo informativo
+Advogada civil · OAB/SC 31.877 · São José (SC) · Conteúdo informativo
 ```
 
-- **Alternativa com o território (71 caracteres):**
+- **Alternativa (69 de 80):**
 
 ```
-Advogada OAB/SC 31.877 · São José (SC) · Direito do dia a dia explicado
+Advogada civil · OAB/SC 31.877 · São José (SC) · Direito do dia a dia
 ```
 
-O TikTok só faz sentido se ela topar gravar vídeo `[A PREENCHER]`. Se não topar, o @ é só reservado. A OAB/SC tem posição própria sobre TikTok? `[A PREENCHER]` (dossiê 5.3).
+- **Pendente:** se a OAB/SC tem posição própria sobre TikTok `[A PREENCHER]`.
 
 ### LinkedIn
 
-- **Título (156 de 220 caracteres):**
+O público aqui são os indicadores (avatar, seção 3). Por isso o texto diz o que ela atende, o que não atende e como encaminha.
+
+- **Título (172 de 220 caracteres):**
 
 ```
-Advogada | OAB/SC 31.877 | São José (SC) e Grande Florianópolis | Família, trabalho, consumidor e imóveis | Atendimento online e presencial com hora marcada
+Advogada civil | OAB/SC 31.877 | Imóveis, contratos, seguros, saúde, consumidor e trabalhista | São José (SC) e Grande Florianópolis | Online ou presencial com hora marcada
 ```
 
-- **Sobre (rascunho, cerca de 1.100 caracteres):**
+- **Sobre (cerca de 1.150 caracteres de 2.600; estimativa, conferir no Bash):**
 
 ```
-Sou advogada inscrita na OAB/SC sob o nº 31.877 e atuo há mais de 14 anos [confirmar], com formação em Direito pela UNIVALI [confirmar].
+Sou advogada civil, inscrita na OAB/SC sob o nº 31.877, com mais de 15 anos de advocacia na área cível.
 
-Atendo pessoas, famílias [e pequenos negócios: confirmar] de São José (SC) e da Grande Florianópolis, incluindo Florianópolis, Palhoça e Biguaçu. Atuo em [família e herança, questões de trabalho, direito do consumidor, contratos e imóveis: confirmar a lista].
+Atuo em:
+• imóveis: aluguel, compra e venda, contrato de gaveta e regularização, compra na planta, condomínio e vizinhança;
+• contratos;
+• seguros;
+• plano de saúde e direito médico;
+• indenizações;
+• direito do consumidor;
+• trabalhista.
+Também atendo previdenciário e criminal.
 
-Depois de anos de trabalho em escritório, passei a atender de forma direta: quem me procura fala comigo do primeiro contato ao fim do trabalho. Explico em linguagem simples o que está acontecendo, quais são os caminhos possíveis e o que cada um envolve, e mantenho a pessoa informada a cada etapa.
+Não atuo em família e sucessões (divórcio, pensão, guarda e inventário). Nesses casos, indico colegas da área.
 
-O atendimento é online, por videochamada, ou presencial com hora marcada na região.
+Quem me procura fala comigo do primeiro contato ao fim do trabalho. Explico em linguagem simples o que está acontecendo, quais são os caminhos possíveis e o que cada um envolve, e informo cada etapa. Retorno as mensagens em até 24 horas úteis, de segunda a sexta.
 
-Para colegas: recebo e faço indicações nas áreas em que atuo e encaminho as que não atendo para profissionais de confiança [confirmar se ela quer esse parágrafo].
+Atendimento online, por videochamada, ou presencial em Campinas, São José (SC), com hora marcada.
 
-Contato e informações: jhulianadomingos.adv.br
+Formação
+Direito, UNIVALI [confirmar]
+Especialista em Direito Imobiliário, [instituição e ano: conferir o certificado]
 
+Para colegas: recebo indicações nas áreas em que atuo e indico colegas nas que não atendo.
+
+jhulianadomingos.adv.br
 Jhuliana Domingos, advogada, OAB/SC 31.877.
 ```
 
-- **Quando publicar:** a mudança de cargo atual e o "Sobre" novo entram só depois da saída do escritório, em janeiro.
+**Notas:**
+- **"Especialista em Direito Imobiliário"** fica sozinho, na seção "Formação", longe da lista de áreas. Assim não pode ser lido como especialidade geral (dossiê cível 4.2). Sem o certificado conferido, a linha sai.
+- **Se ela aprovar dizer os dois lados,** duas linhas mudam: "• plano de saúde e direito médico, com pacientes, profissionais e clínicas;" e "• trabalhista, com trabalhadores e empresas." `[A PREENCHER]`
+- **O parágrafo para colegas** é troca de indicação entre advogados, sem vantagem a ninguém.
+- **No perfil, nada de copywriting** (seção 5).
+- **Quando publicar:** cargo e "Sobre" novos só depois da saída do escritório.
 
-### Descrição do Perfil da Empresa no Google (cerca de 650 de 750 caracteres)
+### Perfil da Empresa no Google
 
-Sem preço, promessa, links nem "especialista". A área de atendimento vai no campo próprio do Google, não só no texto.
+**Descrição (736 de 750 caracteres; o limite de 750 foi conferido pelo `revisor` na página oficial):**
 
 ```
-Jhuliana Domingos é advogada (OAB/SC 31.877) e atende pessoas e famílias de São José (SC) e da Grande Florianópolis, incluindo Florianópolis, Palhoça e Biguaçu. Atua em questões de trabalho, família e herança, direito do consumidor, contratos e imóveis. O atendimento é feito pela própria advogada, por videochamada ou em encontro presencial com hora marcada na região. Na primeira conversa, ela ouve a situação e explica em linguagem simples quais são os caminhos possíveis e o que cada um envolve. Durante o trabalho, você acompanha cada etapa com explicação clara do que aconteceu e do que vem a seguir. Atendimento com hora marcada, de segunda a sexta.
+Jhuliana Domingos é advogada civil (OAB/SC 31.877), com mais de 15 anos de advocacia na área cível. Atua em imóveis, contratos, seguros, plano de saúde e direito médico, indenizações, direito do consumidor e trabalhista, e também atende previdenciário e criminal. O atendimento é feito pela própria advogada, online, por videochamada, ou presencial em Campinas, São José (SC), com hora marcada. Atende pessoas e empresas de São José, Florianópolis, Palhoça, Biguaçu e região. Na consulta, ela ouve a situação e explica em linguagem simples os caminhos possíveis e o que cada um envolve. Durante o trabalho, ela informa cada etapa: o que aconteceu e o que vem a seguir. Ela retorna as mensagens em até 24 horas úteis, de segunda a sexta.
 ```
 
-- A lista de áreas no texto precisa bater com as categorias secundárias escolhidas no perfil `[A PREENCHER]`.
-- "De segunda a sexta" deve ser igual ao horário cadastrado `[A PREENCHER]`. O briefing só diz "até 18h".
-- "Encontro presencial com hora marcada" está de acordo com o perfil de área de atendimento, sem endereço visível (dossiê 5.3).
+As frases têm 99, 163, 130, 80, 110, 81 e 67 caracteres, mais 6 espaços entre elas.
 
-### Cartão de visita (conferência do que já existe)
+**Como o texto atende ao parecer:**
+- **3ª pessoa do começo ao fim,** sem "você".
+- **Sem "clara".** "Em linguagem simples" descreve o método.
+- **"Consulta"** no lugar de "primeira conversa". A consulta é paga (briefing, Bloco 2), e por isso descrever o que acontece nela não sugere gratuidade. O valor não aparece.
+- **Sem preço, promoção, link ou "especialista",** como pede a diretriz do Google.
+- **A margem é de 14 caracteres.** Se precisar cortar, tire "pessoas e empresas de", e a frase vira "Atende São José, Florianópolis, Palhoça, Biguaçu e região."
 
-O cartão pronto no Drive precisa ter, no mínimo:
-- Jhuliana Domingos Advocacia (logo)
-- "Advogada · OAB/SC 31.877"
-- jhulianadomingos.adv.br
-- telefone novo `[A PREENCHER]`
-- "São José (SC) · Grande Florianópolis"
+**Horário:**
+- A diretriz do Google diz que empresas "que operam somente com hora marcada" não devem informar horário de funcionamento. FATO (diretriz lida em 02/12/2026). Ela atende só com hora marcada (briefing, Bloco 2).
+- **Recomendação:** deixar o campo de horário vazio e apagar o "até 18h" que está lá hoje.
+- Os dias (segunda a sexta) e o prazo de retorno ficam na descrição, como informação de atendimento, não como horário de funcionamento.
+- Se o painel oferecer um campo de link de agendamento, ele pode apontar para o site ou para o WhatsApp. É PISTA: não conferi o painel.
+- A alternativa do parecer era cadastrar como horário o período em que ela atende telefone e WhatsApp. Não segui, porque o pedido foi seguir a diretriz para hora marcada. Se ela preferir a alternativa, a descrição não muda.
 
-Se o cartão atual tiver o site antigo (acondominialista.com.br), o telefone antigo ou não tiver a OAB, precisa de nova versão antes de ser impresso. Não conferi o arquivo.
+**Outros campos:**
+- **Área de atendimento:** São José, Florianópolis, Palhoça, Biguaçu e outras cidades que ela escolher, com o endereço oculto (briefing, Bloco 1).
+- **Categorias:** precisam bater com as áreas do texto. Candidatas: "Advogado(a) civil" e "Advogado imobiliário" (FATO, as duas existem no Maps), e "Advogado de seguros" só se ela confirmar o lado em seguros. A principal e a ordem ficam com o `funnel-architect` e o Rafael.
+- **Nunca usar** "Advogado especialista em direito médico", "Advogado especializado em heranças" ou "Advogado de Direito de Família".
+
+### WhatsApp
+
+**Mensagem automática de ausência** (fora do horário em que ela responde; não é robô de triagem):
+
+```
+Olá! Aqui é a Jhuliana Domingos, advogada (OAB/SC 31.877). Recebi sua mensagem e retorno em até 24 horas úteis, de segunda a sexta.
+```
+
+**Primeira resposta, escrita por ela** (nome fictício):
+
+```
+Oi, Ana. Aqui é a Jhuliana, advogada. Recebi sua mensagem. Para eu entender a situação, me conta em poucas linhas o que aconteceu, quando foi e se você recebeu algum documento. Com essas informações, eu te retorno em até 24 horas úteis com os próximos passos e explico como funciona a consulta.
+```
+
+- **Quando o assunto é saúde,** acrescentar: "Por aqui, não precisa me mandar laudo nem detalhes de saúde. Isso a gente vê na consulta." Dado de saúde é sensível (LGPD, art. 5º, II), e o canal seguro para documentos ainda está `[A PREENCHER]`.
+- **Errado:** "Olá! Sou a assistente virtual. Digite 1 para Trabalhista…" É o robô, a reclamação que apareceu na região.
+- **Errado:** "Fica tranquila, esse caso é ganho!" É promessa de resultado.
+- **Errado:** "Te respondo hoje até as 17h." É prazo que ela não definiu (parecer, A3).
+
+**Resposta-padrão quando perguntam o preço** (só em conversa privada e só quando a pessoa pergunta):
+
+```
+A consulta custa R$ 350. Ela pode ser online, por videochamada, ou presencial em Campinas, São José (SC), com hora marcada. Antes, peço que você me envie os documentos do caso, se tiver, para eu chegar à consulta já sabendo do que se trata. Se depois a gente fechar contrato, o valor da consulta é abatido dos honorários. Se quiser, te passo os horários disponíveis.
+```
+
+- **Por que está assim:**
+  - Informa valor, formato, documentos e abatimento, os quatro fatos do briefing (Bloco 2).
+  - É conversa privada, a pedido. O briefing e o avatar registram que nesse caso o valor pode ser dito (avatar, seção 4).
+  - Sem tom de promoção: sem "apenas", "só", "condição especial", "aproveite", "vale a pena" ou urgência.
+  - O abatimento é dito como regra do contrato, não como vantagem.
+  - A última frase oferece o próximo passo sem insistir.
+- **Opção mais curta,** se ela preferir não citar o abatimento antes de a pessoa perguntar sobre honorários: tirar a quarta frase. A decisão é dela.
+- **Forma de pagamento** `[A PREENCHER]`. Se ela quiser incluir, é informação seca ("Pagamento por Pix ou transferência"), sem "parcelamos" como chamariz.
+- **Se a pessoa disser que não pode pagar:**
+
+```
+Entendo. Se agora não for possível contratar advogado, a Defensoria Pública e, em alguns casos, o Juizado Especial podem atender. Se quiser, te explico qual dos dois costuma servir para o seu tipo de situação.
+```
+
+  Antes de passar endereço, critérios ou limites da Defensoria e do Juizado, é preciso conferir em fonte oficial (avatar, seção 4).
+- **Nunca copiar essa resposta** para post, bio, site, Story, destaque ou anúncio (Prov. 205, art. 3º, I).
+- **Ponto a conferir:** se R$ 350 respeita o valor mínimo de consulta da tabela de honorários da OAB/SC. O CED veda honorários aviltantes (art. 48, §6º, citado de memória e não conferido). `[A PREENCHER: conferir a tabela da OAB/SC]`
+
+### Cartão de visita (conferência do arquivo que está no Drive)
+
+**Precisa ter:**
+- o logo Jhuliana Domingos Advocacia;
+- "Advogada · OAB/SC 31.877";
+- jhulianadomingos.adv.br;
+- o telefone novo `[A PREENCHER]`;
+- "Online ou presencial em São José (SC), com hora marcada".
+
+**Não pode ter** (CED, art. 44, §2º, conferido pelo `revisor`):
+- foto dela ou de terceiros;
+- menção a emprego, cargo ou função, atual ou anterior, em qualquer órgão ou instituição. A única exceção da norma é professor universitário.
+
+**Também fica fora:**
+- o site antigo (acondominialista.com.br) e o telefone antigo;
+- qualquer menção a copywriting;
+- valor da consulta;
+- a lista longa de áreas. O cartão não precisa dela.
+
+A linha "Especialista em Direito Imobiliário" é permitida (CED, art. 44, §1º), mas não recomendo. Não é foco, e no cartão ficaria mais forte do que no LinkedIn.
+
+**Não conferi o arquivo do cartão.** Se tiver foto, cargo, site ou telefone antigos, ou não tiver a OAB, precisa de nova versão antes de imprimir.
 
 ---
 
 ## Registro de conformidade
 
-**Obrigatórios incluídos:** nome e OAB/SC 31.877 em todas as bios em que cabem, no rodapé das artes e no fecho dos posts (CED art. 44).
+**Obrigatórios incluídos:** nome e OAB/SC 31.877 em todas as bios, no "Sobre", na descrição do Google, na mensagem automática do WhatsApp, no rodapé das artes, no cartão e no fecho dos posts (CED, art. 44).
 
-**Riscos:**
-- **Verde:** bios, descrição do Google, régua de tom, vocabulário proibido.
+**Riscos**
+
+- **Verde:**
+  - bios do Instagram, do TikTok e do LinkedIn;
+  - descrição do Google, depois dos ajustes do A2;
+  - régua de tom e vocabulário proibido;
+  - "você fala direto comigo" e "o atendimento é feito pela própria advogada", enquanto forem verdade na operação;
+  - "explico cada etapa";
+  - "retorno em até 24 horas úteis", enquanto for cumprido.
 - **Laranja:**
-  - "Atendimento direto com a advogada" e "explico cada passo": é forma de atendimento, mas pode ser lida como expressão persuasiva. Ela aprova.
-  - Polaridade "Juridiquês não protege ninguém": pode soar como crítica à classe.
-  - LinkedIn com a atividade de copywriter no histórico.
-  - TikTok, se a OAB/SC tiver restrição.
-  - Uso de "Advocacia" no nome, se ela abrir sociedade individual.
-- **Vermelho:** nenhum, desde que nada seja publicado antes da saída do escritório e sem ela confirmar os fatos marcados.
+  - **"Especialista em Direito Imobiliário" no LinkedIn.** Depende do certificado conferido e de ficar em linha própria.
+  - **"Atendo trabalhadores e empresas" e "pacientes e profissionais".** É fato, mas não pode virar argumento. Ela decide se diz.
+  - **Resposta de preço no WhatsApp.** Só é permitida em conversa privada e a pedido. Falta conferir a tabela da OAB/SC.
+  - **Conteúdo de saúde.** Neutro, sem caso, sem prazo de liminar e sem imagem sensível. Toda peça passa pelo `revisor`.
+  - **Mesmo monograma nas duas marcas.** Pode ser lido como indicação de vínculo (CED, art. 40, IV) até a linha de copywriting ganhar identidade própria.
+  - **TikTok,** se a OAB/SC tiver restrição.
+  - **"Advocacia" no nome,** se ela abrir sociedade individual.
+  - **Polaridade "Nem todo problema precisa de processo".** Pode ser lida como persuasiva. O conteúdo tem de ser só informativo, com dados conferidos.
+- **Vermelho:**
+  - **LinkedIn com qualquer menção ao copywriting,** seja cargo, histórico, cursos, competências, posts ou recomendações. Se ela escolher manter, o perfil inteiro fica fora da norma (Prov. 205, art. 8º, caput; Estatuto, art. 1º, §3º; CED, art. 40, IV).
+  - **Publicar qualquer peça antes da saída do escritório.**
+  - **Publicar a história de origem sem ela validar** a frase central nas palavras dela.
+  - **Citar o parceiro ou o escritório atual.**
 
-**Artigos citados:** CED arts. 39, 42 (I) e 44; Prov. 205/2021 arts. 3º (I, III, IV), 6º, 7º e 8º, e Anexo Único; cartilha do CFOAB (2024). Todos lidos na fonte pelo `researcher` em 02/12/2026 e não reconferidos por mim. Estatuto da Advocacia (art. 1º, §3º, e art. 16, §4º) e CED art. 40, IV, citados de memória, sem conferência: o `revisor` confere.
+**Artigos citados**
+- **Conferidos no texto oficial pelo `revisor` em 02/12/2026** (sem reconferência minha):
+  - Estatuto da Advocacia, art. 1º, §3º, e art. 16, §4º;
+  - CED, arts. 39, 40 (IV), 41, 42 (I), 43 e 44 (§§1º e 2º);
+  - Prov. 205/2021, arts. 3º (I, III, IV e §1º), 6º e parágrafo único, 7º e 8º (caput e parágrafo único);
+  - cartilha do CFOAB (2024), itens 02 e 04.
+- **Conferidos pelo `researcher` em 02/12/2026:** CED, art. 2º, parágrafo único, VII; LGPD, art. 5º, II.
+- **Conferidas por mim em 02/12/2026:** diretrizes do Perfil da Empresa no Google (support.google.com/business/answer/3038177), nos pontos de título no nome, horário para quem atende só com hora marcada e descrição sem preço nem link.
+- **Citado de memória, não conferido:** CED, art. 48, §6º (honorários aviltantes). O `revisor` confere.
 
-**Quem aprova:** Jhuliana Domingos. Antes, o `revisor` faz a revisão independente.
+**Quem aprova:** Jhuliana Domingos, depois do `revisor`.
 
 ---
 
 ## Pendências e o que cada uma muda
 
-- **Áreas que ela domina e as que não quer pegar** `[A PREENCHER]`. Muda as bios, a descrição do Google, as categorias secundárias, as páginas do site e a "falha" do personagem ("isso eu não atendo"). Por enquanto usei família e herança, trabalho, consumidor e imóveis, por serem as portas com mais evidência no dossiê.
-- **Se topa gravar vídeo** `[A PREENCHER]`. Define se TikTok e Reels entram já ou se o @ fica só reservado. Também muda a quantidade de fotos e o peso do arquétipo professora.
-- **Título de especialização** `[A PREENCHER]`. Com título certificado, "especialista em [área do título]" passa a ser permitido só nessa área. Sem título, fica proibido em qualquer lugar.
-- **Meta de clientes** `[A PREENCHER]`. Não muda a voz. Muda o ritmo de conteúdo e a decisão de pago, que são de outras fases.
-- **Prazo de retorno que ela consegue cumprir** `[A PREENCHER]`. Sem ele, a marca não fala em "resposta rápida".
-- **Fatos da história** (UNIVALI, ano da inscrição, 14 anos, áreas atendidas, motivo da saída, vida pessoal que topa mostrar) `[A PREENCHER]`. Sem eles, a história de origem fica como rascunho e não é publicada.
-- **Código do cobre** `[A PREENCHER com a designer]` e contraste `[medir]`. Até lá, cobre não é usado em texto.
+- **Data de inscrição na OAB** `[A PREENCHER]`. Sem ela, "mais de 15 anos de advocacia na área cível" não é publicado. Afeta a frase de posicionamento, o "Sobre", o Google e a história.
+- **Certificado do título de especialista** (instituição e ano) `[A PREENCHER]`. Sem ele, a linha some do LinkedIn.
+- **Frase central da história, nas palavras dela** `[A PREENCHER]`. Sem ela, a história de origem fica como rascunho.
+- **Se ela diz em público que atende os dois lados** em saúde e trabalhista `[A PREENCHER]`. Muda duas linhas do "Sobre" e as páginas de saúde e trabalhista.
+- **Lado em seguros** `[A PREENCHER]`. Define a categoria "Advogado de seguros" e se "seguros" fica nas bios. Hoje está nas bios porque a área foi declarada por ela.
+- **Nome no Google: "Advocacia" ou "Advogada"** `[decisão da Jhuliana com o Rafael]`. Muda o nome do perfil e talvez a verificação.
+- **Imobiliário como porta de busca** `[decisão do Rafael]`. Não muda as bios. Muda as categorias e a ordem das páginas.
+- **Forma de pagamento e tabela da OAB/SC** `[A PREENCHER]`. Completam a resposta de preço do WhatsApp.
+- **Canal seguro para documentos de saúde** `[A PREENCHER]`. Sustenta o acréscimo de saúde no modelo de WhatsApp.
+- **Se ela vai gravar vídeo** `[A PREENCHER]`. Define se o TikTok sai do papel e muda o peso do Perfil de Comunicação.
+- **Identidade visual da linha de copywriting** `[A PREENCHER com a designer]`. Até a troca, o risco do monograma fica laranja.
+- **Limpeza do LinkedIn** (copywriting fora do perfil inteiro). Até ser feita, o LinkedIn não recebe o título nem o "Sobre" novos.
+- **Código do cobre** `[A PREENCHER com a designer]` e contraste `[medir]`.
+- **Foto com expressão aberta e luz clara.** Sem ela, a página inicial e o Google ficam com as fotos sérias.
 - **Disponibilidade dos @ e do endereço do LinkedIn:** conferir.
-- **Amostras de fala e escrita para o Perfil de Comunicação completo** (lista na seção 6).
-- **LinkedIn e copywriting:** decidir se a experiência como copywriter sai do perfil.
-- **OAB/SC:** posição sobre TikTok e sobre "Advocacia" como nome de apresentação (dossiê 5.3 e 9).
+- **Contagem dos caracteres com Bash:** conferir antes de colar (seção 7).
+- **Amostras de fala e escrita** para o Perfil de Comunicação completo (seção 6).
+- **Para o `researcher`:** a diferença entre 10 e 13 perfis abertos no dossiê local (parecer, A10). Para quem mantém o dossiê, o Gap 4 ainda usa "entende cada passo" (parecer, A1).
