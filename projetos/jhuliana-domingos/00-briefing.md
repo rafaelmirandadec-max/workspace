@@ -215,3 +215,9 @@ Estão marcadas acima com [A PREENCHER].
     - Nada muda na comunicação pública: valor nunca aparece em público.
   - **Previdenciário e criminal:** ela atua no processo junto com o parceiro. FATO. Fica liberado "também atendo", sem citar o parceiro.
   - **Aviso contra golpe ("nunca peço pagamento para liberar valores"):** não será usado (decisão de 02/12/2026). Sai das peças; a objeção 5 do avatar fica sem esse aviso.
+- **Decisões de 02/12/2026, noite:** o Rafael pediu para não levar mais perguntas à Jhuliana sobre a data exata da saída, seguros, o canal de documentos e as cidades. Valem os padrões do squad:
+  - **Saída:** janeiro de 2027. Tudo vai ao ar no dia da saída. A correção da área de atendimento no Google também fica para esse dia.
+  - **Seguros:** sem categoria no Google. Aparece só dentro de "Outras áreas civis", com linguagem neutra.
+  - **Documentos:** pelo e-mail contato@jhulianadomingos.adv.br, depois do agendamento. Saúde nunca pelo WhatsApp. O prazo de descarte na Política de privacidade fica "pelo tempo necessário ao atendimento e aos prazos legais".
+  - **Cidades da área de atendimento:** a lista de dez sugerida no `04-funil.md`.
+  - **E-mail de contato:** contato@jhulianadomingos.adv.br. FATO (Rafael).
