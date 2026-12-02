@@ -20,13 +20,20 @@ Versão 1 — 02/12/2026. Aberto pela conversa principal a partir do pedido do R
 
 ## Bloco 2 — Serviço e promessa
 
-- **O que é:** advocacia e consultoria jurídica em qualquer área, atendimento presencial na região e online. Formato de atendimento [A PREENCHER].
+- **O que é:** advocacia e consultoria jurídica na **área cível**, com atendimento online e presencial em coworking ou café. FATO (resposta de 02/12/2026). Formato de atendimento: [A PREENCHER].
+- **Áreas de atuação declaradas:** Direito Civil, com experiência em contratos, seguros, imobiliário, responsabilidade civil e saúde/direito médico. FATO (resposta de 02/12/2026).
+  - **Família e sucessões** (divórcio, pensão, inventário): entram? [A PREENCHER]
+  - **Trabalhista:** entra? [A PREENCHER]
+  - **Consumidor:** entra? [A PREENCHER]
+  - **Na saúde:** atende paciente contra plano, hospital ou médico, defende profissionais e clínicas, ou os dois? [A PREENCHER]
+- **Especialização:** tem título de especialista em Direito Imobiliário. FATO (resposta de 02/12/2026); falta conferir o certificado. **Não é foco da comunicação**, por decisão de 02/12/2026. Pode constar como título acadêmico (CED art. 44, §1º). "Especialista" só pode ser usado ligado a Direito Imobiliário, nunca às outras áreas.
 - **Promessa:** não se promete resultado em advocacia. O que se comunica é forma de atendimento: a pessoa fala direto com a advogada e entende cada passo (`brand-architect`, 02/12/2026, ver `05-voz.md`). Prazo de retorno que ela consegue cumprir: [A PREENCHER].
 - **Prova disponível:**
   - 12 avaliações no Google, nota 5,0. FATO (lido em 02/12/2026). Elogios recorrentes: agilidade, atenção, competência, explicação clara. Os nomes dos avaliadores não entram no repositório.
-  - Mais de 14 anos de experiência e formação na UNIVALI. PISTA (briefing de abril). Confirmar.
+  - **Mais de 15 anos de advocacia na área cível.** FATO (resposta de 02/12/2026); substitui os "14+" de abril. Conferir com a data da inscrição na OAB antes de publicar. Formação na UNIVALI: PISTA (briefing de abril).
   - Formação em copywriting jurídico. PISTA (briefing de abril). Não é argumento para o público final.
-- **O que não faz:** [A PREENCHER] (áreas que ela não quer pegar).
+- **O que não faz:** [A PREENCHER]. Depende das respostas sobre família, trabalhista e consumidor.
+- **Vídeo:** indecisa. Sente que aparece cansada e sem carisma. FATO (resposta de 02/12/2026). Por enquanto, o plano não depende de ela aparecer em vídeo.
 
 ## Bloco 3 — Público
 
