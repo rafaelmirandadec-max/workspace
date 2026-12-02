@@ -1,0 +1,93 @@
+# Briefing — Jhuliana Domingos, advocacia generalista
+
+Versão 1 — 02/12/2026. Aberto pela conversa principal a partir do pedido do Rafael, do Perfil da Empresa no Google e do material de abril/2026 no Drive (pasta "COND").
+
+## Bloco 1 — Identificação
+
+- **Projeto:** presença digital completa de advogada autônoma, do zero (Google, Instagram, LinkedIn, TikTok e o que mais precisar).
+- **Especialista:** Jhuliana Blasius Domingos, OAB/SC 31.877. FATO (Rafael).
+- **Nome público atual:** "Jhuliana Domingos - Advocacia e Consultoria Jurídica" no Google. FATO (Perfil da Empresa, lido em 02/12/2026).
+- **Nicho:** **generalista**, aberta a qualquer causa. Decisão do Rafael em 02/12/2026. Substitui o posicionamento de abril ("A Condominialista", direito imobiliário e condominial).
+- **Região:** Grande Florianópolis. FATO (Rafael). O briefing de abril indica São José/SC. PISTA.
+- **Momento:** vai sair do escritório onde trabalha para atuar como autônoma. O briefing de abril cita Custódio & Junckes Advogados. PISTA, confirmar se é esse o escritório.
+- **Status:** pesquisa e posicionamento.
+- **Canal:** orgânico primeiro. Pago depois, dentro das regras da OAB.
+- **Nicho regulado:** sim, jurídico (OAB). Ver Bloco 10.
+
+## Bloco 2 — Serviço e promessa
+
+- **O que é:** advocacia e consultoria jurídica em qualquer área, atendimento presencial na região e online. Formato de atendimento [A PREENCHER].
+- **Promessa:** não se promete resultado em advocacia. O que se comunica é forma de atendimento (clareza, acesso, proximidade). Definição com o `brand-architect`.
+- **Prova disponível:**
+  - 12 avaliações no Google, nota 5,0. FATO (lido em 02/12/2026). Elogios recorrentes: agilidade, atenção, competência, explicação clara. Os nomes dos avaliadores não entram no repositório.
+  - Mais de 14 anos de experiência e formação na UNIVALI. PISTA (briefing de abril). Confirmar.
+  - Formação em copywriting jurídico. PISTA (briefing de abril). Não é argumento para o público final.
+- **O que não faz:** [A PREENCHER] (áreas que ela não quer pegar).
+
+## Bloco 3 — Público
+
+[A PREENCHER pelo `avatar-strategist`.] Suposição de partida: pessoas da Grande Florianópolis com um problema jurídico concreto e urgente, que buscam no Google por causa + cidade (trabalhista, família, consumidor, previdenciário, imobiliário, inventário). O material de abril sobre síndicos e condôminos continua útil como uma das portas de entrada, já que é a experiência mais documentada dela.
+
+## Bloco 4 — Mercado e concorrência
+
+[A PREENCHER pelo `researcher`]: advogados e escritórios da Grande Florianópolis que aparecem no Google Maps por causa e cidade; o que as pessoas pesquisam; como descrevem o problema.
+
+## Bloco 5 — Oferta
+
+- Consulta individual online de R$ 350 por 50 minutos, no briefing de abril. PISTA, pode ter mudado.
+- Honorários e formato da primeira consulta: [A PREENCHER].
+- Atenção de conformidade: o briefing de abril comparava o preço com o da OAB-SP ("56% abaixo"). Comparar preço e divulgar valor como chamariz não é permitido na publicidade da advocacia. Esse material não deve ser reaproveitado.
+
+## Bloco 6 — Presença e funil
+
+### Ativos existentes
+
+- **Perfil da Empresa no Google:** categoria Advogado, 12 avaliações (nota 5,0), 2 fotos, horário até 18h.
+  - **Problema:** o pino aparece no centro geográfico do Brasil (coordenadas próximas de -14,4 / -51,3) e o Maps não acha o perfil sem cidade na busca. É sinal de perfil sem endereço e sem área de atendimento bem definida, o que prejudica a busca local. FATO (leitura do Maps em 02/12/2026); a causa é SUPOSIÇÃO.
+  - **Telefone:** vai mudar (Rafael). O número atual não é registrado aqui.
+  - **Site:** acondominialista.com.br, vai mudar (Rafael). Não abriu deste ambiente em 02/12/2026.
+- **Instagram:** @acondominialista (briefing de abril). Decidir se renomeia ou cria perfil novo [A PREENCHER].
+- **LinkedIn, TikTok:** [A PREENCHER].
+
+### Mapa de ativos
+
+[A PREENCHER pelo `funnel-architect`.]
+
+## Bloco 7 — Marca e voz
+
+- **Identidade visual:** pronta, no Drive, pasta "JHU ADV > IDENTIDADE VISUAL" (lida em 02/12/2026). FATO.
+  - **Marca:** monograma "JD" em traço fino dentro de um círculo aberto, cor cobre em gradiente. Abaixo vem "JHULIANA DOMINGOS" em serifa clara e, embaixo, "ADVOCACIA" com letras espaçadas.
+  - **Não cita nicho.** Por isso serve ao posicionamento generalista sem alteração.
+  - **Versões:** principal e circular, nas variantes 1 e 2. Há marca-d'água em preto e em branco, papel timbrado (Word e PDF) e cartão de visita (frente e verso).
+  - **Paleta:** marrom quase preto #22100E, off-white #F4F3F2 e cobre em gradiente. O código do cobre não está no manual [A PREENCHER com a designer].
+  - **Tipografia:** Argue no nome e Montserrat no apoio.
+  - **Atributos declarados no manual:** sofisticação, gradiente, modernidade, delicadeza.
+- **Linha "COPYWRITER":** existe uma segunda linha da marca, com o mesmo monograma e "COPYWRITER" no lugar de "ADVOCACIA". A publicidade da advocacia não pode ser feita junto com outra atividade (Código de Ética da OAB). As duas marcas devem ficar em perfis, site e materiais separados. Confirmar na revisão de conformidade.
+- **Ponto a avaliar:** o visual é escuro, cobre e de ar sofisticado. Pode soar caro para parte do público generalista (trabalhista, consumidor, previdenciário). SUPOSIÇÃO, a ser avaliada pelo `brand-architect` no tom de voz e nas fotos, sem mexer no logo.
+- **Tom de abril:** 70% formal, 75% sério, 65% acessível, "autoridade sem arrogância". PISTA, a revisar com o `brand-architect`.
+
+## Bloco 8 — Metas
+
+Clientes por mês, honorário médio, verba e prazo: [A PREENCHER].
+
+## Bloco 9 — Restrições
+
+- **Saída do escritório:** data, cláusulas e possibilidade de aparecer publicamente antes da saída: [A PREENCHER]. Clientes do escritório atual não podem ser abordados.
+- **Dado pessoal** de clientes e avaliadores não vai para o repositório nem para o Drive.
+
+## Bloco 10 — Conformidade
+
+- **Quem regula:** OAB (Código de Ética e Disciplina, Provimento 205/2021). Ler a skill `conformidade` antes de qualquer peça.
+- **Obrigatório nas peças:** nome e número de inscrição na OAB.
+- **Proibido:**
+  - promessa de resultado;
+  - preço ou consulta grátis como chamariz;
+  - comparação com colegas;
+  - captação ativa e mercantilização;
+  - divulgar caso ou cliente sem autorização.
+- **Quem aprova:** a própria Jhuliana.
+- **Avaliações do Google:** confirmar se podem ser reproduzidas em site e redes. É ponto da revisão de conformidade.
+
+## Pendências
+
+Estão marcadas acima com [A PREENCHER].
