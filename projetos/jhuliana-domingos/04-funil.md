@@ -314,12 +314,12 @@ Cada etapa traz: o ativo, o objetivo único, o próximo passo, a métrica e quem
   6. **Rodapé.**
 - **Chamada para ação:** Agendar consulta pelo WhatsApp. Texto pronto: "Olá! Vim pelo site e gostaria de agendar uma consulta."
 - **Links internos:** Início, as páginas de área, Contato.
-- **Trava:** "mais de 15 anos" só é publicado depois da data de inscrição conferida (briefing, Decisões de 02/12).
+- **"Mais de 15 anos":** liberado. A inscrição é de agosto de 2011 (briefing, atualização de 02/12/2026).
 
 #### Página 7 — Contato e como funciona o atendimento
 
 - **Endereço:** `/contato`
-- **Objetivo:** tirar todas as dúvidas práticas antes da mensagem e levar ao WhatsApp. Também é a página que responde "como sei que não é golpe".
+- **Objetivo:** tirar todas as dúvidas práticas antes da mensagem e levar ao WhatsApp.
 - **Busca-alvo:** "advogada são josé sc agendamento", "advogado perto de mim agendamento online" (FATO, dossiê local 1.3), e quem vem das outras páginas.
 - **Título SEO (49):** Contato e agendamento | Advogada em São José (SC)
 - **Meta descrição (126):** Como agendar sua consulta: WhatsApp, retorno em até 24 horas úteis, de segunda a sexta. Online ou presencial em São José (SC).
@@ -327,9 +327,9 @@ Cada etapa traz: o ativo, o objetivo único, o próximo passo, a métrica e quem
   1. **Botão de WhatsApp** e e-mail profissional `[A PREENCHER]`.
   2. **Passo a passo:** mensagem → retorno em até 24 horas úteis, de segunda a sexta → agendamento (online por videochamada, ou presencial em Campinas, São José (SC), com o endereço informado no agendamento) → envio dos documentos pelo canal indicado → consulta.
   3. **Documentos:** o que enviar e o cuidado com dados de saúde (mesmo texto da página de saúde).
-  4. **Canais oficiais:** "Eu só atendo por este número e por este e-mail." Forma de cobrança e aviso contra golpe `[A PREENCHER: como ela cobra; o texto só diz como ela faz, sem valor]`.
-  5. **Quando não é comigo:** família e sucessões (colegas); quem não pode pagar (Defensoria, núcleo de prática jurídica, Juizado), com dados conferidos em fonte oficial.
-  6. **Rodapé.**
+  4. **Quando não é comigo:** família e sucessões (colegas); quem não pode pagar (Defensoria, núcleo de prática jurídica, Juizado), com dados conferidos em fonte oficial.
+  5. **Rodapé.**
+- **Sem aviso antifraude** (decisão de 02/12/2026). A página só informa os contatos.
 - **Chamada para ação:** Agendar consulta pelo WhatsApp. Texto pronto: "Olá! Vim pelo site, pela página de contato."
 - **Links internos:** Início, Política de privacidade, Sobre.
 
@@ -501,7 +501,7 @@ A regra do calendário: **dezembro prepara sem anunciar; o dia da saída liga tu
 
 ### Dezembro, de 21 a 31
 - **`revisor`:** revisa o banco de posts.
-- **Jhuliana:** aprova tudo e confere os fatos que travam a publicação (data de inscrição na OAB, certificado da especialização, frase dela para a história).
+- **Jhuliana:** aprova tudo. Os fatos que travavam a publicação já estão resolvidos (inscrição em agosto de 2011, especialização confirmada, história sem motivo).
 - **Rafael:** sobe as fotos novas na Full Funnel e testa todos os botões de WhatsApp com o número novo.
 
 ### Dia D (janeiro, dia da saída)
@@ -543,7 +543,7 @@ Tudo no mesmo dia ou no dia seguinte, para que o número, o nome e o site batam 
 2. Número novo e WhatsApp Business configurado, com a mensagem de ausência.
 3. Modelos de WhatsApp: primeira resposta, confirmação de agendamento, documentos por área, pós-consulta, pedido de avaliação.
 4. Páginas Início, Imóveis e aluguel, Contato e Política de privacidade (o mínimo para ligar no Dia D).
-5. Página Sobre (depende da data de inscrição e da frase dela).
+5. Página Sobre (fatos confirmados; falta só confirmar a formação na UNIVALI).
 6. Páginas Outras áreas civis e Trabalhista.
 7. Página Plano de saúde e direito médico (a de mais pendências; pode entrar depois do Dia D).
 8. Serviços, descrição e quatro postagens do Google.
@@ -580,8 +580,7 @@ Nenhuma métrica abaixo tem histórico. Não há benchmark confiável para advoc
   - Página de saúde: depende da decisão sobre os dois lados, do canal de documentos e da conferência das normas da ANS.
   - Pergunta "A consulta é cobrada?" na página inicial: informa sem valor; o `revisor` confere.
   - Seguros: depende do lado em que ela atua.
-  - "Mais de 15 anos": depende da data de inscrição.
-  - Título de especialista na página Sobre: só com certificado, em linha própria.
+  - Título de especialista: confirmado, mas só na formação da página Sobre, em linha própria. Em qualquer outro lugar ou ligado a outra área, vira vermelho.
   - Bases legais da LGPD, CPC art. 220 e Resolução da ANPD: citados de memória.
   - Diretórios: só passivos e gratuitos.
 - **Vermelho:** publicar ou indexar qualquer coisa antes da saída; pedir avaliação a cliente do escritório atual; usar plataforma que vende contatos ou distribui casos.
@@ -605,11 +604,12 @@ Nenhuma métrica abaixo tem histórico. Não há benchmark confiável para advoc
 - **Cidades da área de atendimento** `[confirmar com ela]`. Muda só o painel.
 - **Frente bancária no consumidor** `[A PREENCHER]`. Muda uma linha da página Outras áreas civis.
 - **Assessoria mensal** `[A PREENCHER]`. Define se existe o degrau 5 e a página da fase 2.
-- **Proposta e contrato de honorários por escrito; forma de cobrança** `[A PREENCHER]`. Muda o pós-consulta e o aviso de canais oficiais na página de Contato.
+- **Proposta e contrato de honorários por escrito** `[A PREENCHER]`. Muda só o pós-consulta. O valor da consulta fica em branco em todos os textos; ela informa na conversa privada.
 - **E-mail profissional no domínio** `[decisão do Rafael]`. Muda o rodapé e pode ser o canal de documentos.
 - **Estatística do site na Full Funnel** `[A PREENCHER pelo Rafael]`. Sem ela, a etapa "página → WhatsApp" só é medida pela mensagem pronta.
 - **Domínio acondominialista.com.br** `[A PREENCHER]`. Define o redirecionamento.
 - **Destino do @acondominialista** `[A PREENCHER]`.
-- **Data de inscrição na OAB, certificado da especialização e frase dela** (já travavam a publicação). Seguram a página Sobre e o "mais de 15 anos" em todo o site.
+- **Resolvidas em 02/12/2026 (não travam mais):** inscrição na OAB em agosto de 2011 ("mais de 15 anos" liberado); especialização em Direito Imobiliário confirmada, só na formação; história sem frase de motivo; previdenciário e criminal liberados como "também atendo", sem citar o parceiro; sem aviso antifraude.
+- **Formação na UNIVALI** `[confirmar]`. Muda uma linha da página Sobre.
 - **Volume de busca** `[medir]`. Pode trocar a ordem das páginas da fase 2.
 - **Nomes exatos das categorias e botões disponíveis no painel do Google** `[conferir no painel]`.
