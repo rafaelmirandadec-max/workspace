@@ -13,6 +13,8 @@ Ainda não há nenhuma amostra real da fala ou da escrita dela no repositório. 
 
 ## O que mudou desta versão
 
+- **Ajustes do segundo parecer (`revisoes/2026-12-02-05-voz-v2-e-avatar.md`), 02/12/2026:** na resposta de preço do WhatsApp, o valor virou campo a definir pela Jhuliana, com o piso de R$ 475,20 da OAB/SC, e o item passou a vermelho até ela decidir (B1); o abatimento passou a depender do piso do serviço contratado (A1); os documentos vão pelo canal que ela indicar, e os de saúde nunca pelo WhatsApp (A2); entraram na lista os cinco lugares do WhatsApp Business onde a resposta não pode ficar (A3); "também atendo" ganhou a condição de ela atuar em cada caso (A4); "'atenção' em 5" (A7); a resposta a quem não pode pagar deixou de oferecer orientação sobre o caso (A8).
+
 **Bloqueios do parecer, resolvidos**
 - **B1, história de origem.** Reescrita sem escritório anterior, sem colegas e sem nenhum contraste. Saiu a frase sobre pessoas que "saem sem entender o próprio caso". O escritório também não aparece na mesma frase que o motivo do trabalho autônomo (seção 4).
 - **B2, LinkedIn.** Saiu a opção de manter o copywriting como item de histórico. O LinkedIn passa a ser só da advocacia, e o copywriting sai do perfil inteiro. O item foi para vermelho no Registro de conformidade, com as três normas: Prov. 205, art. 8º, caput; Estatuto, art. 1º, §3º; CED, art. 40, IV (seção 5).
@@ -77,7 +79,7 @@ Versão curta, para bio e rodapé: "Advogada civil em São José (SC). Você fal
 **O retorno em até 24 horas úteis, de segunda a sexta,** é compromisso real dela. FATO (briefing, Bloco 2). Entra como informação no site, no Google e no WhatsApp, nunca como "resposta rápida" ou "resposta imediata".
 
 **De onde vem a escolha pela forma de atendimento:**
-- Nas avaliações dos concorrentes, o Google agrupa "dúvidas" entre os temas de 5 perfis e "atenção" em outros 5. FATO (dossiê local, tema E).
+- Nas avaliações dos concorrentes, o Google agrupa "dúvidas" entre os temas de 5 perfis e "atenção" em 5. FATO (dossiê local, tema E).
 - A única reclamação com motivo explícito foi o atendimento por robô no WhatsApp. FATO (dossiê local). Uma segunda avaliação negativa era genérica.
 - Em saúde, as avaliações de escritórios valorizam "esclareceram todas as minhas duvidas" e "sensibilidade", e a avaliação negativa reclama de "meses esquecido e não davam retorno". FATO (dossiê cível 2.3).
 - As 12 avaliações dela citam agilidade, atenção, competência e explicação clara. FATO (briefing, Bloco 2). Reproduzi-las em público ainda depende de decisão dela (briefing, Bloco 10).
@@ -223,7 +225,7 @@ Os modelos de WhatsApp estão na seção 7.
 - "advogada civil", "Direito Civil"
 - "mais de 15 anos de advocacia na área cível"
 - "atuo em…", "atendo…"
-- "também atendo previdenciário e criminal", sempre nessa forma e sem citar ninguém
+- "também atendo previdenciário e criminal", sempre nessa forma e sem citar ninguém. **Condição:** só enquanto ela for constituída e atuar em cada caso (procuração e contrato). Se, na prática, ela só passar o caso ao parceiro, "atendo" pode induzir a erro (Prov. 205, art. 3º, II), e dividir honorários sem atuar se aproxima do Estatuto, art. 34, III. Nesse caso, a frase pública passa a ser a mesma de família: "indico colega da área" (parecer de 02/12/2026, A4)
 - "não atuo em família e sucessões; nesses casos, indico colegas da área"
 - "você fala direto comigo", "eu explico cada etapa", "informo cada etapa"
 - "retorno em até 24 horas úteis, de segunda a sexta"
@@ -594,26 +596,40 @@ Oi, Ana. Aqui é a Jhuliana, advogada. Recebi sua mensagem. Para eu entender a s
 **Resposta-padrão quando perguntam o preço** (só em conversa privada e só quando a pessoa pergunta):
 
 ```
-A consulta custa R$ 350. Ela pode ser online, por videochamada, ou presencial em Campinas, São José (SC), com hora marcada. Antes, peço que você me envie os documentos do caso, se tiver, para eu chegar à consulta já sabendo do que se trata. Se depois a gente fechar contrato, o valor da consulta é abatido dos honorários. Se quiser, te passo os horários disponíveis.
+A consulta custa [VALOR DA CONSULTA — a definir pela Jhuliana, mínimo R$ 475,20 pela tabela OAB/SC 2026]. Ela pode ser online, por videochamada, ou presencial em Campinas, São José (SC), com hora marcada. Antes, peço que você envie os documentos do caso, se tiver, pelo canal que eu te indicar, para eu chegar à consulta já sabendo do que se trata. Se depois a gente fechar contrato, o valor da consulta pode ser abatido dos honorários, e isso fica escrito no contrato. Se quiser, te passo os horários disponíveis.
 ```
 
+- **Valor: bloqueado até ela definir.** O script não circula com número abaixo do piso.
+  - O piso vigente da OAB/SC para consulta é **R$ 475,20 por hora**, presencial ou por videoconferência. FATO (Resolução OAB/SC nº 03/2026, Anexo I, itens 1.1 e 1.4, conferida pelo `revisor` em 02/12/2026).
+  - Cobrar abaixo do piso da seccional caracteriza aviltamento de honorários (CED, art. 48, §6º, conferido pelo `revisor` em 02/12/2026).
+  - Os R$ 350 do briefing batem com a coluna original da tabela, sem a atualização pelo IPCA. Mesmo a conta proporcional para 50 minutos, que a tabela não prevê, dá R$ 396.
+  - O número é decisão dela, como advogada responsável `[A PREENCHER]`. Se ela quiser manter um valor menor, a decisão e o risco são dela, e o squad não entrega o script com esse valor.
 - **Por que está assim:**
   - Informa valor, formato, documentos e abatimento, os quatro fatos do briefing (Bloco 2).
-  - É conversa privada, a pedido. O briefing e o avatar registram que nesse caso o valor pode ser dito (avatar, seção 4).
+  - É conversa privada, a pedido. O briefing e o avatar registram que nesse caso o valor pode ser dito (avatar, seção 4). Resposta individual a quem perguntou não é publicidade (Prov. 205, arts. 2º, IV, e 3º, I, conferidos pelo `revisor`).
   - Sem tom de promoção: sem "apenas", "só", "condição especial", "aproveite", "vale a pena" ou urgência.
-  - O abatimento é dito como regra do contrato, não como vantagem.
+  - O abatimento é dito como regra do contrato, não como vantagem. "Pode ser abatido" e "fica escrito no contrato" porque o abatimento não vale em todo caso (nota abaixo). O contrato tem de trazer os honorários ajustados e a forma de pagamento (CED, art. 48, §1º).
+  - **Abatimento, controle interno dela (não é texto para o cliente):** o abatimento só vale quando os honorários do serviço contratado, já descontada a consulta, continuam no piso daquele serviço ou acima dele. O art. 48, §6º, vale para cada serviço. Exemplo da tabela: elaboração de contrato de locação tem piso de R$ 1.629,26 (item 9.5); se ela cobrar o piso exato e abater a consulta, fica abaixo dele (parecer, A1). Não foi lida a Resolução 44/2020 da OAB/SC, que dá as regras de aplicação da tabela e pode tratar do abatimento.
+  - **Documentos "pelo canal que eu te indicar"** em todos os casos (parecer, A2). Assim a resposta não contradiz o acréscimo de saúde da primeira resposta. Quando o assunto for saúde, o canal indicado nunca é o WhatsApp: laudo, exame e prontuário só vão pelo canal seguro, que ainda está `[A PREENCHER]` (LGPD, art. 5º, II). Até ele existir, ela diz: "Por aqui, não precisa me mandar laudo nem detalhes de saúde. Antes da consulta, te digo por onde enviar os documentos."
   - A última frase oferece o próximo passo sem insistir.
 - **Opção mais curta,** se ela preferir não citar o abatimento antes de a pessoa perguntar sobre honorários: tirar a quarta frase. A decisão é dela.
 - **Forma de pagamento** `[A PREENCHER]`. Se ela quiser incluir, é informação seca ("Pagamento por Pix ou transferência"), sem "parcelamos" como chamariz.
 - **Se a pessoa disser que não pode pagar:**
 
 ```
-Entendo. Se agora não for possível contratar advogado, a Defensoria Pública e, em alguns casos, o Juizado Especial podem atender. Se quiser, te explico qual dos dois costuma servir para o seu tipo de situação.
+Entendo. Se agora não for possível contratar advogado, a Defensoria Pública e, em alguns casos, o Juizado Especial podem atender. Se quiser, te passo o contato oficial dos dois.
 ```
 
-  Antes de passar endereço, critérios ou limites da Defensoria e do Juizado, é preciso conferir em fonte oficial (avatar, seção 4).
-- **Nunca copiar essa resposta** para post, bio, site, Story, destaque ou anúncio (Prov. 205, art. 3º, I).
-- **Ponto a conferir:** se R$ 350 respeita o valor mínimo de consulta da tabela de honorários da OAB/SC. O CED veda honorários aviltantes (art. 48, §6º, citado de memória e não conferido). `[A PREENCHER: conferir a tabela da OAB/SC]`
+  A versão anterior oferecia explicar qual dos dois serve "para o seu tipo de situação". Isso é orientação sobre o caso antes da consulta e contraria o filtro do avatar (parecer, A8). Antes de passar contato, endereço, critérios ou limites da Defensoria e do Juizado, é preciso conferir em fonte oficial (avatar, seção 4).
+- **Onde a resposta de preço não pode ficar.** Ela só vale enviada uma a uma, depois de a pessoa perguntar. Nunca copiar o texto para (Prov. 205, art. 3º, I; parecer, A3):
+  - post, bio, site, Story, destaque ou anúncio;
+  - mensagem de saudação automática do WhatsApp Business;
+  - catálogo do WhatsApp Business;
+  - Status do WhatsApp;
+  - listas de transmissão;
+  - descrição do perfil comercial do WhatsApp Business.
+  
+  Guardar como "resposta rápida" (atalho) pode, porque é ela quem escolhe quando mandar.
 
 ### Cartão de visita (conferência do arquivo que está no Drive)
 
@@ -656,13 +672,14 @@ A linha "Especialista em Direito Imobiliário" é permitida (CED, art. 44, §1º
 - **Laranja:**
   - **"Especialista em Direito Imobiliário" no LinkedIn.** Depende do certificado conferido e de ficar em linha própria.
   - **"Atendo trabalhadores e empresas" e "pacientes e profissionais".** É fato, mas não pode virar argumento. Ela decide se diz.
-  - **Resposta de preço no WhatsApp.** Só é permitida em conversa privada e a pedido. Falta conferir a tabela da OAB/SC.
+  - **"Também atendo previdenciário e criminal"** sem citar o parceiro. Conforme enquanto ela atuar em cada caso (parecer, A4). Se for só encaminhamento, a frase vira "indico colega da área".
   - **Conteúdo de saúde.** Neutro, sem caso, sem prazo de liminar e sem imagem sensível. Toda peça passa pelo `revisor`.
   - **Mesmo monograma nas duas marcas.** Pode ser lido como indicação de vínculo (CED, art. 40, IV) até a linha de copywriting ganhar identidade própria.
   - **TikTok,** se a OAB/SC tiver restrição.
   - **"Advocacia" no nome,** se ela abrir sociedade individual.
   - **Polaridade "Nem todo problema precisa de processo".** Pode ser lida como persuasiva. O conteúdo tem de ser só informativo, com dados conferidos.
 - **Vermelho:**
+  - **Resposta de preço no WhatsApp, até a Jhuliana definir o valor.** O piso vigente da OAB/SC é R$ 475,20 por hora (Res. 03/2026, itens 1.1 e 1.4), e cobrar abaixo dele é aviltamento (CED, art. 48, §6º). Com o valor definido no piso ou acima, o item volta a laranja: só em conversa privada, a pedido, e nunca nos lugares listados na seção 7.
   - **LinkedIn com qualquer menção ao copywriting,** seja cargo, histórico, cursos, competências, posts ou recomendações. Se ela escolher manter, o perfil inteiro fica fora da norma (Prov. 205, art. 8º, caput; Estatuto, art. 1º, §3º; CED, art. 40, IV).
   - **Publicar qualquer peça antes da saída do escritório.**
   - **Publicar a história de origem sem ela validar** a frase central nas palavras dela.
@@ -676,7 +693,8 @@ A linha "Especialista em Direito Imobiliário" é permitida (CED, art. 44, §1º
   - cartilha do CFOAB (2024), itens 02 e 04.
 - **Conferidos pelo `researcher` em 02/12/2026:** CED, art. 2º, parágrafo único, VII; LGPD, art. 5º, II.
 - **Conferidas por mim em 02/12/2026:** diretrizes do Perfil da Empresa no Google (support.google.com/business/answer/3038177), nos pontos de título no nome, horário para quem atende só com hora marcada e descrição sem preço nem link.
-- **Citado de memória, não conferido:** CED, art. 48, §6º (honorários aviltantes). O `revisor` confere.
+- **Conferidos pelo `revisor` em 02/12/2026, no segundo parecer:** CED, art. 48, §1º e §6º (honorários aviltantes); Prov. 205/2021, arts. 2º, IV, e 3º, II; Estatuto, art. 34, III; Tabela de Honorários da OAB/SC 2026 (Resolução nº 03/2026, Anexo I, itens 1.1, 1.4 e 9.5).
+- **Não lida:** Resolução OAB/SC 44/2020 (regras de aplicação da tabela). Pode tratar do abatimento da consulta.
 
 **Quem aprova:** Jhuliana Domingos, depois do `revisor`.
 
@@ -691,8 +709,11 @@ A linha "Especialista em Direito Imobiliário" é permitida (CED, art. 44, §1º
 - **Lado em seguros** `[A PREENCHER]`. Define a categoria "Advogado de seguros" e se "seguros" fica nas bios. Hoje está nas bios porque a área foi declarada por ela.
 - **Nome no Google: "Advocacia" ou "Advogada"** `[decisão da Jhuliana com o Rafael]`. Muda o nome do perfil e talvez a verificação.
 - **Imobiliário como porta de busca** `[decisão do Rafael]`. Não muda as bios. Muda as categorias e a ordem das páginas.
-- **Forma de pagamento e tabela da OAB/SC** `[A PREENCHER]`. Completam a resposta de preço do WhatsApp.
-- **Canal seguro para documentos de saúde** `[A PREENCHER]`. Sustenta o acréscimo de saúde no modelo de WhatsApp.
+- **Valor da consulta** `[A PREENCHER pela Jhuliana, mínimo R$ 475,20 pela tabela OAB/SC 2026]`. Sem ele, a resposta de preço do WhatsApp fica em vermelho e não é usada.
+- **Forma de pagamento** `[A PREENCHER]`. Completa a resposta de preço.
+- **Se ela atua de fato em cada caso de previdenciário e criminal** `[A PREENCHER]`. Sustenta o "também atendo". Se não atuar, a frase vira "indico colega da área".
+- **Canal seguro para documentos de saúde** `[A PREENCHER]`. Sustenta o acréscimo de saúde nos dois modelos de WhatsApp e o "canal que eu te indicar" da resposta de preço.
+- **Para a conversa principal:** o briefing ainda diz "Primeira consulta: R$ 350" no Bloco 2 e "R$ 350 por 50 minutos, PISTA" no Bloco 5. Precisa da observação do piso (parecer, B1). A Decisão 7 e a seção 4 do `02-avatar.md` também.
 - **Se ela vai gravar vídeo** `[A PREENCHER]`. Define se o TikTok sai do papel e muda o peso do Perfil de Comunicação.
 - **Identidade visual da linha de copywriting** `[A PREENCHER com a designer]`. Até a troca, o risco do monograma fica laranja.
 - **Limpeza do LinkedIn** (copywriting fora do perfil inteiro). Até ser feita, o LinkedIn não recebe o título nem o "Sobre" novos.

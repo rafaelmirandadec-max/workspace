@@ -1,7 +1,17 @@
 # Avatar — Jhuliana Domingos, advocacia
 
-Versão 2 — 02/12/2026 · Responsável: @avatar-strategist
+Versão 2.1 — 02/12/2026 · Responsável: @avatar-strategist
 Substitui a versão 1, que está guardada em `02-avatar-v1-arquivo.md` e não deve ser usada: ela tinha família e herança como porta 1, e essa área foi excluída pela cliente.
+
+**O que mudou da v2 para a v2.1** (ajustes pontuais do parecer `revisoes/2026-12-02-05-voz-v2-e-avatar.md`, avisos A9 a A15 e bloqueio B1; o resto do documento não foi mexido):
+- **Valor da consulta (B1):** o valor que vinha do briefing, abaixo do piso, saiu das Decisões (item 7), da seção 4 e da objeção 1. No lugar: "valor da consulta (a definir)". O piso vigente da OAB/SC é R$ 475,20 por hora (Res. 03/2026, itens 1.1 e 1.4), e cobrar abaixo do piso é aviltamento (CED, art. 48, §6º), ambos conferidos pelo `revisor`. O número é decisão da Jhuliana.
+- **A9:** seção 3 e Registro (seção 8) com o texto literal do Estatuto, art. 34, III e IV, e do CED, art. 7º, marcados como conferidos pelo `revisor` em 02/12/2026.
+- **A10:** saiu "sem ser advogado". Nenhuma vantagem a quem indica, advogado ou não.
+- **A11:** saiu "não há conflito" no canal clínica → paciente. Médicos e clínicas indicam só o C2 e dentro das relações dela; o C1 via clínica fica em laranja (indicação espontânea pode, canal estruturado não).
+- **A12:** relacionamento só com pessoas das relações dela ou que a procurem; sem visita ou mensagem de apresentação a quem ela não conhece.
+- **A13:** objeção 3 (número de avaliações depende da decisão sobre avaliações; ".adv.br" exclusivo vira PISTA); objeção 5 (aviso sem "como cobra"); objeção 6 (a objeção e as falas de outros escritórios não saem do documento interno); objeção 12 e cartão C1 (liminar e "24 horas úteis" nunca na mesma frase ou peça).
+- **A14:** regra de que conversas mentais que falam de outros escritórios não viram copy literal (seção 2, abertura, e Registro).
+- **A15:** gatilho UFSC–Unimed sem impulsionamento segmentado para o grupo.
 
 Base desta versão: `00-briefing.md` (Blocos 2 e 3 de 02/12/2026), `01-pesquisa/dossie-local.md`, `01-pesquisa/dossie-civel.md`, `05-voz.md` (v1) e o parecer `revisoes/2026-12-02-05-voz.md`. Nicho regulado (OAB): li a skill `conformidade`, a seção 5 do dossiê local e a seção 4 do dossiê cível. Este documento é interno. Ele orienta peças, mas não é peça, e não é parecer jurídico. Quem aprova é a Jhuliana.
 
@@ -15,7 +25,7 @@ Base desta versão: `00-briefing.md` (Blocos 2 e 3 de 02/12/2026), `01-pesquisa/
 4. **Saúde e trabalhista atendem os dois lados.** O conteúdo dessas áreas trata do tema e não toma partido: explica regras, prazos, documentos e caminhos que servem aos dois públicos. Nada de "processe seu médico", "seu patrão está te roubando" ou "como se livrar de processo trabalhista". Conflito de interesse em cada caso é controle interno dela, não tema de comunicação.
 5. **Consciência:** quem busca "advogado + área + cidade" está no **estágio 3**. Quem busca pelo problema ("inquilino não paga aluguel o que fazer", "cirurgia negada pela unimed o que fazer", "seguradora não quer pagar sinistro") está no **estágio 2**. O site fala com o estágio 3. O conteúdo fala com o 2. Indicadores (corretor, contador, síndico, clínica) estão no 4 ou no 5.
 6. **Sofisticação:** é baixa a média no imobiliário (3) e no seguro (2 a 3), média no civil (3), alta em saúde na Ilha (4) e alta no trabalhista e no consumidor (4 a 5). Em todas as portas, a OAB veda promessa e mecanismo de resultado. As ferramentas que sobram são as do nível 5: identificação verificável, experiência e forma de atendimento.
-7. **Objeção central:** confiança, mais do que preço. Três fatos novos permitem responder melhor do que na v1: retorno em até 24 horas úteis, atendimento presencial com hora marcada em Campinas, São José (SC), e mais de 15 anos de advocacia na área cível. O valor da consulta (R$ 350) nunca aparece em publicidade.
+7. **Objeção central:** confiança, mais do que preço. Três fatos novos permitem responder melhor do que na v1: retorno em até 24 horas úteis, atendimento presencial com hora marcada em Campinas, São José (SC), e mais de 15 anos de advocacia na área cível. O valor da consulta (a definir) nunca aparece em publicidade. Ele não pode ficar abaixo do piso vigente da OAB/SC, hoje R$ 475,20 por hora (CED, art. 48, §6º; Res. OAB/SC 03/2026, conferidos pelo `revisor`); o número é decisão da Jhuliana.
 8. **O sensível a preço é filtro, não público.** Quem não pode pagar recebe orientação sobre Defensoria, núcleo de prática jurídica ou Juizado. Quem "não sabe se precisa" recebe conteúdo. O valor só é dito em conversa privada, quando a pessoa pergunta.
 
 ---
@@ -56,6 +66,8 @@ Base desta versão: `00-briefing.md` (Blocos 2 e 3 de 02/12/2026), `01-pesquisa/
 ---
 
 ## 2. Cartões por porta de entrada
+
+**Regra para quem usar os cartões:** as conversas mentais e os três porquês são SUPOSIÇÃO interna. Quando falam de outros escritórios ou advogados ("os escritórios que achei são todos lá no centro", "ficar sem resposta", "um escritório que me joga para um robô"), não viram copy literal nem abertura de peça (Prov. 205, art. 3º, IV; CED, art. 43).
 
 ### Cartão A — Imobiliário do dia a dia (escritura, contrato de gaveta, aluguel, compra na planta, vizinhança e condomínio)
 
@@ -258,7 +270,7 @@ Nesta porta não há fala literal de pessoa da região: o Reddit estava bloquead
 - O prazo de análise vencido.
 - O aviso de cancelamento ou troca de plano.
 - O reajuste depois dos 60 anos.
-- Gatilho local: o fim do contrato emergencial UFSC–Unimed. O comunicado da Unimed é FATO. A não renovação é PISTA, porque vem de uma reclamação. O tema serve para conteúdo informativo, **nunca** para abordar esse grupo (seria captação).
+- Gatilho local: o fim do contrato emergencial UFSC–Unimed. O comunicado da Unimed é FATO. A não renovação é PISTA, porque vem de uma reclamação. O tema serve para conteúdo informativo, **nunca** para abordar esse grupo (seria captação), e sem impulsionamento segmentado para esse grupo: conteúdo sobre o fim de um contrato específico, publicado quando o grupo está afetado e impulsionado para ele, se aproxima de captação dirigida (Prov. 205, art. 2º, VIII, conforme o `revisor`).
 
 **O que digita no Google** (FATO, autocompletar de 02/12/2026, dossiê cível 1.2 e 1.3)
 - **Com cidade, só Florianópolis:**
@@ -320,7 +332,7 @@ Nesta porta não há fala literal de pessoa da região: o Reddit estava bloquead
 **Objeções**
 - **"Preciso de uma liminar para amanhã."**
   - Por trás: urgência real.
-  - Resposta permitida: explicar o que é liminar e que quem decide é o juiz. Informar o retorno em até 24 horas úteis, que é compromisso real (FATO, briefing).
+  - Resposta permitida: explicar o que é liminar e que quem decide é o juiz. O retorno em até 24 horas úteis é compromisso real (FATO, briefing), mas **nunca na mesma frase nem na mesma peça** em que se fala de liminar: juntos, leem como "liminar em 24h".
   - Proibido: "liminar em 24h", "atendimento 24 horas", "resolvemos rápido".
 - **"Já reclamei na ouvidoria e na ANS e nada."**
   - Resposta: conteúdo sobre a sequência de caminhos e o que guardar (pedido médico, negativa por escrito, protocolos).
@@ -658,9 +670,11 @@ Evidência local fraca: só duas falas recentes de SC.
   - Atendem pequenas empresas e clínicas.
   - Recebem a primeira pergunta sobre reclamação trabalhista, contrato e sociedade.
   - É provavelmente o indicador de maior alcance para empresa.
-- **Médicos, dentistas e clínicas → Cartão C (C2 diretamente) e, com cuidado, C1.**
-  - A clínica vê o paciente com procedimento negado pelo plano. Ao indicar a advogada ao paciente, não há conflito com a clínica, porque o adversário é a operadora.
-  - Se a advogada atende a clínica e também pacientes, o controle de conflito caso a caso é dela.
+- **Médicos, dentistas e clínicas → Cartão C2, e só entre pessoas das relações dela.**
+  - Indicam o próprio profissional ou colega de profissão (C2).
+  - **C1 via clínica, em laranja:** a indicação espontânea de um médico a um paciente pode acontecer e não é infração. Um canal cultivado para receber pacientes de clínicas não: é desenho de captação com intervenção de terceiro (Estatuto, art. 34, IV).
+  - A clínica tem interesse econômico no resultado (recebe se o plano for obrigado a cobrir), e a Jhuliana pode ser advogada da própria clínica (C2). Se o paciente depois tiver queixa contra a clínica, ela fica entre dois clientes (CED, art. 20, conforme o `revisor`). O controle de conflito caso a caso é dela.
+  - Nem o `funnel-architect` nem o `traffic-strategist` tratam clínicas como canal de pacientes.
 - **Pequenas empresas → Cartões F2, B e E.**
   - São clientes e indicam outros empresários.
 - **Corretores de seguros → Cartão D, se ela atuar pelo segurado.**
@@ -687,12 +701,15 @@ Evidência local fraca: só duas falas recentes de SC.
   - Em público, o conteúdo neutro já sinaliza isso.
 
 **Limites da OAB e do momento**
-- **Sem comissão nem vantagem a quem indica** sem ser advogado. Nenhum "programa de indicação".
-  - Captar causas por meio de terceiros e usar agenciador é infração no Estatuto da Advocacia (art. 34, III e IV). **Citado de memória, não conferido:** o `revisor` confere.
+- **Sem comissão nem vantagem a ninguém que indique, advogado ou não.** Nenhum "programa de indicação". Divisão de honorários só com advogado que atue no caso, como com o parceiro de previdenciário e criminal.
+  - Estatuto da Advocacia (Lei 8.906/1994), art. 34: "Constitui infração disciplinar: [...] III - valer-se de agenciador de causas, mediante participação nos honorários a receber; IV - angariar ou captar causas, com ou sem a intervenção de terceiros;"
+  - CED, art. 7º: "É vedado o oferecimento de serviços profissionais que implique, direta ou indiretamente, angariar ou captar clientela."
+  - O inciso IV vale **com ou sem** terceiros: o limite não é só não pagar indicação, é não montar canal de captação.
+  - Conferidos pelo `revisor` no Planalto e no PDF oficial do CED em 02/12/2026.
 - **Sem abordagem em massa:**
   - nada de lista de médicos, imobiliárias ou empresas;
   - nada de disparo, mala direta ou grupo de pessoas que não são das relações dela (dossiê local 5.3, Anexo Único, conferido pelo `researcher`).
-  - Relacionamento um a um, palestra e conteúdo no LinkedIn podem.
+- **O que pode:** relacionamento com pessoas das relações dela ou que a procurem; conteúdo no LinkedIn; palestra em evento de interesse jurídico. Sem visita ou mensagem de apresentação a quem ela não conhece (CED, art. 7º; Prov. 205, Anexo Único). Corretores, imobiliárias, síndicos, contadores e clínicas que ela não conhece não são abordados: chegam pelo conteúdo ou por quem já a conhece.
 - **Divisão de honorários com o parceiro de previdenciário e criminal:** segue o CED e o cliente sabe quem atua (briefing, Bloco 2). É interno; o parceiro não aparece.
 - **Clientes do escritório atual** não podem ser abordados, nem por meio de colegas de lá (briefing, Bloco 9).
 - **Data:** nada de anunciar a atuação autônoma antes da saída, em janeiro de 2027. O dia exato está `[A PREENCHER]`.
@@ -727,7 +744,7 @@ Evidência local fraca: só duas falas recentes de SC.
   - SUPOSIÇÃO, apoiada em "consulta com advogado é cobrado", que é dúvida, não falta de dinheiro.
 
 **O que muda com os fatos de 02/12/2026**
-- **A consulta é paga, de R$ 350, com envio prévio de documentos** (FATO, briefing).
+- **A consulta é paga, com envio prévio de documentos** (FATO, briefing). Valor da consulta (a definir) pela Jhuliana: o número que estava no briefing fica abaixo do piso vigente da OAB/SC, R$ 475,20 por hora (Res. 03/2026, itens 1.1 e 1.4; CED, art. 48, §6º, conferidos pelo `revisor`).
   - O valor, o abatimento e a forma de pagamento **não aparecem em nenhuma publicidade** (Prov. 205, art. 3º, I, conferido pelo `researcher`).
   - Só são ditos em conversa privada, quando a pessoa pergunta, e no contrato.
 - **O envio prévio de documentos ajuda a filtrar.**
@@ -767,7 +784,7 @@ Formato de cada item: o que está por trás, a resposta permitida, a prova que e
 - **Resposta permitida:**
   - Explicar como funciona a consulta: envio prévio de documentos, online ou presencial com hora marcada.
   - Explicar que os honorários são combinados antes de qualquer trabalho.
-  - O valor (R$ 350) só em conversa privada, a pedido.
+  - O valor da consulta (a definir) só em conversa privada, a pedido.
 - **Prova:** o processo de consulta é FATO (briefing). Contrato de honorários por escrito: `[A PREENCHER: confirmar]`.
 - **Proibido:** valor, abatimento, forma de pagamento, "acessível", "preço justo", "cabe no bolso", comparação de preço (o "56% abaixo" de abril está fora).
 
@@ -779,7 +796,10 @@ Formato de cada item: o que está por trás, a resposta permitida, a prova que e
 **3. "Prefiro alguém com escritório."**
 - **Por trás:** endereço físico como sinal de seriedade. SUPOSIÇÃO.
 - **Resposta permitida:** atendimento presencial no bairro Campinas, em São José (SC), com hora marcada, ou online. O endereço é informado no agendamento (FATO, briefing, Bloco 2).
-- **Prova:** OAB/SC 31.877 consultável no cadastro nacional; domínio .adv.br, exclusivo de advogados; perfil no Google com 12 avaliações (FATO).
+- **Prova:**
+  - OAB/SC 31.877 consultável no cadastro nacional.
+  - Domínio .adv.br. Que seja exclusivo de advogados é PISTA: não foi conferido no Registro.br.
+  - Perfil no Google com 12 avaliações (FATO quanto ao número). Citar o número de avaliações em peça `[depende da decisão]` sobre o uso de avaliações (briefing, Bloco 10).
 - **Proibido:** descrever ou valorizar a estrutura física (Prov. 205, art. 6º), legendar foto de ambiente como "meu escritório" (briefing, Bloco 7) e criticar quem tem escritório.
 
 **4. "Online funciona?"**
@@ -792,8 +812,8 @@ Formato de cada item: o que está por trás, a resposta permitida, a prova que e
 - **Resposta permitida:**
   - Nome e OAB em toda peça (CED, art. 44).
   - Canal oficial único: site e um número de WhatsApp.
-  - Aviso fixo de como ela se comunica e cobra `[A PREENCHER: forma de cobrança]`.
-- **Prova:** inscrição consultável, .adv.br, perfil do Google.
+  - Aviso fixo dos canais oficiais e de que ela nunca pede pagamento para liberar valores, sem citar meios nem forma de pagamento (Prov. 205, art. 3º, I) `[A PREENCHER: confirmar com ela a frase sobre pagamento]`.
+- **Prova:** inscrição consultável, .adv.br (exclusividade é PISTA), perfil do Google.
 - **Peso maior:** cartões E e D.
 
 **6. "Advogado some depois que pega o caso."**
@@ -806,6 +826,7 @@ Formato de cada item: o que está por trás, a resposta permitida, a prova que e
   - "Explico cada etapa." Usar "explico" e não "você entende" (parecer do `revisor`, A1).
 - **Prova:** o compromisso de retorno (FATO) e as avaliações dela que citam agilidade e explicação. Reproduzir avaliações depende de decisão dela (briefing, Bloco 10).
 - **Proibido:** "resposta imediata", "atendimento 24 horas", contraste com outros ("não é com estagiário").
+- **Uso só interno:** a objeção não é verbalizada em peça pública, e as duas falas acima, que são avaliações de outros escritórios, não são citadas fora deste documento. Abrir com "Advogado some…" e responder "Comigo você fala direto" é comparação implícita (Prov. 205, art. 3º, IV; CED, art. 43). As respostas permitidas aparecem sozinhas, como informação sobre o atendimento dela.
 
 **7. "Tem advogado com muito mais avaliações."**
 - **Por trás:** o público compara volume ("bem avaliados", "melhor advogado"). FATO.
@@ -839,7 +860,8 @@ Formato de cada item: o que está por trás, a resposta permitida, a prova que e
 - **Proibido:** transformar isso em tema de post ou argumento de venda.
 
 **12. "Preciso de liminar urgente."** (saúde)
-- Ver cartão C1. Pode explicar o que é liminar e informar o retorno em 24 horas úteis. Não pode prometer prazo nem resultado.
+- Ver cartão C1. Pode explicar o que é liminar e que quem decide é o juiz. Não pode prometer prazo nem resultado.
+- O retorno em até 24 horas úteis **nunca na mesma frase nem na mesma peça** que fala de liminar: juntos, leem como "liminar em 24h".
 
 ---
 
@@ -858,7 +880,7 @@ Formato de cada item: o que está por trás, a resposta permitida, a prova que e
   - Categoria secundária "Advogado imobiliário".
   - Páginas: aluguel (os dois lados), contrato de gaveta e regularização, compra na planta e distrato, vizinhança e condomínio.
   - Série de conteúdo com as perguntas reais da seção A.
-  - Corretores, imobiliárias e síndicos no LinkedIn e no contato direto.
+  - Corretores, imobiliárias e síndicos no LinkedIn e no contato direto com quem já é das relações dela (seção 3, "O que pode").
 - **`[decisão do Rafael]`:** imobiliário como porta de busca, sem o título na manchete. Recomendo **sim**. O título aparece só no "Sobre" e no LinkedIn, em linha própria. A marca continua "advogada civil".
 
 **2. "Advogada civil em São José (SC)", a página inicial e a porta guarda-chuva.**
@@ -957,10 +979,14 @@ Só existem rascunhos no `05-voz.md` v1, seção 7. Nada foi publicado. Todos os
   - **Conteúdo de saúde.** Exige neutralidade, nenhum caso concreto, nenhuma imagem sensível e nenhum prazo de liminar. Dado de saúde no primeiro contato é sensível (LGPD, art. 5º, II). Canal de recebimento de documentos `[A PREENCHER]`.
   - **Dois lados em saúde e trabalhista.** Dizer em público que atende os dois é fato e é permitido, mas a frase não pode virar argumento de venda. Recomendação minha; a decisão é dela.
   - **Título de especialista.** Só em Direito Imobiliário, em linha própria, depois de conferido o certificado.
-  - **Conversas mentais e três porquês.** Descrevem medo, culpa e vergonha para entender a pessoa. Na copy, isso é acolhido com informação, nunca usado como medo (CED, art. 39; Prov. 205, art. 3º, §1º, que veda incitar o litígio).
-  - **Valor da consulta em conversa privada, a pedido.** É o enquadramento do briefing. Fora da publicidade.
+  - **Conversas mentais e três porquês.** Descrevem medo, culpa e vergonha para entender a pessoa. Na copy, isso é acolhido com informação, nunca usado como medo (CED, art. 39; Prov. 205, art. 3º, §1º, que veda incitar o litígio). Conversas mentais que falam de outros escritórios ou advogados não viram copy literal (Prov. 205, art. 3º, IV; CED, art. 43).
+  - **Valor da consulta em conversa privada, a pedido.** É o enquadramento do briefing. Fora da publicidade. Valor da consulta (a definir), no mínimo o piso vigente da OAB/SC (R$ 475,20 por hora); enquanto não for definido, nenhum texto com valor circula.
   - **Conteúdo sobre Juizado, Defensoria, ANS e seguro.** Precisa de fonte oficial antes de publicar.
-  - **Relação com indicadores.** Nenhuma vantagem a quem indica, nenhuma abordagem em massa.
+  - **Relação com indicadores.** Nenhuma vantagem a ninguém que indique, advogado ou não; nenhuma abordagem em massa; relacionamento só com pessoas das relações dela ou que a procurem.
+  - **C1 via clínica.** Indicação espontânea de médico a paciente pode; canal estruturado de pacientes vindos de clínicas não (Estatuto, art. 34, IV).
+  - **Liminar e prazo de retorno.** Nunca na mesma frase nem na mesma peça.
+  - **Gatilho UFSC–Unimed.** Só conteúdo informativo, sem abordagem e sem impulsionamento segmentado para o grupo.
+  - **Número de avaliações em peça.** Depende da decisão sobre o uso de avaliações (briefing, Bloco 10).
 - **Vermelho:**
   - Publicar qualquer peça antes da saída do escritório.
   - Abordar clientes do escritório atual.
@@ -971,7 +997,10 @@ Só existem rascunhos no `05-voz.md` v1, seção 7. Nada foi publicado. Todos os
   - CED, arts. 2º, parágrafo único, VI e VII; 35; 39; 41; 42, I; 43; 44.
   - Prov. 205/2021, arts. 3º (caput, I, III, IV, §1º), 4º, §2º, 5º, §3º, 6º e 8º; Anexo Único.
   - LGPD, art. 5º, II.
-- **Citado de memória, não conferido:** Estatuto da Advocacia, art. 34, III e IV (agenciamento e captação por terceiros). O `revisor` confere.
+  - Estatuto da Advocacia, art. 34, III e IV, e CED, art. 7º, com o texto literal na seção 3. Conferidos pelo `revisor` no Planalto e no PDF oficial do CED em 02/12/2026.
+  - CED, art. 48, §6º, e Tabela de Honorários da OAB/SC (Res. 03/2026, Anexo I, itens 1.1 e 1.4). Conferidos pelo `revisor` em 02/12/2026.
+- **Citados conforme o parecer do `revisor`, sem texto literal aqui:** CED, art. 20 (conflito entre constituintes); Prov. 205, art. 2º, VIII (captação dirigida).
+- **Não conferido:** se ".adv.br" é exclusivo de advogados (Registro.br). Fica como PISTA.
 
 **Quem aprova:** Jhuliana Domingos, depois do `revisor`.
 
@@ -985,7 +1014,10 @@ Só existem rascunhos no `05-voz.md` v1, seção 7. Nada foi publicado. Todos os
 - **`[A PREENCHER]` No lado do profissional de saúde, o que exatamente ela atende** (defesa cível, contratos, prontuário, operadoras, processo ético). Muda o retrato C2 e a seção da página de saúde.
 - **`[A PREENCHER]` Canal para receber documentos de saúde antes da consulta.** Sustenta a objeção "posso mandar laudo pelo WhatsApp?" e a conformidade com a LGPD.
 - **`[A PREENCHER]` Certificado do título de especialista e data de inscrição na OAB.** Sustentam a objeção 8 ("especialista" e "mais de 15 anos").
-- **`[A PREENCHER]` Contrato de honorários escrito e forma de cobrança.** Sustentam as objeções 1 e 5.
+- **`[A PREENCHER]` Valor da consulta (a definir).** Decisão da Jhuliana, no mínimo o piso vigente da OAB/SC (R$ 475,20 por hora). Libera a resposta de preço em conversa privada (objeção 1 e seção 4). Se ela quiser valor menor, a decisão e o risco são dela.
+- **`[A PREENCHER]` Contrato de honorários escrito.** Sustenta a objeção 1.
+- **`[A PREENCHER]` Confirmar que ela nunca pede pagamento para liberar valores.** Sustenta o aviso antifraude da objeção 5.
+- **`[depende da decisão]` Uso de avaliações em peça (briefing, Bloco 10).** Muda a prova da objeção 3 e da objeção 6.
 - **`[A PREENCHER]` Se a Jhuliana aceita dizer em público "atendo trabalhadores e empresas" e "pacientes e profissionais".** Muda a objeção 11 e as páginas de trabalhista e saúde.
 - **`[medir]` Volume de busca por área e cidade, e termos do lado da empresa e do profissional de saúde.** Hoje a ordem sai de variações de autocompletar e do Maps. O volume pode inverter trabalhista e saúde.
 - **`[medir]` Proporção de "não pode pagar" e "não sabe se precisa"** nas perguntas que chegarem pelo WhatsApp, sem guardar dado pessoal.
