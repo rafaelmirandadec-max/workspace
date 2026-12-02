@@ -21,7 +21,7 @@ Versão 1 — 02/12/2026. Aberto pela conversa principal a partir do pedido do R
 ## Bloco 2 — Serviço e promessa
 
 - **O que é:** advocacia e consultoria jurídica em qualquer área, atendimento presencial na região e online. Formato de atendimento [A PREENCHER].
-- **Promessa:** não se promete resultado em advocacia. O que se comunica é forma de atendimento (clareza, acesso, proximidade). Definição com o `brand-architect`.
+- **Promessa:** não se promete resultado em advocacia. O que se comunica é forma de atendimento: a pessoa fala direto com a advogada e entende cada passo (`brand-architect`, 02/12/2026, ver `05-voz.md`). Prazo de retorno que ela consegue cumprir: [A PREENCHER].
 - **Prova disponível:**
   - 12 avaliações no Google, nota 5,0. FATO (lido em 02/12/2026). Elogios recorrentes: agilidade, atenção, competência, explicação clara. Os nomes dos avaliadores não entram no repositório.
   - Mais de 14 anos de experiência e formação na UNIVALI. PISTA (briefing de abril). Confirmar.
@@ -84,7 +84,13 @@ Pesquisa local feita em 02/12/2026 pelo `researcher`. Detalhes em `01-pesquisa/d
   - **Atributos declarados no manual:** sofisticação, gradiente, modernidade, delicadeza.
 - **Linha "COPYWRITER":** existe uma segunda linha da marca, com o mesmo monograma e "COPYWRITER" no lugar de "ADVOCACIA". A publicidade da advocacia não pode ser feita junto com outra atividade (Código de Ética da OAB). As duas marcas devem ficar em perfis, site e materiais separados. Confirmar na revisão de conformidade.
 - **Ponto a avaliar:** o visual é escuro, cobre e de ar sofisticado. Pode soar caro para parte do público generalista (trabalhista, consumidor, previdenciário). SUPOSIÇÃO, a ser avaliada pelo `brand-architect` no tom de voz e nas fotos, sem mexer no logo.
-- **Tom de abril:** 70% formal, 75% sério, 65% acessível, "autoridade sem arrogância". PISTA, a revisar com o `brand-architect`.
+- **Tom de abril:** 70% formal, 75% sério, 65% acessível, "autoridade sem arrogância". PISTA, revisado abaixo.
+- **Decidido pelo `brand-architect` em 02/12/2026** (detalhes em `05-voz.md`, a validar com a Jhuliana):
+  - **Posicionamento:** "Advogada em São José (SC) para os problemas jurídicos do dia a dia, com quem você fala direto e entende cada passo." Generalista no atendimento, específica na vitrine.
+  - **Nome público único:** Jhuliana Domingos Advocacia (Google, site, cartão). Nas redes: "Jhuliana Domingos | Advogada".
+  - **@ proposto:** jhulianadomingos.adv (reservas: jhulianadomingosadv, adv.jhulianadomingos). Disponibilidade não conferida.
+  - **Tom:** clara, próxima, sóbria. Régua nova: 50% formal, 70% sério, 85% acessível, 60% amigável.
+  - **Visual:** logo mantido; off-white como base, cobre só em detalhe, fotos reais com luz do dia. Linha "Copywriter" fora de todos os canais da advocacia.
 
 ## Bloco 8 — Metas
 
