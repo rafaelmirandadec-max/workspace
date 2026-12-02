@@ -27,7 +27,7 @@ Contagem feita à mão; conferir em Python antes de colar.
 - **Nível de consciência:** 2 e 3. Quem busca "advogado civil o que faz" ainda não sabe se é a advogada certa; a página responde isso primeiro.
 - **Etapa do funil:** etapa 1.
 - **Big idea:** o que faz uma advogada civil, respondido com os problemas que o público descreve na busca, e quando dá para resolver sem advogada.
-- **Ângulo:** franqueza ("nem todo problema precisa de processo", polaridade do `05-voz.md`, laranja), que responde as objeções 2 e 10 do avatar.
+- **Ângulo:** franqueza ("nem todo problema precisa de processo", polaridade do `05-voz.md`, laranja), que responde às objeções 2 e 10 do avatar.
 - **Palavras do público usadas** (FATO, dossiês, autocompletar de 02/12/2026): "advogado civil o que faz", "cobrança indevida", "pequenas causas". "Bateram no meu carro e não querem pagar" e "nome sujo" deram origem aos subtítulos de Indenizações e Consumidor, agora reescritos em 3ª pessoa (parecer A10b).
 - **Seguros:** fica só nesta página, em texto neutro, sem página nem categoria própria (Rafael, 02/12/2026). O texto explica cobertura, sinistro e documentos, sem falar do lado do segurado nem do da seguradora.
 - **Suposição:** golpe bancário fica fora até ela confirmar a frente bancária `[A PREENCHER]`.

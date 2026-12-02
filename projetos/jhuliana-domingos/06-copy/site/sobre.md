@@ -118,7 +118,7 @@ Ver `_comum.md`.
 ## Registro de conformidade
 
 - **Obrigatórios incluídos:** nome e OAB/SC 31.877 no sobretítulo, no bloco de registro e no rodapé.
-- **Verde:** fatos com fonte; "hoje atendo por conta própria" sem motivo e sem contraste (pareceres B1 e A5); "você fala direto comigo", "informo cada etapa" e retorno em até 24 horas úteis, enquanto forem verdade; nenhuma menção ao escritório atual ou anterior, a colegas ou a copywriting.
+- **Verde:** fatos com fonte; "hoje atendo por conta própria" sem motivo e sem contraste (pareceres B1 e A5); "quem me procura fala comigo do primeiro contato ao fim do trabalho", "informo cada etapa" e retorno em até 24 horas úteis, enquanto forem verdade; nenhuma menção ao escritório atual ou anterior, a colegas ou a copywriting.
 - **Laranja:**
   - **"Especialização em Direito Imobiliário":** título acadêmico (CED, art. 44, §1º; Prov. 205, art. 3º, III), em linha própria e separado das áreas, sem instituição e ano por decisão do Rafael. O título confirmado no briefing precisa ser "verdadeiro e comprovável quando solicitado pela Ordem" (Prov. 205, art. 4º, §1º, conforme o `revisor`): a Jhuliana deve ter o certificado em mãos. O parecer recomendava publicar só com o certificado conferido; essa conferência não foi feita.
   - **"Seguros" na lista de áreas:** área declarada por ela, citada sem lado (decisão do Rafael de 02/12/2026: seguros só como item neutro, sem página nem categoria própria).

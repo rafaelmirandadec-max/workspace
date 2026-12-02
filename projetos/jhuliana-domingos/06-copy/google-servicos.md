@@ -1,6 +1,12 @@
 # Perfil da Empresa no Google e modelos de WhatsApp pós-agendamento
 
-Versão 1 · 02/12/2026 · @copywriter · Status: rascunho para o `revisor` e a aprovação da Jhuliana. Nada é publicado ou ativado antes da saída do escritório (Dia D, janeiro de 2027).
+Versão 2 · 02/12/2026 · @copywriter · Status: correções do parecer aplicadas; segue para a aprovação da Jhuliana. Nada é publicado ou ativado antes da saída do escritório (Dia D, janeiro de 2027).
+
+**O que mudou da versão 1 (parecer `revisoes/2026-12-02-site-textos.md`):**
+- Dois lados: saiu o serviço condicional "Consultoria trabalhista para empresas". Decisão do Rafael de 02/12/2026: não dizer em público que ela atende os dois lados, por enquanto.
+- A16: a descrição de "Audiência trabalhista" ganhou a forma de atendimento.
+- Usucapião em cartório: conferido pelo `revisor` (Lei 6.015, art. 216-A); passou a verde.
+- O link de agendamento do Google, com a mensagem pronta, está no `04-funil.md` (seção 5.1), já atualizado para não pedir "agendar uma consulta".
 
 Base: `04-funil.md` (seções 3.2, etapas 4 a 6, e 5.2 a 5.4), `05-voz.md` v2 (seção 7), `02-avatar.md` v2.1, `00-briefing.md` e a atualização do Rafael de 02/12/2026 (e-mail contato@jhulianadomingos.adv.br; documentos por esse e-mail depois do agendamento; saúde nunca pelo WhatsApp; seguros só dentro de Outras áreas civis, neutro, sem categoria própria; área de atendimento com as dez cidades do `04-funil.md`).
 
@@ -66,11 +72,7 @@ Barulho, vazamento, obra do vizinho, multa e cobrança de condomínio. Notifica�
 Valores da rescisão, prazos e o que muda conforme o tipo de desligamento. Conferência de FGTS e de contrato de experiência.
 
 **Audiência trabalhista**
-Preparação e acompanhamento em audiência na Justiça do Trabalho.
-
-**Consultoria trabalhista para empresas**
-*(Só entra se a Jhuliana aprovar dizer em público que atende os dois lados `[A PREENCHER]`.)*
-Rotinas trabalhistas de pequenas empresas: contratos, jornada, desligamento e resposta a notificações.
+Preparação e acompanhamento em audiência na Justiça do Trabalho. Consulta online ou presencial em São José (SC).
 
 ### Respostas-modelo a avaliações
 
@@ -241,19 +243,17 @@ Enviar um ou dois dias depois da consulta, separado da mensagem de pós-consulta
   - documentos só depois do agendamento, por e-mail; saúde nunca pelo WhatsApp (LGPD, art. 5º, II);
   - pedido de avaliação para todos, uma vez, sem texto sugerido e sem contrapartida;
   - respostas a avaliações sem detalhe de caso (CED, art. 35).
+- **Verde, depois do parecer:** "Usucapião em cartório, quando a situação permite" (Lei 6.015/1973, art. 216-A, conferido pelo `revisor`); "Se escrever, não precisa contar nada do seu caso" (A17: protege o sigilo e não orienta o conteúdo da avaliação); nenhum serviço que diga para qual lado ela atua no trabalhista.
 - **Laranja:**
-  - **"Usucapião em cartório, quando a situação permite":** de memória (Lei 6.015/1973, art. 216-A). O `revisor` confere.
-  - **"Consultoria trabalhista para empresas":** depende da decisão sobre os dois lados.
-  - **"Se escrever, não precisa contar nada do seu caso":** protege o sigilo e o dado pessoal. O `revisor` confere se não lê como orientação do conteúdo da avaliação. Se ler, a frase sai.
   - **Política de avaliações do Google** (pedir a todos, não só aos satisfeitos): PISTA, não reconferida (`04-funil.md`).
   - **Limite de caracteres da descrição de serviço:** não conferido no painel.
 - **Vermelho:** pedir avaliação a cliente do escritório atual; colar qualquer um destes modelos em saudação automática, catálogo, Status, lista de transmissão ou descrição do perfil.
-- **Artigos citados:** CED, art. 35 (conferido pelo `researcher`); LGPD, art. 5º, II (conferido pelo `researcher`); Lei 6.015/1973, art. 216-A (de memória).
+- **Artigos citados:** CED, art. 35 (conferido pelo `researcher`); LGPD, art. 5º, II (conferido pelo `researcher`); Lei 6.015/1973, art. 216-A (conferido pelo `revisor` em 02/12/2026).
 - **Quem aprova:** Jhuliana Domingos, depois do `revisor`.
 
 ## Pendências
 
 - **Envio do contrato e da procuração** `[A PREENCHER]`: muda uma frase do pós-consulta.
-- **Os dois lados no trabalhista** `[A PREENCHER]`: liga ou desliga o serviço "Consultoria trabalhista para empresas".
+- **Os dois lados no trabalhista:** decidido em 02/12/2026 (não dizer em público). Se mudar, o serviço "Consultoria trabalhista para empresas" pode voltar numa versão nova, com passagem pelo `revisor`.
 - **Link curto do perfil no Google:** sai do painel depois do Dia D.
 - **Nomes exatos das categorias no painel** `[conferir no painel]`.

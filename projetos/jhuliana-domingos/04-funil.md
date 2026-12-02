@@ -2,6 +2,8 @@
 
 Versão 1 — 02/12/2026 · Responsável: @funnel-architect
 
+**Atualização de 02/12/2026 (@copywriter, a pedido da conversa principal; só este ponto):** o botão de todas as páginas passou de "Agendar consulta pelo WhatsApp" para "Enviar mensagem pelo WhatsApp" (parecer `revisoes/2026-12-02-site-textos.md`, B1). Mensagens prontas que pediam "agendar uma consulta" também mudaram: Início "Olá! Vim pelo site, pela página inicial.", Sobre "Olá! Vim pelo site, pela página Sobre." e link do Google "Olá! Vim pelo Google." Seções 3.2, 4.1 e 4.2 (chamada para ação de cada página) e o link de agendamento do Perfil do Google (5.1). Nada mais foi alterado neste documento.
+
 Base: `00-briefing.md` (incluindo "Decisões de 02/12/2026"), `01-pesquisa/dossie-local.md`, `01-pesquisa/dossie-civel.md`, `02-avatar.md` (v2), `05-voz.md` (v2) e o parecer `revisoes/2026-12-02-05-voz.md`. Li o `PROTOCOLO.md` e as skills `conformidade`, `escada-de-valor`, `conteudo-organico` e `metricas-de-funil`. A skill de eventos não se aplica: não há evento nem imersão neste projeto.
 
 Não existe `03-oferta.md`. Usei o que o briefing já fixou sobre a consulta (paga, online ou presencial em Campinas, com envio prévio de documentos, valor só em conversa privada). Nada aqui depende de uma oferta nova.
@@ -113,7 +115,7 @@ Cada etapa traz: o ativo, o objetivo único, o próximo passo, a métrica e quem
 **Etapa 1 — Página da área no site**
 - **Ativo:** uma das páginas da seção 4.
 - **Objetivo único:** a pessoa confirmar que é com ela (área certa, cidade certa, forma de atendimento) e tocar no botão.
-- **Próximo passo:** botão "Agendar consulta pelo WhatsApp", com mensagem pronta que identifica a página de origem (ex.: "Olá! Vim pelo site, pela página de imóveis."). A pessoa pode editar antes de enviar.
+- **Próximo passo:** botão "Enviar mensagem pelo WhatsApp", com mensagem pronta que identifica a página de origem (ex.: "Olá! Vim pelo site, pela página de imóveis."). A pessoa pode editar antes de enviar.
 - **Métrica:** cliques no botão ÷ visitas da página `[medir]`. Origem também pela mensagem pronta.
 - **Responsável:** `copywriter` (texto) e Rafael (página no ar e contagem de cliques).
 
@@ -188,7 +190,7 @@ Cada etapa traz: o ativo, o objetivo único, o próximo passo, a métrica e quem
 ### 4.1 Regras que valem para todas as páginas
 
 - **Formato:** HTML em bloco de código colado na Full Funnel, uma página por bloco, CSS com escopo próprio, nada dependente de `<head>`. Título, descrição e indexação ficam nas configurações de cada página (briefing, Bloco 6).
-- **Uma decisão por página:** o botão "Agendar consulta pelo WhatsApp". Links internos são navegação, não competem com ele.
+- **Uma decisão por página:** o botão "Enviar mensagem pelo WhatsApp". Links internos são navegação, não competem com ele.
 - **Botão de WhatsApp:** usa o marcador único `WHATSAPP_NUMERO` e um texto pronto por página (listado em cada cartão). Sem pedir detalhe do caso no texto pronto.
 - **Sem formulário na fase 1.** Menos dado guardado e menos uma coisa a responder.
 - **Rodapé igual em todas:** "Jhuliana Domingos, advogada, OAB/SC 31.877" (CED, art. 44), "Online ou presencial em Campinas, São José (SC), com hora marcada", e-mail profissional `[A PREENCHER]`, link para a Política de privacidade, "As informações deste site são de caráter informativo".
@@ -216,7 +218,7 @@ Cada etapa traz: o ativo, o objetivo único, o próximo passo, a métrica e quem
   5. **Onde atendo:** São José, Florianópolis, Palhoça, Biguaçu e região; online para quem preferir.
   6. **Perguntas curtas:** "O que faz uma advogada civil?", "A consulta pode ser online?", "Preciso levar documentos?", "A consulta é cobrada?" (resposta sem valor: "Sim. É um atendimento profissional, e eu informo o valor pelo WhatsApp antes de agendar." Laranja, o `revisor` confere se a frase em si não esbarra no art. 3º, I).
   7. **Rodapé.**
-- **Chamada para ação:** Agendar consulta pelo WhatsApp. Texto pronto: "Olá! Vim pelo site e gostaria de agendar uma consulta."
+- **Chamada para ação:** Enviar mensagem pelo WhatsApp. Texto pronto: "Olá! Vim pelo site, pela página inicial."
 - **Links internos:** as quatro páginas de área, Sobre, Contato, Política de privacidade.
 
 #### Página 2 — Imóveis e aluguel (primeira porta)
@@ -239,7 +241,7 @@ Cada etapa traz: o ativo, o objetivo único, o próximo passo, a métrica e quem
   6. **Perguntas curtas:** "Contrato de aluguel precisa de advogado?", "Despejo demora quanto tempo?" (resposta: depende das etapas e do caso, sem prazo prometido).
   7. **Rodapé.**
 - **Título de especialista:** não aparece nesta página, por decisão de 02/12 (não é manchete). Fica só na formação, na página Sobre, em linha própria (título confirmado pela Jhuliana).
-- **Chamada para ação:** Agendar consulta pelo WhatsApp. Texto pronto: "Olá! Vim pelo site, pela página de imóveis."
+- **Chamada para ação:** Enviar mensagem pelo WhatsApp. Texto pronto: "Olá! Vim pelo site, pela página de imóveis."
 - **Links internos:** Início, Outras áreas civis (contratos), Contato, Sobre.
 
 #### Página 3 — Plano de saúde e direito médico (neutra, dois lados)
@@ -258,7 +260,7 @@ Cada etapa traz: o ativo, o objetivo único, o próximo passo, a métrica e quem
   6. **Seus dados de saúde:** "No primeiro contato, não precisa mandar laudo nem detalhe de saúde. Depois de agendar, eu digo quais documentos enviar e por onde." Link para a Política de privacidade.
   7. **Como funciona o atendimento** e **rodapé.**
 - **Fora desta página:** "erro médico" como título ou gancho (vira "responsabilidade na área da saúde", tema informativo), caso concreto, foto de hospital, jaleco ou paciente, "especialista", categoria "Advogado especialista em direito médico".
-- **Chamada para ação:** Agendar consulta pelo WhatsApp. Texto pronto: "Olá! Vim pelo site, pela página de saúde." O botão leva, logo acima, a frase "Não precisa mandar laudo nesta primeira mensagem."
+- **Chamada para ação:** Enviar mensagem pelo WhatsApp. Texto pronto: "Olá! Vim pelo site, pela página de saúde." O botão leva, logo acima, a frase "Não precisa mandar laudo nesta primeira mensagem."
 - **Links internos:** Início, Contato, Política de privacidade, Sobre.
 - **Observação:** é a página com mais pendências e a de maior risco. Se não estiver aprovada no dia da saída, o site sobe sem ela e ela entra depois. A página inicial mostra o cartão só quando a página existir.
 
@@ -275,7 +277,7 @@ Cada etapa traz: o ativo, o objetivo único, o próximo passo, a métrica e quem
   3. **Para quem:** "Atendo trabalhadores e empresas." Só se ela aprovar `[A PREENCHER]`. Dito uma vez, sem virar argumento.
   4. **O que levar para a consulta:** carteira, contracheques, termo de rescisão, extrato do FGTS, notificação de audiência.
   5. **Como funciona o atendimento** e **rodapé.**
-- **Chamada para ação:** Agendar consulta pelo WhatsApp. Texto pronto: "Olá! Vim pelo site, pela página trabalhista."
+- **Chamada para ação:** Enviar mensagem pelo WhatsApp. Texto pronto: "Olá! Vim pelo site, pela página trabalhista."
 - **Links internos:** Início, Contato, Outras áreas civis (contratos de empresa), Sobre.
 
 #### Página 5 — Outras áreas civis
@@ -295,7 +297,7 @@ Cada etapa traz: o ativo, o objetivo único, o próximo passo, a métrica e quem
   7. **Também atendo previdenciário e criminal.** Uma linha, sem detalhe.
   8. **Não atuo em família e sucessões.** Uma linha, com o encaminhamento.
   9. **Rodapé.**
-- **Chamada para ação:** Agendar consulta pelo WhatsApp. Texto pronto: "Olá! Vim pelo site, pela página de outras áreas."
+- **Chamada para ação:** Enviar mensagem pelo WhatsApp. Texto pronto: "Olá! Vim pelo site, pela página de outras áreas."
 - **Links internos:** Início, Imóveis (contrato de aluguel), Trabalhista, Contato.
 
 #### Página 6 — Sobre
@@ -312,7 +314,7 @@ Cada etapa traz: o ativo, o objetivo único, o próximo passo, a métrica e quem
   4. **Como eu atendo:** fala direto com ela, explica cada etapa, retorno em até 24 horas úteis.
   5. **Em que atuo e o que não atendo.**
   6. **Rodapé.**
-- **Chamada para ação:** Agendar consulta pelo WhatsApp. Texto pronto: "Olá! Vim pelo site e gostaria de agendar uma consulta."
+- **Chamada para ação:** Enviar mensagem pelo WhatsApp. Texto pronto: "Olá! Vim pelo site, pela página Sobre."
 - **Links internos:** Início, as páginas de área, Contato.
 - **"Mais de 15 anos":** liberado. A inscrição é de agosto de 2011 (briefing, atualização de 02/12/2026).
 
@@ -330,7 +332,7 @@ Cada etapa traz: o ativo, o objetivo único, o próximo passo, a métrica e quem
   4. **Quando não é comigo:** família e sucessões (colegas); quem não pode pagar (Defensoria, núcleo de prática jurídica, Juizado), com dados conferidos em fonte oficial.
   5. **Rodapé.**
 - **Sem aviso antifraude** (decisão de 02/12/2026). A página só informa os contatos.
-- **Chamada para ação:** Agendar consulta pelo WhatsApp. Texto pronto: "Olá! Vim pelo site, pela página de contato."
+- **Chamada para ação:** Enviar mensagem pelo WhatsApp. Texto pronto: "Olá! Vim pelo site, pela página de contato."
 - **Links internos:** Início, Política de privacidade, Sobre.
 
 #### Página 8 — Política de privacidade (obrigatória)
@@ -404,7 +406,7 @@ Só entra o que a busca real ou as perguntas do WhatsApp mostrarem. Fonte de dec
 
 **Site:** `https://jhulianadomingos.adv.br/?utm_source=google&utm_medium=perfil`
 
-**Link de agendamento**, se o painel oferecer: o WhatsApp com o texto pronto "Olá! Vim pelo Google e gostaria de agendar uma consulta." `[conferir no painel]`
+**Link de agendamento**, se o painel oferecer: o WhatsApp com o texto pronto "Olá! Vim pelo Google." `[conferir no painel]`
 
 **Descrição:** a de `05-voz.md`, seção 7 (736 caracteres).
 
