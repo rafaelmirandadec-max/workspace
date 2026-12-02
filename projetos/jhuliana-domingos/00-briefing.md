@@ -20,27 +20,34 @@ Versão 1 — 02/12/2026. Aberto pela conversa principal a partir do pedido do R
 
 ## Bloco 2 — Serviço e promessa
 
-- **O que é:** advocacia e consultoria jurídica na **área cível**, com atendimento online e presencial em coworking ou café. FATO (resposta de 02/12/2026). Formato de atendimento: [A PREENCHER].
-- **Áreas de atuação declaradas:** Direito Civil, com experiência em contratos, seguros, imobiliário, responsabilidade civil e saúde/direito médico. FATO (resposta de 02/12/2026).
-  - **Família e sucessões** (divórcio, pensão, inventário): entram? [A PREENCHER]
-  - **Trabalhista:** entra? [A PREENCHER]
-  - **Consumidor:** entra? [A PREENCHER]
-  - **Na saúde:** atende paciente contra plano, hospital ou médico, defende profissionais e clínicas, ou os dois? [A PREENCHER]
+- **O que é:** advocacia e consultoria jurídica com base na área cível. FATO (respostas de 02/12/2026).
+  - **Atendimento online** ou **presencial em Campinas (São José/SC)**. Local exato e se é posto fixo: [A PREENCHER].
+- **Áreas que entram:** Direito Civil (contratos, seguros, imobiliário, responsabilidade civil, saúde/direito médico), consumidor e trabalhista. FATO (02/12/2026).
+  - **Trabalhista:** de que lado ela atua (trabalhador, empresa ou os dois)? [A PREENCHER]
+  - **Previdenciário e criminal:** não foram perguntados. Confirmar. [A PREENCHER]
+- **Área que não entra:** família e sucessões (divórcio, pensão, guarda, inventário). FATO (02/12/2026).
+- **Saúde:** atua dos dois lados, com pacientes e com médicos e clínicas. FATO (02/12/2026).
+  - **Consequência para a comunicação:** o conteúdo de saúde tem de ser neutro e informativo, sem tom de "processe seu médico". Precisa servir aos dois públicos sem contradizer nenhum.
+  - **Conflito de interesse:** o mesmo caso nunca pode ter os dois lados. Isso é controle interno dela; não é tema de comunicação.
+- **Primeira consulta:** R$ 350, online ou presencial em Campinas. Pede o envio prévio dos documentos do caso, se houver. O valor é abatido dos honorários se o contrato for fechado. FATO (02/12/2026).
+  - **Conformidade:** valor, abatimento e qualquer forma de pagamento **não podem aparecer em publicidade** (site, bios, Google, posts, anúncios), pelo Provimento 205, art. 3º, I. Essas informações só podem ser dadas em conversa privada, quando a pessoa perguntar, e no contrato.
+  - **O que pode aparecer em público:** o processo de atendimento. Por exemplo: "envie os documentos antes", "consulta online ou presencial em São José (SC)".
 - **Especialização:** tem título de especialista em Direito Imobiliário. FATO (resposta de 02/12/2026); falta conferir o certificado. **Não é foco da comunicação**, por decisão de 02/12/2026. Pode constar como título acadêmico (CED art. 44, §1º). "Especialista" só pode ser usado ligado a Direito Imobiliário, nunca às outras áreas.
-- **Promessa:** não se promete resultado em advocacia. O que se comunica é forma de atendimento: a pessoa fala direto com a advogada e entende cada passo (`brand-architect`, 02/12/2026, ver `05-voz.md`). Prazo de retorno que ela consegue cumprir: [A PREENCHER].
+- **Promessa:** não se promete resultado em advocacia. O que se comunica é forma de atendimento: a pessoa fala direto com a advogada e ela explica cada etapa (ajustado pelo `revisor`; "entende cada passo" foi vetado) (`brand-architect`, 02/12/2026, ver `05-voz.md`). Prazo de retorno que ela consegue cumprir e horário de atendimento: [A PREENCHER].
 - **Prova disponível:**
   - 12 avaliações no Google, nota 5,0. FATO (lido em 02/12/2026). Elogios recorrentes: agilidade, atenção, competência, explicação clara. Os nomes dos avaliadores não entram no repositório.
   - **Mais de 15 anos de advocacia na área cível.** FATO (resposta de 02/12/2026); substitui os "14+" de abril. Conferir com a data da inscrição na OAB antes de publicar. Formação na UNIVALI: PISTA (briefing de abril).
   - Formação em copywriting jurídico. PISTA (briefing de abril). Não é argumento para o público final.
-- **O que não faz:** [A PREENCHER]. Depende das respostas sobre família, trabalhista e consumidor.
+- **O que não faz:** família e sucessões. FATO (02/12/2026).
 - **Vídeo:** indecisa. Sente que aparece cansada e sem carisma. FATO (resposta de 02/12/2026). Por enquanto, o plano não depende de ela aparecer em vídeo.
 
 ## Bloco 3 — Público
 
 Definido pelo `avatar-strategist` em 02/12/2026. Detalhes em `02-avatar.md`.
 
-- **Quatro portas de público:**
-  1. família e herança (testar primeiro);
+- **Atenção, em 02/12/2026:** família foi excluída pela cliente e as áreas cíveis (contratos, seguros, imobiliário, responsabilidade civil, saúde) entraram. As portas abaixo serão refeitas depois do `01-pesquisa/dossie-civel.md`.
+- **Quatro portas de público (versão anterior, a refazer):**
+  1. ~~família e herança~~ (excluída);
   2. trabalhista (lado do trabalhador, a confirmar);
   3. consumidor e banco;
   4. imóveis, com condomínio como secundária e condicional às áreas que ela confirmar.
