@@ -8,7 +8,7 @@ Versão 1 — 02/12/2026. Aberto pela conversa principal a partir do pedido do R
 - **Especialista:** Jhuliana Blasius Domingos, OAB/SC 31.877. FATO (Rafael).
 - **Nome público atual:** "Jhuliana Domingos - Advocacia e Consultoria Jurídica" no Google. FATO (Perfil da Empresa, lido em 02/12/2026).
 - **Nicho:** **generalista**, aberta a qualquer causa. Decisão do Rafael em 02/12/2026. Substitui o posicionamento de abril ("A Condominialista", direito imobiliário e condominial).
-- **Região:** Grande Florianópolis. FATO (Rafael). O briefing de abril indica São José/SC. PISTA.
+- **Região:** Grande Florianópolis, com atendimento em São José/SC. FATO (Rafael, 02/12/2026). Se terá endereço físico aberto ao público ou atendimento por área: [A PREENCHER].
 - **Momento:** vai sair do escritório onde trabalha para atuar como autônoma. O briefing de abril cita Custódio & Junckes Advogados. PISTA, confirmar se é esse o escritório.
 - **Status:** pesquisa e posicionamento.
 - **Canal:** orgânico primeiro. Pago depois, dentro das regras da OAB.
@@ -72,7 +72,7 @@ Clientes por mês, honorário médio, verba e prazo: [A PREENCHER].
 
 ## Bloco 9 — Restrições
 
-- **Saída do escritório:** data, cláusulas e possibilidade de aparecer publicamente antes da saída: [A PREENCHER]. Clientes do escritório atual não podem ser abordados.
+- **Saída do escritório:** janeiro de 2027. FATO (Rafael, 02/12/2026). Dia exato, cláusulas e possibilidade de aparecer como autônoma antes disso: [A PREENCHER]. Até a saída, a recomendação é preparar a estrutura (perfis, textos, site, banco de conteúdo) sem anunciar a atuação autônoma. Clientes do escritório atual não podem ser abordados.
 - **Dado pessoal** de clientes e avaliadores não vai para o repositório nem para o Drive.
 
 ## Bloco 10 — Conformidade
