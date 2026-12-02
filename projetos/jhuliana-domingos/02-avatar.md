@@ -1,438 +1,977 @@
 # Avatar — Jhuliana Domingos, advocacia
 
-Versão 1 — 02/12/2026 · Responsável: @avatar-strategist
-Base: `00-briefing.md` (v1), `01-pesquisa/dossie-local.md` (02/12/2026) e `05-voz.md` (v1). Nicho regulado (OAB): li a skill `conformidade` e a seção 5 do dossiê. Este documento não é peça pública, mas orienta peças. Nada aqui é parecer jurídico; quem aprova é a Jhuliana.
+Versão 2 — 02/12/2026 · Responsável: @avatar-strategist
+Substitui a versão 1, que está guardada em `02-avatar-v1-arquivo.md` e não deve ser usada: ela tinha família e herança como porta 1, e essa área foi excluída pela cliente.
 
-**Pendência que atravessa o documento:** quais áreas ela domina e quais não quer pegar `[A PREENCHER]`. Trabalhei com as quatro portas do dossiê. Se ela não atua em alguma, o cartão correspondente sai e a ordem da seção 6 muda.
+Base desta versão: `00-briefing.md` (Blocos 2 e 3 de 02/12/2026), `01-pesquisa/dossie-local.md`, `01-pesquisa/dossie-civel.md`, `05-voz.md` (v1) e o parecer `revisoes/2026-12-02-05-voz.md`. Nicho regulado (OAB): li a skill `conformidade`, a seção 5 do dossiê local e a seção 4 do dossiê cível. Este documento é interno. Ele orienta peças, mas não é peça, e não é parecer jurídico. Quem aprova é a Jhuliana.
 
 ---
 
-## Decisões em seis linhas
+## Decisões em oito linhas
 
-1. **Quatro perfis de público, um por porta:** família e herança, trabalhista, consumidor e banco, imóveis (com condomínio como secundária). Mais um perfil de **indicação** (colegas, contadores, corretores, síndicos, pequenas empresas) e um perfil **transversal**, o "sensível a preço / não sei se preciso de advogado".
-2. **Perfil para testar primeiro: família e herança em São José (SC).** É a porta em que a evidência de espaço é mais forte (Maps sem dono, com perfis de 1 a 30 avaliações no top 10) e em que a busca por "advogada" no feminino aparece. Trabalhista tem mais sinais de busca, mas a disputa no Maps é mais dura; entra como segunda porta, puxada pelo site e pelo conteúdo.
-3. **Nível de consciência:** quem chega pelo Google com "advogado + área + cidade" está no **estágio 3** (sabe que precisa de advogado, não sabe qual). Quem chega pelo conteúdo com "meu ex não paga pensão" ou "fui enganado e fiz um pix" está no **estágio 2** (sente o problema, não sabe se advogado resolve). Site fala com o 3; conteúdo fala com o 2.
-4. **Sofisticação:** alta em todas as portas (público que compara nota, pede indicação e procura "advogado de confiança"). Como a OAB proíbe promessa maior e mecanismo de resultado, sobram as ferramentas do nível 5: identificação, experiência e prova de atendimento. A regra do conselho e o estágio do mercado apontam para o mesmo lugar.
-5. **O "sensível a preço" é filtro e conteúdo, não público.** Quem não pode pagar é bem orientado (Defensoria, núcleos de prática jurídica) sem virar promessa de gratuidade. Quem "não sabe se precisa" é público de conteúdo e, bem informado, vira cliente.
-6. **Objeção central de todas as portas não é preço, é confiança:** "como acho um advogado de confiança" e "queria alguém daqui". A resposta permitida é mostrar a forma de atendimento e a identificação verificável (OAB, nome, região).
+1. **Seis portas de público**, na ordem do dossiê cível: (A) imobiliário do dia a dia; (B) "advogada civil em São José (SC)", a porta geral; (C) saúde, com dois retratos neutros, o paciente com problema no plano de saúde e o profissional de saúde que precisa de defesa; (D) seguro que não paga; (E) consumidor; (F) trabalhista, com trabalhador e empresa. Além delas, um **perfil de indicação** e um **filtro "sensível a preço"**.
+2. **Testar primeiro: imobiliário do dia a dia em São José (SC).** Foi o único tema cível com sugestão de busca nas quatro cidades. No Maps de São José, o 1º colocado tem 16 avaliações e outro do top 10 tem 15. É o corte mais baixo das buscas cíveis lidas (FATO, dossiê cível 1.2 e 2.2). Ela tem título na área, mas a marca não gira em torno dele. A recomendação é usar imobiliário como **porta de busca**, sem destacar o título. **Quem decide é o Rafael.**
+3. **Recomendação final para site e conteúdo: quatro portas.** Imobiliário, advogada civil (que abriga seguro, consumidor, contratos e indenização), saúde e trabalhista. Seguro e consumidor viram páginas e séries dentro da porta civil, não portas próprias (seção 6). A diferença em relação ao dossiê cível, que punha seguro como 4ª porta, está explicada lá.
+4. **Saúde e trabalhista atendem os dois lados.** O conteúdo dessas áreas trata do tema e não toma partido: explica regras, prazos, documentos e caminhos que servem aos dois públicos. Nada de "processe seu médico", "seu patrão está te roubando" ou "como se livrar de processo trabalhista". Conflito de interesse em cada caso é controle interno dela, não tema de comunicação.
+5. **Consciência:** quem busca "advogado + área + cidade" está no **estágio 3**. Quem busca pelo problema ("inquilino não paga aluguel o que fazer", "cirurgia negada pela unimed o que fazer", "seguradora não quer pagar sinistro") está no **estágio 2**. O site fala com o estágio 3. O conteúdo fala com o 2. Indicadores (corretor, contador, síndico, clínica) estão no 4 ou no 5.
+6. **Sofisticação:** é baixa a média no imobiliário (3) e no seguro (2 a 3), média no civil (3), alta em saúde na Ilha (4) e alta no trabalhista e no consumidor (4 a 5). Em todas as portas, a OAB veda promessa e mecanismo de resultado. As ferramentas que sobram são as do nível 5: identificação verificável, experiência e forma de atendimento.
+7. **Objeção central:** confiança, mais do que preço. Três fatos novos permitem responder melhor do que na v1: retorno em até 24 horas úteis, atendimento presencial com hora marcada em Campinas, São José (SC), e mais de 15 anos de advocacia na área cível. O valor da consulta (R$ 350) nunca aparece em publicidade.
+8. **O sensível a preço é filtro, não público.** Quem não pode pagar recebe orientação sobre Defensoria, núcleo de prática jurídica ou Juizado. Quem "não sabe se precisa" recebe conteúdo. O valor só é dito em conversa privada, quando a pessoa pergunta.
 
 ---
 
 ## 1. Como ler este documento
 
-- **Amostra.** As citações vêm de quatro tipos de fonte, com tamanhos diferentes:
-  - **Autocompletar do Google**, cerca de 90 consultas em 02/12/2026. As frases "com cidade" são locais; as frases do problema ("meu patrão…", "meu ex…") são do Brasil inteiro, não da Grande Florianópolis. Nenhuma tem volume medido.
-  - **Reddit r/florianopolis**, 4 fios com texto útil, 8 falas. Amostra pequena: serve para linguagem e para o tom, não para dizer o que a maioria pensa.
-  - **Avaliações de concorrentes no Maps**, cerca de 14 perfis abertos, leitura limitada (sem login).
-  - **Títulos de vídeos locais** no YouTube, com visualizações. Mostram o que chama atenção, não o que leva à contratação.
-- **O que não foi lido:** Instagram e TikTok dos concorrentes (bloqueio), LinkedIn, "As pessoas também perguntam", volume de busca. Ausência de uma frase na amostra não prova que ninguém fala assim.
-- **Marcas:** FATO (fonte verificável, citada), PISTA (fonte não conferida ou o que a empresa diz de si), SUPOSIÇÃO (leitura minha, com o apoio dito), `[A PREENCHER]` (só ela ou o Rafael respondem), `[medir]`.
-- **Citação literal** aparece entre aspas e com a fonte. Onde não há citação, a dor está marcada como SUPOSIÇÃO.
-- **Nomes:** nenhum nome de cliente, avaliador ou autor de comentário foi registrado.
+**Amostra e fontes.** Cada fonte tem um peso diferente:
+- **Autocompletar do Google:** cerca de 90 consultas no dossiê local e 230 no cível, todas em 02/12/2026. As frases com cidade são locais. As frases pelo problema são do Brasil inteiro. Nenhuma tem volume medido `[medir]`. "Sem sugestão" indica volume baixo, não ausência de busca.
+- **Google Maps:** 24 buscas no total (12 em cada dossiê) e cerca de 17 perfis abertos, com visualização limitada e sem login.
+- **Reclame Aqui:** 31 reclamações lidas no dossiê cível, achadas por busca interna e não por amostra aleatória. Servem para dar a linguagem de saúde e seguros. Não servem para medir proporção.
+- **Reddit r/florianopolis:** 4 fios e 8 falas, todos do dossiê local. Na coleta cível, o Reddit estava bloqueado, então **as portas cíveis não têm nenhuma fala de fórum local**. Lá, a dor vem de busca e de reclamação.
+- **YouTube local:** títulos e visualizações. Mostram o que atrai atenção, não o que leva a contratar.
+
+**O que não foi lido:** Instagram e TikTok dos concorrentes, LinkedIn, anúncios de saúde e seguros na Meta, volume de busca e termos do lado do profissional de saúde ("advogado para médicos" não foi testado). Uma frase que não aparece na amostra pode existir no mercado.
+
+**Marcas:**
+- **FATO:** tem fonte citada.
+- **PISTA:** fonte não conferida ou o que alguém diz de si.
+- **SUPOSIÇÃO:** leitura minha, com o apoio indicado.
+- `[A PREENCHER]`: só a Jhuliana ou o Rafael respondem.
+- `[decisão do Rafael]`.
+- `[medir]`.
+
+**Citações:**
+- Aparecem entre aspas, com a grafia original.
+- Nas reclamações, a cidade e a data são as que o site mostra.
+- Diagnósticos e detalhes de saúde foram reduzidos ao mínimo, porque são dado sensível, mesmo sem nome.
+- Nenhum nome de cliente, paciente, avaliador ou reclamante foi registrado.
+- Os concorrentes aparecem sem nome, descritos pelo número de avaliações.
+
+**Áreas, por decisão da cliente em 02/12/2026 (FATO):**
+- **Entram:** Direito Civil (contratos, seguros, imobiliário, responsabilidade civil, saúde e direito médico), consumidor e trabalhista.
+- **Só como "também atendo":** previdenciário e criminal, que ela faz com um parceiro. O parceiro não é citado em lugar nenhum.
+- **Não entram:** família e sucessões.
+
+**Filtro que vale para todos os cartões:** quando o problema nasce de herança, inventário, divórcio, pensão ou guarda, a pessoa é encaminhada a um colega. Isso aparece com frequência no imobiliário: imóvel herdado sem inventário é sucessões, não imobiliário.
 
 ---
 
 ## 2. Cartões por porta de entrada
 
-A ordem dos cartões segue a recomendação da seção 6, não a ordem do pedido.
+### Cartão A — Imobiliário do dia a dia (escritura, contrato de gaveta, aluguel, compra na planta, vizinhança e condomínio)
 
-### Cartão A — Família e herança (divórcio, pensão, guarda, inventário)
+**Quem é** (SUPOSIÇÃO apoiada nas buscas abaixo). Quatro retratos na mesma porta:
+- **A1, o imóvel sem papel.**
+  - Adulto de 35 a 65 anos que comprou casa ou terreno com contrato de gaveta, ou mora há anos num imóvel nunca regularizado.
+  - Comum em bairros mais antigos do continente. É SUPOSIÇÃO de geografia, não medida.
+  - Hoje: não consegue vender nem financiar.
+  - Desejada: o imóvel no nome dele.
+- **A2, o aluguel que deu errado.**
+  - Dois lados possíveis, então o conteúdo é neutro.
+  - De um lado, o pequeno proprietário, com um a três imóveis alugados como renda extra, muitas vezes aposentado, e um inquilino que parou de pagar.
+  - Do outro, o inquilino que quer sair antes do prazo e discute a multa.
+  - Hoje: renda parada, ou conflito com o locador.
+  - Desejada: o contrato encerrado com a menor perda possível.
+- **A3, a compra na planta.**
+  - Comprador de apartamento na planta com a entrega atrasada, ou que quer desistir (distrato).
+  - Hoje: aluguel e financiamento ao mesmo tempo, sem a chave.
+  - Desejada: a chave ou o dinheiro de volta.
+- **A4, vizinho e condomínio.**
+  - Condômino em conflito com vizinho (barulho, vazamento, obra) ou com o condomínio (multa, cobrança).
+  - Hoje: tensão dentro de casa.
+  - Desejada: sossego.
+  - O síndico também aparece aqui, mas como público direto; como fonte de indicação, está na seção 3.
+  - É a área em que ela tem histórico, pelo material de abril ("A Condominialista"). PISTA.
 
-**Quem é** (SUPOSIÇÃO apoiada nas buscas e falas citadas abaixo)
-Dois retratos dentro da mesma porta:
-- **A1, separação e filhos.** Mulher de 28 a 45 anos, mora em São José, Palhoça ou no continente de Florianópolis, trabalha fora, tem um ou dois filhos. Está saindo de um casamento ou união estável, ou já saiu e o ex não paga pensão ou dificulta a convivência com os filhos. Hoje: conta apertada, conversa com o ex que vira briga, medo de "fazer errado". Desejada: a separação resolvida no papel, a pensão em dia, uma rotina previsível para os filhos.
-- **A2, herança.** Filho ou filha de 40 a 60 anos que perdeu pai ou mãe e ficou com uma casa ou terreno em nome de quem morreu. Irmãos nem sempre concordam. Hoje: imóvel parado, sem poder vender nem regularizar, e a sensação de que "a família está travada". Desejada: a casa no nome certo e a família sem briga por isso.
+**O que dispara a busca** (SUPOSIÇÃO apoiada na forma das buscas)
+- **A1:** apareceu um comprador e o cartório ou o banco barrou a venda.
+- **A2:** o segundo ou terceiro mês sem aluguel ("inquilino não paga aluguel a 3 meses").
+- **A3:** a construtora adiou a entrega mais uma vez.
+- **A4:** um vazamento, uma multa, uma assembleia.
 
-**O que dispara a busca**
-- A1: o ex parou de pagar ou nunca pagou; a decisão de separar foi tomada; uma medida protetiva ou uma briga sobre visitas. (Fala real: "estou passando por uma situação judicial que está me deixando muito angustiada e sem saber mais como agir" — r/florianopolis, fio sobre medida protetiva, ~set/out 2026. FATO.)
-- A2: alguém quer vender o imóvel, o banco ou o cartório pede o inventário, ou um irmão pressiona. SUPOSIÇÃO.
-
-**O que digita no Google** (FATO, autocompletar de 02/12/2026, salvo indicação)
-- Com cidade: "advogado familia sao jose sc", "advogado familia palhoça", "advogada de familia palhoça", "advogada de familia florianópolis", "advogado pensao alimenticia florianopolis", "advogado inventário florianópolis", "advogado familiar biguaçu".
-- Pelo problema (Brasil): "meu ex nao paga pensao o'que fazer", "meu ex marido não quer pagar pensão", "posso processar o pai do meu filho por abandono afetivo", "preciso de um advogado para me divorciar", "como fazer inventário de uma casa", "como fazer inventário em vida".
-- Pelo preço: "quanto custa um advogado para divórcio", "quanto custa um advogado para desfazer união estável", "quanto custa um advogado para fazer um inventário".
-- Pelo atalho: "como fazer divórcio no cartório sem advogado", "como fazer inventário direto no cartório sem advogado".
-- Em fala: "gostaria de saber se alguém tem indicação de um bom escritório ou advogado especializado em direito de família em Floripa" (r/florianopolis, ~2024).
+**O que digita no Google**
+- **Com cidade** (FATO, autocompletar de 02/12/2026, dossiê cível 1.2):
+  - "advogado imobiliario sao jose sc", "advogado imobiliario em sao jose sc";
+  - "advogado imobiliario palhoça", "advogado imobiliario biguaçu";
+  - "advogado imobiliario florianopolis", "advogado imoveis florianopolis";
+  - "advogado usucapião florianopolis", "contrato de gaveta florianopolis", "usucapião extrajudicial sc";
+  - "advogado condominial florianopolis".
+- **Pelo problema, Brasil** (FATO, dossiê cível 1.3):
+  - "contrato de gaveta tem validade", "regularização de imovel sem escritura", "como fazer usucapião de um terreno";
+  - "inquilino não paga aluguel o que fazer", "inquilino não paga aluguel e não quer sair", "ação de despejo por falta de pagamento demora quanto tempo";
+  - "rescisão contrato de aluguel multa proporcional";
+  - "construtora atrasou a entrega do imovel o que fazer", "distrato imovel na planta", "distrato construtora devolução";
+  - "problema com vizinho como resolver", "problema de vazamento com vizinho", "inquilino não paga condominio o que fazer".
+- **Pelo preço e pela dúvida** (FATO): "precisa de advogado para fazer contrato de aluguel", "valor para advogado fazer contrato de compra e venda".
+- **Em vídeo local** (FATO, dossiê local, cartões 2 e 3):
+  - "PROBLEMAS COM VIZINHOS? SAIBA MAIS SOBRE DIREITO DE VIZINHANÇA." teve 1,1 mil visualizações, o vídeo mais visto entre os canais do dia a dia lidos.
+  - "Comprou um imóvel com contrato de gaveta e o vendedor sumiu?" aparece só como título.
 
 **Dores, por intensidade e frequência**
-1. **Angústia de não saber o que fazer e medo de cada passo do processo.** Intensidade alta. "Cada nova movimentação do processo acaba sendo um enorme apavoro para mim" (r/florianopolis, ~set/out 2026). FATO, uma pessoa.
-2. **Pensão que não chega.** Frequência alta nas buscas: duas formas diferentes de "meu ex não paga" no autocompletar. FATO (Brasil).
-3. **Momento mais difícil da vida.** "realizou um trabalho excepcional justamente em um dos momentos mais difíceis da minha vida, durante um processo de guarda" (avaliação de escritório de família, Florianópolis). FATO, uma avaliação.
-4. **Medo do custo.** Três buscas de "quanto custa" só nesta porta. FATO (Brasil).
-5. **Herança travada e briga entre irmãos.** SUPOSIÇÃO. Não há citação na amostra além de "como fazer inventário de uma casa".
+
+Nesta porta não há fala literal de pessoa da região: o Reddit estava bloqueado na coleta cível. Por isso, a citação que sustenta cada dor é a própria busca. A intensidade é SUPOSIÇÃO.
+
+1. **Renda do aluguel parada e inquilino que não sai.** Intensidade alta para o pequeno proprietário. Frequência: várias formas no autocompletar ("a 3 meses", "e não quer sair", "e não tem contrato", "posso cortar a luz"). FATO quanto às buscas.
+2. **Patrimônio travado.** "regularização de imovel sem escritura", "contrato de gaveta tem validade", "como fazer usucapião de um terreno". Frequência média, intensidade alta: é o principal bem da família. FATO quanto às buscas.
+3. **Imóvel na planta atrasado.** "construtora não entregou imovel no prazo", "atraso na entrega do imóvel dano moral". FATO quanto às buscas.
+4. **Briga com vizinho.** Foi o vídeo mais visto da amostra local. FATO, mas de um canal e um vídeo.
 
 **Três porquês** (SUPOSIÇÃO)
-- A1: "quero que ele pague a pensão" → "o dinheiro não fecha no fim do mês" → "estou carregando tudo sozinha" → "tenho medo de não dar conta dos meus filhos e de parecer fraca na frente dele".
-- A2: "preciso fazer o inventário" → "não consigo vender nem regularizar a casa" → "meus irmãos e eu estamos brigando por isso" → "tenho medo de perder a família junto com os pais".
+- **A2, proprietário:** "quero o inquilino fora" → "o aluguel era parte da minha renda" → "estou pagando condomínio e IPTU de um imóvel que não me rende nada" → "me sinto feito de bobo dentro da minha própria casa".
+- **A1:** "quero regularizar" → "não consigo vender nem financiar" → "o que construí está parado" → "tenho medo de deixar um problema para os meus filhos".
+- **A4:** "quero que o vizinho pare" → "não tenho sossego" → "minha casa virou lugar de tensão".
 
 **Desejo**
-- Declarado: "resolver a pensão", "me divorciar", "fazer o inventário". FATO (buscas).
-- Real: voltar a ter controle e previsibilidade, sem precisar negociar tudo com o ex ou com os irmãos. SUPOSIÇÃO.
-- O que não admite: que está exausta e com medo de ser passada para trás; em A2, que tem receio de um irmão ficar com mais. SUPOSIÇÃO.
+- **Declarado:** "regularizar", "despejar", "distrato", "resolver com o vizinho". FATO (buscas).
+- **Real:** voltar a ter controle sobre o próprio patrimônio e paz em casa. SUPOSIÇÃO.
+- **O que não admite** (SUPOSIÇÃO):
+  - A1: que comprou sem os cuidados e se culpa;
+  - A2, proprietário: que alugou sem garantia ou sem contrato ("e não tem contrato" está nas buscas);
+  - A4: que também tem sua parte no conflito.
 
 **O que já tentou e falhou** (SUPOSIÇÃO)
-Acordo de boca com o ex, que não foi cumprido; esperar "para ver se melhora"; pesquisar sozinha como fazer no cartório.
+- Conversar com o inquilino e esperar "mais um mês".
+- Ir ao cartório e ouvir que falta documento.
+- Baixar um modelo de contrato na internet.
+- Reclamar com o síndico.
 
 **Medos de compra**
-Advogado caro e sem previsão de custo (buscas de "quanto custa", FATO); expor a vida íntima a um estranho (SUPOSIÇÃO); processo longo e desgastante (SUPOSIÇÃO, apoiada no "apavoro" citado).
+- **Custo** de advogado para algo que "devia ser simples": aparece nas buscas de "precisa de advogado" e "valor para advogado fazer contrato". FATO.
+- **Prazo:** "demora quanto tempo". FATO.
+- **Guerra com o vizinho:** transformar a briga em processo e piorar a convivência. SUPOSIÇÃO.
 
 **Consciência**
-- Dominante: **estágio 3**, consciente da solução. Sabe que precisa de advogado de família ("advogado familia sao jose sc", "preciso de um advogado para me divorciar"). FATO quanto às buscas.
-- Secundário: **estágio 2**, consciente do problema ("meu ex nao paga pensao o'que fazer", "como fazer inventário de uma casa"). Em herança, o estágio 2 pesa mais: a pessoa pensa no procedimento, não no advogado. SUPOSIÇÃO.
-- Ponto de atenção: quem busca "divórcio no cartório sem advogado" acredita que dá para dispensar o advogado. Pelo que sei, a lei exige advogado ou defensor também no divórcio e no inventário feitos em cartório (CPC, arts. 733, §2º, e 610, §2º, citados de memória, **não conferidos**: o `revisor` confere antes de qualquer peça usar isso). Se confirmado, é a pauta mais útil desta porta.
+- **Dominante: estágio 2.** A maioria das buscas é pergunta sobre o problema ("o que fazer", "tem validade", "demora quanto tempo"). FATO quanto à forma.
+- **Secundário: estágio 3.** "advogado imobiliario + cidade" aparece nas quatro cidades. FATO.
+- **Exceção:** o síndico costuma estar no estágio 3 ("advogado condominial florianopolis"). FATO quanto à busca, sem volume.
 
-**Sofisticação: nível 3 a 4.** Na região, os perfis de família se apresentam com "advocacia humanizada" e "artesanal" (PISTA, bios de Instagram pelo buscador) e "somos referência" (FATO, canal do YouTube de escritório de família). A pessoa pede **indicação** e procura **confiança**, sinal de quem já não acredita em qualquer anúncio. Em São José, o Maps não tem dono claro (perfis de 1 a 354 avaliações no top 10, FATO), o que torna a porta mais aberta do que o nível de sofisticação sugere.
+**Sofisticação: nível 3.** Evidência (FATO, dossiê cível 2.1):
+- Em "advogado imobiliário São José SC", o top 10 vai de 15 a 340 avaliações. O 1º colocado tem 16 e usa a categoria "Advogado imobiliário".
+- Em "usucapião", os generalistas dominam (42 a 354), e só um perfil cita o tema, no nome.
+- Não houve leitura da Biblioteca da Meta específica para imobiliário.
+- Amostra: duas buscas no Maps de São José.
+- **Leitura (SUPOSIÇÃO):** pouca gente disputa o tema com clareza. O que pesa é a categoria certa e a página certa.
 
-**Objeções principais** (resposta permitida e prova)
-- "Vou ter que expor minha vida." Por trás: vergonha e medo de julgamento. Resposta: o que é conversado com a advogada é protegido por sigilo profissional; a conversa é por videochamada, de onde a pessoa estiver, ou em encontro marcado. Prova: o sigilo é dever legal da advocacia (Estatuto e CED, citados de memória, `revisor` confere). Não precisa de prova dela.
-- "Dá para fazer no cartório sem advogado, não dá?" Resposta: conteúdo explicando quando o cartório resolve e que lá também é preciso advogado (se a regra for confirmada). Prova: o texto da lei.
-- "Divórcio é caro." Ver matriz, objeção 1.
-- "Ela não é especialista em família." Ver matriz, objeção 8.
+**Objeções** (resposta permitida e prova)
+- **"Contrato de aluguel eu baixo na internet."**
+  - Por trás: advogado parece gasto desnecessário antes de haver problema.
+  - Resposta: conteúdo sobre o que costuma faltar num modelo pronto (garantia, multa, reajuste), sem assustar.
+  - Prova: a própria busca "precisa de advogado para fazer contrato de aluguel" mostra a dúvida. O conteúdo responde, não vende.
+- **"Despejo demora anos."**
+  - Resposta: explicar as etapas em termos gerais e que o prazo depende do caso. Prometer prazo é vedado.
+  - Prova: nenhuma além da explicação.
+- **"É herança, a casa era do meu pai."**
+  - É sucessões, que ela não atende.
+  - Resposta: dizer isso com clareza e indicar que procure um colega da área. O encaminhamento também gera confiança.
+- **"Ela é especialista nisso?"**
+  - Pode responder com o título, só depois de conferido o certificado `[A PREENCHER]`, e só ligado a Direito Imobiliário.
+  - O título fica em linha própria, separado das outras áreas (dossiê cível 4.2).
+  - Por decisão de 02/12, não é a manchete.
 
-**Conversa mental** (SUPOSIÇÃO, montada com as frases reais acima)
-> "Ele de novo não depositou. Já falei, já mandei mensagem, ele visualiza e não responde. Eu queria alguém daqui, que me explicasse o que dá para fazer sem eu ter que contar a minha vida inteira para uma secretária. Mas quanto custa isso? E se demorar anos? Vi que dá para fazer no cartório sem advogado, será? Eu só queria que alguém me dissesse por onde começar e não me deixasse no escuro."
+**Conversa mental** (SUPOSIÇÃO, proprietário de A2)
+> "Três meses sem pagar e ainda me responde que 'semana que vem acerta'. O condomínio e o IPTU continuam vindo no meu nome. Fiz o contrato por um modelo que achei na internet, será que vale alguma coisa? Despejo leva quanto tempo? Não quero gastar uma fortuna com advogado para no fim ele sair só daqui a um ano. Queria alguém aqui de São José que me dissesse direto o que dá para fazer."
 
 ---
 
-### Cartão B — Trabalhista
-
-**Lado atendido:** este cartão é do **trabalhador**. Se ela também atende empresas em causas trabalhistas `[A PREENCHER]`, há risco de conflito com o perfil de indicação (pequenas empresas, seção 4) e os dois lados não devem ser vitrine ao mesmo tempo.
+### Cartão B — "Advogada civil em São José (SC)", a porta geral
 
 **Quem é** (SUPOSIÇÃO)
-Homem ou mulher de 22 a 50 anos, empregado com carteira ou sem registro, em comércio, serviços, construção, condomínio ou indústria de São José, Palhoça, Biguaçu ou Florianópolis. Ou acabou de ser demitido, ou ainda trabalha e está sendo prejudicado (FGTS, horas, salário atrasado). Hoje: conta no limite, insegurança com a renda, raiva do patrão. Desejada: receber o que é dele e seguir a vida, de preferência sem ficar marcado no mercado.
+- Pessoa que tem um problema com alguém (outra pessoa, uma empresa, um prestador) que não é de família nem de trabalho, e não sabe o nome da área.
+- Busca "advogado civil" porque é o termo que conhece. Pergunta o que esse advogado faz.
+- **B1, o prejuízo que ninguém paga.** Bateram no carro e não querem pagar, um serviço malfeito, uma ofensa que virou dano moral.
+- **B2, o contrato descumprido.** Pessoa física ou dono de pequeno negócio com um contrato que a outra parte não cumpriu.
+- **B3, quem recebeu uma citação ou notificação.** Precisa de defesa. Não há busca específica na amostra: SUPOSIÇÃO pura.
+- Este cartão também abriga o seguro (cartão D), o consumidor (E) e o contrato de empresa, quando a pessoa chega pelo termo geral.
 
-**O que dispara a busca**
-Demissão; falta de depósito do FGTS descoberta no aplicativo; décimo terceiro ou salário atrasado; mudança de horário imposta; colega que "entrou na justiça e recebeu". FATO para os quatro primeiros como temas de busca (autocompletar, Brasil); o último é SUPOSIÇÃO.
+**O que dispara a busca** (SUPOSIÇÃO)
+- Um prejuízo concreto.
+- Uma conversa que não resolveu.
+- Uma carta ou intimação recebida.
 
 **O que digita no Google** (FATO, autocompletar de 02/12/2026)
-- Com cidade: "advogado trabalhista sao jose sc", "advogado trabalhista kobrasol", "advogado trabalhista palhoça", "advogado trabalhista palhoça gratuito", "advogada trabalhista palhoça", "advogado trabalhista biguaçu", e em Florianópolis "bem avaliados", "gratuito", "melhor advogado trabalhista florianópolis" e bairros (Canasvieiras, Campeche, Ingleses).
-- Pelo problema (Brasil): "meu patrão não pagou a primeira parcela do décimo terceiro", "meu patrão quer que eu trabalhe noite e dia", "meu patrão me mandou embora", "meu patrão pode mudar meu horário de trabalho sem meu consentimento", "meu patrão não está depositando meu fgts", "fui demitido na experiência quais meus direitos", "preciso de um advogado para entrar com rescisão indireta", "posso processar a empresa trabalhando nela".
-- Em fala: "Ta foda e eu preciso de um rápido" (r/florianopolis, "Procurando advogados trabalhistas", ~2023).
+- **Com cidade:** "advogado civil sao jose sc", "advogado civil florianopolis", "advogado civil em florianópolis", "advogado civil palhoça", "advogado civil em palhoça" (dossiê cível 1.2); "advogada civil perto de mim" (dossiê local 1.3).
+- **"Cível" com cidade:** nenhuma sugestão. **O público escreve "civil".** FATO.
+- **Dúvida sobre o que é:** "advogado civil o que faz", "advogado civil cuida do que", "advogado civil ou cível".
+- **Combinações:** "advogada civil e trabalhista", "advogada civil e criminal". Mostram que a pessoa espera uma advogada que atenda mais de uma área. FATO quanto às sugestões. A leitura é SUPOSIÇÃO.
+- **Pelo problema:**
+  - "bateram no meu carro e nao querem pagar", "qual advogado cuida de indenização";
+  - "posso processar a empresa por quebra de contrato", "advogado danos morais florianopolis".
+- **Juizado:** "pequenas causas são josé sc", "juizado especial civel sao jose sc", "advogado pequenas causas palhoça".
 
 **Dores, por intensidade e frequência**
-1. **Dinheiro que não veio** (FGTS, décimo terceiro, rescisão). Frequência mais alta da amostra: cinco frases de "meu patrão…" no autocompletar. FATO (Brasil).
-2. **Urgência.** "preciso de um rápido" (Reddit, uma fala). FATO.
-3. **Medo de retaliação enquanto ainda trabalha.** "posso processar a empresa trabalhando nela" (autocompletar). FATO quanto à busca; o medo por trás é SUPOSIÇÃO.
-4. **Sentimento de abuso** ("quer que eu trabalhe noite e dia"). FATO (busca).
-5. **Custo.** "advogado trabalhista palhoça gratuito" e "gratuito" em Florianópolis. FATO.
+1. **Não saber a quem recorrer.** "advogado civil o que faz", "cuida do que". Frequência média e intensidade baixa: é a dor da porta, não do problema. FATO quanto às buscas.
+2. **Prejuízo que a outra parte não assume.** "bateram no meu carro e nao querem pagar", "e fugiram". Intensidade média. FATO quanto às buscas.
+3. **Dúvida se o Juizado resolve sem advogado.** Há busca local de Juizado em São José e Palhoça. FATO. Parte desse grupo é filtro (seção 4).
 
 **Três porquês** (SUPOSIÇÃO)
-"Quero meus direitos" → "fiquei sem o dinheiro com que contava" → "não sei como vou pagar as contas do mês que vem" → "me sinto feito de bobo por quem eu ajudei a crescer".
+"Quero que ele pague o conserto" → "o dinheiro me fez falta" → "a pessoa sabe que errou e está apostando que eu vou desistir" → "me sinto impotente".
 
 **Desejo**
-- Declarado: "receber meus direitos", "entrar com rescisão indireta". FATO (busca).
-- Real: ser tratado com respeito e recuperar o chão financeiro. SUPOSIÇÃO.
-- O que não admite: que tem medo de ficar "marcado" e de não arrumar outro emprego; em alguns casos, que aceitou coisa errada por muito tempo. SUPOSIÇÃO.
+- **Declarado:** "ser indenizado", "cobrar", "me defender". FATO quanto às buscas de indenização. O resto é SUPOSIÇÃO.
+- **Real:** sentir que alguém pôs ordem na situação. SUPOSIÇÃO.
+- **O que não admite:** que talvez não valha o esforço. SUPOSIÇÃO.
 
-**O que já tentou e falhou** (SUPOSIÇÃO)
-Cobrar o patrão ou o RH; esperar o acerto; perguntar a colegas; procurar sindicato.
-
-**Medos de compra**
-Custo e "ter que pagar se perder" (SUPOSIÇÃO; pode ser tema de conteúdo, sem prometer nada); demora; retaliação; advogado que some depois de assinar.
-
-**Consciência**
-- Dominante: **estágio 3**. Trabalhista é a área com mais variações de busca "advogado trabalhista + cidade" nas quatro cidades. FATO.
-- Secundário: **estágio 2** ("meu patrão…", "fui demitido na experiência quais meus direitos"). FATO (Brasil).
-
-**Sofisticação: nível 4 a 5.** Em Florianópolis, o público busca "bem avaliados" e "melhor advogado trabalhista", ou seja, compara por nota e volume de avaliações. FATO (autocompletar). No Maps, o top 10 vai de 8 a 154 avaliações em São José e de 8 a 2.033 em Palhoça. FATO. É a porta mais disputada das quatro. A diferenciação possível é forma de atendimento e presença local, não promessa.
-
-**Objeções principais**
-- "Se eu processar trabalhando, vou ser demitido." Resposta: conteúdo informativo geral sobre o tema, sem orientar caso; a decisão é tomada na consulta, com os riscos explicados. Prova: não existe prova a dar; é explicação. Sem promessa.
-- "Advogado trabalhista cobra uma parte do que eu receber, então tanto faz qual." Por trás: vê advogado como comissionado intercambiável. Resposta: falar de como ela atende (quem responde, como informa cada etapa). Prova: avaliações dela que citam agilidade e explicação clara (FATO, briefing), usadas só conforme a decisão sobre reprodução de avaliações (seção 5 do dossiê). **Nunca** citar percentual ou forma de pagamento em público.
-- "Prefiro o escritório grande, que tem mais avaliações." Ver matriz, objeção 3 e 7.
-
-**Conversa mental** (SUPOSIÇÃO)
-> "Abri o aplicativo do FGTS e não tem nada há meses. Se eu reclamar, ele me manda embora. Se eu não reclamar, perco. Preciso de alguém rápido, mas não quero cair em escritório que me joga para um robô no WhatsApp. Tem tanta gente com nota cinco, como eu sei quem vai mesmo me atender? E se eu perder, vou ter que pagar alguma coisa?"
-
----
-
-### Cartão C — Consumidor e banco (golpe do Pix, empréstimo não pedido, nome sujo)
-
-**Quem é** (SUPOSIÇÃO)
-Dois retratos:
-- **C1, golpe e empréstimo.** Adulto de 35 a 70 anos, muitas vezes aposentado ou pensionista, ou o filho que cuida das contas dos pais. Caiu num golpe (Pix, boleto falso, falso atendente) ou descobriu um empréstimo ou cartão consignado que não pediu, descontado do benefício. Hoje: vergonha, raiva e dinheiro faltando. Desejada: parar o desconto e, se possível, reaver o que perdeu.
-- **C2, nome sujo e cobrança.** Adulto de 25 a 55 anos com nome negativado ou cobrado por algo que já pagou ou não deve. Hoje: crédito negado, constrangimento no comércio. Desejada: nome limpo e a cobrança encerrada.
-
-**O que dispara a busca**
-Desconto que aparece no extrato; ligação do banco ou do golpista; crédito negado numa loja; carta de cobrança. SUPOSIÇÃO apoiada nos temas de busca.
-
-**O que digita no Google**
-- Com cidade (FATO, autocompletar): "advogado bancario sao jose sc", "advogado direito do consumidor sao jose sc", "advogado consumidor palhoça", "advogado consumidor florianópolis", "advogado bancário florianópolis".
-- Pelo problema (FATO, autocompletar, Brasil): "fui enganado e fiz um pix", "fui enganado e assinei um contrato de empréstimo", "fui enganado no consórcio o que fazer", "fui enganado na compra de um carro o que fazer", "como processar uma empresa por cobrança indevida", "posso processar uma pessoa que sujou meu nome", "nome sujo no serasa limpa depois de 5 anos", "advogado para juros abusivos", "advogado para processar banco".
-- O que mais atrai em vídeo local (FATO, YouTube): "EMPRÉSTIMO QUE VOCÊ NÃO PEDIU?" (1 mil visualizações, canal de 13 inscritos), "CAIU NO GOLPE DO PIX?" (566), "Pagou a dívida e o nome continua sujo?" e "Penhoraram minha casa enquanto eu negociava com o banco. E agora?" (títulos, sem número destacado).
-
-**Dores, por intensidade e frequência**
-1. **Ter sido enganado.** Quatro frases que começam com "fui enganado" no autocompletar. Frequência alta, intensidade alta (vergonha + perda). FATO (Brasil).
-2. **Dinheiro saindo sem autorização** (empréstimo não pedido). Maior alcance entre os vídeos de consumidor lidos. FATO.
-3. **Nome sujo.** Duas buscas diretas. FATO.
-4. **Cobrança indevida.** Uma busca. FATO.
-
-**Três porquês** (SUPOSIÇÃO)
-"Quero meu dinheiro de volta" → "o desconto está comendo a aposentadoria" → "não sei mais em quem confiar, nem no meu banco" → "me sinto burro e tenho vergonha de contar para a família".
-
-**Desejo**
-- Declarado: "processar o banco", "limpar o nome". FATO (busca).
-- Real: parar a sangria e recuperar a sensação de controle sobre o próprio dinheiro. SUPOSIÇÃO.
-- O que não admite: vergonha de ter caído; em C1, medo de que os filhos achem que ele não dá mais conta das próprias contas. SUPOSIÇÃO.
-
-**O que já tentou e falhou**
-Ligou no banco, abriu protocolo, esperou; tentou negociar e foi surpreendido ("Penhoraram minha casa enquanto eu negociava com o banco", título de vídeo local, PISTA de que isso é comum). Procon e Consumidor.gov aparecem nas buscas locais ("procon são josé sc", dossiê, gap 2). FATO quanto à busca; que ele já tentou o Procon é SUPOSIÇÃO.
+**O que já tentou** (SUPOSIÇÃO)
+- Cobrar pessoalmente ou por mensagem.
+- Procurar o Juizado sozinho.
 
 **Medos de compra**
-Cair em **outro golpe** ao procurar ajuda (SUPOSIÇÃO forte: quem acabou de ser enganado por alguém que se dizia do banco desconfia de quem chega pelo WhatsApp); gastar mais do que perdeu; processo contra banco "que nunca perde".
+- Gastar mais com o advogado do que o valor em jogo. SUPOSIÇÃO.
+- Escolher o "tipo errado" de advogado. FATO quanto à dúvida, pelas buscas "o que faz" e "cuida do que".
 
 **Consciência**
-- Dominante: **estágio 2**. A pessoa descreve o problema e não sabe se o caminho é o banco, o Procon, a polícia ou um advogado. FATO quanto à forma das buscas.
-- Secundário: **estágio 3** ("advogado bancario sao jose sc", "advogado para processar banco"). FATO.
+- **Dominante: estágio 3.** Sabe que quer advogado e busca com cidade. FATO.
+- **Ressalva:** "o que faz" mostra que ainda não sabe se esse é o advogado certo. A página precisa responder a isso antes de qualquer outra coisa.
+- **Secundário: estágio 2,** nas buscas pelo problema. FATO.
 
-**Sofisticação: nível 4.** Já há quem se apresente localmente como "especialista em fraudes e golpes bancários" (FATO, nome de perfil no Maps) e vídeos "Advogado Responde" com alcance alto para canais pequenos (FATO; impulsionamento é SUPOSIÇÃO). Para quem acabou de ser enganado, qualquer promessa de "recupere seu dinheiro" soa como o próprio golpe. Só identificação e informação sóbria funcionam. Em São José, consumidor não tem dono claro no Maps. FATO.
-
-**Objeções principais**
-- "Como sei que você não é golpe?" Resposta: identificação verificável (nome, OAB/SC 31.877, site .adv.br, perfil no Google com avaliações de origem visível) e o aviso de que ela não pede pagamento por mensagem de número desconhecido `[A PREENCHER: como ela vai cobrar]`. Prova: a inscrição é consultável no cadastro nacional da OAB (CNA). Ver matriz, objeção 5.
-- "Vale a pena? O valor é pequeno." Resposta: conteúdo sobre caminhos sem advogado (Procon, Juizado) e quando o advogado faz diferença. Prova: a própria honestidade do conteúdo. Sem promessa de valor recuperado.
-- "Banco sempre ganha." Resposta: nenhuma promessa; explicar o que a lei diz em geral. Sem prova possível dentro da regra.
-
-**Conversa mental** (SUPOSIÇÃO)
-> "Como eu fui cair nisso? Parecia o banco, falava meu nome, sabia meu CPF. Agora aparece esse empréstimo descontando todo mês e o banco diz que fui eu que pedi. Tenho vergonha de contar para os meus filhos. Vi um monte de advogado dizendo que recupera tudo, mas e se for outro golpe? Queria alguém que eu pudesse ver quem é, de verdade, aqui da região."
-
----
-
-### Cartão D — Imóveis (usucapião, contrato, vizinhança) e condomínio como secundária
-
-**Quem é** (SUPOSIÇÃO)
-- **D1, imóvel da família.** Adulto de 40 a 65 anos com casa ou terreno sem escritura em nome próprio: comprou com "contrato de gaveta", herdou sem inventário, mora há anos num terreno que nunca foi regularizado. Comum em bairros antigos de São José, Palhoça e Biguaçu (SUPOSIÇÃO de geografia, não medida). Hoje: não consegue vender, financiar nem deixar o imóvel em ordem para os filhos. Desejada: o imóvel no nome certo.
-- **D2, compra, venda e aluguel.** Quem vai comprar ou vender e quer segurança no contrato, ou proprietário e inquilino em conflito (despejo, caução). SUPOSIÇÃO, com pouca evidência específica.
-- **D3, condomínio e vizinhança (secundária).** Condômino em briga com vizinho, barulho, obra, cobrança de taxa; ou síndico, administradora e conselho com dúvida de convenção, inadimplência, assembleia. É a área em que ela tem histórico documentado (PISTA, material de abril).
-
-**O que dispara a busca**
-D1: tentativa de venda ou financiamento barrada por falta de escritura; morte de quem estava no registro. D2: assinatura de contrato; aluguel atrasado. D3: briga com vizinho, multa do condomínio, inadimplência que pesa no caixa. SUPOSIÇÃO.
-
-**O que digita no Google**
-- Com cidade (FATO, autocompletar): "advogado imobiliario sao jose sc", "advogado imobiliario palhoça", "advogado imobiliario biguaçu", "advogado imobiliário florianópolis", "advogado usucapião florianopolis", "advogado condominial florianópolis", e "advogado ingleses" com imobiliário.
-- Pelo problema (FATO, autocompletar, Brasil): "como fazer usucapião de um terreno", "como fazer inventário de uma casa", "como fazer inventário em vida".
-- O que mais atrai em vídeo local (FATO, YouTube): "PROBLEMAS COM VIZINHOS? SAIBA MAIS SOBRE DIREITO DE VIZINHANÇA." (1,1 mil, o vídeo mais visto entre os canais "do dia a dia" lidos), "Comprou um imóvel com contrato de gaveta e o vendedor sumiu?" (título). Em contraste, "leilão de imóveis" teve 8 visualizações.
-
-**Dores, por intensidade e frequência**
-1. **Imóvel que não pode ser vendido nem passado adiante.** Frequência média (usucapião e inventário de casa nas buscas). FATO quanto às buscas.
-2. **Briga com vizinho.** Intensidade alta e cotidiana; o vídeo de vizinhança foi o mais visto da amostra. FATO (um canal, um vídeo).
-3. **Medo de assinar contrato errado.** SUPOSIÇÃO, sem citação.
-4. **Síndico com inadimplência e conflito em assembleia.** PISTA (material de abril, não reconferido).
-
-**Três porquês** (SUPOSIÇÃO)
-D1: "quero regularizar a casa" → "não consigo vender nem financiar" → "o principal bem da família está parado" → "tenho medo de deixar um problema para os meus filhos". D3: "quero que o vizinho pare" → "não tenho sossego em casa" → "meu lugar de descanso virou lugar de tensão" → "me sinto sem saída no lugar onde moro".
-
-**Desejo**
-- Declarado: "fazer usucapião", "regularizar", "resolver com o vizinho". FATO quanto às buscas de usucapião; o resto é SUPOSIÇÃO.
-- Real: segurança sobre o próprio patrimônio e paz em casa. SUPOSIÇÃO.
-- O que não admite: D1, que sabe que comprou sem os cuidados e se culpa; D3, que também tem sua parte no conflito. SUPOSIÇÃO.
-
-**O que já tentou e falhou** (SUPOSIÇÃO)
-Procurou o cartório de imóveis e ouviu que falta documento; conversou com o vizinho e piorou; reclamou ao síndico sem resultado.
-
-**Medos de compra**
-Custo e prazo da regularização, que tende a ser longa (SUPOSIÇÃO); para D3, transformar um problema de vizinhança em guerra judicial.
-
-**Consciência**
-- D1: dominante **estágio 2** ("como fazer usucapião de um terreno"), secundário 3 ("advogado usucapião florianopolis"). FATO quanto às buscas.
-- D3, condômino: **estágio 2** (sem buscas locais de condômino na amostra; o vídeo de vizinhança é o sinal). PISTA.
-- D3, síndico: **estágio 3** ("advogado condominial florianópolis"). FATO quanto à busca, sem volume.
-
-**Sofisticação: nível 3.** Pouca disputa visível por "imobiliário" nas buscas lidas, sem anúncio ativo na Meta. Mas o tema é técnico e a confiança pesa. Para síndicos, o mercado é de assessoria condominial (empresas e escritórios que oferecem pacote); sofisticação provável 4. PISTA (material de abril e um escritório local que lista "Assessoria Condominial").
-
-**Objeções principais**
-- "Usucapião demora anos, não vale a pena." Resposta: explicar em conteúdo os caminhos (judicial e em cartório, se aplicável) sem prometer prazo. Prova: nenhuma além da explicação.
-- "Para condomínio, prefiro a administradora." Resposta (D3, síndico): o que a advogada faz e a administradora não faz, sem comparar nem desqualificar. Prova: histórico na área `[A PREENCHER: confirmar o que ela fez em condomínio]`.
-
-**Conversa mental** (SUPOSIÇÃO)
-> "A casa é nossa há vinte anos, mas no papel ainda está no nome do antigo dono, que ninguém sabe onde anda. Agora apareceu comprador e o cartório disse que não dá. Ouvi falar em usucapião, mas parece coisa que leva uma vida. Quero entender se tem saída antes de gastar com isso."
-
----
-
-## 3. Perfil transversal — "sensível a preço / não sei se preciso de advogado"
-
-**Decisão: é filtro e conteúdo, não público-alvo.** Ele se divide em dois, e cada metade pede um tratamento.
-
-**Por que existe** (FATO, autocompletar e Reddit de 02/12/2026)
-- "advogado gratuito" aparece nas quatro cidades: "advogado gratuito são josé sc", "advogado gratuito palhoça", "advogado gratuito biguaçu", "advogado trabalhista palhoça gratuito", "gratuito" em trabalhista de Florianópolis.
-- "defensoria pública são josé sc whatsapp/telefone/endereço", "defensoria pública palhoça agendamento", "como conseguir advogado gratuito pela oab".
-- "como fazer divórcio no cartório sem advogado", "como fazer inventário direto no cartório sem advogado".
-- "consulta com advogado é cobrado", "quanto custa uma consulta com advogado".
-- "estou tentando fazer isso porque não tenho condições financeiras de simplesmente contratar um advogado particular." (r/florianopolis, ~set/out 2026). Resposta no mesmo fio: "Procura o núcleo de prática jurídica das universidades (UFSC, CESUSC, ESTÁCIO e etc)."
-
-**As duas metades**
-- **T1, não pode pagar.** Renda baixa, com direito a Defensoria ou núcleo de prática jurídica. **Não é público.** Tentar convertê-lo leva a três problemas: oferta de gratuidade ou desconto (vedado, Prov. 205, art. 3º, I), atendimento que não se paga e frustração das duas partes. SUPOSIÇÃO quanto à proporção dentro da busca "gratuito" `[medir]`.
-- **T2, não sabe se precisa ou quanto custa.** Pode pagar, mas não sabe se o caso "dá advogado", acha que o cartório resolve sozinho ou tem medo de um valor que desconhece. **É público de conteúdo** e, depois de informado, entra numa das quatro portas. SUPOSIÇÃO apoiada em "consulta com advogado é cobrado" e "quanto custa…", que mostram dúvida, não falta de dinheiro.
-
-**Como tratar sem oferecer gratuidade**
-- **No conteúdo (para T1 e T2):** pautas informativas como "Quando a Defensoria atende e como agendar em São José (SC)", "Divórcio e inventário em cartório: o que precisa", "Procon, Juizado ou advogado: o que cada um resolve", "Consulta com advogado é cobrada? Como funciona uma consulta". Tudo geral, sem orientar caso, sem valores. É a polaridade "nem todo problema precisa de processo" do `05-voz.md`, e passa confiança justamente a quem vai pagar. Dados de Defensoria (critério de renda, endereço, canal) precisam de fonte oficial antes de publicar `[conferir]`.
-- **No site:** uma página "Como funciona o atendimento" que explique o que é a consulta, que ela é profissional e que honorários são combinados por escrito antes de começar `[A PREENCHER: confirmar que ela faz contrato escrito]`. Sem valor, sem "grátis", sem "parcelamos", sem "preço justo".
-- **No primeiro contato (WhatsApp):** ela pode, em conversa privada e a pedido da pessoa, dizer como funciona e quanto custa a consulta. A vedação do art. 3º, I, é sobre publicidade usada como captação. SUPOSIÇÃO de enquadramento, a confirmar no `revisor`. O que **não** deve acontecer é a análise do caso por mensagem antes da consulta, que na prática vira consulta gratuita habitual.
-- **Quando é T1:** encaminhar com respeito à Defensoria ou ao núcleo de prática jurídica, com o caminho certo. Custa um minuto, e é o tipo de atendimento que gera indicação. SUPOSIÇÃO.
-- **Frase-filtro** para o roteiro de primeiro contato (rascunho para o `copywriter`): "A consulta é um atendimento profissional e eu te explico como funciona antes de marcar. Se você não tiver condições de pagar advogado agora, te digo onde procurar atendimento pela Defensoria." Sem valor e sem "grátis".
-
-**Consciência:** T2 está no **estágio 2**, às vezes no 1 (não sabe que o caso tem solução jurídica). T1 está no estágio 3, mas procura outra solução (a gratuita).
-
-**Conversa mental** (SUPOSIÇÃO)
-> "Será que consulta com advogado é cobrada? Não quero chegar lá e levar um susto. Vi que divórcio dá para fazer no cartório, então talvez nem precise. Se eu achar a Defensoria, resolvo de graça. Mas ninguém atende o telefone de lá…"
-
----
-
-## 4. Perfil de indicação — quem encaminha clientes
-
-**Por que existe**
-- "Nossa primeira consulta foi por indicação via WhatsApp." (avaliação de advogada de São José). FATO, uma fala.
-- O público pede indicação antes de buscar: "alguém tem indicação de um bom escritório ou advogado especializado em direito de família em Floripa" (r/florianopolis). FATO, uma fala.
-- O autocompletar traz "como conseguir um advogado de confiança". FATO.
-- LinkedIn e o comportamento de colegas e empresas não foram pesquisados. Tudo abaixo sobre eles é SUPOSIÇÃO.
-
-**Quem é** (SUPOSIÇÃO)
-- **I1, colegas advogados** que não atuam numa das áreas dela (tributário, empresarial, previdenciário, criminal) e precisam de alguém de confiança para encaminhar família, consumidor ou imóvel. Também colegas de outras cidades com cliente na Grande Florianópolis.
-- **I2, profissionais vizinhos do problema:** contadores (demissões, inventário, empresa do cliente), corretores e imobiliárias (escritura, contrato, usucapião), síndicos profissionais e administradoras de condomínio (histórico dela), psicólogos e mediadores (separação).
-- **I3, pequenas empresas e RH** que recebem perguntas de funcionários (pensão, consignado, golpe) ou precisam de contrato e cobrança. Atenção ao conflito com o Cartão B se ela atende trabalhador `[A PREENCHER]`.
-- **I4, rede pessoal dela:** ex-colegas de faculdade, conhecidos, clientes antigos dela que não são do escritório atual.
-
-**O que ele precisa para indicar**
-Saber exatamente quais áreas ela atende e quais não (`[A PREENCHER]`, a pendência central), confiar que ela vai tratar bem quem foi indicado, e ter um jeito fácil de passar o contato (site, cartão, link). Não precisa ser convencido de que advogado é necessário. Estágio de consciência **4 a 5**: conhece o tipo de serviço, só precisa conhecer ela e saber o que mandar.
-
-**Desejo real**
-Não passar vergonha com quem indicou. SUPOSIÇÃO. Para colegas, também receber de volta indicações das áreas dela que não atendem.
+**Sofisticação: nível 3.** Evidência (FATO, dossiê cível 2.1):
+- Em "advogado cível São José SC", o top 10 vai de 21 a 340 avaliações. Só um perfil usa a categoria "Advogado(a) civil" e tem 21 avaliações.
+- Em Florianópolis, um perfil com 16 avaliações e a categoria "civil" ficou em 3º.
+- Ninguém se apresenta com clareza como "a advogada civil de São José".
+- Amostra: duas buscas.
 
 **Objeções**
-- "Não sei o que ela atende" → lista clara de áreas no LinkedIn e no site, com o que ela encaminha a colegas.
-- "Generalista faz tudo mais ou menos" → ver matriz, objeção 8.
-- "Ela vai pegar meu cliente para outras áreas" (colega) → regra própria de retorno ao colega `[A PREENCHER com ela]`.
+- **"Advogada de várias áreas faz tudo mais ou menos."** Ver matriz, objeção 8.
+- **"Isso dá para resolver no Juizado sozinho."** Ver matriz, objeção 10. Às vezes dá, e dizer isso é a resposta.
+- **"Vale a pena pelo valor?"** Ver matriz, objeção 2.
 
-**Limites da OAB e do momento** (citados de memória, não conferidos: o `revisor` confere)
-- Pagar comissão a não advogado por indicação é vedado (agenciamento de causas, Estatuto da Advocacia). Nenhum "programa de indicação" com prêmio.
-- Entre advogados, a divisão de honorários tem regras próprias e depende de acordo com o cliente.
-- Clientes do escritório atual **não** podem ser abordados (briefing, Bloco 9), nem por meio de colegas do escritório.
-- Nada de anúncio da atuação autônoma antes da saída, em janeiro de 2027 `[A PREENCHER: data]`.
-
-**Canal:** LinkedIn (65% formal, `05-voz.md`), conversas diretas e cartão. Grupos de WhatsApp só de pessoas das relações dela (dossiê 5.3).
-
-**Conversa mental** (SUPOSIÇÃO, colega advogado)
-> "Me ligaram de novo pedindo indicação para um divórcio e eu não pego família. A Jhuliana saiu do escritório, não saiu? Ela atende família? Preciso saber se ela responde rápido, porque quem eu indico vem me cobrar depois."
+**Conversa mental** (SUPOSIÇÃO)
+> "Ele bateu, admitiu na hora, e agora não atende mais o telefone. É advogado civil que cuida disso? Ou é de trânsito? Vi que tem pequenas causas aqui em São José, será que eu consigo sozinho? Não quero pagar mais do que o conserto. Queria só alguém que me dissesse qual é o caminho."
 
 ---
 
-## 5. Matriz de objeções comum a todas as portas
+### Cartão C — Saúde: plano de saúde (paciente) e responsabilidade e defesa de profissionais de saúde
 
-Cada objeção traz o que está por trás, a resposta permitida (forma de atendimento e informação) e a prova disponível. Onde a prova não existe, fica como pendência para a oferta ou a operação. Em nenhum caso a resposta pública fala de valor, desconto, gratuidade, resultado, caso concreto ou comparação com colegas.
+**Regra deste cartão:** ela atua dos dois lados (FATO, 02/12/2026). Por isso os dois retratos convivem, e o conteúdo de saúde não pode tomar partido.
+- **O que serve aos dois:** o que é uma negativa e como pedi-la por escrito; o que é prontuário e quem pode pedir; para que serve o termo de consentimento; como funciona a responsabilidade de hospital e profissional; que documentos guardar.
+- **O que não pode aparecer:** "processe seu médico", "erro médico" como gancho de anúncio, caso concreto (nem anônimo), prazo de liminar, imagem de hospital ou de paciente (dossiê cível 4.1).
+
+#### C1 — O paciente ou o familiar com problema no plano de saúde
+
+**Quem é** (SUPOSIÇÃO apoiada nas reclamações)
+- Muitas vezes **não é o paciente**, e sim a esposa, a filha, a nora ou a mãe dele. O dossiê cível (3.2) registra que quem escreve é frequentemente um familiar.
+- Mora em São José, Palhoça ou Florianópolis e tem plano individual, coletivo ou de servidor.
+- Hoje: cirurgia, exame, terapia ou home care parado, um pedido "em análise" sem prazo, ou um plano que vai acabar no meio do tratamento.
+- Desejada: o tratamento seguindo.
+
+**O que dispara a busca**
+- Uma negativa, muitas vezes sem motivo dito.
+- O prazo de análise vencido.
+- O aviso de cancelamento ou troca de plano.
+- O reajuste depois dos 60 anos.
+- Gatilho local: o fim do contrato emergencial UFSC–Unimed. O comunicado da Unimed é FATO. A não renovação é PISTA, porque vem de uma reclamação. O tema serve para conteúdo informativo, **nunca** para abordar esse grupo (seria captação).
+
+**O que digita no Google** (FATO, autocompletar de 02/12/2026, dossiê cível 1.2 e 1.3)
+- **Com cidade, só Florianópolis:**
+  - "advogado plano de saude florianopolis", "advogado saude florianopolis";
+  - "advogado direito medico florianopolis", "advogado erro médico florianopolis";
+  - "advogado especialista em plano de saúde florianópolis". Ela **não pode** se descrever assim: só tem título em imobiliário.
+- **Com São José ou Palhoça:** nenhuma sugestão de saúde.
+- **Pelo problema:**
+  - "cirurgia negada pela unimed o que fazer", "plano de saude nao cobre exame o que fazer", "plano de saude pode negar cirurgia";
+  - "unimed negativa de cobertura", "home care negativa plano de saude";
+  - "plano de saude cancelado com cirurgia marcada", "reajuste plano de saude apos 60 anos";
+  - "liminar contra plano de saude como fazer".
+- **O público não escreve "negou".** Escreve "negada", "não cobre", "pode negar", "negativa". FATO.
+
+**Dores, por intensidade e frequência** (FATO, Reclame Aqui, dossiê cível 3.2)
+1. **Tratamento parado e prazo correndo.** Intensidade máxima. Nove falas nos temas A e B.
+   - "Fazem 1 mês que estou pedindo uma autorização para meu esposo [...] até agora nao foi autorizada a guia *****, já liguei e ninguém faz nada só dizem estar em andamento." (Palhoça-SC, 11/11/2026)
+   - "Infelizmente ou terei que fazer por conta ou a investigação será interrompida" (São José-SC, 28/11/2026)
+2. **Negativa sem explicação.**
+   - "RIDICULO PAGAMOS CARO E QUANDO PRECISAMOS PELA SAÚDE NÃO TEMOS O DEVIDO ATENDIMENTO AI PRECISAMOS ENTRAR JUDICIALMENTE E PIOR NEM DÃO O MOTIVO PORQUE NEGARAM" (Palhoça-SC, 26/10/2026)
+   - "As respostas recebidas não constituem autorização nem negativa fundamentada." (Blumenau-SC, 04/11/2026)
+3. **Sentir-se um número.**
+   - "o que parece é que o paciente é só mais um número, valor a ser recebido e não uma pessoa" (São José-SC, 27/11/2026, sobre o reembolso de consulta de uma filha)
+4. **Plano que acaba no meio do tratamento.**
+   - "o atual plano de saúde será encerrado em *****, ou seja, com um intervalo extremamente reduzido" (Palhoça-SC, 27/11/2026)
+
+**Três porquês** (SUPOSIÇÃO)
+"Quero a cirurgia autorizada" → "ele está piorando enquanto espero" → "sou eu quem está cuidando dele e não estou conseguindo resolver" → "tenho medo de falhar com alguém que depende de mim".
+
+**Desejo**
+- **Declarado:** "liberar a cirurgia", "conseguir uma liminar". FATO (buscas).
+- **Real:** alguém que assuma a parte burocrática para ela poder cuidar da pessoa. SUPOSIÇÃO.
+- **O que não admite:** exaustão e culpa. SUPOSIÇÃO.
+
+**O que já tentou e falhou** (FATO para a ligação e a espera, pelas reclamações; SUPOSIÇÃO para os outros canais)
+- Ligou várias vezes e ouviu "em andamento".
+- Abriu reclamação no Reclame Aqui.
+- Parte do grupo já citou a ANS, a NIP ou o STJ (tema E, 3 reclamações).
+
+**Medos de compra**
+- Perder tempo, porque cada dia conta. SUPOSIÇÃO forte.
+- Escritório que some durante o processo.
+  - FATO: avaliação negativa de escritório de saúde em Florianópolis: "O processo do meu filho ficou meses esquecido e não davam retorno".
+- Custo num momento de gasto alto com saúde. SUPOSIÇÃO.
+
+**Consciência**
+- **Dominante: estágio 2.** Quase toda a busca é pelo problema ("o que fazer", "pode negar"). FATO.
+- **Secundário: estágio 3.** "advogado plano de saude florianopolis" e "advogado liminar plano de saude". FATO.
+- **Subgrupo informado:** cita rol da ANS, STJ e NIP. Está no estágio 3 e quer o próximo passo, não o básico. FATO quanto às 3 reclamações; o tamanho do grupo é SUPOSIÇÃO.
+
+**Sofisticação: nível 4 na Ilha e mais baixa no continente.** Evidência (FATO, dossiê cível 2.1 e 2.3):
+- Em Florianópolis há seis perfis dedicados a saúde, com 9 a 85 avaliações, todos na Ilha. Quatro usam "especialista" ou "especializada" no nome.
+- Nas avaliações deles, "liminar" aparece em destaque, e há avaliações que falam de resultado.
+- Em São José, nenhum perfil do top 10 é dedicado a saúde.
+- Amostra: quatro buscas e três perfis abertos.
+- **Leitura (SUPOSIÇÃO):** na Ilha, ela entraria em desvantagem no Maps. No continente, o espaço está no site e no conteúdo.
+- Como ela não pode usar "especialista" nem prometer liminar, a diferenciação possível é sensibilidade e retorno: o que as avaliações de saúde mais elogiam ("esclareceram todas as minhas duvidas", "tem muita sensibilidade a nossa realidade") e o que a negativa critica (sumiço).
+
+**Objeções**
+- **"Preciso de uma liminar para amanhã."**
+  - Por trás: urgência real.
+  - Resposta permitida: explicar o que é liminar e que quem decide é o juiz. Informar o retorno em até 24 horas úteis, que é compromisso real (FATO, briefing).
+  - Proibido: "liminar em 24h", "atendimento 24 horas", "resolvemos rápido".
+- **"Já reclamei na ouvidoria e na ANS e nada."**
+  - Resposta: conteúdo sobre a sequência de caminhos e o que guardar (pedido médico, negativa por escrito, protocolos).
+  - Os canais da ANS precisam ser conferidos na norma antes de publicar (dossiê cível 4.1, item 2).
+- **"Posso mandar os laudos pelo WhatsApp?"**
+  - O envio prévio de documentos faz parte do processo de consulta (FATO, briefing).
+  - Laudo é dado sensível (LGPD, art. 5º, II, conferido pelo `researcher`).
+  - Pendência de operação: canal seguro e mínimo necessário `[A PREENCHER: por onde ela recebe documentos de saúde]`.
+- **"Ela também atende médico, vai mesmo me defender?"**
+  - É improvável que apareça em público, porque o adversário do C1 costuma ser a operadora, não o médico.
+  - Se aparecer, a resposta é privada e conforme o controle interno de conflito dela. Não vira tema de comunicação.
+
+**Conversa mental** (SUPOSIÇÃO, montada sobre as falas citadas)
+> "Já faz um mês que o pedido está 'em andamento'. Ligo e ninguém sabe dizer nada. Ele não pode esperar mais. Li que dá para pedir liminar, mas não sei nem por onde começar, e os escritórios que achei são todos lá no centro de Florianópolis. Tenho medo de contratar e depois ficar sem resposta, como já aconteceu com gente que eu conheço. Eu só preciso de alguém que pegue isso e me diga o que está acontecendo."
+
+#### C2 — O profissional de saúde (médico, dentista, pequena clínica)
+
+**Evidência:** nenhuma busca desse lado apareceu nas sugestões lidas. Os termos do profissional não foram testados (dossiê cível 1.4). **Todo este retrato é SUPOSIÇÃO** `[medir]`.
+
+**Quem é** (SUPOSIÇÃO)
+- Médico ou dentista com consultório próprio, ou sócio de uma clínica pequena em São José ou Florianópolis.
+- Hoje: recebeu uma notificação ou ação de paciente, uma reclamação pública, ou tem um contrato de sociedade, locação de sala ou prestação de serviço mal amarrado.
+- Desejada: resolver sem expor o nome e continuar trabalhando com tranquilidade.
+
+**O que dispara a busca** (SUPOSIÇÃO)
+- Citação ou notificação extrajudicial de paciente.
+- Avaliação ou reclamação pública.
+- Saída de sócio.
+- Dúvida sobre prontuário e LGPD.
+- Problema com operadora (descredenciamento, glosa) `[A PREENCHER: se ela atende essa frente]`.
+- Defesa em processo ético no conselho profissional não foi citada pela cliente `[A PREENCHER: se atende]`.
+
+**Como procura:** pela indicação de colega, contador ou sociedade médica, mais do que pelo Google. SUPOSIÇÃO.
+- O que o paciente busca do outro lado é FATO e mostra o medo desse retrato: "como processar um medico por cirurgia mal feita", "processar dentista canal mal feito", "erro médico indenização valor" (dossiê cível 1.3).
+
+**Dores** (SUPOSIÇÃO; não há citação literal na amostra)
+1. Reputação exposta.
+2. Insegurança sobre o que fazer com prontuário e comunicação com o paciente.
+3. Tempo tirado do consultório.
+
+**Três porquês** (SUPOSIÇÃO)
+"Quero me defender desse processo" → "não quero que isso apareça" → "passei anos construindo meu nome" → "tenho medo de ser visto como mau profissional".
+
+**Desejo**
+- **Declarado:** "me defender", "um contrato bem feito".
+- **Real:** previsibilidade e discrição.
+- **O que não admite:** que faltou registro ou consentimento por escrito.
+- Tudo SUPOSIÇÃO.
+
+**O que já tentou** (SUPOSIÇÃO)
+- Responder direto ao paciente.
+- Perguntar a colegas.
+- Acionar o seguro de responsabilidade profissional, se tiver.
+
+**Consciência:** estágio 3 quando o problema chega (sabe que precisa de advogado). Estágio 4 ou 5 quando vem por indicação. SUPOSIÇÃO.
+
+**Sofisticação:** `[medir]`. Não li a concorrência desse lado.
+
+**Objeções** (SUPOSIÇÃO)
+- **"Ela também atende paciente, então é contra médico."**
+  - Resposta: conteúdo neutro desde o primeiro dia, sem ataque a profissionais. É por isso que a regra do cartão existe.
+  - Prova: a própria linha editorial.
+- **"Já tenho o advogado do seguro profissional ou da associação."**
+  - Resposta: sem comparação. Dizer em que ela atua: contratos, prontuário, defesa cível.
+- **"Preciso de discrição."**
+  - Resposta: sigilo profissional, que é dever da advocacia (CED, art. 35, citado no dossiê cível 4.1).
+
+**Canal:** indicação, LinkedIn, conversa direta. Abordagem em massa de médicos é captação vedada (dossiê local 5.3, grupos e listas).
+
+**Conversa mental** (SUPOSIÇÃO)
+> "Atendi essa paciente direito, está tudo no prontuário. Agora chega uma notificação pedindo indenização. Não quero responder errado e piorar. Preciso de alguém que conheça a área cível, que seja discreto e que me diga o que fazer agora."
+
+---
+
+### Cartão D — Seguro que não paga (residencial, carro, vida, prestamista)
+
+**Condição do cartão:** escrito do lado do **segurado e do beneficiário**. De que lado ela atua em seguros ainda é `[A PREENCHER]` (dossiê cível, pendência 2). Se a experiência no escritório foi defendendo seguradoras, pode haver restrição ética ou contratual, e o cartão muda.
+
+**Quem é** (SUPOSIÇÃO apoiada nas reclamações e buscas)
+- **D1, a casa ou o carro danificado.** Morador da Grande Florianópolis com sinistro aberto depois do granizo de agosto e setembro de 2026, ou de vendaval. Hoje: telhado com lona e a seguradora sem resposta. Desejada: o conserto pago.
+- **D2, a família com seguro de vida negado.** Depois de morte ou doença, a seguradora nega por "doença preexistente" ou sem motivo. Hoje: luto mais burocracia. Desejada: o que foi contratado.
+- **D3, o terceiro.** "bateram no meu carro e o seguro nao quer pagar".
+- **D4, o prestamista.** Seguro embutido num empréstimo que não cobre quando precisa.
+
+**O que dispara a busca**
+- A negativa.
+- A demora além do que a pessoa considera razoável ("após mais de um mês").
+- O cancelamento do seguro depois do sinistro.
+- FATO quanto aos temas das reclamações.
+
+**O que digita no Google** (FATO, dossiê cível 1.3)
+- **Com cidade:** nenhuma sugestão. "advogado securitário" só aparece com capitais de outros estados. FATO.
+- **Pelo problema:**
+  - "seguradora não quer pagar sinistro", "o que fazer quando a seguradora não quer pagar o sinistro", "seguradora nao pagou o que fazer";
+  - "bateram no meu carro e o seguro nao quer pagar";
+  - "seguro de vida negado por doença preexistente", "advogado seguro de vida negado";
+  - "processar seguradora por demora", "prazo para processar seguradora", "seguro prestamista negado".
+- **O público escreve "não quer pagar" e "negado",** não "negou". FATO.
+
+**Dores, por intensidade e frequência** (FATO, Reclame Aqui, dossiê cível 3.3)
+
+Evidência local fraca: só duas falas recentes de SC.
+
+1. **Demora e falta de definição.** Quatro falas, duas de SC.
+   - "Minha residência permanece com os danos causados pelo granizo, incluindo o telhado quebrado, situação que pode se deteriorar ainda mais com a ocorrência de novas chuvas" (sinistro do granizo de Florianópolis, 21/10/2026)
+   - "É inadmissível que, após mais de um mês da abertura do sinistro, eu ainda não tenha recebido uma definição clara e conclusiva." (mesma reclamação)
+2. **Negativa sem justificativa no seguro de vida.** Três falas, todas de fora de SC.
+   - "limitou-se a enviar um e-mail informando que o pedido havia sido negado, sem apresentar qualquer justificativa, orientando a família a procurar o corretor de seguros." (Carapicuíba-SP, 10/11/2026)
+3. **Burocracia no luto.**
+   - "É uma coisa absurda que neste momento de dor tenha que ficar resolvendo uma coisa que deveria ser simples." (Florianópolis-SC, 2016)
+
+**Três porquês** (SUPOSIÇÃO)
+"Quero que paguem o telhado" → "cada chuva estraga mais a casa" → "paguei o seguro justamente para isto" → "me sinto enganado por quem devia me proteger".
+
+**Desejo**
+- **Declarado:** "que paguem", "uma resposta". FATO.
+- **Real:** ser levado a sério. SUPOSIÇÃO.
+- **O que não admite:** que não leu a apólice, ou que omitiu algo na contratação. SUPOSIÇÃO, apoiada em "Quando contratei o seguro na lotérica ninguém me pediu nada" (Florianópolis-SC, 2016).
+
+**O que já tentou** (FATO pelas reclamações)
+- Esperou.
+- Ligou para a seguradora.
+- Reclamou no Reclame Aqui.
+- Foi mandado ao corretor.
+
+**Medos de compra** (SUPOSIÇÃO)
+- "A seguradora tem advogado melhor."
+- "Vou gastar mais do que vou receber."
+- "Eu assinei, a culpa é minha."
+
+**Consciência**
+- **Dominante: estágio 2.** Toda a busca é pelo problema. FATO.
+- **Secundário: estágio 3,** só no seguro de vida ("advogado seguro de vida negado"). FATO.
+
+**Sofisticação: nível 2 a 3.** Evidência (FATO, dossiê cível 2.1):
+- Ninguém na região tem "seguros" no nome.
+- A categoria "Advogado de seguros" existe e o Maps a exibe quando casa com a busca.
+- Mesmo assim, o Maps preenche o top 10 com escritórios grandes (30 a 616 avaliações).
+- **Leitura (SUPOSIÇÃO):** o tema está sem dono na comunicação local, mas é difícil de ganhar no Maps. A porta é site e conteúdo.
+
+**Objeções**
+- **"O corretor resolve."**
+  - Resposta: sem desqualificar o corretor. Explicar em conteúdo o que pedir por escrito à seguradora e qual o prazo.
+  - Corretores de seguros também são potenciais indicadores (seção 3).
+- **"Eu omiti a doença, não tem jeito."**
+  - Resposta: conteúdo informativo sobre quando a negativa por preexistência pode ou não ser aplicada, sem prometer nada.
+  - O conteúdo jurídico tem de ser conferido antes de publicar.
+- **"Processo contra seguradora demora."** Ver matriz, objeção 9.
+
+**Conversa mental** (SUPOSIÇÃO)
+> "Abri o sinistro logo depois do granizo. Mandaram vistoria, pediram foto, pediram orçamento, e até agora nada. A casa está com lona e a previsão é de chuva de novo. Ligo e dizem que está em análise. Será que preciso de advogado para isso? Seguro não é justamente para não ter dor de cabeça?"
+
+---
+
+### Cartão E — Consumidor (cobrança indevida, nome sujo, compra ou serviço com problema, golpe)
+
+**Condição:** golpe bancário e empréstimo não pedido são temas de consumidor que exigem atuação contra banco `[A PREENCHER: se ela atende essa frente]`. Também falta saber se ela atende pequenas empresas como fornecedoras em causa de consumo, o que criaria outro "dois lados" `[A PREENCHER]`.
+
+**Quem é** (SUPOSIÇÃO)
+- **E1, cobrança e nome sujo.** Adulto de 25 a 60 anos negativado ou cobrado por algo que pagou ou não deve. Hoje: crédito negado. Desejada: nome limpo.
+- **E2, compra ou serviço que deu errado.** Carro com defeito, consórcio, serviço não entregue.
+- **E3, golpe e desconto não autorizado.** Muitas vezes aposentado, ou o filho que cuida das contas dele. Hoje: vergonha e dinheiro saindo. Desejada: parar o desconto.
+
+**O que dispara a busca** (SUPOSIÇÃO)
+- Crédito negado numa loja.
+- Desconto no extrato.
+- Carta de cobrança.
+
+**O que digita no Google** (FATO, dossiê local 1.2 e 4)
+- **Com cidade:** "advogado direito do consumidor sao jose sc", "advogado bancario sao jose sc", "advogado consumidor palhoça", "advogado consumidor florianópolis", "procon são josé sc".
+- **Pelo problema, Brasil:**
+  - "fui enganado e fiz um pix", "fui enganado e assinei um contrato de empréstimo";
+  - "fui enganado no consórcio o que fazer", "fui enganado na compra de um carro o que fazer";
+  - "como processar uma empresa por cobrança indevida", "posso processar uma pessoa que sujou meu nome", "nome sujo no serasa limpa depois de 5 anos".
+- **Em vídeo local:** "EMPRÉSTIMO QUE VOCÊ NÃO PEDIU?" (1 mil visualizações), "CAIU NO GOLPE DO PIX?" (566), "Pagou a dívida e o nome continua sujo?" (título).
+
+**Dores, por intensidade e frequência**
+1. **Ter sido enganado.** Quatro buscas começam com "fui enganado". Intensidade alta: vergonha somada à perda. FATO.
+2. **Dinheiro saindo sem autorização.** Foi o vídeo de consumidor de maior alcance. FATO.
+3. **Nome sujo.** Duas buscas. FATO.
+4. **Cobrança indevida.** Uma busca. FATO.
+- Não há fala local de fórum nesta porta.
+
+**Três porquês** (SUPOSIÇÃO)
+"Quero meu nome limpo" → "não consigo crédito nem para parcelar uma geladeira" → "pago tudo em dia e me tratam como caloteiro" → "tenho vergonha".
+
+**Desejo**
+- **Declarado:** "limpar o nome", "processar a empresa". FATO.
+- **Real:** recuperar o controle sobre o próprio dinheiro e a própria reputação. SUPOSIÇÃO.
+
+**O que já tentou** (SUPOSIÇÃO)
+- Ligou, abriu protocolo, esperou.
+- Procurou o Procon. A busca local "procon são josé sc" existe (FATO).
+
+**Medos de compra** (SUPOSIÇÃO)
+- Cair em outro golpe.
+- Gastar mais do que o valor em jogo.
+
+**Consciência**
+- **Dominante: estágio 2.** A pessoa não sabe se o caminho é o Procon, o Juizado ou um advogado. FATO quanto à forma das buscas.
+- **Secundário: estágio 3.** FATO.
+
+**Sofisticação: nível 4.** Evidência (FATO, dossiê local 2.1 e cartão 7):
+- Já há perfil local que se diz "especialista em fraudes e golpes bancários".
+- Há vídeos "Advogado Responde" com alcance alto para canais pequenos.
+- Em São José, consumidor não tem dono claro no Maps.
+- Para quem acabou de ser enganado, promessa de "recupere seu dinheiro" soa como o próprio golpe. SUPOSIÇÃO.
+
+**Objeções**
+- **"Como sei que não é golpe?"** Ver matriz, objeção 5. É a objeção mais pesada desta porta.
+- **"O Procon resolve."** Ver matriz, objeção 10.
+- **"O valor é pequeno."** Ver matriz, objeção 2.
+
+**Conversa mental** (SUPOSIÇÃO)
+> "Paguei aquela conta faz meses e meu nome continua sujo. Liguei três vezes, cada atendente fala uma coisa. Será que o Procon resolve? Será que vale advogado por isso? E se for mais um desses que prometem tudo pela internet?"
+
+---
+
+### Cartão F — Trabalhista, com os dois lados
+
+**Regra deste cartão:** ela atende trabalhador e empresa (FATO, 02/12/2026). O conteúdo trata do tema, não toma partido.
+- **O que serve aos dois:** o que entra na rescisão e em que prazo; como conferir o FGTS; como funciona o contrato de experiência; o que é rescisão indireta; o que acontece numa audiência.
+- **O que fica fora:** "seu patrão está te roubando" e "como evitar processo trabalhista" como ataque ao trabalhador.
+
+#### F1 — Trabalhador
+
+**Quem é** (SUPOSIÇÃO)
+- De 22 a 50 anos, com ou sem carteira, em comércio, serviços, construção ou condomínio da Grande Florianópolis.
+- Foi demitido ou está sendo prejudicado no emprego.
+- Desejada: receber o que é dele sem ficar "marcado".
+
+**Gatilho:** demissão, FGTS não depositado, salário ou décimo terceiro atrasado, mudança de horário imposta. FATO quanto aos temas de busca.
+
+**O que digita no Google** (FATO, dossiê local 1.2 e 4)
+- **Com cidade:**
+  - "advogado trabalhista sao jose sc", "advogado trabalhista kobrasol";
+  - "advogado trabalhista palhoça", "advogada trabalhista palhoça", "advogado trabalhista palhoça gratuito";
+  - "advogado trabalhista biguaçu";
+  - em Florianópolis: "bem avaliados", "melhor advogado trabalhista florianópolis" e bairros.
+- **Pelo problema:**
+  - "meu patrão não está depositando meu fgts", "meu patrão me mandou embora", "fui demitido na experiência quais meus direitos";
+  - "posso processar a empresa trabalhando nela", "preciso de um advogado para entrar com rescisão indireta".
+- **Em fala:** "Ta foda e eu preciso de um rápido" (r/florianopolis, "Procurando advogados trabalhistas", ~2023). FATO, uma fala.
+
+**Dores, por intensidade e frequência**
+1. **Dinheiro que não veio.** Cinco frases de "meu patrão…" no autocompletar. FATO.
+2. **Urgência.** "preciso de um rápido". FATO.
+3. **Medo de retaliação.** "posso processar a empresa trabalhando nela". FATO quanto à busca; o medo por trás é SUPOSIÇÃO.
+4. **Custo.** As buscas com "gratuito". FATO.
+
+**Três porquês** (SUPOSIÇÃO)
+"Quero meus direitos" → "fiquei sem o dinheiro com que contava" → "não sei como pago as contas do mês que vem" → "me sinto feito de bobo por quem ajudei a crescer".
+
+**Desejo**
+- **Declarado:** "receber meus direitos". FATO.
+- **Real:** respeito e chão financeiro. SUPOSIÇÃO.
+- **O que não admite:** que aceitou coisa errada por muito tempo. SUPOSIÇÃO.
+
+**O que já tentou** (SUPOSIÇÃO): cobrar o RH, esperar, perguntar a colegas, procurar o sindicato.
+
+**Medos de compra** (SUPOSIÇÃO): demora, ter de pagar se perder, advogado que some depois de assinar.
+
+**Consciência:**
+- **Dominante: estágio 3.** Trabalhista é a área com mais variações de "advogado + cidade" nas quatro cidades. FATO.
+- **Secundário: estágio 2.** FATO.
+
+**Sofisticação: nível 4 a 5.** Evidência (FATO, dossiê local 2.1):
+- O público busca "bem avaliados" e "melhor advogado trabalhista", ou seja, compara.
+- O top 10 vai de 8 a 154 avaliações em São José e de 8 a 2.033 em Palhoça.
+- É a porta mais disputada.
+
+#### F2 — Pequena empresa
+
+**Evidência:** nenhuma busca do lado da empresa foi coletada `[medir]`. Retrato SUPOSIÇÃO.
+
+**Quem é** (SUPOSIÇÃO)
+- Dono ou gestor de negócio com 1 a 30 funcionários: comércio, serviços, restaurante, construção, clínica (que se cruza com o C2) ou condomínio como empregador.
+- Não tem departamento jurídico. Quem cuida das rotinas trabalhistas é o contador.
+- Hoje: recebeu notificação de audiência, precisa demitir sem errar ou tem funcionário afastado.
+- Desejada: resolver sem susto e sem parar a operação.
+
+**Gatilho** (SUPOSIÇÃO): a citação para audiência, uma demissão difícil, uma fiscalização.
+
+**Como procura** (SUPOSIÇÃO): pergunta primeiro ao contador. Por isso o contador é o indicador mais importante deste retrato (seção 3).
+
+**Dores** (SUPOSIÇÃO; sem citação na amostra)
+1. Medo de um passivo que não sabe calcular.
+2. Tempo do dono.
+3. Sensação de que "a lei só protege o funcionário".
+
+**Três porquês** (SUPOSIÇÃO)
+"Quero me defender dessa reclamação" → "não sei quanto isso pode me custar" → "uma condenação pode apertar o caixa do mês" → "tenho medo de perder o que levei anos para construir".
+
+**Consciência:** estágio 3 quando o problema chega; estágio 4 a 5 via contador. SUPOSIÇÃO.
+
+**Sofisticação:** `[medir]`.
+
+#### Objeções da porta trabalhista (os dois retratos)
+
+- **"Advogada que atende empresa vai mesmo me defender?"** (F1), e a inversa (F2).
+  - Por trás: medo de lealdade dividida. SUPOSIÇÃO.
+  - Resposta permitida: em público, dizer com naturalidade que ela atende trabalhadores e empresas. Recomendo deixar isso escrito na página, para ninguém se sentir enganado depois (SUPOSIÇÃO, decisão da Jhuliana).
+  - O conflito em cada caso é controle interno e só aparece em conversa privada, se a pessoa perguntar.
+- **"Trabalhista cobra uma parte do que eu receber, tanto faz qual."** (F1)
+  - Resposta: forma de atendimento.
+  - Nunca percentual nem forma de pagamento em público (Prov. 205, art. 3º, I).
+- **"O contador resolve."** (F2)
+  - Resposta: sem desqualificar o contador, que é parceiro. Mostrar o que é rotina do contador e o que pede advogado.
+- **"Tem advogado com muito mais avaliações."** Ver matriz, objeção 7.
+
+#### Conversas mentais (SUPOSIÇÃO)
+
+> **F1:** "Abri o aplicativo e não tem FGTS há meses. Se eu reclamar, ele me manda embora. Preciso de alguém rápido, mas não quero cair num escritório que me joga para um robô. Tem tanta gente com nota cinco, como eu sei quem vai mesmo me atender?"
+
+> **F2:** "Chegou uma notificação de audiência de um funcionário que saiu faz seis meses. Meu contador disse que é para procurar advogado. Eu não faço ideia de quanto isso pode custar e não posso perder uma semana com isso."
+
+---
+
+## 3. Perfil de indicação — quem encaminha clientes
+
+**Por que existe**
+- "Nossa primeira consulta foi por indicação via WhatsApp." Avaliação de advogada de São José. FATO, uma fala.
+- O público pede indicação antes de buscar ("alguém tem indicação de um bom escritório ou advogado…", r/florianopolis) e busca "como conseguir um advogado de confiança". FATO.
+- Nas portas sem busca local (contratos, seguros, distrato, profissional de saúde, empresa), a indicação provavelmente é o canal principal. SUPOSIÇÃO apoiada no dossiê cível 1.4.
+- LinkedIn e o comportamento desses profissionais não foram pesquisados. Todo o perfil é SUPOSIÇÃO.
+
+**Quem é, por porta que alimenta** (SUPOSIÇÃO)
+- **Corretores de imóveis e imobiliárias → Cartão A.**
+  - Encontram imóvel sem escritura, contrato de gaveta, distrato, inquilino inadimplente.
+  - Querem que a venda ou a locação não trave.
+- **Síndicos profissionais e administradoras de condomínio → Cartão A (A4).**
+  - Inadimplência, convenção, conflito entre vizinhos.
+  - É onde ela tem histórico (PISTA, material de abril).
+- **Contadores → Cartões F2, B e C2.**
+  - Atendem pequenas empresas e clínicas.
+  - Recebem a primeira pergunta sobre reclamação trabalhista, contrato e sociedade.
+  - É provavelmente o indicador de maior alcance para empresa.
+- **Médicos, dentistas e clínicas → Cartão C (C2 diretamente) e, com cuidado, C1.**
+  - A clínica vê o paciente com procedimento negado pelo plano. Ao indicar a advogada ao paciente, não há conflito com a clínica, porque o adversário é a operadora.
+  - Se a advogada atende a clínica e também pacientes, o controle de conflito caso a caso é dela.
+- **Pequenas empresas → Cartões F2, B e E.**
+  - São clientes e indicam outros empresários.
+- **Corretores de seguros → Cartão D, se ela atuar pelo segurado.**
+  - Aparecem no caminho do problema ("orientando a família a procurar o corretor de seguros"). FATO, uma reclamação.
+- **Colegas advogados.**
+  - Ela não atende família e sucessões, então encaminha esses casos a colegas.
+  - Colegas de família, tributário ou empresarial podem mandar de volta o cível, o consumidor e o trabalhista.
+  - A troca é natural. SUPOSIÇÃO.
+
+**O que ele precisa para indicar**
+- **A lista exata do que ela atende e do que não atende.** Agora existe (FATO, 02/12/2026).
+- **Confiança** de que quem foi indicado será bem tratado. A prova é o retorno em até 24 horas úteis (FATO).
+- **Um jeito fácil de passar o contato:** cartão, link do site, um número.
+- Não precisa ser convencido de que advogado é necessário.
+- **Consciência:** estágio 4 a 5.
+
+**Desejo real:** não passar vergonha com quem indicou. Para empresas e contadores, também ter alguém a quem perguntar quando aparece um problema. SUPOSIÇÃO.
+
+**Objeções**
+- **"Não sei o que ela atende."** Resposta: lista clara no LinkedIn, no site e no cartão.
+- **"Advogada de várias áreas faz tudo mais ou menos."** Ver matriz, objeção 8.
+- **"Ela vai atender meu cliente e depois ficar contra mim"** (médico que indica paciente, empresa que indica funcionário).
+  - Resposta privada: o controle de conflito dela.
+  - Em público, o conteúdo neutro já sinaliza isso.
+
+**Limites da OAB e do momento**
+- **Sem comissão nem vantagem a quem indica** sem ser advogado. Nenhum "programa de indicação".
+  - Captar causas por meio de terceiros e usar agenciador é infração no Estatuto da Advocacia (art. 34, III e IV). **Citado de memória, não conferido:** o `revisor` confere.
+- **Sem abordagem em massa:**
+  - nada de lista de médicos, imobiliárias ou empresas;
+  - nada de disparo, mala direta ou grupo de pessoas que não são das relações dela (dossiê local 5.3, Anexo Único, conferido pelo `researcher`).
+  - Relacionamento um a um, palestra e conteúdo no LinkedIn podem.
+- **Divisão de honorários com o parceiro de previdenciário e criminal:** segue o CED e o cliente sabe quem atua (briefing, Bloco 2). É interno; o parceiro não aparece.
+- **Clientes do escritório atual** não podem ser abordados, nem por meio de colegas de lá (briefing, Bloco 9).
+- **Data:** nada de anunciar a atuação autônoma antes da saída, em janeiro de 2027. O dia exato está `[A PREENCHER]`.
+
+**Canal:** LinkedIn (65% formal, `05-voz.md`), conversa direta, cartão.
+
+**Conversa mental** (SUPOSIÇÃO, corretor de imóveis)
+> "De novo um comprador desistiu porque o imóvel está com contrato de gaveta. Eu preciso de alguém que olhe isso rápido e me diga se tem como regularizar antes de eu perder a venda. Conheço a Jhuliana, ela mexe com imobiliário, não mexe? Se ela me responder no mesmo dia, passo o contato."
+
+---
+
+## 4. Perfil "sensível a preço" — filtro, não público
+
+**Decisão:** não é público-alvo. Tem duas metades, e cada uma recebe um tratamento.
+
+**Por que existe** (FATO, autocompletar e Reddit, dossiê local 1.4 e 4)
+- "advogado gratuito" aparece nas quatro cidades, inclusive "advogado trabalhista palhoça gratuito".
+- Buscas de Defensoria: "defensoria pública são josé sc whatsapp", "defensoria pública palhoça agendamento".
+- Dúvida sobre cobrança: "consulta com advogado é cobrado", "quanto custa uma consulta com advogado".
+- No cível há o mesmo padrão: "advogado civil gratuito", "advogado condominial gratuito", "pequenas causas são josé sc", "juizado especial civel sao jose sc" (dossiê cível 1.3 e 5).
+- Fala local: "estou tentando fazer isso porque não tenho condições financeiras de simplesmente contratar um advogado particular." (r/florianopolis, ~set/out 2026)
+
+**As duas metades**
+- **P1, não pode pagar.**
+  - Tem direito à Defensoria ou a um núcleo de prática jurídica. Às vezes o Juizado resolve sem advogado.
+  - **Não é público.**
+  - Tentar convertê-lo leva a gratuidade ou desconto como chamariz (vedado, Prov. 205, art. 3º, I), a trabalho que não se paga e a frustração.
+  - A proporção desse grupo dentro de "gratuito" está `[medir]`.
+- **P2, não sabe se precisa ou quanto custa.**
+  - Pode pagar. Tem medo de um valor desconhecido, ou acha que o Juizado ou o Procon resolvem.
+  - **É público de conteúdo.** Depois de informado, entra numa das portas.
+  - SUPOSIÇÃO, apoiada em "consulta com advogado é cobrado", que é dúvida, não falta de dinheiro.
+
+**O que muda com os fatos de 02/12/2026**
+- **A consulta é paga, de R$ 350, com envio prévio de documentos** (FATO, briefing).
+  - O valor, o abatimento e a forma de pagamento **não aparecem em nenhuma publicidade** (Prov. 205, art. 3º, I, conferido pelo `researcher`).
+  - Só são ditos em conversa privada, quando a pessoa pergunta, e no contrato.
+- **O envio prévio de documentos ajuda a filtrar.**
+  - Quem manda documento já está decidindo. Quem só quer "uma opinião rápida" se revela antes.
+  - Também reduz o risco de a análise do caso acontecer de graça pelo WhatsApp. SUPOSIÇÃO.
+
+**Como tratar**
+- **No conteúdo (P1 e P2):**
+  - "Juizado de pequenas causas em São José (SC): quando dá para ir sem advogado";
+  - "Procon, Juizado ou advogado: o que cada um resolve";
+  - "Como funciona uma consulta com advogada".
+  - Sem valores. Dados de Defensoria e do Juizado (critérios, endereços, limites) precisam de fonte oficial antes de publicar `[conferir]`.
+  - Isso conversa com a polaridade "nem todo problema precisa de processo" (`05-voz.md`) e com o dever de desaconselhar lides temerárias (CED, art. 2º, parágrafo único, VII, conferido no dossiê cível 4.1).
+- **No site:** página "Como funciona o atendimento".
+  - Pode dizer: envie os documentos antes; consulta online ou presencial em Campinas, São José (SC), com hora marcada; de segunda a sexta; retorno em até 24 horas úteis.
+  - Não pode dizer: valor, "grátis", "acessível", "parcelamos", "abatido dos honorários".
+- **No primeiro contato, em conversa privada:** a pessoa pergunta e ela responde o valor.
+  - Frase-filtro, rascunho para o `copywriter`: "A consulta é um atendimento profissional e eu te explico como funciona antes de agendar. Se agora não for possível contratar advogado, te digo onde procurar atendimento pela Defensoria ou pelo Juizado."
+  - Sem valor no texto-modelo: o valor entra quando ela responde.
+- **Quando é P1:** encaminhar com o caminho certo. Custa um minuto e costuma gerar indicação. SUPOSIÇÃO.
+
+**Consciência:**
+- P2 está no estágio 2, às vezes no 1, quando não sabe que o problema tem saída jurídica.
+- P1 está no estágio 3, mas procurando a solução gratuita.
+
+**Conversa mental** (SUPOSIÇÃO)
+> "Será que consulta com advogado é cobrada? Não quero chegar lá e levar um susto. Vi que tem pequenas causas aqui em São José, talvez eu nem precise de advogado. Se a Defensoria atender, resolvo de graça. Mas ninguém atende o telefone de lá…"
+
+---
+
+## 5. Matriz de objeções, comum às portas
+
+Formato de cada item: o que está por trás, a resposta permitida, a prova que existe e o que é proibido. Em nenhuma resposta pública aparecem valor, desconto, gratuidade, resultado, caso concreto, comparação com colegas ou "especialista" fora do imobiliário.
 
 **1. "Advogado é caro." / "Quanto custa?"**
-- Por trás: medo de um gasto sem tamanho conhecido, mais do que do valor em si. As buscas são "quanto custa" e "consulta com advogado é cobrado", não "advogado barato". FATO (autocompletar).
-- Resposta permitida: explicar como funciona a consulta e que os honorários são combinados e escritos antes de qualquer trabalho. O valor é dito só em conversa privada, quando a pessoa pede.
-- Prova: contrato de honorários por escrito `[A PREENCHER: ela usa?]`. Formato e duração da consulta `[A PREENCHER]`.
-- Proibido: valor em público, "preço justo", "acessível", "cabe no bolso", "parcelamos", qualquer comparação de preço (o material de abril com "56% abaixo" está fora).
+- **Por trás:** medo de um gasto de tamanho desconhecido. As buscas são "quanto custa" e "consulta com advogado é cobrado", não "advogado barato". FATO.
+- **Resposta permitida:**
+  - Explicar como funciona a consulta: envio prévio de documentos, online ou presencial com hora marcada.
+  - Explicar que os honorários são combinados antes de qualquer trabalho.
+  - O valor (R$ 350) só em conversa privada, a pedido.
+- **Prova:** o processo de consulta é FATO (briefing). Contrato de honorários por escrito: `[A PREENCHER: confirmar]`.
+- **Proibido:** valor, abatimento, forma de pagamento, "acessível", "preço justo", "cabe no bolso", comparação de preço (o "56% abaixo" de abril está fora).
 
-**2. "Não sei se meu caso dá processo."**
-- Por trás: medo de pagar para ouvir "não dá nada", ou de entrar numa briga sem volta. SUPOSIÇÃO.
-- Resposta permitida: nem todo problema vira processo. A consulta serve para entender os caminhos possíveis: acordo, notificação, Procon, cartório, Juizado ou ação. Conteúdo: "Procon, Juizado ou advogado: o que cada um resolve".
-- Prova: a própria postura do conteúdo, que às vezes aponta para caminhos sem advogado. Busca real "preciso de um advogado para… enviar uma notificação extrajudicial" mostra que esse caminho é conhecido. FATO.
+**2. "Não sei se meu caso vale um advogado."**
+- **Por trás:** medo de pagar para ouvir que não há nada a fazer. SUPOSIÇÃO.
+- **Resposta permitida:** nem todo problema vira processo. A consulta serve para ver os caminhos: acordo, notificação, Procon, Juizado ou ação.
+- **Prova:** o conteúdo que, às vezes, aponta caminhos sem advogado. A busca "pequenas causas são josé sc" mostra que o público conhece esse caminho. FATO.
 
 **3. "Prefiro alguém com escritório."**
-- Por trás: escritório físico como sinal de que o advogado é real, sério e não vai sumir. SUPOSIÇÃO.
-- Resposta permitida: dizer como e onde ela atende (videochamada; encontro presencial com hora marcada na região), quem atende (ela mesma) e onde a pessoa confere que ela é advogada (nº da OAB). Proibido descrever ou valorizar estrutura física (Prov. 205, art. 6º) e criticar quem tem escritório.
-- Prova: OAB/SC 31.877 consultável no cadastro nacional da OAB; domínio .adv.br, exclusivo de advogados (briefing); perfil no Google com avaliações (FATO, 12, nota 5,0); fotos reais dela (`05-voz.md`).
-- Pendência: endereço de coworking só se for posto fixo, conforme as regras do Google (briefing, Bloco 1).
+- **Por trás:** endereço físico como sinal de seriedade. SUPOSIÇÃO.
+- **Resposta permitida:** atendimento presencial no bairro Campinas, em São José (SC), com hora marcada, ou online. O endereço é informado no agendamento (FATO, briefing, Bloco 2).
+- **Prova:** OAB/SC 31.877 consultável no cadastro nacional; domínio .adv.br, exclusivo de advogados; perfil no Google com 12 avaliações (FATO).
+- **Proibido:** descrever ou valorizar a estrutura física (Prov. 205, art. 6º), legendar foto de ambiente como "meu escritório" (briefing, Bloco 7) e criticar quem tem escritório.
 
-**4. "Online é confiável?"**
-- Por trás: duas dúvidas juntas, "funciona mesmo sem me ver?" e "não é golpe?". SUPOSIÇÃO.
-- Resposta permitida: explicar o passo a passo: como marca, como é a videochamada, como envia documentos, como assina, como acompanha o processo. Dizer que há encontro presencial quando a pessoa preferir.
-- Prova: o roteiro de atendimento escrito `[A PREENCHER com ela]`. Processos eletrônicos no Judiciário de SC são a regra (conhecimento geral, **não conferido**; o `revisor` confere antes de usar).
-- Sinal a favor: "advogado perto de mim agendamento online" existe no autocompletar. FATO. Há quem já procure atendimento online.
+**4. "Online funciona?"**
+- **Por trás:** "funciona sem me ver?" e "é golpe?". SUPOSIÇÃO.
+- **Resposta permitida:** o passo a passo. Como agenda, como envia documentos, como é a videochamada, como acompanha. A opção presencial existe.
+- **Prova:** a busca "advogado perto de mim agendamento online" existe. FATO. O roteiro escrito de atendimento está `[A PREENCHER com ela]`.
 
 **5. "Como sei que não é golpe?"**
-- Por trás: golpes com falsos advogados e falsos atendentes de banco pelo WhatsApp. Não está no dossiê; é conhecimento geral. SUPOSIÇÃO, o `researcher` pode confirmar com notícia local.
-- Resposta permitida: identificação completa em toda peça (nome e OAB, obrigatório pelo CED art. 44), canal oficial único (site e um número de WhatsApp), e um aviso fixo de como ela se comunica e de que nunca pede pagamento por número desconhecido `[A PREENCHER: forma de cobrança]`.
-- Prova: inscrição consultável; site .adv.br; perfil do Google.
-- Peso maior no Cartão C.
+- **Por trás:** golpes com falsos advogados e falsos atendentes. Conhecimento geral, não está nos dossiês. SUPOSIÇÃO.
+- **Resposta permitida:**
+  - Nome e OAB em toda peça (CED, art. 44).
+  - Canal oficial único: site e um número de WhatsApp.
+  - Aviso fixo de como ela se comunica e cobra `[A PREENCHER: forma de cobrança]`.
+- **Prova:** inscrição consultável, .adv.br, perfil do Google.
+- **Peso maior:** cartões E e D.
 
-**6. "Advogado some depois que pega o caso."** / "Vou ficar sem resposta."
-- Por trás: experiência ou relato de atendimento sem retorno; a reclamação lida na região foi de robô no WhatsApp ("Expliquei meu caso inumeras vezes, mas nao funcionou e nao fui atendido", avaliação de escritório em Palhoça). FATO.
-- Resposta permitida: "você fala direto comigo", com o prazo de retorno que ela realmente cumpre e o modo como informa cada etapa.
-- Prova: avaliações dela que citam agilidade, atenção e explicação clara (FATO, briefing), usadas conforme a decisão sobre reprodução de avaliações. Prazo de retorno `[A PREENCHER]`: sem ele, não se fala em "resposta rápida".
+**6. "Advogado some depois que pega o caso."**
+- **Por trás:** reclamações reais.
+  - Avaliação de escritório em Palhoça: "Expliquei meu caso inumeras vezes, mas nao funcionou e nao fui atendido".
+  - Avaliação de escritório de saúde em Florianópolis: "O processo do meu filho ficou meses esquecido e não davam retorno". FATO.
+- **Resposta permitida:**
+  - "Você fala direto comigo."
+  - "Retorno em até 24 horas úteis, de segunda a sexta." É compromisso real e foi liberado pelo `revisor` desde que seja verdade (briefing, Bloco 2).
+  - "Explico cada etapa." Usar "explico" e não "você entende" (parecer do `revisor`, A1).
+- **Prova:** o compromisso de retorno (FATO) e as avaliações dela que citam agilidade e explicação. Reproduzir avaliações depende de decisão dela (briefing, Bloco 10).
+- **Proibido:** "resposta imediata", "atendimento 24 horas", contraste com outros ("não é com estagiário").
 
 **7. "Tem advogado com muito mais avaliações."**
-- Por trás: o público compara por nota e volume ("bem avaliados", "melhor advogado trabalhista florianópolis", FATO). Com 12 avaliações, ela fica abaixo do corte das buscas genéricas. FATO (dossiê 2.2).
-- Resposta permitida: nenhuma resposta direta (comparação é vedada). O caminho é operacional: pedir avaliação a quem foi atendido, sem contrapartida, até a faixa de 25 a 30 (referência do dossiê, não garantia).
-- Prova: as próprias avaliações, com o tempo. Pendência de operação, não de copy.
+- **Por trás:** o público compara volume ("bem avaliados", "melhor advogado"). FATO.
+- **Resposta permitida:** nenhuma resposta direta, porque comparação é vedada.
+- **O caminho é operacional:** pedir avaliação a quem foi atendido, sem contrapartida. A referência do dossiê é a faixa de 25 a 30 avaliações. Não é garantia.
+- **Pesa menos no imobiliário de São José,** onde o corte é de 15 e 16 avaliações (FATO).
 
-**8. "Generalista não entende do meu caso." / "Prefiro especialista."**
-- Por trás: medo de ser atendido por quem "faz de tudo um pouco". SUPOSIÇÃO.
-- Resposta permitida: nunca usar "generalista" em público (`05-voz.md`). Dizer as áreas em que atua ("atuo em…"), há quanto tempo advoga, a formação, e que encaminha a colegas o que não é da área dela. Esse último ponto é o que mais derruba a objeção.
-- Prova: lista de áreas e o que ela não atende `[A PREENCHER]`; tempo de advocacia e formação `[confirmar: mais de 14 anos e UNIVALI, PISTA]`; títulos de especialização `[A PREENCHER]` (só com título "especialista" é permitido).
+**8. "Advogada de várias áreas não entende do meu caso." / "Prefiro especialista."**
+- **Por trás:** medo de quem "faz de tudo um pouco". SUPOSIÇÃO.
+- **Resposta permitida:**
+  - "Mais de 15 anos de advocacia na área cível" (FATO, a conferir com a data de inscrição antes de publicar).
+  - As áreas listadas com "atuo em".
+  - Dizer **o que ela não atende** (família e sucessões) e que encaminha a colegas. Esse ponto pesa mais do que qualquer adjetivo.
+  - O título de especialista em Direito Imobiliário pode constar em linha própria, depois de conferido o certificado `[A PREENCHER]`.
+- **Proibido:** "generalista" como rótulo público; "especialista" em saúde, seguros, consumidor, trabalhista ou "cível"; categoria do Google "Advogado especialista em direito médico" (dossiê cível 4.2).
 
 **9. "Vai demorar anos."**
-- Por trás: medo de desgaste longo. "Cada nova movimentação do processo acaba sendo um enorme apavoro para mim" (Reddit). FATO.
-- Resposta permitida: explicar as etapas de cada tipo de caso e que a pessoa vai entender cada movimentação. Prometer prazo é vedado.
-- Prova: material explicativo por etapa `[A PREENCHER: se ela vai fazer]`, avaliações que citam explicação clara.
+- **Por trás:** desgaste. "Cada nova movimentação do processo acaba sendo um enorme apavoro para mim" (r/florianopolis). FATO.
+- **Resposta permitida:** explicar as etapas típicas e que ela informa cada movimentação.
+- **Proibido:** prazo de resultado, "liminar em 24h", "resolvo rápido".
 
-**10. "Dá para resolver sozinho (cartório, Juizado, Procon)."**
-- Por trás: economia e desconfiança. Buscas de "sem advogado" e "pequenas causas" (FATO).
-- Resposta permitida: dizer a verdade, caso a caso, em conteúdo: quando dá, quando não dá e o que a lei exige (ver Cartão A sobre cartório, a conferir). Essa honestidade é a resposta.
-- Prova: o texto da lei, citado e conferido pelo `revisor`.
+**10. "Dá para resolver sozinho (Juizado, Procon, ouvidoria, cartório)."**
+- **Por trás:** economia. Buscas de "pequenas causas" e "Procon" com cidade. FATO.
+- **Resposta permitida:** a verdade, em conteúdo: quando dá e quando o advogado faz diferença. Os detalhes de limite e procedimento precisam ser conferidos na norma antes de publicar.
+
+**11. "Ela atende o outro lado."** (saúde e trabalhista)
+- **Por trás:** medo de lealdade dividida. SUPOSIÇÃO.
+- **Resposta permitida:**
+  - Em público, só o fato: "atendo trabalhadores e empresas"; em saúde, "pacientes e profissionais". Deixar escrito é recomendação minha (SUPOSIÇÃO). A decisão é da Jhuliana.
+  - Em privado, se perguntarem: ela não atua dos dois lados no mesmo caso.
+- **Proibido:** transformar isso em tema de post ou argumento de venda.
+
+**12. "Preciso de liminar urgente."** (saúde)
+- Ver cartão C1. Pode explicar o que é liminar e informar o retorno em 24 horas úteis. Não pode prometer prazo nem resultado.
 
 ---
 
-## 6. Recomendação: as portas para começar
+## 6. Recomendação final: portas para site e conteúdo
 
-**Ordem recomendada para site e conteúdo:**
+**Quatro portas, nesta ordem.**
 
-**1. Família e herança** (divórcio, pensão, guarda, inventário) — **testar primeiro**
-- Evidência (FATO): em São José, família e inventário não têm dono claro no Maps, com perfis de 1, 21, 26 e 30 avaliações no top 10; buscas com cidade nas quatro cidades; buscas no feminino ("advogada de familia palhoça", "advogada de familia florianópolis"); "meu ex não paga pensão" e "quanto custa um advogado para divórcio" no autocompletar; uma fala local pedindo indicação de família em Floripa.
-- Suposição: que ela atue em família `[A PREENCHER]`; que a busca feminina favoreça uma advogada (gap 5 do dossiê, evidência fraca a média); que a proximidade de São José pese a favor mesmo sem endereço visível.
-- Por que primeiro: é onde as 12 avaliações dela já não a deixam fora do jogo, e o atendimento direto com a advogada responde ao medo dessa porta (exposição, angústia).
+**1. Imobiliário do dia a dia em São José (SC). Testar primeiro.**
+- **Evidência (FATO):**
+  - Único tema cível com sugestão nas quatro cidades.
+  - Corte de 15 e 16 avaliações no top 10 de São José, com o 1º colocado usando a categoria da área.
+  - Vídeo de vizinhança foi o mais visto da amostra local.
+  - Ela tem título na área.
+- **Suposição:** é a porta em que as 12 avaliações dela já a colocam na disputa, desde que o perfil apareça em São José. Isso depende da configuração do Google (endereço ou área de atendimento).
+- **Uso:**
+  - Categoria secundária "Advogado imobiliário".
+  - Páginas: aluguel (os dois lados), contrato de gaveta e regularização, compra na planta e distrato, vizinhança e condomínio.
+  - Série de conteúdo com as perguntas reais da seção A.
+  - Corretores, imobiliárias e síndicos no LinkedIn e no contato direto.
+- **`[decisão do Rafael]`:** imobiliário como porta de busca, sem o título na manchete. Recomendo **sim**. O título aparece só no "Sobre" e no LinkedIn, em linha própria. A marca continua "advogada civil".
 
-**2. Trabalhista**
-- Evidência (FATO): a área com mais variações de busca nas quatro cidades, com bairros (Kobrasol, Ingleses); fala local de urgência; nenhum anúncio ativo de trabalhista nas duas buscas da Biblioteca da Meta.
-- Contra (FATO): Maps disputado (até 2.033 avaliações em Palhoça) e público que procura "bem avaliados".
-- Suposição: o volume compensa a disputa no site e no conteúdo, mesmo sem ganhar o Maps genérico; ela atende o lado do trabalhador `[A PREENCHER]`.
-- Uso: página no site desde o início ("advogada trabalhista em São José (SC)"), conteúdo com "meu patrão…". Maps em segundo plano.
+**2. "Advogada civil em São José (SC)", a página inicial e a porta guarda-chuva.**
+- **Evidência (FATO):**
+  - "advogado civil" tem sugestão com São José, Florianópolis e Palhoça; "cível" com cidade não tem.
+  - O público pergunta "o que faz".
+  - "advogada civil e trabalhista" existe.
+  - Perfis com categoria "civil" e 16 a 21 avaliações estão no top 10.
+- **Uso:**
+  - Categoria "Advogado(a) civil". Se é principal ou secundária, decidem o `funnel-architect` e o Rafael.
+  - Página inicial com "advogada civil em São José (SC)" e uma página "O que uma advogada civil resolve".
+  - **Seguro que não paga, consumidor, contratos e indenização viram páginas e séries dentro desta porta.** Não são portas próprias.
 
-**3. Consumidor e banco**
-- Evidência (FATO): consumidor sem dono claro em São José; os vídeos locais mais vistos de temas do dia a dia são de empréstimo não pedido e golpe do Pix; quatro buscas de "fui enganado…" no autocompletar.
-- Suposição: o conteúdo de golpe e consignado atrai bem e converte em estágio 2, com mais desconfiança; parte desse público resolve no Procon ou Juizado e não contrata.
-- Uso: forte em **conteúdo** (vídeo curto e carrossel), página no site; é a porta que mais exige o aviso "como sei que não é golpe".
+**3. Saúde: plano de saúde (paciente) e profissionais de saúde.**
+- **Evidência (FATO):**
+  - Demanda e dor fortes: a operadora regional recebeu 189 reclamações em 6 meses, a maior parte sobre autorização. Entre as reclamações lidas, várias são de moradores de São José e Palhoça.
+  - Nenhum perfil dedicado em São José. Os seis da região ficam na Ilha.
+  - O lado do profissional não tem evidência de busca `[medir]`.
+- **Risco:** é o maior de conformidade (dossiê cível 4.1). Toda peça passa pelo `revisor`. O tom tem de ser calmo diante de um público com raiva.
+- **Uso:**
+  - Uma página de saúde com duas seções: "para pacientes e famílias" (negativa, cancelamento, reajuste, home care) e "para profissionais e clínicas" (contratos, prontuário, defesa cível).
+  - Conteúdo neutro, que sirva aos dois.
+  - "Erro médico" fica como tema informativo dentro da página, não como gancho.
+  - O lado do profissional entra pela indicação (contadores de clínicas, colegas).
 
-**4. Imóveis, com condomínio como secundária** — condicional
-- Evidência (FATO): "advogado imobiliario" com cidade em São José, Palhoça, Biguaçu e Florianópolis; usucapião em Florianópolis; o vídeo de vizinhança foi o mais visto da amostra local; "advogado condominial florianópolis" existe.
-- Evidência fraca: sem volume, sem leitura do Maps por "imobiliário" ou "condominial".
-- PISTA: é a experiência mais documentada dela (material de abril), o que pode tornar a porta a mais fácil de sustentar com conteúdo de qualidade.
-- Uso: página "imóveis e condomínio" e conteúdo de vizinhança. Sobe para a 2ª ou 3ª posição se ela confirmar que domina a área mais do que trabalhista ou consumidor `[A PREENCHER]`.
+**4. Trabalhista, com os dois lados.**
+- **Evidência (FATO):** área com mais variações de busca com cidade nas quatro cidades. Pequenas empresas também são fonte de indicação.
+- **Contra (FATO):** Maps muito disputado (8 a 2.033 avaliações) e público que compara volume.
+- **Uso:**
+  - Página "advogada trabalhista em São José (SC)" com as duas frentes.
+  - Conteúdo neutro sobre regras e prazos.
+  - Empresas pelo LinkedIn e pelos contadores.
+  - Maps em segundo plano.
 
-**Fora das quatro, com evidência que o Rafael deve ver:** previdenciário e criminal têm muitas variações de busca nas quatro cidades (FATO). Previdenciário fica fora como porta por ser o mercado mais disputado e o único com anúncios locais ativos (dossiê, gap 6). Criminal não foi pedido. Se ela atua em algum dos dois `[A PREENCHER]`, entra como área atendida no site, sem ser vitrine.
+**Por que seguro e consumidor não entram entre as quatro**
+- **Seguro:**
+  - Não tem nenhuma busca com cidade e a evidência local é fraca (2 falas recentes de SC).
+  - De que lado ela atua ainda está `[A PREENCHER]`.
+  - Tem bom gancho local (granizo de 2026) e entra como **primeira série de conteúdo dentro da porta civil**, assim que o lado for confirmado.
+  - Se ela confirmar o lado do segurado e o Rafael quiser uma porta de conteúdo puro, o seguro pode substituir o trabalhista como 4ª. Aí a decisão vira "volume de busca local disputado" contra "tema sem dono e sem busca local". SUPOSIÇÃO.
+- **Consumidor:**
+  - Tem espaço no Maps de São José (sem dono claro).
+  - Mas é a porta de maior desconfiança (golpe) e a que mais se resolve sem advogado (Procon, Juizado).
+  - A frente bancária ainda está `[A PREENCHER]`.
+  - Entra como página e série dentro da porta civil.
 
-**O que mudaria a ordem:** volume de busca por área e cidade `[medir]` (Planejador de Palavras-chave); a lista de áreas que ela domina `[A PREENCHER]`; onde ela recebe clientes (endereço ou área de atendimento), que mexe no peso do Maps.
+**"Também atendo": previdenciário e criminal**
+- Uma linha na página de áreas e na descrição, sem página própria, sem categoria e sem conteúdo.
+- O parceiro não é citado em lugar nenhum.
+
+**O que mudaria a ordem**
+- Volume de busca por área `[medir]`.
+- O lado em seguros.
+- A configuração do Google: um endereço visível em Campinas, São José, pesaria a favor de imobiliário e civil, porque o Maps dá peso à proximidade (dossiê local 2.2). O briefing hoje decide pelo endereço oculto. O ponto vai para o `funnel-architect`.
 
 ---
 
 ## 7. Marcação das peças existentes
 
-Só existem rascunhos no `05-voz.md` (seção 7). Nenhuma peça publicada.
+Só existem rascunhos no `05-voz.md` v1, seção 7. Nada foi publicado. Todos os rascunhos foram escritos antes da exclusão de família e da entrada do cível.
 
-- **Bio do Instagram** ("Família, trabalho, consumidor e imóveis…"): fala com os quatro perfis em **estágio 3** (quem já sabe que quer advogado). Correto para bio. Sugestão: a ordem das áreas seguir a da seção 6 (família primeiro), e "imóveis" sair se ela não confirmar a área.
-- **Descrição do Google**: estágio 3 e 4, todos os perfis. Correta. Inclui "família e herança", o que cobre a busca de inventário. Sem correção.
-- **Título e "Sobre" do LinkedIn**: misturam o público final (estágio 3) e o perfil de indicação (estágio 4 a 5). No LinkedIn, quem lê é sobretudo o perfil de indicação. Correção sugerida ao `copywriter`: abrir com as áreas em que atua e o que encaminha a colegas, deixar o "como atendo" em segundo lugar. O parágrafo para colegas, hoje marcado como opcional, deve ficar.
-- **Bios do TikTok**: estágio 2, conteúdo. Correto, se ela gravar `[A PREENCHER]`.
-- **Material de abril** (síndicos, "A Condominialista", preço comparado com a OAB-SP): fala só com o perfil D3 e traz preço comparado, vedado. Não reaproveitar, salvo os textos informativos sobre condomínio, depois do `revisor`.
+- **Bio do Instagram** ("Família, trabalho, consumidor e imóveis").
+  - Fala com o estágio 3 de quatro portas, mas **cita família, que saiu**.
+  - Correção: trocar pela lista nova, na ordem da seção 6. Exemplo de linha: "Direito Civil, imobiliário, saúde e trabalho". Conferir os caracteres.
+- **Descrição do Google.**
+  - Estágios 3 e 4, mas cita "família e herança". Mistura uma porta excluída com as válidas.
+  - Correção: lista nova de áreas; "mais de 15 anos na área cível"; atendimento online ou presencial em Campinas, São José (SC), com hora marcada.
+  - Aplicar também os ajustes do parecer A2: tirar "clara", usar 3ª pessoa, horário e "consulta".
+- **Título e "Sobre" do LinkedIn.**
+  - Misturam público final (estágio 3) e indicadores (estágios 4 e 5).
+  - Correção: abrir para os indicadores, com as áreas, o que ela não atende (família e sucessões) e "atendo trabalhadores e empresas" no trabalhista.
+  - Trocar "mais de 14 anos" por "mais de 15 anos na área cível".
+  - O parágrafo para colegas deve ficar, porque a troca de indicação em família passou a ser real.
+  - Sem copywriting no perfil (parecer, B2).
+- **Bios do TikTok.** Estágio 2. Neutras, sem área. Servem como estão, se ela gravar `[A PREENCHER]`.
+- **Exemplos de post do `05-voz.md`.**
+  - "Meu patrão não depositou o FGTS. E agora?" ainda serve, porque informar como conferir o FGTS é neutro.
+  - "Meu ex não paga pensão" sai: é família.
+  - Os títulos da seção 3 precisam ganhar exemplos cíveis: "Inquilino não paga aluguel. E agora?", "Cirurgia negada pelo plano. O que pedir por escrito".
+- **Frase de posicionamento** ("…com quem você fala direto e entende cada passo").
+  - Fala com todos os perfis, mas "entende cada passo" foi vetado em uso público (parecer, A1).
+  - Correção já registrada: "explico cada etapa".
+- **Material de abril** ("A Condominialista").
+  - Fala só com o retrato A4 (síndico) e compara preço, o que é vedado.
+  - Pode virar fonte de pautas de condomínio para o Cartão A, depois do `revisor`. O preço e a comparação ficam fora.
 
 ---
 
 ## 8. Registro de conformidade
 
-**Obrigatórios para as peças que saírem daqui:** nome e OAB/SC 31.877 em toda peça (CED art. 44).
+**Obrigatórios nas peças que saírem daqui:** nome e OAB/SC 31.877 em toda peça (CED, art. 44).
 
 **Riscos**
 - **Verde:** os cartões e a matriz, como documento interno.
 - **Laranja:**
-  - As conversas mentais e os três porquês descrevem medo e vergonha. Servem para entender a pessoa, não para virar agitação. Na copy, a última camada é acolhida com informação, nunca usada como medo ("você está perdendo dinheiro", "cuidado!") — sobriedade exigida pelo CED art. 39.
-  - Informar o valor da consulta em conversa privada, a pedido: entendo que não é publicidade, mas é enquadramento meu. O `revisor` confere.
-  - Conteúdo sobre Defensoria e cartório: precisa de fonte oficial para critérios e endereços.
-  - Normas citadas de memória e **não conferidas**: CPC arts. 733, §2º, e 610, §2º (advogado no cartório); sigilo profissional; vedação de agenciamento e regras de divisão de honorários; processo eletrônico em SC.
-- **Vermelho:** nenhum, desde que nada seja publicado antes da saída do escritório e nenhum cliente do escritório atual seja abordado.
+  - **Conteúdo de saúde.** Exige neutralidade, nenhum caso concreto, nenhuma imagem sensível e nenhum prazo de liminar. Dado de saúde no primeiro contato é sensível (LGPD, art. 5º, II). Canal de recebimento de documentos `[A PREENCHER]`.
+  - **Dois lados em saúde e trabalhista.** Dizer em público que atende os dois é fato e é permitido, mas a frase não pode virar argumento de venda. Recomendação minha; a decisão é dela.
+  - **Título de especialista.** Só em Direito Imobiliário, em linha própria, depois de conferido o certificado.
+  - **Conversas mentais e três porquês.** Descrevem medo, culpa e vergonha para entender a pessoa. Na copy, isso é acolhido com informação, nunca usado como medo (CED, art. 39; Prov. 205, art. 3º, §1º, que veda incitar o litígio).
+  - **Valor da consulta em conversa privada, a pedido.** É o enquadramento do briefing. Fora da publicidade.
+  - **Conteúdo sobre Juizado, Defensoria, ANS e seguro.** Precisa de fonte oficial antes de publicar.
+  - **Relação com indicadores.** Nenhuma vantagem a quem indica, nenhuma abordagem em massa.
+- **Vermelho:**
+  - Publicar qualquer peça antes da saída do escritório.
+  - Abordar clientes do escritório atual.
+  - Atuar em seguros do lado do segurado se houver impedimento contratual ou ético com o escritório `[A PREENCHER]`.
 
-**Artigos citados a partir do dossiê** (lidos na fonte pelo `researcher` em 02/12/2026, não reconferidos por mim): CED arts. 39, 42, I, e 44; Prov. 205/2021, arts. 3º (I, III, IV) e 6º; Anexo Único; cartilha do CFOAB.
+**Artigos citados**
+- **Conferidos no texto oficial pelo `researcher` ou pelo `revisor` em 02/12/2026, sem reconferência minha:**
+  - CED, arts. 2º, parágrafo único, VI e VII; 35; 39; 41; 42, I; 43; 44.
+  - Prov. 205/2021, arts. 3º (caput, I, III, IV, §1º), 4º, §2º, 5º, §3º, 6º e 8º; Anexo Único.
+  - LGPD, art. 5º, II.
+- **Citado de memória, não conferido:** Estatuto da Advocacia, art. 34, III e IV (agenciamento e captação por terceiros). O `revisor` confere.
 
 **Quem aprova:** Jhuliana Domingos, depois do `revisor`.
 
@@ -440,14 +979,16 @@ Só existem rascunhos no `05-voz.md` (seção 7). Nenhuma peça publicada.
 
 ## Pendências e o que cada uma muda
 
-- **Áreas que ela domina e as que não pega** `[A PREENCHER]`. Muda quais cartões ficam, a ordem das portas e a resposta à objeção 8. É a pendência que mais muda este documento.
-- **Lado na trabalhista (trabalhador, empresa ou os dois)** `[A PREENCHER]`. Muda o Cartão B e o perfil I3 (pequenas empresas).
-- **Prazo de retorno que ela cumpre** `[A PREENCHER]`. Sem ele, a objeção 6 só pode ser respondida com "você fala direto comigo".
-- **Formato da consulta, contrato de honorários escrito e forma de cobrança** `[A PREENCHER]`. Sustentam as objeções 1, 4 e 5 e a frase-filtro da seção 3.
-- **Títulos de especialização, tempo de advocacia e formação** `[A PREENCHER / confirmar]`. Sustentam a objeção 8.
-- **Experiência real em condomínio** `[A PREENCHER]`. Decide se o Cartão D sobe na ordem.
-- **Volume de busca por área e cidade** `[medir]`. Hoje a ordem das portas sai de variações de autocompletar e do Maps; o volume pode inverter trabalhista e família.
-- **Proporção de "não pode pagar" e "não sabe se precisa" nas buscas de "gratuito"** `[medir]`, com o tempo, pelas perguntas que chegam no WhatsApp (sem guardar dado pessoal).
-- **Leitura do Instagram e do LinkedIn** dos concorrentes e de colegas: não feita. Mudaria a sofisticação de família e o perfil de indicação.
-- **Conferência das normas citadas de memória** (seção 8) pelo `revisor`.
+- **`[decisão do Rafael]` Imobiliário como porta de busca, sem destacar o título.** Recomendo sim. Muda a categoria secundária, a ordem das páginas e o teste da porta 1.
+- **`[A PREENCHER]` De que lado ela atua em seguros e se há restrição vinda do escritório atual.** Muda o cartão D inteiro, a categoria "Advogado de seguros" e a possibilidade de o seguro virar a 4ª porta.
+- **`[A PREENCHER]` Se atende a frente bancária (golpe, empréstimo não pedido) e empresas como fornecedoras em consumo.** Muda os retratos E3 e o "dois lados" do consumidor.
+- **`[A PREENCHER]` No lado do profissional de saúde, o que exatamente ela atende** (defesa cível, contratos, prontuário, operadoras, processo ético). Muda o retrato C2 e a seção da página de saúde.
+- **`[A PREENCHER]` Canal para receber documentos de saúde antes da consulta.** Sustenta a objeção "posso mandar laudo pelo WhatsApp?" e a conformidade com a LGPD.
+- **`[A PREENCHER]` Certificado do título de especialista e data de inscrição na OAB.** Sustentam a objeção 8 ("especialista" e "mais de 15 anos").
+- **`[A PREENCHER]` Contrato de honorários escrito e forma de cobrança.** Sustentam as objeções 1 e 5.
+- **`[A PREENCHER]` Se a Jhuliana aceita dizer em público "atendo trabalhadores e empresas" e "pacientes e profissionais".** Muda a objeção 11 e as páginas de trabalhista e saúde.
+- **`[medir]` Volume de busca por área e cidade, e termos do lado da empresa e do profissional de saúde.** Hoje a ordem sai de variações de autocompletar e do Maps. O volume pode inverter trabalhista e saúde.
+- **`[medir]` Proporção de "não pode pagar" e "não sabe se precisa"** nas perguntas que chegarem pelo WhatsApp, sem guardar dado pessoal.
+- **Não pesquisado:** Instagram e LinkedIn dos concorrentes e dos indicadores; anúncios de saúde e seguros na Meta. Mudariam a sofisticação de saúde e o perfil de indicação.
+- **Divergência no briefing:** o Bloco 1 ainda diz que os encontros presenciais são em coworking ou café, e o Bloco 2 diz bairro Campinas, São José, com hora marcada. Usei o Bloco 2. A conversa principal deve corrigir o Bloco 1.
 - **Data da saída do escritório** `[A PREENCHER]`. Define quando o perfil de indicação pode ser trabalhado abertamente.

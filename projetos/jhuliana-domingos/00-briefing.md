@@ -9,7 +9,7 @@ Versão 1 — 02/12/2026. Aberto pela conversa principal a partir do pedido do R
 - **Nome público atual:** "Jhuliana Domingos - Advocacia e Consultoria Jurídica" no Google. FATO (Perfil da Empresa, lido em 02/12/2026).
 - **Nicho:** **generalista**, aberta a qualquer causa. Decisão do Rafael em 02/12/2026. Substitui o posicionamento de abril ("A Condominialista", direito imobiliário e condominial).
 - **Região:** Grande Florianópolis, com base em São José/SC. FATO (Rafael, 02/12/2026).
-- **Forma de atendimento:** online, por videochamada. Encontros presenciais acontecem em coworking ou café, sem escritório próprio aberto ao público. FATO (Rafael, 02/12/2026).
+- **Forma de atendimento:** online, por videochamada, ou presencial no bairro Campinas, em São José (SC), com hora marcada e endereço informado no agendamento. Sem escritório próprio aberto ao público. FATO (Rafael, 02/12/2026).
   - **Consequência no Google:** o perfil deve ser de "área de atendimento", com o endereço oculto e as cidades listadas (São José, Florianópolis, Palhoça, Biguaçu e outras a definir).
   - **Endereço de coworking:** só pode ser usado se ela tiver sala ou posto fixo com atendimento em horário comercial. Endereço virtual ou de café vai contra as regras do Google e pode levar à suspensão do perfil. PISTA (diretrizes do Perfil da Empresa; o `researcher` confere).
   - **Distância:** sem endereço visível, ela tende a aparecer menos em buscas do tipo "perto de mim". O peso passa a ficar nas avaliações, na categoria, na descrição, nas postagens e no site. SUPOSIÇÃO.
@@ -48,22 +48,39 @@ Versão 1 — 02/12/2026. Aberto pela conversa principal a partir do pedido do R
 
 ## Bloco 3 — Público
 
-Definido pelo `avatar-strategist` em 02/12/2026. Detalhes em `02-avatar.md`.
+Refeito pelo `avatar-strategist` em 02/12/2026 (versão 2), depois da exclusão de família e do `01-pesquisa/dossie-civel.md`. Detalhes em `02-avatar.md`. A versão 1 está em `02-avatar-v1-arquivo.md` e não vale mais.
 
-- **Atenção, em 02/12/2026:** família foi excluída pela cliente e as áreas cíveis (contratos, seguros, imobiliário, responsabilidade civil, saúde) entraram. As portas abaixo serão refeitas depois do `01-pesquisa/dossie-civel.md`.
-- **Quatro portas de público (versão anterior, a refazer):**
-  1. ~~família e herança~~ (excluída);
-  2. trabalhista (lado do trabalhador, a confirmar);
-  3. consumidor e banco;
-  4. imóveis, com condomínio como secundária e condicional às áreas que ela confirmar.
-- **Perfil de indicação:** colegas, contadores, corretores, síndicos e administradoras, pequenas empresas. O canal é o LinkedIn e o contato direto.
-- **Perfil "sensível a preço":** é filtro e conteúdo, não público. Quem não pode pagar é encaminhado à Defensoria ou a núcleo de prática jurídica. Quem "não sabe se precisa" recebe conteúdo informativo. Nada de gratuidade.
+- **Seis portas de público,** na ordem do dossiê cível:
+  1. imobiliário do dia a dia (aluguel dos dois lados, contrato de gaveta e regularização, compra na planta e distrato, vizinhança e condomínio);
+  2. "advogada civil em São José (SC)", a porta geral;
+  3. saúde, com dois retratos: o paciente ou familiar com problema no plano de saúde e o profissional de saúde que precisa de defesa ou contrato;
+  4. seguro que não paga (lado do segurado, condicional ao lado em que ela atua [A PREENCHER]);
+  5. consumidor;
+  6. trabalhista, com trabalhador e pequena empresa.
+- **Recomendação para site e conteúdo: quatro portas.** São elas: imobiliário (testar primeiro), advogada civil, saúde e trabalhista. Seguro, consumidor, contratos e indenização entram como páginas e séries dentro da porta civil. SUPOSIÇÃO apoiada nos dois dossiês.
+- **Imobiliário como porta de busca,** sem destacar o título de especialista na manchete. É a recomendação do `avatar-strategist` [decisão do Rafael].
+- **Saúde e trabalhista:** conteúdo neutro, que sirva aos dois lados. Conflito de interesse é controle interno, não tema de comunicação. Dizer em público "atendo trabalhadores e empresas" (e "pacientes e profissionais") é recomendação, a decidir pela Jhuliana [A PREENCHER].
+- **Perfil de indicação:**
+  - **Quem é:** corretores e imobiliárias, síndicos e administradoras, contadores, médicos e clínicas, pequenas empresas, corretores de seguros (se ela atuar pelo segurado) e colegas advogados, com troca natural porque ela encaminha família e sucessões.
+  - **Canal:** LinkedIn, contato direto e cartão.
+  - **Regras:** sem vantagem a quem indica e sem abordagem em massa.
+- **Perfil "sensível a preço":** é filtro, não público.
+  - Quem não pode pagar é encaminhado à Defensoria, a um núcleo de prática jurídica ou ao Juizado.
+  - Quem "não sabe se precisa" recebe conteúdo.
+  - O valor da consulta só é dito em conversa privada, a pedido.
 - **Consciência:**
   - Google com área e cidade: estágio 3.
   - Conteúdo pelo problema: estágio 2.
-- **Sofisticação:** alta em todas as portas. A diferenciação possível é forma de atendimento e identificação verificável.
-- **Objeção central:** confiança ("advogado de confiança", "alguém daqui"), mais do que preço.
-- **Previdenciário e criminal:** têm busca, mas ficam fora da vitrine. Entram como área atendida se ela atuar nelas [A PREENCHER].
+  - Indicadores: estágios 4 e 5.
+- **Sofisticação:**
+  - Imobiliário: 3.
+  - Civil: 3.
+  - Seguro: 2 a 3.
+  - Saúde: 4 na Ilha e mais baixa no continente.
+  - Consumidor e trabalhista: 4 a 5.
+  - Com as regras da OAB, sobram identificação verificável, experiência e forma de atendimento.
+- **Objeção central:** confiança, mais do que preço. As respostas permitidas se apoiam em fatos: retorno em até 24 horas úteis, atendimento presencial em Campinas, São José (SC), com hora marcada, e mais de 15 anos na área cível.
+- **Previdenciário e criminal:** só como "também atendo", sem página, categoria ou conteúdo. O parceiro não é citado.
 
 ## Bloco 4 — Mercado e concorrência
 
