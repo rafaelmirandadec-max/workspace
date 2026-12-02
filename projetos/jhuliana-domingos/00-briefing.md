@@ -8,7 +8,11 @@ Versão 1 — 02/12/2026. Aberto pela conversa principal a partir do pedido do R
 - **Especialista:** Jhuliana Blasius Domingos, OAB/SC 31.877. FATO (Rafael).
 - **Nome público atual:** "Jhuliana Domingos - Advocacia e Consultoria Jurídica" no Google. FATO (Perfil da Empresa, lido em 02/12/2026).
 - **Nicho:** **generalista**, aberta a qualquer causa. Decisão do Rafael em 02/12/2026. Substitui o posicionamento de abril ("A Condominialista", direito imobiliário e condominial).
-- **Região:** Grande Florianópolis, com atendimento em São José/SC. FATO (Rafael, 02/12/2026). Se terá endereço físico aberto ao público ou atendimento por área: [A PREENCHER].
+- **Região:** Grande Florianópolis, com base em São José/SC. FATO (Rafael, 02/12/2026).
+- **Forma de atendimento:** online, por videochamada. Encontros presenciais acontecem em coworking ou café, sem escritório próprio aberto ao público. FATO (Rafael, 02/12/2026).
+  - **Consequência no Google:** o perfil deve ser de "área de atendimento", com o endereço oculto e as cidades listadas (São José, Florianópolis, Palhoça, Biguaçu e outras a definir).
+  - **Endereço de coworking:** só pode ser usado se ela tiver sala ou posto fixo com atendimento em horário comercial. Endereço virtual ou de café vai contra as regras do Google e pode levar à suspensão do perfil. PISTA (diretrizes do Perfil da Empresa; o `researcher` confere).
+  - **Distância:** sem endereço visível, ela tende a aparecer menos em buscas do tipo "perto de mim". O peso passa a ficar nas avaliações, na categoria, na descrição, nas postagens e no site. SUPOSIÇÃO.
 - **Momento:** vai sair do escritório onde trabalha para atuar como autônoma. O briefing de abril cita Custódio & Junckes Advogados. PISTA, confirmar se é esse o escritório.
 - **Status:** pesquisa e posicionamento.
 - **Canal:** orgânico primeiro. Pago depois, dentro das regras da OAB.
