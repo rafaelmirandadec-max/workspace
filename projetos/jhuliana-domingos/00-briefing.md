@@ -95,7 +95,13 @@ Pesquisa local feita em 02/12/2026 pelo `researcher`. Detalhes em `01-pesquisa/d
     - **Hospedagem:** Full Funnel, que o Rafael vai configurar. Decisão de 02/12/2026.
     - **Construção:** site em HTML feito nesta conversa (Rafael, 02/12/2026), com código em `projetos/jhuliana-domingos/site/`.
     - **Ordem de produção:** posicionamento e voz (`brand-architect`), depois mapa de páginas e textos (`copywriter`), depois `revisor`, depois HTML. A identidade visual do Bloco 7 é a base do design.
-    - **Antes de publicar:** confirmar como a Full Funnel recebe HTML próprio (arquivo único, pasta com imagens, ou blocos de código colados no editor) [A PREENCHER].
+    - **Formato de entrega:** a Full Funnel aceita HTML colado num bloco de código. FATO (Rafael, 02/12/2026). Por isso:
+      - Cada página é um trecho autocontido, com CSS embutido e com escopo próprio para não brigar com o estilo da plataforma.
+      - Nada depende de `<head>`. Título, descrição e indexação de cada página são preenchidos nas configurações da página na Full Funnel.
+      - Imagens (logo, fotos) são enviadas para a biblioteca de mídia da Full Funnel e entram no código pelo endereço que ela gerar.
+      - **Fonte Argue:** não existe no Google Fonts. Para usar, é preciso enviar o arquivo da fonte (com licença para web) à Full Funnel. Caso contrário, o nome entra como imagem (logo) e os títulos usam uma serifa parecida do Google Fonts [A PREENCHER].
+      - Montserrat vem do Google Fonts.
+      - Testar se o bloco aceita `<script>` (menu no celular, botão de WhatsApp). O código deve funcionar mesmo sem script [A PREENCHER].
     - O ".adv.br" é exclusivo de advogados inscritos na OAB e reforça a credibilidade.
 - **Instagram:**
   - **Perfil novo,** decisão do Rafael em 02/12/2026. O @ será proposto pelo `brand-architect` a partir do nome da marca ("Jhuliana Domingos Advocacia"). Conferir se o @ está livre antes de fechar.
