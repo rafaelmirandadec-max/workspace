@@ -99,7 +99,7 @@ Pesquisa local feita em 02/12/2026 pelo `researcher`. Detalhes em `01-pesquisa/d
       - Cada página é um trecho autocontido, com CSS embutido e com escopo próprio para não brigar com o estilo da plataforma.
       - Nada depende de `<head>`. Título, descrição e indexação de cada página são preenchidos nas configurações da página na Full Funnel.
       - Imagens (logo, fotos) são enviadas para a biblioteca de mídia da Full Funnel e entram no código pelo endereço que ela gerar.
-      - **Fonte Argue:** não existe no Google Fonts. Para usar, é preciso enviar o arquivo da fonte (com licença para web) à Full Funnel. Caso contrário, o nome entra como imagem (logo) e os títulos usam uma serifa parecida do Google Fonts [A PREENCHER].
+      - **Fonte Argue:** não temos o arquivo (Rafael, 02/12/2026). O nome "Jhuliana Domingos" entra como imagem, no logo. Títulos em **Cormorant Garamond** (Google Fonts), serifa de alto contraste parecida com a Argue, em peso 500 ou 600 para ler bem no celular. Pode ser trocada se não agradar ao ver o site.
       - Montserrat vem do Google Fonts.
       - Testar se o bloco aceita `<script>` (menu no celular, botão de WhatsApp). O código deve funcionar mesmo sem script [A PREENCHER].
     - O ".adv.br" é exclusivo de advogados inscritos na OAB e reforça a credibilidade.
