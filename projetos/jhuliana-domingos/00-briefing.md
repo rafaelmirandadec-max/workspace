@@ -30,7 +30,21 @@ Versão 1 — 02/12/2026. Aberto pela conversa principal a partir do pedido do R
 
 ## Bloco 3 — Público
 
-[A PREENCHER pelo `avatar-strategist`.] Suposição de partida: pessoas da Grande Florianópolis com um problema jurídico concreto e urgente, que buscam no Google por causa + cidade (trabalhista, família, consumidor, previdenciário, imobiliário, inventário). O material de abril sobre síndicos e condôminos continua útil como uma das portas de entrada, já que é a experiência mais documentada dela.
+Definido pelo `avatar-strategist` em 02/12/2026. Detalhes em `02-avatar.md`.
+
+- **Quatro portas de público:**
+  1. família e herança (testar primeiro);
+  2. trabalhista (lado do trabalhador, a confirmar);
+  3. consumidor e banco;
+  4. imóveis, com condomínio como secundária e condicional às áreas que ela confirmar.
+- **Perfil de indicação:** colegas, contadores, corretores, síndicos e administradoras, pequenas empresas. O canal é o LinkedIn e o contato direto.
+- **Perfil "sensível a preço":** é filtro e conteúdo, não público. Quem não pode pagar é encaminhado à Defensoria ou a núcleo de prática jurídica. Quem "não sabe se precisa" recebe conteúdo informativo. Nada de gratuidade.
+- **Consciência:**
+  - Google com área e cidade: estágio 3.
+  - Conteúdo pelo problema: estágio 2.
+- **Sofisticação:** alta em todas as portas. A diferenciação possível é forma de atendimento e identificação verificável.
+- **Objeção central:** confiança ("advogado de confiança", "alguém daqui"), mais do que preço.
+- **Previdenciário e criminal:** têm busca, mas ficam fora da vitrine. Entram como área atendida se ela atuar nelas [A PREENCHER].
 
 ## Bloco 4 — Mercado e concorrência
 
