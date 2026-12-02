@@ -87,7 +87,7 @@ Pesquisa local feita em 02/12/2026 pelo `researcher`. Detalhes em `01-pesquisa/d
 
 - **Perfil da Empresa no Google:** categoria Advogado, 12 avaliações (nota 5,0), 2 fotos, horário até 18h.
   - **Problema:** o pino aparece no centro geográfico do Brasil (coordenadas próximas de -14,4 / -51,3) e o Maps não acha o perfil sem cidade na busca. É sinal de perfil sem endereço e sem área de atendimento bem definida, o que prejudica a busca local. FATO (leitura do Maps em 02/12/2026); a causa é SUPOSIÇÃO.
-  - **Telefone:** vai mudar (Rafael). O número atual não é registrado aqui.
+  - **Telefone:** vai mudar. O número novo ainda vai ser comprado; o Rafael ajusta depois (02/12/2026). No site, o código usa um marcador único (`WHATSAPP_NUMERO`) para a troca ser feita num lugar só. O número atual não é registrado aqui.
   - **Site atual:** acondominialista.com.br, vai ser substituído. Não abriu deste ambiente em 02/12/2026.
   - **Site novo:** jhulianadomingos.adv.br, decisão do Rafael em 02/12/2026.
     - O domínio foi registrado em 02/12/2026, está ativo e vence em 02/12/2027. FATO (RDAP do Registro.br).
