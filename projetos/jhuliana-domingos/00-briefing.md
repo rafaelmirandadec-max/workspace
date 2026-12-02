@@ -101,7 +101,7 @@ Pesquisa local feita em 02/12/2026 pelo `researcher`. Detalhes em `01-pesquisa/d
       - Imagens (logo, fotos) são enviadas para a biblioteca de mídia da Full Funnel e entram no código pelo endereço que ela gerar.
       - **Fonte Argue:** não temos o arquivo (Rafael, 02/12/2026). O nome "Jhuliana Domingos" entra como imagem, no logo. Títulos em **Cormorant Garamond** (Google Fonts), serifa de alto contraste parecida com a Argue, em peso 500 ou 600 para ler bem no celular. Pode ser trocada se não agradar ao ver o site.
       - Montserrat vem do Google Fonts.
-      - Testar se o bloco aceita `<script>` (menu no celular, botão de WhatsApp). O código deve funcionar mesmo sem script [A PREENCHER].
+      - O bloco aceita `<script>`. FATO (teste do Rafael, 02/12/2026). Menu no celular e botão de WhatsApp podem usar JavaScript leve. O conteúdo continua legível sem script.
     - O ".adv.br" é exclusivo de advogados inscritos na OAB e reforça a credibilidade.
 - **Instagram:**
   - **Perfil novo,** decisão do Rafael em 02/12/2026. O @ será proposto pelo `brand-architect` a partir do nome da marca ("Jhuliana Domingos Advocacia"). Conferir se o @ está livre antes de fechar.
