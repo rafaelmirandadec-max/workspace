@@ -1,13 +1,20 @@
 # Página 7 — Contato e agendamento
 
-Versão 1 · 02/12/2026 · @copywriter · Status: rascunho para o `revisor` e a aprovação da Jhuliana
+Versão 2 · 02/12/2026 · @copywriter · Status: correções do parecer aplicadas; segue para a aprovação da Jhuliana
+
+**O que mudou da versão 1 (parecer `revisoes/2026-12-02-site-textos.md`):**
+- B1: botão "Enviar mensagem pelo WhatsApp" (configuração e dois botões).
+- A11b: "O contato é pelo WhatsApp ou pelo e-mail."
+- A11c: saiu a frase "os honorários são combinados antes de qualquer passo", porque o uso de contrato escrito não está confirmado (decisão do Rafael de 02/12/2026).
+- A11: para quem não pode contratar advogado, a página traz só os links oficiais da Defensoria (Núcleo Regional de São José, portal sc.gov.br) e do Juizado (página da Comarca de São José, TJSC), sem telefone e sem pedir que a pessoa conte a situação financeira na mensagem. Marcador [CONFERIR] retirado.
+- A2: o prazo de retorno aparece no passo 2 e no rodapé. Saiu do topo e da chamada final.
 
 ## Configuração da página (Full Funnel)
 
 - **Endereço:** `/contato`
 - **Título SEO (49 caracteres):** Contato e agendamento | Advogada em São José (SC)
 - **Meta descrição (126 caracteres):** Como agendar sua consulta: WhatsApp, retorno em até 24 horas úteis, de segunda a sexta. Online ou presencial em São José (SC).
-- **Texto do botão:** Agendar consulta pelo WhatsApp
+- **Texto do botão:** Enviar mensagem pelo WhatsApp
 - **Mensagem pré-preenchida:** Olá! Vim pelo site, pela página de contato.
 
 Contagem feita à mão; conferir em Python antes de colar.
@@ -36,9 +43,9 @@ Sobretítulo: Jhuliana Domingos · Advogada · OAB/SC 31.877
 
 # Contato e agendamento
 
-O contato é pelo WhatsApp. Quem responde sou eu, em até 24 horas úteis, de segunda a sexta.
+O contato é pelo WhatsApp ou pelo e-mail. Quem responde sou eu.
 
-Botão: **Agendar consulta pelo WhatsApp**
+Botão: **Enviar mensagem pelo WhatsApp**
 
 E-mail: contato@jhulianadomingos.adv.br
 
@@ -59,7 +66,7 @@ A consulta pode ser online, por videochamada, ou presencial em Campinas, São Jo
 Depois de agendar, eu digo quais documentos enviar, e você manda por e-mail para contato@jhulianadomingos.adv.br. Peço só o necessário para a consulta.
 
 **5. Consulta**
-Ouço a situação, explico em linguagem simples os caminhos possíveis e o que cada um envolve. Se houver trabalho a contratar, os honorários são combinados antes de qualquer passo.
+Ouço a situação, explico em linguagem simples os caminhos possíveis e o que cada um envolve.
 
 ## [DOCUMENTOS E DADOS]
 
@@ -77,7 +84,12 @@ Link: Como eu trato os seus dados → `/politica-de-privacidade`
 
 **Família e sucessões.** Não atuo em divórcio, pensão, guarda nem inventário. Nesses casos, indico colegas da área.
 
-**Quando não é possível contratar advogado agora.** A Defensoria Pública e, em alguns casos, o Juizado Especial podem atender. Se for o seu caso, me diga na mensagem, e eu passo o contato oficial. [CONFERIR em fonte oficial antes de publicar: contato da Defensoria Pública de SC em São José (SC) e do Juizado Especial Cível da comarca.]
+**Quando não é possível contratar advogado agora.** A Defensoria Pública e, em alguns casos, o Juizado Especial podem atender. Os contatos oficiais estão nestas páginas:
+
+- Defensoria Pública de SC, Núcleo Regional de São José → `https://www.sc.gov.br/unidades-prestadoras/nucleo-regional-de-sao-jose-1899`
+- Juizado Especial Cível, na página da Comarca de São José do Tribunal de Justiça de SC → `https://www.tjsc.jus.br/comarcas/sao-jose`
+
+*(Nota de montagem, não publicar: links para os sites oficiais, sem telefone nem endereço copiados para a página. Páginas lidas pelo `revisor` em 02/12/2026. Abrir os dois links antes de publicar, para ver se continuam no ar.)*
 
 ## [ONDE ATENDO]
 
@@ -90,9 +102,9 @@ Online: por videochamada, para São José (SC), Florianópolis, Palhoça, Bigua�
 
 ## Para começar
 
-Mande um resumo do que aconteceu. Eu retorno em até 24 horas úteis, de segunda a sexta.
+Mande um resumo do que aconteceu.
 
-Botão: **Agendar consulta pelo WhatsApp**
+Botão: **Enviar mensagem pelo WhatsApp**
 
 ## [LINKS INTERNOS]
 
@@ -107,9 +119,10 @@ Ver `_comum.md`.
 ## Registro de conformidade
 
 - **Obrigatórios incluídos:** nome e OAB/SC 31.877 no sobretítulo e no rodapé.
-- **Verde:** processo de atendimento sem valor, sem forma de pagamento e sem gratuidade; "honorários combinados antes de qualquer passo" informa conduta, não valor; documentos pedidos só depois do agendamento; dado de saúde fora do primeiro contato (LGPD, art. 5º, II, conferido pelo `researcher`).
+- **Verde:** processo de atendimento sem valor, sem forma de pagamento e sem gratuidade; documentos pedidos só depois do agendamento; dado de saúde fora do primeiro contato (LGPD, art. 5º, II, conferido pelo `researcher`).
+- **Verde, depois do parecer:** Defensoria e Juizado por link oficial, sem critério de atendimento, telefone ou endereço na página (A11).
 - **Laranja:**
-  - **Defensoria e Juizado:** a frase não traz critério nem endereço. O contato só é passado depois de conferido em fonte oficial (avatar, seção 4).
+  - **Links oficiais:** podem mudar de endereço. Conferir na montagem e de tempos em tempos.
   - **"Online, para toda a Grande Florianópolis":** verdade enquanto ela atender essas cidades. Online, ela poderia atender de qualquer lugar; a página fica na região por coerência com a busca local.
-  - **"Os honorários são combinados antes de qualquer passo":** depende de ela usar proposta ou contrato escrito antes de começar `[A PREENCHER]`. Se não usar, a frase sai.
+  - **Honorários:** a frase saiu. Se ela confirmar que usa contrato de honorários escrito, pode voltar como "combinados por escrito, no contrato de honorários, antes de qualquer passo" (CED, art. 48, §1º, segundo o `revisor`), numa versão nova.
 - **Quem aprova:** Jhuliana Domingos, depois do `revisor`.
