@@ -74,6 +74,13 @@ Pesquisa local feita em 02/12/2026 pelo `researcher`. Detalhes em `01-pesquisa/d
 - **Google Maps:** quase todos têm nota de 4,8 a 5,0. O 10º colocado das buscas genéricas tem pelo menos 21 avaliações (São José), 40 (Florianópolis), 58 (Biguaçu) ou 92 (Palhoça). Nas buscas por área, há perfis de 1 a 10 avaliações no top 10. Em São José, família, inventário, consumidor e cível não têm dono claro. Ela não apareceu em nenhuma das 11 buscas e o perfil está sem endereço. FATO.
 - **Redes:** canais locais pequenos (até 2,4 mil inscritos), vários parados. Anúncios locais na Meta concentrados em previdenciário. Instagram e TikTok bloquearam a leitura de posts.
 - **O que o público elogia nos concorrentes:** tirar dúvidas, atenção e rapidez. A reclamação lida foi de robô no WhatsApp.
+- **Complemento cível** (`researcher`, 02/12/2026, detalhes em `01-pesquisa/dossie-civel.md`):
+  - **Palavra de busca:** o público busca "advogado civil", não "cível". FATO.
+  - **Imobiliário:** é a única área cível com busca nas quatro cidades. No Maps de São José, o 1º colocado tem 16 avaliações. FATO.
+  - **Plano de saúde:** tem busca só com Florianópolis. Os seis perfis dedicados ficam na Ilha, com 9 a 85 avaliações. Em São José não há nenhum. FATO.
+  - **Seguros, contratos e despejo:** sem busca local; a porta é conteúdo e site. FATO.
+  - **Portas recomendadas:** imobiliário do dia a dia, "advogada civil", plano de saúde e seguro. SUPOSIÇÃO.
+  - **Pendências:** de que lado ela atua em saúde e em seguros [A PREENCHER].
 
 ## Bloco 5 — Oferta
 
