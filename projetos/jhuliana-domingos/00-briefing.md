@@ -199,3 +199,7 @@ Estão marcadas acima com [A PREENCHER].
   - data de inscrição na OAB, que sustenta "mais de 15 anos";
   - certificado da especialização;
   - a frase dela sobre por que decidiu atender por conta própria.
+- **Atualização de 02/12/2026 (resposta da Jhuliana pelo Rafael):**
+  - **Inscrição na OAB/SC:** agosto de 2011. FATO. São 15 anos e 4 meses em dezembro de 2026, o que sustenta "mais de 15 anos de advocacia".
+  - **Especialização em Direito Imobiliário:** confirmada. FATO. Aparece só na formação (Sobre do site e LinkedIn), nunca em manchete, bio, Google ou cartão.
+  - **Por que atua por conta própria:** não há frase dela. A história de origem fica sem motivo declarado: "Hoje atendo por conta própria", sem "por isso" e sem explicação inventada.
