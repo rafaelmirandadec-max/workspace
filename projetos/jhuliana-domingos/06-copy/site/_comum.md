@@ -1,6 +1,8 @@
 # Textos comuns do site jhulianadomingos.adv.br
 
-Versão 1 · 02/12/2026 · @copywriter
+Versão 2 · 02/12/2026 · @copywriter
+**O que mudou da versão 1 (parecer `revisoes/2026-12-02-site-textos.md`):** B1, botão principal fixado em "Enviar mensagem pelo WhatsApp" e alternativa apagada; A2, regra de no máximo duas ocorrências do prazo de retorno por página de área (o rodapé conta como uma); rodapé com o ano 2027.
+
 Uso: blocos que se repetem em todas as páginas. Cada página aponta para cá com [MENU], [RODAPÉ] e [BOTÃO FLUTUANTE]. Nada daqui é publicado antes da saída do escritório (Dia D, janeiro de 2027).
 
 Base: `00-briefing.md` (com as decisões de 02/12/2026), `04-funil.md` seção 4.1, `05-voz.md` v2, `02-avatar.md` v2.1 e os dois pareceres em `revisoes/`.
@@ -12,7 +14,8 @@ Base: `00-briefing.md` (com as decisões de 02/12/2026), `04-funil.md` seção 4
 - **Identificação:** "Jhuliana Domingos, advogada, OAB/SC 31.877" aparece no topo (sobretítulo do [HERO]) e no rodapé de todas as páginas (CED, art. 44).
 - **Cidade:** sempre "São José (SC)" ou "Grande Florianópolis". Nunca "São José" sozinho, nem em lista de cidades.
 - **Palavra da área:** "advogada civil". "Cível" só na frase "mais de 15 anos de advocacia na área cível".
-- **Um botão só por página:** o de WhatsApp, sempre com o mesmo texto e a mesma cor. Links internos são navegação.
+- **Um botão só por página:** o de WhatsApp, sempre com o mesmo texto ("Enviar mensagem pelo WhatsApp") e a mesma cor. Links internos são navegação. Nunca "Agendar consulta" (Prov. 205, art. 3º, §1º, e art. 2º, VIII; parecer B1).
+- **Prazo de retorno ("em até 24 horas úteis"):** no máximo duas vezes por página de área, contando o rodapé como uma. A chamada final traz só a ação (parecer A2).
 - **Marcador do número:** `WHATSAPP_NUMERO`. Link no formato `https://wa.me/WHATSAPP_NUMERO?text=` seguido da mensagem da página, codificada para URL.
 - **Documentos do caso:** vão por e-mail (contato@jhulianadomingos.adv.br), só depois do agendamento. Documentos de saúde nunca pelo WhatsApp (Rafael, 02/12/2026).
 - **Seguros:** só dentro de Outras áreas civis, em texto neutro, sem página nem categoria própria (Rafael, 02/12/2026).
@@ -52,9 +55,9 @@ Se o cabeçalho já mostra o botão no celular, o flutuante pode ficar de fora. 
 
 ## [BOTÃO PRINCIPAL] (usado em todas as páginas)
 
-Texto do botão: **Agendar consulta pelo WhatsApp**
+Texto do botão: **Enviar mensagem pelo WhatsApp**
 
-Alternativa, se o `revisor` preferir uma chamada mais neutra (Prov. 205, art. 3º, §1º, que veda incitar a contratação): **Enviar mensagem pelo WhatsApp**. Escolher uma e usar a mesma em todo o site.
+O mesmo texto em todo o site: no botão principal e no flutuante. O cabeçalho fica "WhatsApp", por espaço.
 
 ---
 
@@ -87,7 +90,7 @@ Links: Início · Sobre · Contato · Política de privacidade
 
 As informações deste site são de caráter informativo e não substituem a análise de cada caso.
 
-© [A PREENCHER: ano de publicação] Jhuliana Domingos Advocacia
+© 2027 Jhuliana Domingos Advocacia
 
 ---
 

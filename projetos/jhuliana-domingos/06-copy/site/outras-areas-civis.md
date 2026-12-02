@@ -1,6 +1,13 @@
 # Página 5 — Outras áreas civis
 
-Versão 1 · 02/12/2026 · @copywriter · Status: rascunho para o `revisor` e a aprovação da Jhuliana
+Versão 2 · 02/12/2026 · @copywriter · Status: correções do parecer aplicadas; segue para a aprovação da Jhuliana
+
+**O que mudou da versão 1 (parecer `revisoes/2026-12-02-site-textos.md`):**
+- B1: botão "Enviar mensagem pelo WhatsApp" (configuração e dois botões). Resolve a contradição entre "Não sabe se o seu caso é desta área?" e "Agendar consulta".
+- B2: o topo não põe mais o trabalhista dentro do Direito Civil. A menção à página de saúde fica condicionada a ela estar no ar, com as duas versões abaixo.
+- A9: no Juizado, acrescentado que para recorrer é preciso advogado em qualquer valor (Lei 9.099, art. 41, §2º, conferido pelo `revisor`). Marcador [CONFERIR] retirado.
+- A10: a linha "Advogada. Faz diferença quando…" virou descritiva, no mesmo tom das linhas do Procon e do Juizado.
+- A10b: os dois subtítulos em itálico com voz de cliente viraram títulos informativos em 3ª pessoa.
 
 ## Configuração da página (Full Funnel)
 
@@ -9,7 +16,7 @@ Versão 1 · 02/12/2026 · @copywriter · Status: rascunho para o `revisor` e a 
 - **Meta descrição (114 caracteres):** Seguros, cobrança indevida, nome negativado, contrato descumprido e indenizações. Advogada civil em São José (SC).
 
 A meta do `04-funil.md` começava com "Seguro que não paga", que toma o lado do segurado. Troquei por "Seguros", neutro, conforme a decisão do Rafael de 02/12/2026.
-- **Texto do botão:** Agendar consulta pelo WhatsApp
+- **Texto do botão:** Enviar mensagem pelo WhatsApp
 - **Mensagem pré-preenchida:** Olá! Vim pelo site, pela página de outras áreas.
 
 Contagem feita à mão; conferir em Python antes de colar.
@@ -21,7 +28,7 @@ Contagem feita à mão; conferir em Python antes de colar.
 - **Etapa do funil:** etapa 1.
 - **Big idea:** o que faz uma advogada civil, respondido com os problemas que o público descreve na busca, e quando dá para resolver sem advogada.
 - **Ângulo:** franqueza ("nem todo problema precisa de processo", polaridade do `05-voz.md`, laranja), que responde as objeções 2 e 10 do avatar.
-- **Palavras do público usadas** (FATO, dossiês, autocompletar de 02/12/2026): "advogado civil o que faz", "bateram no meu carro e não querem pagar", "cobrança indevida", "nome sujo", "qual advogado cuida de indenização", "pequenas causas".
+- **Palavras do público usadas** (FATO, dossiês, autocompletar de 02/12/2026): "advogado civil o que faz", "cobrança indevida", "pequenas causas". "Bateram no meu carro e não querem pagar" e "nome sujo" deram origem aos subtítulos de Indenizações e Consumidor, agora reescritos em 3ª pessoa (parecer A10b).
 - **Seguros:** fica só nesta página, em texto neutro, sem página nem categoria própria (Rafael, 02/12/2026). O texto explica cobertura, sinistro e documentos, sem falar do lado do segurado nem do da seguradora.
 - **Suposição:** golpe bancário fica fora até ela confirmar a frente bancária `[A PREENCHER]`.
 - **Referências e checklist:** ver `_comum.md`.
@@ -38,9 +45,15 @@ Sobretítulo: Jhuliana Domingos · Advogada · OAB/SC 31.877
 
 # O que faz uma advogada civil
 
-O Direito Civil cuida das relações do dia a dia entre pessoas e empresas. Além de imóveis, plano de saúde e trabalhista, que têm páginas próprias, atuo em seguros, consumidor, contratos e indenizações, em São José (SC) e na Grande Florianópolis.
+*(Nota de montagem, não publicar: usar a versão A enquanto a página de saúde estiver no ar; a versão B se o site subir sem ela. Publicar só uma.)*
 
-Botão: **Agendar consulta pelo WhatsApp**
+**Versão A, com a página de saúde no ar:**
+O Direito Civil cuida das relações do dia a dia entre pessoas e empresas. Imóveis e plano de saúde têm páginas próprias. Aqui estão as outras áreas civis em que atuo: seguros, consumidor, contratos e indenizações, em São José (SC) e na Grande Florianópolis.
+
+**Versão B, sem a página de saúde:**
+O Direito Civil cuida das relações do dia a dia entre pessoas e empresas. Imóveis e aluguel têm página própria. Aqui estão as outras áreas civis em que atuo: seguros, consumidor, contratos e indenizações, em São José (SC) e na Grande Florianópolis.
+
+Botão: **Enviar mensagem pelo WhatsApp**
 
 ## [ÁREA: SEGUROS]
 
@@ -54,7 +67,7 @@ A apólice e as condições gerais definem o que está coberto, os prazos e as o
 
 ## Consumidor
 
-*Pagou a dívida e o nome continua sujo?*
+*Nome negativado depois de a dívida ser paga*
 
 Cobrança indevida, nome negativado por dívida paga ou que você não reconhece, produto com defeito e serviço contratado que não foi entregue.
 
@@ -72,7 +85,7 @@ Revisar antes de assinar serve para deixar claro o que cada lado deve fazer, em 
 
 ## Indenizações
 
-*Bateram no meu carro e não querem pagar. Qual advogado cuida de indenização?*
+*Batida de carro em que o outro motorista não quer pagar*
 
 Batida de carro, serviço malfeito que causou prejuízo, dano que a outra parte não assume. A responsabilidade civil define quem responde e pelo quê.
 
@@ -86,11 +99,9 @@ Nem todo problema precisa de processo. Às vezes uma reclamação formal, uma co
 
 **Procon.** Recebe reclamações de consumo e chama a empresa para responder. Serve para conflitos com empresas, não entre particulares.
 
-**Juizado Especial Cível.** Julga causas de menor valor e menor complexidade. Até 20 salários mínimos, a pessoa pode entrar sem advogado. Acima disso e até o limite do Juizado, é preciso advogado.
+**Juizado Especial Cível.** Julga causas de menor valor e menor complexidade. Até 20 salários mínimos, a pessoa pode entrar sem advogado. Acima disso e até o limite do Juizado, é preciso advogado. Para recorrer da sentença, é preciso advogado em qualquer valor.
 
-**Advogada.** Faz diferença quando o valor é maior, quando há contrato ou prova mais complexos, ou quando você quer entender os caminhos antes de decidir.
-
-[CONFERIR antes de publicar: limites do Juizado na Lei 9.099/1995, arts. 3º e 9º; atuação do Procon de São José (SC) no site oficial.]
+**Advogada.** É obrigatória no Juizado acima de 20 salários mínimos, no recurso e na Justiça comum. Também orienta antes de uma decisão, quando há contrato ou prova mais complexos.
 
 ## [TAMBÉM ATENDO]
 
@@ -116,7 +127,7 @@ Link: Veja o passo a passo → `/contato`
 
 Conte em poucas linhas o que aconteceu. Na resposta, eu digo se é um assunto em que atuo.
 
-Botão: **Agendar consulta pelo WhatsApp**
+Botão: **Enviar mensagem pelo WhatsApp**
 
 ## [LINKS INTERNOS]
 
@@ -131,12 +142,12 @@ Ver `_comum.md`.
 ## Registro de conformidade
 
 - **Obrigatórios incluídos:** nome e OAB/SC 31.877 no sobretítulo e no rodapé.
-- **Verde:** nenhuma promessa, valor ou caso; perguntas em itálico são buscas do público, não falas de clientes; "nem todo problema precisa de processo" conversa com o dever de desaconselhar lides temerárias (CED, art. 2º, parágrafo único, VII, conferido pelo `researcher`) e não incita o litígio (Prov. 205, art. 3º, §1º).
+- **Verde:** nenhuma promessa, valor ou caso; subtítulos em itálico em 3ª pessoa, sem voz de cliente e sem pergunta ao leitor (A10b); "nem todo problema precisa de processo" conversa com o dever de desaconselhar lides temerárias (CED, art. 2º, parágrafo único, VII, conferido pelo `researcher`) e não incita o litígio (Prov. 205, art. 3º, §1º).
+- **Verde, depois do parecer:** limites do Juizado e recurso com advogado (Lei 9.099/1995, arts. 3º, 9º e 41, §2º); "Na resposta, eu digo se é um assunto em que atuo" (dizer se é área dela não é analisar o caso); linha da advogada descritiva (A10); trabalhista fora da frase sobre Direito Civil (B2).
 - **Laranja:**
   - **Seguros:** escrito neutro, sem lado (decisão do Rafael). Se depois ela confirmar que atua só pelo segurado e quiser dizer isso, a seção é reescrita e volta ao `revisor`.
-  - **Procon e Juizado:** limites escritos de memória (Lei 9.099/1995, arts. 3º e 9º: até 40 salários mínimos no Juizado; sem advogado até 20). O `revisor` confere antes de publicar.
-  - **"Na resposta, eu digo se é um assunto em que atuo":** dizer se é área dela não é analisar o caso. O `revisor` confere se a frase não sugere orientação gratuita pelo WhatsApp.
-  - **"Advogada. Faz diferença quando…":** informa quando procurar advogada, sem citar colegas. O `revisor` confere se lê como persuasão (Prov. 205, art. 3º, §1º).
+  - **"É obrigatória […] na Justiça comum":** regra geral da capacidade postulatória, na direção dada pelo `revisor`; não conferi o artigo (Estatuto da Advocacia e CPC). A frase não cita artigo.
+  - **Versão A ou B do topo:** depende de a página de saúde estar no ar.
   - **"Também atendo previdenciário e criminal":** só enquanto ela atuar em cada caso.
-- **Artigos citados de memória, não conferidos:** Lei 9.099/1995, arts. 3º e 9º.
+- **Artigos em que o texto se apoia:** Lei 9.099/1995, arts. 3º, 9º e 41, §2º, conferidos pelo `revisor` no Planalto em 02/12/2026; não reconferidos por mim. A página não cita número de artigo.
 - **Quem aprova:** Jhuliana Domingos, depois do `revisor`.

@@ -1,13 +1,23 @@
 # Página 6 — Sobre
 
-Versão 1 · 02/12/2026 · @copywriter · Status: rascunho para o `revisor` e a aprovação da Jhuliana
+Versão 2 · 02/12/2026 · @copywriter · Status: correções do parecer aplicadas; segue para a aprovação da Jhuliana
+
+**O que mudou da versão 1 (parecer `revisoes/2026-12-02-site-textos.md`):**
+- B1: botão "Enviar mensagem pelo WhatsApp" (configuração e dois botões).
+- Formação: a linha da graduação com UNIVALI saiu (não confirmada); a pós-graduação ficou só "Especialização em Direito Imobiliário", sem instituição e ano (decisão do Rafael de 02/12/2026).
+- Cadastro Nacional dos Advogados: link https://cna.oab.org.br/ conferido pelo `revisor`; marcador [CONFERIR] retirado.
+- Dois lados: a linha condicional sobre trabalhadores, empresas, pacientes e clínicas saiu (decisão do Rafael de 02/12/2026).
+- A10c: "Respondo às mensagens", com crase.
+- A10d: chamada final "Para falar comigo", no lugar de "Quer conversar sobre o seu caso?".
+- A10e: tirado "Você fala direto comigo", que repetia a frase do topo.
+- A2: chamada final sem o prazo de retorno (fica em "Como eu atendo" e no rodapé).
 
 ## Configuração da página (Full Funnel)
 
 - **Endereço:** `/sobre`
 - **Título SEO (50 caracteres):** Sobre Jhuliana Domingos, advogada em São José (SC)
 - **Meta descrição (129 caracteres):** Advogada civil, OAB/SC 31.877, com mais de 15 anos de advocacia na área cível. Atendimento online ou presencial em São José (SC).
-- **Texto do botão:** Agendar consulta pelo WhatsApp
+- **Texto do botão:** Enviar mensagem pelo WhatsApp
 - **Mensagem pré-preenchida:** Olá! Vim pelo site, pela página Sobre.
 
 A mensagem muda em relação ao `04-funil.md` ("Olá! Vim pelo site e gostaria de agendar uma consulta.", igual à do Início) para que a origem desta página possa ser separada na planilha. Contagem feita à mão; conferir em Python antes de colar.
@@ -19,9 +29,9 @@ A mensagem muda em relação ao `04-funil.md` ("Olá! Vim pelo site e gostaria d
 - **Etapa do funil:** apoio à etapa 1. É a página de conferência.
 - **Big idea:** fatos que a pessoa consegue conferir, na ordem, e o jeito de atender dito em primeira pessoa.
 - **Ângulo:** identificação verificável (OAB, ano de inscrição, consulta pública) mais forma de atendimento (objeções 3, 6 e 8 do avatar).
-- **Fatos usados, na ordem certa** (briefing, atualização de 02/12/2026): formação em Direito (UNIVALI, PISTA); inscrição na OAB/SC nº 31.877 em agosto de 2011 (FATO); mais de 15 anos de advocacia na área cível (FATO, sustentado pela inscrição); título de especialista em Direito Imobiliário (FATO, confirmado; instituição e ano não informados); atuação por conta própria a partir de janeiro de 2027 (FATO).
+- **Fatos usados, na ordem certa** (briefing, atualização de 02/12/2026): inscrição na OAB/SC nº 31.877 em agosto de 2011 (FATO); mais de 15 anos de advocacia na área cível (FATO, sustentado pela inscrição); título de especialista em Direito Imobiliário (FATO, confirmado; instituição e ano não informados); atuação por conta própria a partir de janeiro de 2027 (FATO).
 - **O que não entra:** motivo para atuar por conta própria (não há frase dela; decisão de 02/12/2026); a frase "aprendi que quem tem um problema jurídico quer, antes de tudo, entender…" do `05-voz.md`, que estava marcada para ela confirmar e trocar pelas palavras dela, e cuja publicação sem validação está em vermelho; escritório anterior, colegas, copywriting.
-- **Marcadores pendentes:** confirmar UNIVALI (curso, campus, ano); instituição e ano da especialização; endereço da consulta pública do Cadastro Nacional dos Advogados.
+- **Fora por decisão de 02/12/2026:** UNIVALI (PISTA, não confirmada) e instituição e ano da especialização. Se ela mandar o certificado depois, a linha pode ganhar esses dados numa versão nova.
 - **Referências e checklist:** ver `_comum.md`. Modelo de estrutura: o rodapé com registro da ficha `alice-plano-pme.md`, trazido para o corpo da página como bloco de fatos.
 
 ---
@@ -42,13 +52,13 @@ Sou advogada civil, inscrita na OAB de Santa Catarina desde agosto de 2011. São
 
 Hoje atendo por conta própria, online ou presencialmente em Campinas, São José (SC), com hora marcada. Quem me procura fala comigo do primeiro contato ao fim do trabalho.
 
-Botão: **Agendar consulta pelo WhatsApp**
+Botão: **Enviar mensagem pelo WhatsApp**
 
 ## [COMO EU ATENDO]
 
 ## Como eu atendo
 
-Você fala direto comigo. Respondo as mensagens em até 24 horas úteis, de segunda a sexta.
+Respondo às mensagens em até 24 horas úteis, de segunda a sexta.
 
 Na consulta, ouço a situação e explico em linguagem simples os caminhos possíveis e o que cada um envolve.
 
@@ -70,8 +80,6 @@ Também atendo previdenciário e criminal.
 
 Não atuo em família e sucessões; nesses casos, indico colegas da área.
 
-[SE A JHULIANA APROVAR, acrescentar uma linha: "No trabalhista, atendo trabalhadores e empresas. Na saúde, pacientes e famílias, e também profissionais e clínicas." Dito uma vez, sem virar argumento.]
-
 ## [FORMAÇÃO E REGISTRO]
 
 ## Formação e registro
@@ -79,11 +87,9 @@ Não atuo em família e sucessões; nesses casos, indico colegas da área.
 *(Bloco separado da lista de áreas, de propósito. O título de especialista fica em linha própria, para não ser lido como especialidade nas outras áreas.)*
 
 **Inscrição:** OAB/SC nº 31.877, desde agosto de 2011.
-Link: Consultar a inscrição no Cadastro Nacional dos Advogados → [CONFERIR o endereço antes de publicar: cna.oab.org.br]
+Link: Consultar a inscrição no Cadastro Nacional dos Advogados → `https://cna.oab.org.br/`
 
-**Graduação:** Direito, UNIVALI [CONFIRMAR curso, campus e ano].
-
-**Pós-graduação:** Especialista em Direito Imobiliário, [A PREENCHER: instituição e ano, conforme o certificado].
+**Pós-graduação:** Especialização em Direito Imobiliário.
 
 ## [ONDE ATENDO]
 
@@ -93,11 +99,11 @@ Presencial em Campinas, São José (SC), com hora marcada. Online, por videocham
 
 ## [CHAMADA WHATSAPP]
 
-## Quer conversar sobre o seu caso?
+## Para falar comigo
 
-Mande um resumo pelo WhatsApp. Eu retorno em até 24 horas úteis, de segunda a sexta.
+Mande um resumo em poucas linhas pelo WhatsApp.
 
-Botão: **Agendar consulta pelo WhatsApp**
+Botão: **Enviar mensagem pelo WhatsApp**
 
 ## [LINKS INTERNOS]
 
@@ -114,10 +120,9 @@ Ver `_comum.md`.
 - **Obrigatórios incluídos:** nome e OAB/SC 31.877 no sobretítulo, no bloco de registro e no rodapé.
 - **Verde:** fatos com fonte; "hoje atendo por conta própria" sem motivo e sem contraste (pareceres B1 e A5); "você fala direto comigo", "informo cada etapa" e retorno em até 24 horas úteis, enquanto forem verdade; nenhuma menção ao escritório atual ou anterior, a colegas ou a copywriting.
 - **Laranja:**
-  - **"Especialista em Direito Imobiliário":** permitido como título acadêmico (CED, art. 44, §1º; Prov. 205, art. 3º, III), em linha própria e separado das áreas. Só publicar com instituição e ano conferidos no certificado.
+  - **"Especialização em Direito Imobiliário":** título acadêmico (CED, art. 44, §1º; Prov. 205, art. 3º, III), em linha própria e separado das áreas, sem instituição e ano por decisão do Rafael. O título confirmado no briefing precisa ser "verdadeiro e comprovável quando solicitado pela Ordem" (Prov. 205, art. 4º, §1º, conforme o `revisor`): a Jhuliana deve ter o certificado em mãos. O parecer recomendava publicar só com o certificado conferido; essa conferência não foi feita.
   - **"Seguros" na lista de áreas:** área declarada por ela, citada sem lado (decisão do Rafael de 02/12/2026: seguros só como item neutro, sem página nem categoria própria).
   - **"Também atendo previdenciário e criminal":** só enquanto ela atuar em cada caso.
-  - **Linha dos dois lados:** depende da decisão dela.
 - **Vermelho:** publicar a frase central da história sem validação dela (não incluída aqui); publicar antes da saída do escritório.
 - **Artigos citados:** CED, art. 44, §1º; Prov. 205, art. 3º, III. Conferidos pelo `revisor` em 02/12/2026, não reconferidos por mim.
 - **Quem aprova:** Jhuliana Domingos, depois do `revisor`.

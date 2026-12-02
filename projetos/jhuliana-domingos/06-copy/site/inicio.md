@@ -1,14 +1,20 @@
 # Página 1 — Início
 
-Versão 1 · 02/12/2026 · @copywriter · Status: rascunho para o `revisor` e a aprovação da Jhuliana
+Versão 2 · 02/12/2026 · @copywriter · Status: correções do parecer aplicadas; segue para a aprovação da Jhuliana
+
+**O que mudou da versão 1 (parecer `revisoes/2026-12-02-site-textos.md`):**
+- B1: botão "Enviar mensagem pelo WhatsApp" (configuração e dois botões); mensagem pronta "Olá! Vim pelo site, pela página inicial."
+- A3: resposta "A consulta é cobrada?" sem o compromisso de mandar o valor a todos.
+- A4: "Quem responde às mensagens?", com crase e sem a frase repetida.
+- A2: chamada final sem o prazo de retorno (fica em "Como funciona" e no rodapé).
 
 ## Configuração da página (Full Funnel)
 
 - **Endereço:** `/`
 - **Título SEO (51 caracteres):** Advogada civil em São José (SC) | Jhuliana Domingos
 - **Meta descrição (148 caracteres):** Advogada civil em São José (SC), OAB/SC 31.877. Imóveis, contratos, saúde, seguros, consumidor e trabalhista. Online ou presencial com hora marcada.
-- **Texto do botão:** Agendar consulta pelo WhatsApp
-- **Mensagem pré-preenchida:** Olá! Vim pelo site e gostaria de agendar uma consulta.
+- **Texto do botão:** Enviar mensagem pelo WhatsApp
+- **Mensagem pré-preenchida:** Olá! Vim pelo site, pela página inicial.
 
 Contagem feita à mão, caractere por caractere, com espaços e pontuação; letra acentuada conta como um. Conferir em Python antes de colar (o `wc -m` deste ambiente conta bytes, segundo o `revisor`).
 
@@ -41,7 +47,7 @@ Mais de 15 anos de advocacia na área cível. Você fala direto comigo, e eu exp
 
 Atendimento online ou presencial em Campinas, São José (SC), com hora marcada.
 
-Botão: **Agendar consulta pelo WhatsApp**
+Botão: **Enviar mensagem pelo WhatsApp**
 
 ## [LISTA DE ÁREAS]
 
@@ -118,18 +124,18 @@ Sim. A consulta online é por videochamada, com hora marcada. Se preferir, tamb�
 Na primeira mensagem, basta um resumo. Depois de agendar, eu digo quais documentos enviar por e-mail, para chegar à consulta já sabendo do que se trata.
 
 **A consulta é cobrada?**
-Sim. É um atendimento profissional. Eu informo o valor pelo WhatsApp, antes de agendar.
+Sim. É um atendimento profissional. O valor é informado em conversa privada, para quem perguntar.
 
-**Quem responde as mensagens?**
-Sou eu. Quem lê e responde a sua mensagem é a própria advogada.
+**Quem responde às mensagens?**
+Sou eu, a própria advogada.
 
 ## [CHAMADA WHATSAPP]
 
 ## Conte em poucas linhas o que aconteceu
 
-Eu retorno em até 24 horas úteis, de segunda a sexta, e explico como funciona a consulta.
+Um resumo basta. Na resposta, eu explico como funciona a consulta.
 
-Botão: **Agendar consulta pelo WhatsApp**
+Botão: **Enviar mensagem pelo WhatsApp**
 
 ## [RODAPÉ]
 
@@ -141,10 +147,10 @@ Ver `_comum.md`.
 
 - **Obrigatórios incluídos:** nome e OAB/SC 31.877 no sobretítulo e no rodapé (CED, art. 44).
 - **Verde:** "advogada civil"; "mais de 15 anos de advocacia na área cível" (inscrição de agosto de 2011, briefing); "você fala direto comigo" e "eu mesma atendo cada caso", enquanto forem verdade na operação; "explico cada etapa"; "retorno em até 24 horas úteis, de segunda a sexta", enquanto for cumprido; linhas de escopo.
+- **Verde, depois do parecer:** "A consulta é cobrada? Sim… O valor é informado em conversa privada, para quem perguntar." (A3: afasta a gratuidade e segue a decisão do briefing de só dizer o valor a pedido); botão "Enviar mensagem pelo WhatsApp" (B1).
 - **Laranja:**
-  - **"A consulta é cobrada? Sim… Eu informo o valor pelo WhatsApp."** Não traz valor nem gratuidade; o `revisor` confere se a frase esbarra no Prov. 205, art. 3º, I (o `04-funil.md` já marcou laranja).
   - **"Também atendo previdenciário e criminal":** só enquanto ela atuar em cada caso.
-  - **Botão "Agendar consulta":** ver alternativa em `_comum.md`.
+  - **"Eu mesma atendo cada caso":** vale também nos casos de previdenciário e criminal feitos com o parceiro, enquanto ela atuar neles (A5).
 - **Vermelho:** publicar antes da saída do escritório.
 - **Artigos citados:** CED, arts. 43 e 44; Prov. 205, arts. 3º (I, IV e §1º) e 6º. Conferidos no texto oficial pelo `revisor` em 02/12/2026 (pareceres em `revisoes/`); não reconferidos por mim.
 - **Quem aprova:** Jhuliana Domingos, depois do `revisor`.
