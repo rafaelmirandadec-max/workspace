@@ -129,7 +129,7 @@ Cada etapa traz: o ativo, o objetivo único, o próximo passo, a métrica e quem
 - **Ativo:** modelo de primeira resposta (`05-voz.md`, seção 7), escrito por ela, com o acréscimo de saúde quando for o caso.
 - **Objetivo único:** entender em poucas linhas o que aconteceu e dizer se é caso para consulta com ela.
 - **Três saídas:**
-  - **É caso dela:** explica como funciona a consulta e oferece horários. Se a pessoa perguntar o valor, usa a resposta-padrão de preço (só em conversa privada).
+  - **É caso dela:** explica como funciona a consulta e oferece horários. Se a pessoa perguntar o valor, ela responde na hora, na conversa privada. O valor não entra em nenhum modelo, peça ou texto do projeto: o campo fica em branco e quem preenche é ela (decisão registrada no briefing).
   - **É família e sucessões:** diz que não atua e indica colega.
   - **Não pode pagar:** indica Defensoria, núcleo de prática jurídica ou Juizado, depois de conferidos em fonte oficial os critérios e endereços (avatar, seção 4).
 - **Limite:** não analisa o caso por mensagem e não pede laudo, exame ou diagnóstico nessa fase.
@@ -238,7 +238,7 @@ Cada etapa traz: o ativo, o objetivo único, o próximo passo, a métrica e quem
   5. **Como funciona o atendimento:** versão curta, com link para Contato.
   6. **Perguntas curtas:** "Contrato de aluguel precisa de advogado?", "Despejo demora quanto tempo?" (resposta: depende das etapas e do caso, sem prazo prometido).
   7. **Rodapé.**
-- **Título de especialista:** não aparece nesta página, por decisão de 02/12 (não é manchete). Fica na página Sobre, em linha própria, depois de conferido o certificado.
+- **Título de especialista:** não aparece nesta página, por decisão de 02/12 (não é manchete). Fica só na formação, na página Sobre, em linha própria (título confirmado pela Jhuliana).
 - **Chamada para ação:** Agendar consulta pelo WhatsApp. Texto pronto: "Olá! Vim pelo site, pela página de imóveis."
 - **Links internos:** Início, Outras áreas civis (contratos), Contato, Sobre.
 
@@ -307,8 +307,8 @@ Cada etapa traz: o ativo, o objetivo único, o próximo passo, a métrica e quem
 - **Meta descrição (129):** Advogada civil, OAB/SC 31.877, com mais de 15 anos de advocacia na área cível. Atendimento online ou presencial em São José (SC).
 - **Seções, na ordem:**
   1. **Foto 1** (na mesa, sem legenda de "meu escritório") ou foto nova.
-  2. **A história curta**, na versão validada por ela (`05-voz.md`, seção 4). Sem escritório anterior, sem contraste.
-  3. **Fatos:** OAB/SC 31.877 (com link para a consulta pública do Cadastro Nacional dos Advogados `[conferir o endereço]`), formação `[confirmar UNIVALI]`, "Especialista em Direito Imobiliário" em linha própria, na formação, só com o certificado conferido.
+  2. **A história curta**, a partir da versão de `05-voz.md`, seção 4, **sem motivo para atuar por conta própria**: ela não tem essa frase, então o texto diz só o que ela faz e como atende. Sem escritório anterior, sem contraste.
+  3. **Fatos:** OAB/SC 31.877, inscrita desde agosto de 2011 (com link para a consulta pública do Cadastro Nacional dos Advogados `[conferir o endereço]`); formação `[confirmar UNIVALI]`; "Especialista em Direito Imobiliário" só na formação, em linha própria, separada da lista de áreas.
   4. **Como eu atendo:** fala direto com ela, explica cada etapa, retorno em até 24 horas úteis.
   5. **Em que atuo e o que não atendo.**
   6. **Rodapé.**
