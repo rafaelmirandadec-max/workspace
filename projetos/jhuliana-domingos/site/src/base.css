@@ -151,6 +151,11 @@
   background: var(--cobre); -webkit-background-clip: text; background-clip: text; color: transparent; margin-bottom: 12px;
 }
 
+.jd .jd-etapas--3 { grid-template-columns: repeat(3, 1fr); }
+.jd .jd-etapas--5 { grid-template-columns: repeat(5, 1fr); }
+.jd .jd-etapas h3 { font-size: 23px; }
+@media (max-width: 1060px) { .jd .jd-etapas--5 { grid-template-columns: repeat(3, 1fr); } }
+
 /* Duas colunas com foto */
 .jd .jd-dupla { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; align-items: center; }
 .jd .jd-foto-simples img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--raio); }
@@ -202,12 +207,12 @@
   .jd .jd-hero__grade, .jd .jd-dupla { grid-template-columns: 1fr; gap: 36px; }
   .jd .jd-foto-arco { margin: 0 auto; max-width: 320px; }
   .jd .jd-cartoes { grid-template-columns: 1fr; }
-  .jd .jd-etapas { grid-template-columns: 1fr 1fr; }
+  .jd .jd-etapas, .jd .jd-etapas--3, .jd .jd-etapas--5 { grid-template-columns: 1fr 1fr; }
   .jd .jd-rodape__grade { grid-template-columns: 1fr; gap: 28px; }
   .jd .jd-flutuante { display: inline-flex; }
 }
 @media (max-width: 520px) {
-  .jd .jd-etapas { grid-template-columns: 1fr; }
+  .jd .jd-etapas, .jd .jd-etapas--3, .jd .jd-etapas--5 { grid-template-columns: 1fr; }
   .jd .jd-botao { width: 100%; justify-content: center; }
   .jd .jd-topo .jd-botao { width: auto; }
 }
@@ -237,3 +242,5 @@
 .jd .jd-texto ul { margin: 12px 0; }
 .jd .jd-texto ul li { position: relative; padding-left: 20px; margin-top: 6px; }
 .jd .jd-texto ul li::before { content: ""; position: absolute; left: 2px; top: .7em; width: 6px; height: 6px; border-radius: 50%; background: var(--cobre-1); }
+.jd .jd-container.jd-texto { max-width: var(--max); }
+.jd .jd-container.jd-texto > * { max-width: 760px; }
