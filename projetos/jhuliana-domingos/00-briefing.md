@@ -186,3 +186,14 @@ Clientes por mês, honorário médio, verba e prazo: [A PREENCHER].
 ## Pendências
 
 Estão marcadas acima com [A PREENCHER].
+
+## Decisões de 02/12/2026 (Rafael aceitou as recomendações)
+
+- **Imóveis é a primeira porta,** com a primeira página por área do site e uma categoria secundária no Google. O título de especialista não aparece na manchete.
+- **Nome no Google:** "Jhuliana Domingos Advocacia", igual ao logo.
+- **Atuação dos dois lados em saúde e trabalhista:** a comunicação é neutra e informativa. A frase pública sobre atender os dois lados segue o `05-voz.md` v2.
+- **Seguros:** continua página e conteúdo dentro de "outras áreas civis", sem ser porta principal, até saber se ela trabalhou defendendo seguradoras no escritório atual [A PREENCHER].
+- **Ainda pendentes com a Jhuliana, e travam a publicação, não a produção:**
+  - data de inscrição na OAB, que sustenta "mais de 15 anos";
+  - certificado da especialização;
+  - a frase dela sobre por que decidiu atender por conta própria.
