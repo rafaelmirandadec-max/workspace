@@ -121,6 +121,10 @@ Pesquisa local feita em 02/12/2026 pelo `researcher`. Detalhes em `01-pesquisa/d
   - **Paleta:** marrom quase preto #22100E, off-white #F4F3F2 e cobre em gradiente. O código do cobre não está no manual [A PREENCHER com a designer].
   - **Tipografia:** Argue no nome e Montserrat no apoio.
   - **Atributos declarados no manual:** sofisticação, gradiente, modernidade, delicadeza.
+- **Fotos recebidas** (Rafael, 02/12/2026). Ficam fora do repositório, numa pasta de rascunho da sessão; para o site, sobem para a mídia da Full Funnel.
+  - **Foto 1, na mesa:** 1080×1080, blazer vinho, joias douradas, mão no queixo, mesa com computador, fundo desfocado. Boa para "Sobre" e foto de perfil. É um ambiente de trabalho comum; não deve ser legendada como "meu escritório" (Provimento 205, art. 6º).
+  - **Foto 2, retrato em pé:** 1080×1350, fundo escuro. É um post antigo do @acondominialista, com texto de condomínio por cima. **Precisamos do arquivo original sem texto.**
+  - **Avaliação** (SUPOSIÇÃO): fotos profissionais e coerentes com a paleta, porque o vinho conversa com o marrom e o cobre. As duas têm expressão séria e luz baixa, o que passa autoridade, mas pouca proximidade. Falta ao menos uma foto com expressão aberta ou sorriso leve, em luz mais clara, para a página inicial e o Google.
 - **Linha "COPYWRITER":** existe uma segunda linha da marca, com o mesmo monograma e "COPYWRITER" no lugar de "ADVOCACIA". A publicidade da advocacia não pode ser feita junto com outra atividade (Código de Ética da OAB). As duas marcas devem ficar em perfis, site e materiais separados. Confirmar na revisão de conformidade.
 - **Ponto a avaliar:** o visual é escuro, cobre e de ar sofisticado. Pode soar caro para parte do público generalista (trabalhista, consumidor, previdenciário). SUPOSIÇÃO, a ser avaliada pelo `brand-architect` no tom de voz e nas fotos, sem mexer no logo.
 - **Tom de abril:** 70% formal, 75% sério, 65% acessível, "autoridade sem arrogância". PISTA, revisado abaixo.
