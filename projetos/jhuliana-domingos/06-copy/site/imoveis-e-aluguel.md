@@ -80,7 +80,7 @@ Leve o que tiver. Na consulta, eu digo se falta alguma coisa.
 - Conversas importantes por WhatsApp ou e-mail
 - Convenção e regimento interno, se o assunto for condomínio
 
-Depois de agendar, eu digo por onde enviar.
+Depois de agendar, você envia os documentos por e-mail.
 
 ## [QUANDO NÃO É COMIGO]
 

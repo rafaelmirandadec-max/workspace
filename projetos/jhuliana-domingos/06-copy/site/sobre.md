@@ -115,7 +115,7 @@ Ver `_comum.md`.
 - **Verde:** fatos com fonte; "hoje atendo por conta própria" sem motivo e sem contraste (pareceres B1 e A5); "você fala direto comigo", "informo cada etapa" e retorno em até 24 horas úteis, enquanto forem verdade; nenhuma menção ao escritório atual ou anterior, a colegas ou a copywriting.
 - **Laranja:**
   - **"Especialista em Direito Imobiliário":** permitido como título acadêmico (CED, art. 44, §1º; Prov. 205, art. 3º, III), em linha própria e separado das áreas. Só publicar com instituição e ano conferidos no certificado.
-  - **"Seguros" na lista de áreas:** área declarada por ela. Se o lado em seguros trouxer restrição, a linha sai.
+  - **"Seguros" na lista de áreas:** área declarada por ela, citada sem lado (decisão do Rafael de 02/12/2026: seguros só como item neutro, sem página nem categoria própria).
   - **"Também atendo previdenciário e criminal":** só enquanto ela atuar em cada caso.
   - **Linha dos dois lados:** depende da decisão dela.
 - **Vermelho:** publicar a frase central da história sem validação dela (não incluída aqui); publicar antes da saída do escritório.

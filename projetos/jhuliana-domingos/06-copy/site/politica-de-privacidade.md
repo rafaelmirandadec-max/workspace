@@ -19,7 +19,7 @@ Contagem feita à mão; conferir em Python antes de colar.
 - **Nível de consciência:** não se aplica. É documento de transparência, não de conversão.
 - **Etapa do funil:** apoio às etapas 2 a 4 (WhatsApp, documentos).
 - **Big idea:** dizer com verdade o que acontece com os dados, sem prometer o que a operação não faz (`04-funil.md`, etapa 4).
-- **Regra de escrita:** linguagem simples, primeira pessoa, frases curtas. Cada item que depende de uma escolha dela está `[A PREENCHER]`. Não chutei ferramenta, prazo nem e-mail.
+- **Regra de escrita:** linguagem simples, primeira pessoa, frases curtas. E-mail, canal de documentos e prazo de guarda vêm da decisão do Rafael de 02/12/2026. Ficam `[A PREENCHER]` só as ferramentas (provedor de e-mail, armazenamento, estatística, cookies) e a data de publicação. Não chutei nenhuma ferramenta.
 - **Artigos da LGPD:** conferidos por mim no Planalto em 02/12/2026 (Lei 13.709/2018, arts. 7º, II, V, VI e IX; 11, II, "a" e "d"; 18; 41). A Resolução CD/ANPD nº 2/2022 (agentes de pequeno porte e encarregado) **não** foi conferida; por isso a política fala em "canal de contato" e não afirma dispensa de encarregado.
 - **Referências e checklist:** não se aplicam.
 
@@ -45,13 +45,13 @@ Esta política explica como eu trato os dados pessoais de quem visita este site 
 
 Jhuliana Blasius Domingos, advogada inscrita na OAB/SC sob o nº 31.877, com atendimento online e presencial em Campinas, São José (SC).
 
-Para qualquer assunto sobre os seus dados pessoais, escreva para [A PREENCHER: e-mail de contato para privacidade]. Eu mesma respondo.
+Para qualquer assunto sobre os seus dados pessoais, escreva para contato@jhulianadomingos.adv.br. Eu mesma respondo.
 
 ### 2. Que dados eu recebo
 
 - **Quando você visita o site:** dados de navegação, como páginas visitadas, tipo de aparelho e cidade aproximada, coletados pelas ferramentas de estatística do site [A PREENCHER pelo Rafael: confirmar se o site tem estatística e qual ferramenta]. O site não tem formulário e não pede seu nome.
 - **Quando você me escreve pelo WhatsApp ou por e-mail:** seu nome, seu número de telefone ou e-mail e o que você escrever na mensagem.
-- **Quando você agenda uma consulta:** os documentos que eu pedir para preparar a consulta, como contratos, recibos, notificações e comprovantes.
+- **Quando você agenda uma consulta:** os documentos que eu pedir para preparar a consulta, como contratos, recibos, notificações e comprovantes. Eles chegam pelo e-mail contato@jhulianadomingos.adv.br.
 - **Se você me contratar:** os dados e documentos necessários para o trabalho, a procuração e o contrato de honorários.
 
 ### 3. Para que eu uso esses dados
@@ -69,8 +69,8 @@ Não uso seus dados para enviar propaganda, não vendo nem empresto seus dados a
 Informações sobre saúde são dados pessoais sensíveis e recebem cuidado maior.
 
 - No primeiro contato, não precisa mandar laudo, exame nem detalhe de saúde. Um resumo da situação basta.
-- Depois do agendamento, eu digo quais documentos são necessários e por qual canal enviar. Peço só o mínimo para entender o caso.
-- Documentos de saúde não devem ser enviados pelo WhatsApp. O canal para esses documentos é [A PREENCHER: canal seguro definido pela Jhuliana].
+- Depois do agendamento, eu digo quais documentos são necessários. Peço só o mínimo para entender o caso.
+- Documentos de saúde não são enviados pelo WhatsApp. Eles vão pelo e-mail contato@jhulianadomingos.adv.br.
 - Esses dados são usados só para o seu caso.
 
 ### 5. Em que a lei me permite tratar seus dados
@@ -89,7 +89,7 @@ A Lei Geral de Proteção de Dados (Lei nº 13.709/2018) prevê as hipóteses em
 Os dados passam por ferramentas que uso no dia a dia. Cada uma tem a própria política de privacidade.
 
 - **WhatsApp,** para as mensagens.
-- **E-mail:** [A PREENCHER: serviço de e-mail].
+- **E-mail profissional** (contato@jhulianadomingos.adv.br), para mensagens e documentos. [A PREENCHER pelo Rafael: nome do provedor de e-mail contratado.]
 - **Armazenamento de documentos:** [A PREENCHER: onde ficam os documentos dos casos].
 - **Hospedagem do site:** Full Funnel.
 - **Estatística do site:** [A PREENCHER pelo Rafael].
@@ -102,9 +102,7 @@ Além disso, tudo o que você me conta está protegido pelo sigilo profissional 
 
 ### 7. Por quanto tempo os dados ficam guardados
 
-- **Mensagens e documentos de quem não contratou:** ficam guardados por [A PREENCHER: prazo definido pela Jhuliana] e depois são apagados.
-- **Dados e documentos de clientes:** ficam guardados enquanto durar o trabalho e, depois, pelo prazo de [A PREENCHER: prazo definido pela Jhuliana], por causa de obrigações legais e da possibilidade de defesa em eventual questionamento.
-- **Documentos enviados pelo WhatsApp:** são transferidos para a pasta do caso e apagados da conversa [A PREENCHER: confirmar se é assim que ela faz; se não for, esta linha sai].
+Os dados e documentos ficam guardados pelo tempo necessário ao atendimento e aos prazos legais. Depois disso, são apagados.
 
 ### 8. Seus direitos
 
@@ -116,7 +114,7 @@ Você pode me pedir, a qualquer momento:
 - informação sobre com quem compartilhei seus dados;
 - eliminação dos dados, quando não houver obrigação legal de guardá-los.
 
-Esses direitos estão no art. 18 da LGPD. Para pedir, escreva para [A PREENCHER: e-mail de contato para privacidade]. Se entender que o seu pedido não foi atendido, você pode procurar a Autoridade Nacional de Proteção de Dados (ANPD).
+Esses direitos estão no art. 18 da LGPD. Para pedir, escreva para contato@jhulianadomingos.adv.br. Se entender que o seu pedido não foi atendido, você pode procurar a Autoridade Nacional de Proteção de Dados (ANPD).
 
 ### 9. Cookies e estatística do site
 
@@ -142,7 +140,8 @@ Ver `_comum.md`.
 
 ## Registro de conformidade
 
-- **Obrigatórios incluídos:** identificação da controladora com nome completo e OAB/SC; canal de contato `[A PREENCHER]`; finalidades; bases legais; compartilhamento; prazo de guarda `[A PREENCHER]`; direitos do titular.
+- **Obrigatórios incluídos:** identificação da controladora com nome completo e OAB/SC; canal de contato (contato@jhulianadomingos.adv.br); finalidades; bases legais; compartilhamento; prazo de guarda ("pelo tempo necessário ao atendimento e aos prazos legais", texto do Rafael de 02/12/2026); direitos do titular.
+- **Ainda em aberto, fora do que o Rafael definiu:** data de publicação, provedor de e-mail, local de armazenamento, estatística e cookies do site, e servidores fora do Brasil. São do Rafael (ferramentas), não da Jhuliana.
 - **Laranja:**
   - **Encarregado de dados:** a LGPD manda o controlador indicar encarregado (art. 41) e permite que a ANPD crie dispensas (art. 41, §3º). Se ela pode ser dispensada pela Resolução CD/ANPD nº 2/2022, não conferi. O `revisor` confere; se não houver dispensa, o item 1 passa a nomear o encarregado.
   - **"Guarda de documentos exigida da advocacia"** (item 5): o fundamento exato (prazo e norma) não foi conferido. Se não houver obrigação específica, o exemplo sai.

@@ -84,7 +84,7 @@ Leve o que tiver sobre o contrato de trabalho:
 - Notificação ou citação da Justiça do Trabalho, se houver
 - Mensagens e e-mails importantes sobre o assunto
 
-Depois de agendar, eu digo por onde enviar.
+Depois de agendar, você envia os documentos por e-mail.
 
 ## [COMO FUNCIONA O ATENDIMENTO]
 

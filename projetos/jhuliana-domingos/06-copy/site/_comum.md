@@ -14,6 +14,8 @@ Base: `00-briefing.md` (com as decisões de 02/12/2026), `04-funil.md` seção 4
 - **Palavra da área:** "advogada civil". "Cível" só na frase "mais de 15 anos de advocacia na área cível".
 - **Um botão só por página:** o de WhatsApp, sempre com o mesmo texto e a mesma cor. Links internos são navegação.
 - **Marcador do número:** `WHATSAPP_NUMERO`. Link no formato `https://wa.me/WHATSAPP_NUMERO?text=` seguido da mensagem da página, codificada para URL.
+- **Documentos do caso:** vão por e-mail (contato@jhulianadomingos.adv.br), só depois do agendamento. Documentos de saúde nunca pelo WhatsApp (Rafael, 02/12/2026).
+- **Seguros:** só dentro de Outras áreas civis, em texto neutro, sem página nem categoria própria (Rafael, 02/12/2026).
 - **"Liminar" e "24 horas úteis" nunca na mesma página.** Como o rodapé traz "24 horas úteis", a palavra "liminar" não aparece em nenhuma página do site (ver nota na página de saúde).
 - **Fora de todas as páginas:** valor, "grátis", "acessível", forma de pagamento, "especialista" (exceto a linha de formação no Sobre), "a melhor", resultado, caso concreto, "meu escritório", avaliações reproduzidas, número de avaliações, foto de hospital, jaleco, paciente, martelo ou balança.
 
@@ -79,7 +81,7 @@ Atendimento online, por videochamada, ou presencial em Campinas, São José (SC)
 De segunda a sexta, com retorno em até 24 horas úteis.
 
 WhatsApp: [botão ou número, marcador `WHATSAPP_NUMERO`]
-E-mail: [A PREENCHER: e-mail profissional, decisão do Rafael]
+E-mail: contato@jhulianadomingos.adv.br
 
 Links: Início · Sobre · Contato · Política de privacidade
 
@@ -97,7 +99,8 @@ Texto dos campos, sem rua, coerente com o endereço oculto no Google:
 - Site: https://jhulianadomingos.adv.br
 - Telefone: `WHATSAPP_NUMERO`
 - Localidade: São José, SC, Brasil
-- Área atendida: São José, Florianópolis, Palhoça, Biguaçu [mais as cidades que ela confirmar para o Google]
+- Área atendida: São José, Florianópolis, Palhoça, Biguaçu, Santo Amaro da Imperatriz, Governador Celso Ramos, Antônio Carlos, São Pedro de Alcântara, Águas Mornas e Tijucas (todas em SC; lista do `04-funil.md`, confirmada pelo Rafael em 02/12/2026)
+- E-mail: contato@jhulianadomingos.adv.br
 - Descrição curta: Advogada civil em São José (SC). OAB/SC 31.877. Atendimento online ou presencial com hora marcada.
 
 Que o Google aceite JSON-LD no corpo da página é PISTA (`04-funil.md`, 4.1), não reconferida.

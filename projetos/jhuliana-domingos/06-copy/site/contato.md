@@ -20,7 +20,7 @@ Contagem feita à mão; conferir em Python antes de colar.
 - **Big idea:** tudo o que acontece entre a primeira mensagem e a consulta, dito antes, para ninguém escrever no escuro.
 - **Ângulo:** passo a passo verificável (objeções 4 e 6 do avatar, "online funciona?" e medo de ficar sem retorno), respondidas como informação sobre o atendimento dela, sem contraste com ninguém.
 - **Suposições:** que a consulta online é por videochamada com link enviado na confirmação; que ela não atende ligações sem agendamento (o site não oferece "ligar").
-- **Marcadores pendentes:** e-mail profissional; canal de documentos. Sem o canal, o passo 4 fica com a frase genérica "pelo canal que eu indicar", que já é verdadeira.
+- **Decidido pelo Rafael em 02/12/2026:** e-mail contato@jhulianadomingos.adv.br; documentos por e-mail, depois do agendamento; saúde nunca pelo WhatsApp.
 - **Sem aviso antifraude** (decisão de 02/12/2026).
 - **Referências e checklist:** ver `_comum.md`. Modelo de estrutura: a "primeira consulta etapa por etapa" da ficha `sou-coluna.md`, sem duração, porque a duração da consulta não está no briefing `[A PREENCHER, se ela quiser informar]`.
 
@@ -40,7 +40,7 @@ O contato é pelo WhatsApp. Quem responde sou eu, em até 24 horas úteis, de se
 
 Botão: **Agendar consulta pelo WhatsApp**
 
-E-mail: [A PREENCHER: e-mail profissional]
+E-mail: contato@jhulianadomingos.adv.br
 
 ## [COMO FUNCIONA O ATENDIMENTO]
 
@@ -56,7 +56,7 @@ Eu respondo em até 24 horas úteis, de segunda a sexta. Se o assunto for de uma
 A consulta pode ser online, por videochamada, ou presencial em Campinas, São José (SC). No presencial, o endereço é informado quando a consulta é agendada.
 
 **4. Documentos**
-Depois de agendar, eu digo quais documentos enviar e por onde. Peço só o necessário para a consulta.
+Depois de agendar, eu digo quais documentos enviar, e você manda por e-mail para contato@jhulianadomingos.adv.br. Peço só o necessário para a consulta.
 
 **5. Consulta**
 Ouço a situação, explico em linguagem simples os caminhos possíveis e o que cada um envolve. Se houver trabalho a contratar, os honorários são combinados antes de qualquer passo.
@@ -65,9 +65,9 @@ Ouço a situação, explico em linguagem simples os caminhos possíveis e o que 
 
 ## Documentos e dados pessoais
 
-Os documentos chegam por um único canal, que eu informo no agendamento [A PREENCHER: canal definido pela Jhuliana]. Eles são usados só para a consulta e, se houver contrato, para o trabalho.
+Os documentos chegam por um único canal: o e-mail contato@jhulianadomingos.adv.br, depois do agendamento. Eles são usados só para a consulta e, se houver contrato, para o trabalho.
 
-**Assuntos de saúde:** no primeiro contato, não precisa mandar laudo nem detalhe de saúde. Depois de agendar, eu digo quais documentos enviar e por onde.
+**Assuntos de saúde:** no primeiro contato, não precisa mandar laudo nem detalhe de saúde. Documentos de saúde não são enviados pelo WhatsApp. Depois de agendar, eu digo quais enviar por e-mail.
 
 Link: Como eu trato os seus dados → `/politica-de-privacidade`
 
@@ -84,7 +84,7 @@ Link: Como eu trato os seus dados → `/politica-de-privacidade`
 ## Onde atendo
 
 Presencial: Campinas, São José (SC), com hora marcada.
-Online: por videochamada, para São José (SC), Florianópolis, Palhoça, Biguaçu e toda a Grande Florianópolis.
+Online: por videochamada, para São José (SC), Florianópolis, Palhoça, Biguaçu, Santo Amaro da Imperatriz, Governador Celso Ramos, Antônio Carlos, São Pedro de Alcântara, Águas Mornas, Tijucas e toda a Grande Florianópolis.
 
 ## [CHAMADA WHATSAPP]
 

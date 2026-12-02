@@ -20,7 +20,7 @@ Contagem feita à mão, caractere por caractere, com espaços e pontuação; let
 - **Big idea:** a advogada civil de São José (SC) com quem você fala direto.
 - **Ângulo:** forma de atendimento verificável (quem atende, prazo de retorno, onde e como), mais a lista do que ela atende e do que não atende.
 - **Suposições:** que o local em Campinas continua oculto (briefing); que o retorno em até 24 horas úteis é cumprido em 100% dos casos (é o que se publica).
-- **Marcadores pendentes:** e-mail no rodapé; foto nova; cartão de saúde condicionado à página de saúde no ar; seguros condicionado ao lado em que ela atua.
+- **Marcadores pendentes:** foto nova; cartão de saúde condicionado à página de saúde no ar. Seguros entra neutro, dentro de Outras áreas civis (Rafael, 02/12/2026).
 - **Referências e checklist:** ver `_comum.md`. Nesta página, nada além do que está lá ficou de fora.
 
 ---
@@ -60,9 +60,8 @@ Rescisão, FGTS, contrato de experiência, jornada e audiência.
 Link: Ver trabalhista → `/trabalhista-sao-jose-sc`
 
 **Cartão 4 — Seguros, consumidor, contratos e indenizações**
-Seguro que não paga, cobrança indevida, nome negativado, contrato descumprido e prejuízo que a outra parte não assume.
+Cobertura e indenização de seguros, cobrança indevida, nome negativado, contrato descumprido e prejuízo que a outra parte não assume.
 Link: Ver outras áreas civis → `/areas-civis`
-*(Se a seção de seguros sair da página de outras áreas, o título do cartão vira "Consumidor, contratos e indenizações" e "Seguro que não paga" sai do texto.)*
 
 Abaixo dos cartões, em texto menor:
 
@@ -79,7 +78,7 @@ Não atuo em família e sucessões; nesses casos, indico colegas da área.
 
 **3.** Agendamos a consulta: online, por videochamada, ou presencial em Campinas, São José (SC). O endereço é informado no agendamento.
 
-**4.** Antes da consulta, você envia os documentos que eu indicar, pelo canal que eu passar.
+**4.** Antes da consulta, você envia por e-mail os documentos que eu indicar.
 
 Link: Veja os detalhes do agendamento → `/contato`
 
@@ -116,7 +115,7 @@ O Direito Civil trata das relações do dia a dia entre pessoas e empresas: imó
 Sim. A consulta online é por videochamada, com hora marcada. Se preferir, também atendo presencialmente em Campinas, São José (SC).
 
 **Preciso mandar documentos?**
-Na primeira mensagem, basta um resumo. Depois de agendar, eu digo quais documentos enviar e por onde, para chegar à consulta já sabendo do que se trata.
+Na primeira mensagem, basta um resumo. Depois de agendar, eu digo quais documentos enviar por e-mail, para chegar à consulta já sabendo do que se trata.
 
 **A consulta é cobrada?**
 Sim. É um atendimento profissional. Eu informo o valor pelo WhatsApp, antes de agendar.

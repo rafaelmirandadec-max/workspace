@@ -39,7 +39,7 @@ A recomendação é a versão abaixo, sem liminar. O tema pode virar post inform
 - **Lado das pessoas atendidas:** a frase "Atendo pacientes e famílias, e também profissionais e clínicas" está `[A PREENCHER: decisão da Jhuliana]`. Sem ela, a seção 2 se chama "Responsabilidade e contratos na área da saúde", sem dizer para quem.
 - **Frentes do lado do profissional:** defesa cível, contratos e prontuário estão no `04-funil.md`. Operadora (descredenciamento, glosa) e processo ético no conselho estão `[A PREENCHER]` no avatar e ficaram fora.
 - **Norma da ANS:** a resposta por escrito com o motivo da negativa é tratada pela RN ANS nº 623/2024, segundo fontes de divulgação (PISTA). Não li o texto oficial. Não citei prazo da operadora, porque as fontes divergem e porque um número de horas nesta página competiria com o prazo de retorno.
-- **Canal seguro para documentos de saúde:** `[A PREENCHER]`. Sem ele, a seção [SEUS DADOS DE SAÚDE] continua verdadeira, mas a Política de privacidade não fecha.
+- **Canal para documentos de saúde:** e-mail contato@jhulianadomingos.adv.br, só depois do agendamento; nunca pelo WhatsApp (Rafael, 02/12/2026).
 - **Referências e checklist:** ver `_comum.md`. Nesta página, o item de "imagem própria" pede cuidado extra: nada de hospital, jaleco, paciente ou maca.
 
 ---
@@ -110,7 +110,7 @@ A operadora tem ouvidoria, e a ANS recebe reclamações pelos canais oficiais de
 
 No primeiro contato, não precisa mandar laudo nem detalhe de saúde. Um resumo da situação basta.
 
-Depois de agendar, eu digo quais documentos enviar e por onde. Peço só o necessário para entender o caso.
+Documentos de saúde não são enviados pelo WhatsApp. Depois de agendar, eu digo quais documentos são necessários, e você manda por e-mail para contato@jhulianadomingos.adv.br. Peço só o necessário para entender o caso.
 
 Link: Como eu trato os seus dados → `/politica-de-privacidade`
 
