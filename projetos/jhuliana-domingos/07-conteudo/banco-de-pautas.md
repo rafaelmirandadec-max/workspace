@@ -1,6 +1,7 @@
 # Banco de pautas — Jhuliana Domingos
 
-Versão 1 — 02/12/2026 · Responsável: @content-strategist
+Versão 1.1 — 03/12/2026 · Responsável: @content-strategist
+Atualizada com o parecer `revisoes/2026-12-02-conteudo-lote-1.md` e as decisões de 02/12/2026, noite: pauta 02 (Juizado), 06 (adjudicação em cartório), 21 a 23 (seguros neutro), 29 (roteirizada) e 30 (canal de documentos).
 Regras de redação, pilares e formatos: `linha-editorial.md`. Nada é publicado antes do Dia D.
 
 ## Como ler
@@ -31,7 +32,7 @@ Abreviações das fontes: **DC** = `01-pesquisa/dossie-civel.md`; **DL** = `01-p
 - Formato: carrossel.
 - Fonte: "ação de despejo por falta de pagamento | demora quanto tempo | pode ser no juizado especial" (DC 1.3).
 - Gancho: "Despejo por falta de pagamento: como funciona, etapa por etapa"
-- Cuidado: "demora quanto tempo" é a pergunta, mas a resposta não pode ter prazo. Dizer que depende das etapas e do caso. Sobre "pode ser no juizado especial": a Lei 9.099/1995, art. 3º, III, lista só "a ação de despejo para uso próprio" (conferido no Planalto em 02/12/2026). Se o despejo por falta de pagamento cabe ou não no Juizado é ponto para a Jhuliana `[validar]`.
+- Cuidado: "demora quanto tempo" é a pergunta, mas a resposta não pode ter prazo. Dizer que depende das etapas e do caso. Sobre "pode ser no juizado especial": **em regra, não.** A Lei 9.099/1995, art. 3º, III, lista só "a ação de despejo para uso próprio", e o Enunciado 4 do FONAJE admite nos Juizados só o despejo do art. 47, III, da Lei 8.245 (conferidos pelo `revisor` em 02/12/2026). O post pode dizer "em regra, não"; não pode dizer que cabe. A cobrança só dos aluguéis, sem despejo, dentro do limite de valor, é outra pergunta `[validar com a Jhuliana e com a prática do TJSC]`.
 - Status: pronta.
 
 **03. Quero sair antes do prazo. E a multa?**
@@ -63,7 +64,7 @@ Abreviações das fontes: **DC** = `01-pesquisa/dossie-civel.md`; **DL** = `01-p
 - Formato: carrossel.
 - Fonte: "regularização de imovel sem escritura | ja construido | no cartorio | junto a prefeitura" (DC 1.3).
 - Gancho: "regularização de imovel sem escritura"
-- Cuidado: caminhos em termos gerais (escritura e registro, adjudicação compulsória, usucapião), sem prometer que dá certo. Adjudicação compulsória em cartório: `[validar com a Jhuliana a base legal]`.
+- Cuidado: caminhos em termos gerais (escritura e registro, adjudicação compulsória, usucapião), sem prometer que dá certo. Adjudicação compulsória em cartório: existe (Lei 6.015/1973, art. 216-B, incluído pela Lei 14.382/2022, conferido pelo `revisor`).
 - Status: pronta.
 
 **07. Usucapião: o que é e quando pode ser feita em cartório**
@@ -199,24 +200,24 @@ Regra do pilar: todo post tem a parte de quem trabalha e a de quem emprega.
 - Formato: carrossel.
 - Fonte: "seguradora não quer pagar sinistro", "o que fazer quando a seguradora não quer pagar o sinistro", "seguradora nao pagou o que fazer" (DC 1.3); fala de SC: "após mais de um mês da abertura do sinistro, eu ainda não tenha recebido uma definição clara e conclusiva" (DC 3.3, tema A).
 - Gancho: "seguradora não quer pagar sinistro"
-- Cuidado: **condicional ao lado dela em seguros** `[A PREENCHER]`. Prazos da regulação de sinistro (normas da Susep) não foram conferidos. Sem nome de seguradora.
-- Status: condicional.
+- Cuidado: seguros é **neutro** (decisão de 02/12/2026, noite). O título atual toma o lado do segurado: reescrever antes de roteirizar, por exemplo "Sinistro parado: o que pedir por escrito à seguradora e quais prazos existem". Prazos da regulação de sinistro (normas da Susep) não foram conferidos. Sem nome de seguradora.
+- Status: pronta para reescrita neutra.
 
 **22. Depois de um temporal ou granizo: o que registrar antes de acionar o seguro**
 - Perfil: D1. Estágio 2. Conhece.
 - Formato: carrossel ou Reels de texto.
 - Fonte: granizo de 28/08 a 01/09/2026 na Grande Florianópolis (PISTA, notícias) e a fala "Minha residência permanece com os danos causados pelo granizo, incluindo o telhado quebrado" (FATO, DC 3.1 e 3.3); "seguro habitacional caixa cobre infiltração" (DC 1.3).
 - Gancho: "Temporal danificou a casa? O que registrar antes de acionar o seguro"
-- Cuidado: condicional ao lado em seguros. Informativo: fotos, data, protocolo, guardar o que quebrou até a vistoria `[validar com a Jhuliana]`. Sem impulsionamento para moradores atingidos.
-- Status: condicional.
+- Cuidado: neutro (decisão de 02/12/2026, noite); o tema já é quase neutro. Informativo: fotos, data, protocolo, guardar o que quebrou até a vistoria `[validar com a Jhuliana]`. Sem impulsionamento para moradores atingidos.
+- Status: pronta.
 
 **23. Seguro de vida negado por doença preexistente: o que costuma ser analisado**
 - Perfil: D2. Estágio 2 e 3. Conhece.
 - Formato: carrossel.
 - Fonte: "seguro de vida negado por doença preexistente", "quando o seguro de vida pode ser negado", "advogado seguro de vida negado" (DC 1.3); fala "tive meu sinistro negado e […] meu seguro foi cancelado unilateralmente, sob a alegação de que eu havia omitido minha condição de saúde" (DC 3.3, tema B).
 - Gancho: "seguro de vida negado por doença preexistente"
-- Cuidado: condicional ao lado em seguros. Tema de luto: tom de 90% sério. Regra e entendimento dos tribunais `[validar com a Jhuliana]`.
-- Status: condicional.
+- Cuidado: neutro (decisão de 02/12/2026, noite): explicar o que costuma ser analisado, sem tomar lado. Tema de luto: tom de 90% sério. Regra e entendimento dos tribunais `[validar com a Jhuliana]`.
+- Status: pronta para reescrita neutra.
 
 **24. Cobrança indevida: Procon, Juizado ou advogada?**
 - Perfil: E1 e E2; P2 do filtro. Estágio 2. Conhece.
@@ -267,16 +268,16 @@ Regra do pilar: todo post tem a parte de quem trabalha e a de quem emprega.
 - Formato: carrossel.
 - Fonte: "consulta com advogado é cobrado", "quanto custa uma consulta com advogado" (DL 1.3).
 - Gancho: "consulta com advogado é cobrado"
-- Cuidado: **laranja.** Pode dizer que a consulta é um atendimento profissional e que o valor é informado antes de agendar, em conversa privada. Não pode dar valor, "acessível", "abatido", forma de pagamento (Prov. 205, art. 3º, I). Citar a tabela de honorários da OAB/SC como informação pública é decisão do `revisor`. Vai ao `revisor` antes de roteirizar.
-- Status: condicional (revisor).
+- Cuidado: **laranja.** Segue o cartão do parecer de 02/12/2026: diz que, em regra, a consulta é cobrada e usa a frase do site ("O valor é informado em conversa privada, para quem perguntar"). Sem valor, sem tabela da OAB/SC, sem dizer que consulta gratuita é proibida, sem contraste, sem justificar preço, próximo passo `/contato`.
+- Status: **roteirizada** em `primeiros-posts.md` (fim do arquivo); aguarda nova revisão.
 
 **30. Consulta online com advogada: como funciona**
 - Perfil: todos; objeção 4 do avatar ("Online funciona?"). Estágio 3. Confia.
 - Formato: carrossel ou Stories em sequência.
 - Fonte: "advogado perto de mim agendamento online" (DL 1.3).
 - Gancho: "Consulta online com advogada: como funciona"
-- Cuidado: o passo a passo real dela (link da videochamada, envio de documentos pelo canal que ela indicar) `[A PREENCHER: canal de documentos]`. Sem "funciona igual" como promessa.
-- Status: condicional (canal de documentos).
+- Cuidado: o passo a passo real dela: link da videochamada; documentos por e-mail (contato@jhulianadomingos.adv.br), depois do agendamento; saúde nunca pelo WhatsApp (decisão de 02/12/2026). Sem "funciona igual" como promessa.
+- Status: pronta.
 
 ---
 
@@ -309,9 +310,8 @@ Regra do pilar: todo post tem a parte de quem trabalha e a de quem emprega.
 
 ## Pendências que travam pautas
 
-- **Lado em seguros** `[A PREENCHER]`: trava 21, 22 e 23.
-- **Canal de documentos** `[A PREENCHER]`: trava 30.
-- **Regras não conferidas** (portabilidade e continuidade em plano de saúde, reajuste por idade, distrato, adjudicação compulsória em cartório, verbas da experiência, prazo de retirada do nome do cadastro): travam 12 e 13 e pedem validação nas demais.
-- **Revisor** sobre a 29.
+- **Seguros:** decidido neutro. As pautas 21 e 23 precisam de reescrita neutra antes do calendário.
+- **Regras não conferidas** (portabilidade e continuidade em plano de saúde, reajuste por idade, distrato, verbas da experiência, prazo de retirada do nome do cadastro): travam 12 e 13 e pedem validação nas demais.
+- **Revisor:** nova revisão do roteiro da 29.
 - **Frente bancária** `[A PREENCHER]`: libera as pautas de golpe.
 - **Volume de busca** `[medir]`: pode mudar a ordem de prioridade.

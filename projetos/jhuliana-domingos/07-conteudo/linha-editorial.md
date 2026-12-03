@@ -1,6 +1,8 @@
 # Linha editorial — Jhuliana Domingos, advogada civil (Instagram, LinkedIn, Google; TikTok reservado)
 
-Versão 1 — 02/12/2026 · Responsável: @content-strategist
+Versão 1.1 — 03/12/2026 · Responsável: @content-strategist
+
+**O que mudou da versão 1** (parecer `revisoes/2026-12-02-conteudo-lote-1.md` e decisões do Rafael de 02/12/2026, noite): seguros neutro, sem condição de lado (decisão 8, pilar 4, seção 8, seção 9, Registro e Pendências); documentos por e-mail depois do agendamento e saúde nunca pelo WhatsApp (destaque "Como atendo"); botão "Enviar mensagem pelo WhatsApp"; frase pública sobre o valor da consulta, igual à do site; "dois lados" em saúde e trabalho não é dito em público; três ajustes de LGPD em comentários e direct (seção 3); fechos e fórmulas repetidas (seção 3 e 4); índice com P1 a P10 e a pasta `canva/`; cores e regra do cobre na seção 8.
 
 Base: `00-briefing.md` (inclusive as decisões e a atualização de 02/12/2026), `01-pesquisa/dossie-local.md`, `01-pesquisa/dossie-civel.md`, `02-avatar.md` (v2.1), `04-funil.md`, `05-voz.md` (v2) e os dois pareceres em `revisoes/`. Li o `PROTOCOLO.md` e as skills `conteudo-organico`, `conformidade` e `copywriting-resposta-direta` (ganchos e marcas de texto de IA).
 
@@ -11,8 +13,9 @@ Nicho regulado (OAB). Este documento é plano interno, não peça. Tudo o que va
 Arquivos desta pasta:
 - `linha-editorial.md` (este);
 - `banco-de-pautas.md`: 30 pautas com fonte;
-- `primeiros-posts.md`: os 9 primeiros posts do feed com lâminas e legendas, mais 5 posts do LinkedIn;
-- `calendario.md`: dezembro (preparação) e as 4 primeiras semanas de janeiro.
+- `primeiros-posts.md`: os 10 primeiros posts do feed (P1 a P10) com lâminas e legendas, 5 posts do LinkedIn e o roteiro da pauta 29;
+- `calendario.md`: dezembro (preparação) e as 4 primeiras semanas de janeiro;
+- `canva/posts-lote-1.csv` e `canva/ficha-do-modelo.md`: planilha e especificação para a criação em massa no Canva.
 
 ---
 
@@ -25,7 +28,7 @@ Arquivos desta pasta:
 5. **Frequência para uma advogada sozinha:** 2 posts por semana no feed, Stories de texto em 3 dias da semana, 1 postagem por semana no Google (reaproveitando o carrossel) e 1 post a cada duas semanas no LinkedIn. Se apertar, existe um modo mínimo (seção 7). O retorno em até 24 horas úteis no WhatsApp vem antes de qualquer post.
 6. **Toda pauta sai de busca real ou de fala real dos dossiês,** com a fonte registrada no `banco-de-pautas.md`.
 7. **Próximo passo único em cada post:** a página da área no site (link na bio). Nunca "chama no direct", nunca "comente seu caso".
-8. **Saúde e trabalho são escritos para servir aos dois lados.** Seguros só vão ao ar depois de confirmado o lado em que ela atua `[A PREENCHER]`.
+8. **Saúde e trabalho são escritos para servir aos dois lados,** mas em público não se diz a quem ela atende em cada área (decisão de 02/12/2026). **Seguros** fica neutro, dentro de "Outras áreas civis", na bio, no P3 e no L1, sem depender de lado (decisão de 02/12/2026, noite).
 9. **Sem impulsionamento nos primeiros 90 dias.** Quando houver, só de post informativo, sem oferta de serviço e sem público segmentado por saúde, empregador ou grupo afetado (UFSC–Unimed incluído).
 10. **Métrica principal do Instagram no começo:** visitas ao perfil e cliques no link que viram contato registrado na planilha de origem. Seguidor é consequência, não meta.
 
@@ -116,7 +119,9 @@ Estas regras saem da skill `conformidade`, do `05-voz.md` e dos dossiês, e prev
 - **Fechos alternados** (`05-voz.md`, seção 3), para nenhum virar fórmula:
   - "Conteúdo informativo. Jhuliana Domingos, advogada, OAB/SC 31.877."
   - "Cada caso tem detalhes. Se tiver dúvida, procure orientação de um profissional."
-  - "Antes de qualquer passo, veja se o Procon, o Juizado ou a ouvidoria da empresa atendem o seu caso."
+  - "Antes de qualquer passo, veja se o Procon, o Juizado ou a ouvidoria da empresa atendem o seu caso." Só em post de consumidor, e nunca no post sobre o próprio Juizado.
+  - Ou uma frase própria do assunto do post (por exemplo, "O salário mínimo muda todo ano. Confira o valor vigente antes de fazer a conta.").
+  - Regra: o mesmo fecho no máximo uma vez a cada quatro posts. A frase que abre uma legenda não fecha outra da mesma semana.
 - **Saúde e trabalho servem aos dois lados.** Se o post explica uma regra, explica para quem trabalha e para quem emprega; para o paciente e para quem atende.
 - **Validação técnica dela antes de publicar.** Toda afirmação jurídica de cada post está marcada como "conferido no texto oficial" ou "validar com a Jhuliana". O que não foi conferido não sai sem o ok dela.
 
@@ -124,7 +129,8 @@ Estas regras saem da skill `conformidade`, do `05-voz.md` e dos dossiês, e prev
 
 **Pela OAB** (normas conferidas no texto oficial pelo `researcher` e pelo `revisor` em 02/12/2026):
 - caso concreto, **nem anonimizado** ("uma cliente…", "atendi uma família…"), resultado, valor de causa, número de casos, decisão favorável, print de decisão (Prov. 205, art. 6º e parágrafo único; art. 5º, §3º);
-- valor de consulta ou honorários, "grátis", "gratuito", "acessível", "parcelamos", "desconto", forma de pagamento (art. 3º, I);
+- valor de consulta ou honorários, "grátis", "gratuito", "acessível", "parcelamos", "desconto", forma de pagamento (art. 3º, I). **Pode, e só com estas palavras, iguais às do site:** "A consulta é cobrada. O valor é informado em conversa privada, para quem perguntar." (decisão do Rafael de 02/12/2026; liberada pelo `revisor`). Nunca citar a tabela da OAB/SC nem dizer que consulta gratuita é proibida;
+- dizer em público que ela atende "os dois lados", "pacientes e profissionais" ou "trabalhadores e empresas" (decisão de 02/12/2026). O conteúdo continua servindo aos dois públicos, sem dizer a quem ela atende;
 - "especialista", "especializada", "especialidade" em qualquer post do Instagram. O título em Direito Imobiliário fica só no "Sobre" do LinkedIn e na página Sobre do site (`05-voz.md`, seção 3);
 - "a melhor", "referência", "diferente dos outros advogados", qualquer contraste com colegas ou escritórios, inclusive implícito ("aqui você não fala com robô", "não é com estagiário") (art. 3º, IV; CED, art. 43);
 - incitar o litígio: "entre na Justiça", "processe", "você tem direito a indenização", "foi lesado? posso ajudar" (art. 3º, §1º; CED, art. 41; cartilha do CFOAB, itens 02 e 04);
@@ -143,15 +149,21 @@ Estas regras saem da skill `conformidade`, do `05-voz.md` e dos dossiês, e prev
 - caixa alta de indignação, mesmo quando o público escreve assim. O tom dela não espelha a raiva de quem lê;
 - juridiquês sem tradução ("lide", "c/c", "ajuizar", "em face de", "outrossim");
 - pedir que a pessoa conte o caso, o diagnóstico ou dados pessoais em comentário, caixinha ou enquete (LGPD, art. 5º, II);
-- mais de um emoji por legenda; estrelas e fogo, nunca.
+- mais de um emoji por legenda; estrelas e fogo, nunca;
+- fórmulas repetidas, que são a marca de texto de IA mais visível do lote 1: frase "Cada ___ tem ___" no fim de lâmina ou de post, a mesma lista "vale olhar cedo:" em vários posts, o mesmo esqueleto em todos os posts do LinkedIn (parecer, A16).
 
 ### Comentários e directs
 
-- **Comentário pedindo opinião sobre um caso** (modelo do `05-voz.md`): "Obrigada pela pergunta. Cada caso tem detalhes que mudam a resposta, por isso não consigo orientar por aqui. O tema geral está explicado no post fixado."
-- **Comentário com dado de saúde, de criança ou de terceiro:** não confirmar nada em público. Ocultar o comentário pelo próprio Instagram e responder só a frase acima, sem repetir o que a pessoa contou. SUPOSIÇÃO de boa prática, apoiada na LGPD, art. 5º, II.
+- **Comentário pedindo opinião sobre um caso** (modelo do `05-voz.md`, ajustado pelo parecer A14): "Obrigada pela pergunta. Cada caso tem detalhes que mudam a resposta, por isso não consigo orientar por aqui. O tema geral está explicado neste post, e há mais no site (link na bio)."
+- **Comentário com dado de saúde do próprio autor:** não confirmar nada em público. Ocultar o comentário pelo próprio Instagram e responder só a frase acima, sem repetir o que a pessoa contou.
+- **Comentário com dado de criança ou de terceiro** (saúde, nome, situação de outra pessoa): **excluir** o comentário. Quem escreveu não é o titular do dado, e a LGPD trata dado de criança com regra própria (art. 14, não conferido). Se a pessoa voltar a perguntar, responder só a frase do primeiro item.
+- **Em qualquer caso:** não tirar print, não copiar, não guardar nem encaminhar o conteúdo fora do Instagram. SUPOSIÇÃO de boa prática, apoiada na LGPD, art. 5º, II.
 - **Direct pedindo ajuda:**
-  > "Obrigada pela mensagem. Por aqui eu não oriento sobre casos. Se quiser agendar uma consulta, o contato é pelo WhatsApp que está no link da bio. Não precisa mandar documentos nem informações de saúde por aqui."
+  > "Obrigada pela mensagem. Por aqui eu não oriento sobre casos. Se quiser agendar uma consulta, o contato é pelo botão 'Enviar mensagem pelo WhatsApp', no site (link na bio). Não precisa mandar documentos nem informações de saúde por aqui."
   É resposta a quem procurou, sem análise. Não vira mensagem automática do Instagram.
+- **Direct em que a pessoa já mandou laudo, exame ou diagnóstico:**
+  > "Obrigada pela mensagem. Por aqui eu não oriento sobre casos. Se quiser agendar uma consulta, o contato é pelo botão 'Enviar mensagem pelo WhatsApp', no site (link na bio). Não precisa repetir lá o que mandou aqui: documentos de saúde, quando forem necessários, são enviados por e-mail, depois do agendamento."
+  Depois de responder, apagar a conversa do lado dela e não baixar nem encaminhar o arquivo. Documento de saúde nunca vai pelo WhatsApp (decisão de 02/12/2026).
 - **Nunca** iniciar conversa com quem comentou, curtiu ou seguiu (captação).
 - **Tempo de resposta a comentários:** quando ela puder. O compromisso público de 24 horas úteis vale para o WhatsApp, não para o Instagram.
 
@@ -210,7 +222,7 @@ Seis pilares. Cada um tem uma porta do avatar, uma página do site como destino 
 - **O que é:** o que a operadora tem de informar, prazos de resposta, protocolos, ouvidoria e ANS; para profissionais, termo de consentimento e prontuário.
 - **Por que existe:** 189 reclamações contra a operadora regional em seis meses, a maior parte sobre autorização; nenhum perfil dedicado a saúde em São José (FATO, dossiê cível 3.1 e 2.1).
 - **Formato:** carrossel, sempre em fundo e tom calmos. Nada de Reels com música em saúde.
-- **Cuidado:** é o pilar de maior risco. Sem caso, sem liminar como gancho, sem "erro médico" como título, sem nome de operadora, sem imagem de hospital ou paciente, sem pedir que contem o diagnóstico. Regras da ANS conferidas na semana da publicação, porque mudam. Se a Jhuliana não aprovar dizer em público que atende pacientes e profissionais `[A PREENCHER]`, o conteúdo continua neutro, só sem essa frase.
+- **Cuidado:** é o pilar de maior risco. Sem caso, sem liminar como gancho, sem "erro médico" como título, sem nome de operadora, sem imagem de hospital ou paciente, sem pedir que contem o diagnóstico. Regras da ANS conferidas na semana da publicação, porque mudam. Em público, não se diz que ela atende pacientes e profissionais (decisão de 02/12/2026): o conteúdo é neutro e serve aos dois.
 - **Próximo passo:** `/plano-de-saude-sao-jose-sc`. **Se a página não estiver no ar no Dia D** (`04-funil.md`, página 3), o post de saúde espera, ou leva à página inicial.
 - **Peso no mês 1:** 1 post (P8).
 
@@ -222,7 +234,7 @@ Seis pilares. Cada um tem uma porta do avatar, uma página do site como destino 
 - **O que é:** regras de FGTS, prazos do acerto, contrato de experiência, mudança de horário, audiência. Sempre "para quem trabalha" e "para quem emprega" no mesmo post.
 - **Por que existe:** trabalhista tem busca com cidade nas quatro cidades, e as frases "meu patrão…" se repetem no autocompletar (FATO, dossiê local 1.2 e 4, tema D).
 - **Formato:** carrossel.
-- **Cuidado:** sem "seu patrão está te roubando", sem "como evitar que o funcionário te processe". A frase de capa pode vir da busca, mas o título é neutro. A frase "atendo trabalhadores e empresas" depende de decisão dela `[A PREENCHER]` e, se aprovada, aparece uma vez, no destaque "Áreas", não como tema de post.
+- **Cuidado:** sem "seu patrão está te roubando", sem "como evitar que o funcionário te processe". A frase de capa pode vir da busca, mas o título é neutro. A frase "atendo trabalhadores e empresas" não é dita em público (decisão de 02/12/2026).
 - **Próximo passo:** `/trabalhista-sao-jose-sc`.
 - **Peso no mês 1:** 1 post (P6).
 
@@ -234,7 +246,7 @@ Seis pilares. Cada um tem uma porta do avatar, uma página do site como destino 
 - **O que é:** o que fazer quando bateram no carro, cobrança indevida, nome sujo depois de pagar, contrato descumprido, sinistro parado, Juizado Especial Cível.
 - **Por que existe:** "advogado civil" tem busca com cidade em três cidades; "bateram no meu carro e não querem pagar", "seguradora não quer pagar sinistro" e "fui enganado…" são buscas reais (FATO, dossiês). Juizado de São José tem busca local (FATO, dossiê cível 1.2).
 - **Formato:** carrossel; o post do Juizado também vira Reels de texto.
-- **Cuidado:** **seguros só depois de confirmado o lado dela** `[A PREENCHER]`; se ela atuou por seguradoras no escritório, o tema sai. Golpe bancário só se ela atende essa frente `[A PREENCHER]`. Dados de Procon, Juizado e Defensoria conferidos em fonte oficial.
+- **Cuidado:** **seguros em tom neutro** (decisão de 02/12/2026, noite), sem tomar o lado do segurado nem da seguradora. As pautas 21 a 23 precisam ser reescritas nesse tom antes de entrar no calendário ("Seguradora não quer pagar o sinistro" toma um lado). Golpe bancário só se ela atende essa frente `[A PREENCHER]`. Dados de Procon, Juizado e Defensoria conferidos em fonte oficial.
 - **Próximo passo:** `/areas-civis`.
 - **Peso no mês 1:** 1 post (P5); a partir do mês 2, sobe.
 
@@ -306,7 +318,7 @@ Seis pilares. Cada um tem uma porta do avatar, uma página do site como destino 
 **Vídeo 1 — Só a voz (exposição baixa)**
 - **Como:** ela grava a voz no gravador do celular, num cômodo pequeno com cortina ou almofadas. O Rafael monta sobre as lâminas do P7 (contrato de gaveta).
 - **Roteiro (cerca de 30 segundos):**
-  > "Contrato de gaveta tem validade? Entre quem assinou, ele pode servir como prova do negócio. Mas ele não transfere a propriedade. Pela lei, o imóvel só passa para o nome de quem comprou com o registro no cartório de imóveis. Enquanto isso não acontece, quem vendeu continua sendo considerado o dono. Cada caso tem um caminho para regularizar. Sou Jhuliana Domingos, advogada, OAB de Santa Catarina 31.877."
+  > "Contrato de gaveta tem validade? Entre quem assinou, o papel tem valor: a lei admite a promessa de compra e venda em contrato particular. Mas ele não transfere a propriedade. Pela lei, o imóvel só passa para o nome de quem comprou com o registro no cartório de imóveis. Enquanto isso não acontece, quem vendeu continua sendo considerado o dono. O caminho para regularizar depende da história do imóvel. Sou Jhuliana Domingos, advogada, OAB de Santa Catarina 31.877."
 
 **Vídeo 2 — Mãos e voz (exposição média)**
 - **Como:** celular apoiado no alto, filmando a mesa de cima. Ela separa papéis em branco ou de modelo, sem nada legível, enquanto fala.
@@ -316,7 +328,7 @@ Seis pilares. Cada um tem uma porta do avatar, uma página do site como destino 
 **Vídeo 3 — Rosto, sentada (exposição alta)**
 - **Como:** sentada, enquadramento do peito para cima, luz de janela de frente, fundo neutro.
 - **Roteiro (cerca de 40 segundos):**
-  > "Juizado Especial Cível: dá para ir sem advogado? Dá, em parte. O Juizado julga causas de até 40 salários mínimos. Até 20 salários mínimos, você pode ir sozinho. Acima disso, precisa de advogado. E, se houver recurso, o advogado é obrigatório em qualquer valor. Antes de decidir, junte os documentos e organize as datas. Sou Jhuliana Domingos, advogada em São José, Santa Catarina, OAB 31.877. Conteúdo informativo."
+  > "Juizado Especial Cível: dá para ir sem advogado? Dá, em parte. O Juizado julga causas cíveis de menor complexidade, como as de até 40 salários mínimos. Quem escolhe o Juizado abre mão do que passar desse limite, a não ser que haja acordo. Até 20 salários mínimos, você pode ir sozinho. Acima disso, precisa de advogado. E, se houver recurso, o advogado é obrigatório em qualquer valor. Antes de decidir, junte os documentos e organize as datas. Sou Jhuliana Domingos, advogada em São José, Santa Catarina, OAB 31.877. Conteúdo informativo."
 
 **Como avaliar (ela e o Rafael, separados, no dia seguinte)**
 1. Eu entenderia esse assunto se não fosse advogada?
@@ -329,7 +341,7 @@ Seis pilares. Cada um tem uma porta do avatar, uma página do site como destino 
 - **Voz:** a partir de fevereiro, um Reels com voz em off a cada duas semanas, reaproveitando carrosséis.
 - **Mãos ou rosto:** a partir de fevereiro, um Reels a cada duas semanas, gravado em lote (4 de uma vez, uma vez por mês). O TikTok volta à mesa no dia 90.
 
-**Conferido no texto oficial (para os roteiros):** Lei 9.099/1995, arts. 3º, I; 9º; 41, §2º; Código Civil, art. 1.245, caput e §1º (Planalto, 02/12/2026).
+**Conferido no texto oficial (para os roteiros):** Lei 9.099/1995, arts. 3º, I e §3º; 9º; 41, §2º; Código Civil, arts. 1.245, caput e §1º, e 1.417 (Planalto, 02/12/2026; §3º e 1.417 pelo `revisor`). Roteiros 1 e 3 ajustados em 03/12/2026 para bater com o P7 e o P5 revisados.
 
 ---
 
@@ -370,9 +382,9 @@ Online ou presencial, São José (SC)
 Você fala direto comigo
 ```
 
-- **Se seguros sair** (lado não confirmado): trocar a segunda linha por "Imóveis, contratos, saúde, consumidor e trabalho" (48 caracteres; a bio fica com 139). Contagem minha, feita com o terminal; conferir ao colar.
+- "Seguros" fica na bio (decisão de 02/12/2026, noite). A versão sem seguros deixou de ser necessária.
 - **Link:** `https://jhulianadomingos.adv.br/?utm_source=instagram&utm_medium=bio`
-- **Botão de contato:** WhatsApp com o número novo, chamada "Enviar mensagem".
+- **Botão de contato:** WhatsApp com o número novo. Chamada padrão em todos os textos: **"Enviar mensagem pelo WhatsApp"**, igual ao site. O rótulo do botão dentro do Instagram é definido pelo aplicativo `[conferir no app]`; por isso, os posts mandam ao botão do site.
 - **Categoria do perfil profissional:** "Advogado(a)" ou a mais próxima disponível `[conferir no app]`. Sem "especialista".
 - **Foto de perfil:** foto com luz do dia e expressão aberta, recortada no rosto. Até a sessão de fotos, a foto 1 (na mesa). O logo como foto de perfil é alternativa, mas tira o "alguém daqui". SUPOSIÇÃO.
 
@@ -384,18 +396,18 @@ Você fala direto comigo
 3. "Para conferir a inscrição: Cadastro Nacional dos Advogados, cna.oab.org.br."
 
 **Como atendo** (5 telas)
-1. "Você manda mensagem pelo WhatsApp (link na bio)."
+1. "Você me escreve pelo WhatsApp: no site (link na bio), toque em 'Enviar mensagem pelo WhatsApp'. No primeiro contato, não precisa mandar laudo nem detalhe de saúde."
 2. "Eu respondo em até 24 horas úteis, de segunda a sexta."
 3. "Agendamos: online, por videochamada, ou presencial em Campinas, São José (SC), com hora marcada."
-4. "Antes da consulta, você envia os documentos que eu pedir, pelo canal que eu indicar. No primeiro contato, não precisa mandar laudo nem dados de saúde."
-5. "Na consulta, eu ouço a situação e explico os caminhos possíveis."
+4. "Depois de agendar, eu digo quais documentos enviar, e você manda por e-mail: contato@jhulianadomingos.adv.br. Documentos de saúde não são enviados pelo WhatsApp."
+5. "Na consulta, eu ouço a situação e explico os caminhos possíveis. A consulta é cobrada. O valor é informado em conversa privada, para quem perguntar."
 
 **Áreas** (4 telas)
 1. "Imóveis e aluguel · Plano de saúde e direito médico · Trabalho."
-2. "Consumidor · Seguros · Contratos · Indenizações." (sem "Seguros" até confirmar o lado)
+2. "Consumidor · Seguros · Contratos · Indenizações."
 3. "Também atendo previdenciário e criminal."
 4. "Não atuo em família e sucessões. Nesses casos, indico colegas da área."
-- Se ela aprovar a frase dos dois lados `[A PREENCHER]`, entra uma tela: "Em saúde, atendo pacientes e profissionais. No trabalho, trabalhadores e empresas." Dita uma vez, só aqui.
+- Sem tela sobre "dois lados": não é dito em público (decisão de 02/12/2026).
 
 **Onde atendo** (2 telas)
 1. "São José, Florianópolis, Palhoça, Biguaçu e região." (as cidades finais dependem do que ela confirmar para o Google)
@@ -412,9 +424,10 @@ Os três primeiros posts do `primeiros-posts.md`, publicados no Dia D e fixados 
 - **Tamanho:** 1080 × 1350 px. A grade do perfil hoje mostra um recorte mais estreito: manter título e rodapé dentro da área central. PISTA (mudança de grade do Instagram em 2025, não conferida em página oficial).
 - **Capa padrão "busca":** uma caixa arredondada com ícone de lupa genérico e a frase **exatamente como o público digitou** (minúsculas, sem acento quando a busca não tem). Embaixo, o título do post em Montserrat semibold, pelo menos 60 px. Sem logo do Google.
 - **Capa padrão "título":** só o título, Cormorant Garamond 600 quando tiver até 6 palavras; Montserrat quando for maior.
-- **Lâminas internas:** Montserrat, uma ideia por lâmina, até 40 palavras. Número da lâmina em cobre, pequeno.
+- **Lâminas internas:** Montserrat, uma ideia por lâmina, até 40 palavras. Número da lâmina em marrom, com uma linha cobre fina acima (cobre não entra em texto pequeno).
 - **Rodapé fixo:** "Jhuliana Domingos · Advogada · OAB/SC 31.877", Montserrat pequena, marrom.
-- **Cores:** off-white #F4F3F2 com texto marrom #22100E em cerca de 70% dos posts; fundo marrom com texto off-white em no máximo 1 de cada 3; cobre só em detalhe (monograma, filete, número), nunca em texto de corpo até o contraste ser medido (`05-voz.md`, seção 5).
+- **Cores:** off-white #F4F3F2 com texto marrom #22100E em cerca de 70% dos posts; fundo marrom com texto off-white em no máximo 1 de cada 3; cobre em gradiente #A45D3B → #E09A66 (o mesmo do site) só em detalhe (monograma, filete, lupa, linha sobre o número), nunca em texto pequeno. Contraste medido em 03/12/2026: #E09A66 sobre off-white dá 2,1:1 e #A45D3B dá 4,5:1 (`canva/ficha-do-modelo.md`, seção 3).
+- **Especificação completa para o Canva** (grade, tamanhos, logos, três modelos de página e passo a passo da criação em massa): `canva/ficha-do-modelo.md`.
 - **Texto alternativo:** preencher em todo post, com o título e o resumo (está em cada post do `primeiros-posts.md`).
 
 ---
@@ -439,8 +452,8 @@ Cada gancho tem a força da evidência e o limite de uso.
 
 **Granizo de agosto e setembro de 2026 e seguro residencial ou de carro**
 - Evidência: emergência decretada em Florianópolis e Biguaçu (PISTA, notícias pelo resumo da busca) e uma reclamação de sinistro de granizo ainda sem solução em outubro (FATO, dossiê cível 3.1 e 3.3).
-- Uso: pautas 21 e 22 do banco ("Seguradora não quer pagar o sinistro" e "Depois de um temporal ou granizo: o que registrar antes de acionar o seguro"). Em janeiro, o verão costuma trazer temporais (SUPOSIÇÃO), o que mantém o tema atual.
-- **Condição:** só depois de confirmado que ela atua pelo segurado e que não há restrição vinda do escritório `[A PREENCHER]`. Até lá, o tema não entra no calendário.
+- Uso: pautas 21 e 22 do banco. Em janeiro, o verão costuma trazer temporais (SUPOSIÇÃO), o que mantém o tema atual.
+- **Condição:** seguros é neutro (decisão de 02/12/2026, noite). As pautas precisam ser reescritas em tom neutro (o que registrar, o que pedir por escrito, prazos de resposta) antes de entrar no calendário. A 22 já é quase neutra; a 21 precisa de título novo.
 - Limite: sem nome de seguradora, sem "processe a seguradora", sem impulsionamento para moradores atingidos.
 
 **Troca de plano de saúde no meio do tratamento (UFSC–Unimed, sem segmentar)**
@@ -474,7 +487,7 @@ Nenhuma tem histórico, e os dossiês não trazem referência confiável para pe
 - Pergunta: qual tema as pessoas guardam ou mandam para alguém?
 
 **Confia**
-- Visitas ao perfil, cliques no link da bio (pela marcação `utm_source=instagram`), toques em "Enviar mensagem".
+- Visitas ao perfil, cliques no link da bio (pela marcação `utm_source=instagram`), toques no botão de contato do perfil.
 - LinkedIn: visitas ao perfil e mensagens de pessoas das relações dela.
 - Google: cliques em "Saiba mais".
 - Pergunta: o perfil leva ao site e ao WhatsApp?
@@ -500,16 +513,17 @@ Nenhuma tem histórico, e os dossiês não trazem referência confiável para pe
 **Riscos**
 - **Verde:** pilares de imóveis, trabalho, consumidor e atendimento como plano; bio e destaques (textos do `05-voz.md`, já revisados); regras de comentário e direct; ausência de impulsionamento na fase 1.
 - **Laranja:**
-  - Pilar de saúde: depende da página de saúde no ar, da decisão sobre os dois lados e da conferência da regra da ANS na semana da publicação.
-  - Seguros na bio e no destaque "Áreas": depende do lado em que ela atua.
-  - "Atendo trabalhadores e empresas / pacientes e profissionais": decisão dela.
+  - Pilar de saúde: depende da página de saúde no ar e da conferência da regra da ANS na semana da publicação.
+  - Pautas de seguros (21 a 23): reescrita neutra antes do calendário.
+  - Frase do valor da consulta: só com as palavras do site.
   - Caixinha de perguntas: só pauta geral e só a partir da semana 4.
   - Polaridade "nem todo problema precisa de processo": só informativa, com dados oficiais.
   - Gancho UFSC–Unimed: só post genérico, sem nomes e sem impulsionamento.
   - Teste de vídeo: nenhum risco enquanto não for publicado.
 - **Vermelho:**
   - publicar qualquer peça antes do Dia D;
-  - seguros com lado não confirmado;
+  - dizer em público que ela atende os dois lados em saúde ou trabalho;
+  - valor da consulta, tabela da OAB/SC ou "consulta gratuita é proibida";
   - "advogada responde" em qualquer formato;
   - caso concreto, mesmo anonimizado;
   - impulsionar post segmentado por saúde, empregador ou grupo afetado.
@@ -525,15 +539,13 @@ Nenhuma tem histórico, e os dossiês não trazem referência confiável para pe
 ## Pendências e o que cada uma muda
 
 - **Data do Dia D** `[A PREENCHER]`. Define as datas reais do calendário de janeiro.
-- **Lado em seguros** `[A PREENCHER]`. Sem ele, seguros fica fora do calendário, da bio (troca pronta na seção 8) e do destaque "Áreas".
-- **Dizer em público "pacientes e profissionais" e "trabalhadores e empresas"** `[A PREENCHER]`. Muda uma tela do destaque "Áreas" e uma lâmina do P3.
-- **Quem monta as artes e publica** `[A PREENCHER]`. Sem isso, a frequência da seção 7 não tem dono.
+- **Quem publica** `[A PREENCHER]`. As artes são do Rafael, no Canva (briefing, 02/12/2026); falta confirmar quem agenda e publica.
 - **Página de saúde no ar no Dia D** `[A PREENCHER pelo Rafael]`. Se não estiver, o P8 troca de lugar com o P10 (o calendário já traz a troca).
 - **Disponibilidade do @** em Instagram, TikTok e YouTube `[conferir]`.
 - **Destino do @acondominialista** `[A PREENCHER]`. Se ela quiser um aviso apontando para o novo perfil, o texto é do `copywriter`, depois do Dia D.
 - **Frente bancária no consumidor** `[A PREENCHER]`. Libera a pauta de golpe e Pix.
 - **Fotos com luz do dia** (sessão de dezembro). Sem elas, P1, destaque "Quem sou" e foto de perfil usam a foto 1.
-- **Código do cobre e contraste** `[A PREENCHER com a designer]` / `[medir]`. Até lá, cobre não entra em texto.
+- **Código do cobre:** #A45D3B → #E09A66, o mesmo do site. Contraste medido (seção 8). Cobre continua fora de texto pequeno. Se a designer tiver outro código no manual, prevalece o dela.
 - **Amostras de fala dela.** Sem elas, as legendas ficam no tom do documento de voz, não na voz dela. O teste de vídeo resolve parte.
-- **Contrato de honorários escrito** `[A PREENCHER]`. Sustenta a frase "os honorários são combinados antes, por escrito" no P2; sem confirmação, a frase perde "por escrito".
+- **Contrato de honorários escrito** `[A PREENCHER]`. A frase dos honorários saiu do P2, como no site; volta como "combinados por escrito antes de qualquer trabalho" se ela confirmar.
 - **Volume de busca** `[medir]`. Pode mudar a ordem dos pilares no segundo trimestre.

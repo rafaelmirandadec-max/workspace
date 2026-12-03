@@ -1,6 +1,7 @@
 # Calendário de conteúdo — dezembro de 2026 (preparação) e as 4 primeiras semanas de janeiro de 2027
 
-Versão 1 — 02/12/2026 · Responsável: @content-strategist
+Versão 1.1 — 03/12/2026 · Responsável: @content-strategist
+Atualizado com as decisões de 02/12/2026, noite (seguros neutro, documentos por e-mail, dois lados não dito em público, artes do Rafael no Canva) e com o parecer do lote 1.
 Base: `linha-editorial.md`, `banco-de-pautas.md`, `primeiros-posts.md` e o calendário geral do `04-funil.md`, seção 7.
 
 ## A regra
@@ -26,11 +27,9 @@ Base: `linha-editorial.md`, `banco-de-pautas.md`, `primeiros-posts.md` e o calen
 ### Semana de 2 a 6 de dezembro
 
 **Jhuliana (respostas que destravam conteúdo)**
-- Lado em seguros: segurado, seguradora ou os dois; e se há restrição vinda do escritório.
-- Se diz em público "pacientes e profissionais" e "trabalhadores e empresas".
 - Data do Dia D, ou pelo menos a semana.
 - Se o contrato com o escritório diz algo sobre criar perfis antes da saída.
-- Quem monta as artes e quem publica.
+- Quem publica (as artes são do Rafael, no Canva).
 - Se usa contrato de honorários escrito.
 - Destino do @acondominialista.
 
@@ -45,14 +44,14 @@ Base: `linha-editorial.md`, `banco-de-pautas.md`, `primeiros-posts.md` e o calen
 - Começar a limpeza do copywriting no LinkedIn (cargo, histórico, cursos, competências, recomendações, posts, links). Tirar não anuncia nada (`04-funil.md`).
 
 **Rafael ou designer**
-- Montar os modelos no Canva (ou ferramenta escolhida), seguindo a seção 8 da `linha-editorial.md`:
+- Montar os modelos no Canva, seguindo a `canva/ficha-do-modelo.md` (e a seção 8 da `linha-editorial.md`); os textos de P1 a P10 estão em `canva/posts-lote-1.csv`, para a criação em massa:
   - capa "busca" e capa "título", nas versões off-white e marrom;
   - lâmina interna com número em cobre;
   - lâmina final com "Conteúdo informativo";
   - rodapé fixo com nome e OAB;
   - Story de texto (off-white e marrom);
   - quatro capas de destaque.
-- Pedir o código do cobre à designer e medir o contraste.
+- Cobre: #A45D3B → #E09A66, o mesmo do site; contraste já medido (só em detalhe, nunca em texto pequeno).
 
 **`revisor`**
 - Revisar a `linha-editorial.md` (regras de redação, destaques, teste de vídeo). Se o `revisor` estiver ocupado com as páginas do site, esta revisão passa para a semana seguinte, junto com o lote 1.
@@ -60,7 +59,7 @@ Base: `linha-editorial.md`, `banco-de-pautas.md`, `primeiros-posts.md` e o calen
 ### Semana de 14 a 20 de dezembro
 
 **`revisor`**
-- Lote 1: P1 a P10, L1 a L5 e os textos dos quatro destaques (`primeiros-posts.md` e `linha-editorial.md`, seção 8).
+- Lote 1: feito em 02/12/2026. Nova conferência de P10, L3 e do roteiro da pauta 29 (`primeiros-posts.md`, versão 2).
 
 **Jhuliana**
 - Validação técnica do lote 1: a lista de pontos marcados como "validar" em cada post (P4, P6, P7, P10, L2, L3, L4, L5).
@@ -77,7 +76,7 @@ Base: `linha-editorial.md`, `banco-de-pautas.md`, `primeiros-posts.md` e o calen
 - Assistir aos vídeos do teste **no dia seguinte à gravação** e responder às quatro perguntas da seção 6.3. A decisão fica para o fim de janeiro.
 
 **`content-strategist`**
-- Roteirizar o lote 2 (posts 11 a 16), na ordem: 20 (bateram no carro), 09 (vizinho), 24 (cobrança indevida), 18 (prazo do acerto), 06 (imóvel sem escritura), 11 (pedido em análise). Se o lado em seguros for confirmado, a 21 entra no lugar da 24.
+- Roteirizar o lote 2 (posts 11 a 16), na ordem: 20 (bateram no carro), 09 (vizinho), 24 (cobrança indevida), 18 (prazo do acerto), 06 (imóvel sem escritura), 11 (pedido em análise). A 21 (seguros) pode entrar no lugar da 24 depois de reescrita em tom neutro. A 29 (consulta é cobrada?) já está roteirizada e entra no lote 2 se o `revisor` liberar.
 - Transcrição limpa dos vídeos do teste, se ela autorizar, para o Perfil de Comunicação (`05-voz.md`, seção 6).
 
 **`copywriter`**
@@ -106,7 +105,7 @@ Base: `linha-editorial.md`, `banco-de-pautas.md`, `primeiros-posts.md` e o calen
 
 **Dia D**
 - **Instagram, nesta ordem:**
-  1. Abrir a conta (deixar de ser privada), foto, nome, bio, link com marcação de origem, botão "Enviar mensagem".
+  1. Abrir a conta (deixar de ser privada), foto, nome, bio, link com marcação de origem, botão de contato do WhatsApp (nos textos, a chamada é "Enviar mensagem pelo WhatsApp").
   2. Publicar os quatro destaques.
   3. Publicar P3, depois P2, depois P1, e fixar os três. Conferir no app se a ordem da linha fixada ficou P1, P2, P3.
   4. Story: "Perfil novo. Aqui eu explico, em linguagem simples, dúvidas do dia a dia sobre imóveis, plano de saúde, trabalho, consumo e contratos. Como funciona o atendimento: destaque 'Como atendo'." Com o rodapé de nome e OAB.
@@ -129,7 +128,7 @@ Base: `linha-editorial.md`, `banco-de-pautas.md`, `primeiros-posts.md` e o calen
 - **Um dia entre os dois:** Story de enquete: "Verdadeiro ou falso: no Juizado Especial Cível, até 20 salários mínimos, dá para ir sem advogado." Resposta no Story seguinte: verdadeiro, com a base (Lei 9.099/1995, art. 9º).
 - **Google:** versão curta do **P4** → `/imobiliario-sao-jose-sc`.
 - **LinkedIn:** sem post.
-- **Rotina da Jhuliana:** responder comentários com os modelos da `linha-editorial.md`, seção 3. Directs com pedido de ajuda: a resposta-modelo, levando ao WhatsApp, sem orientação.
+- **Rotina da Jhuliana:** responder comentários com os modelos da `linha-editorial.md`, seção 3. Directs com pedido de ajuda: a resposta-modelo, levando ao botão "Enviar mensagem pelo WhatsApp" do site, sem orientação. Se a pessoa já mandou laudo ou diagnóstico, a resposta própria desse caso (documentos por e-mail, depois do agendamento).
 
 ### Semana 3
 
@@ -186,7 +185,7 @@ A partir de fevereiro, a meta passa a ser a da skill (cerca de metade Conhece, u
 
 - **Data do Dia D** `[A PREENCHER]`: fixa as datas e libera o agendamento.
 - **Página de saúde no ar** `[A PREENCHER pelo Rafael]`: decide a troca entre P8 e P10.
-- **Quem monta e publica** `[A PREENCHER]`: sem dono, o ritmo da seção 7 da linha editorial não se sustenta.
-- **Lado em seguros** `[A PREENCHER]`: decide se a pauta 21 entra no lote 2 e se "seguros" fica no P3, no L1 e na bio.
+- **Quem publica** `[A PREENCHER]`: as artes são do Rafael; sem dono da publicação, o ritmo da seção 7 da linha editorial não se sustenta.
+- **P10 e L3 na nova revisão:** P10 é a reserva do P8 na semana 3 ou 4; se não for liberado a tempo, a semana usa a pauta 20 do lote 2.
 - **Contrato com o escritório e reserva dos @** `[A PREENCHER]`: se não puder reservar antes, tudo vai para o Dia D, e a abertura do perfil pode atrasar algumas horas.
 - **Disponibilidade do `revisor` no fim de dezembro:** se o lote 2 atrasar, a semana 4 fica sem a reserva da pauta 20.

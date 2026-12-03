@@ -227,7 +227,7 @@ Três de nove com fundo marrom, dentro da regra de no máximo 1 em 3 (`05-voz.md
 5. **O caminho formal** é a ação de despejo por falta de pagamento.
    Ela pode vir junto com a cobrança dos aluguéis e encargos.
 6. **E o inquilino?**
-   Depois do aviso oficial do processo (a citação), ele ou o fiador podem evitar a rescisão pagando o débito atualizado em 15 dias, por depósito judicial.
+   Depois do aviso do processo (a citação), ele ou o fiador podem evitar a rescisão pagando o débito atualizado em 15 dias, por depósito judicial.
    Não vale se o inquilino já usou isso nos 24 meses anteriores.
 7. **Quanto tempo leva?**
    Depende das etapas, da garantia do contrato e de como cada lado responde.
@@ -818,7 +818,12 @@ Tom: 65% formal (`05-voz.md`). Público: corretores, imobiliárias, síndicos, a
 
 ### Contagens
 
-(Preenchidas abaixo pelo script de conferência.)
+Contadas em Python no terminal em 02/12/2026, lendo este arquivo (texto em NFC, com espaços e quebras de linha). O mesmo script gerou o CSV do Canva, então os textos são idênticos.
+
+- **Maior lâmina de cada post, em palavras (teto 40):** P1, 30; P2, 39; P3, 20; P4, 40; P5, 31; P6, 35; P7, 36; P8, 38; P9, 32; P10, 40; pauta 29, 31. Nenhuma passa do teto. P4 (lâmina 6) e P10 (lâmina 2) estão no limite: qualquer palavra a mais pede corte.
+- **Legendas do Instagram, em caracteres:** P1, 681; P2, 848; P3, 646; P4, 1.129; P5, 931; P6, 738; P7, 1.038; P8, 986; P9, 545; P10, 1.040; pauta 29, 851. Todas muito abaixo do limite de 2.200 do Instagram (limite conhecido da plataforma, não conferido em página oficial).
+- **LinkedIn, em caracteres:** L1, 796; L2, 1.439; L3, 1.400; L4, 1.339; L5, 885. Todos dentro da faixa de 800 a 1.500 da linha editorial, menos o L1, que fica 4 abaixo (irrelevante, como o `revisor` registrou), e abaixo do limite de 3.000.
+- **Frase "Cada ___ tem ___":** nenhuma ocorrência nas lâminas finais nem nos fechos do LinkedIn. O fecho "Cada caso tem detalhes. Se tiver dúvida…" ficou só no P4.
 
 ---
 
