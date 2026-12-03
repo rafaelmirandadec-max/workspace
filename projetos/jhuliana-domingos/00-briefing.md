@@ -227,3 +227,4 @@ Estão marcadas acima com [A PREENCHER].
 - **Drive (03/12/2026):** todos os documentos foram enviados para a pasta "JHU ADV", com uma subpasta por fase: 00 Briefing, 01 Pesquisa, 02 Avatar, 04 Funil, 05 Voz, 06 Copy, 07 Conteúdo (com a subpasta Canva), Site (código HTML) e Revisões.
   - Os documentos de texto viraram Google Docs. O CSV do Canva, os blocos HTML e as imagens PNG foram enviados como arquivos originais.
   - Daqui em diante, toda versão nova vai para o Drive, e a anterior passa para "Arquivo (versões antigas)".
+- **Instagram criado (03/12/2026):** @jhuliana.adv. FATO (print do Rafael). Substitui a sugestão @jhulianadomingos.adv nos materiais. Recomendação: conta privada, sem posts, até o Dia D.
