@@ -647,7 +647,7 @@ Tom: 65% formal (`05-voz.md`). Público: corretores, imobiliárias, síndicos, a
 >
 > Quem trabalha com venda de imóveis conhece a cena: o comprador se anima, o banco ou o cartório pedem a documentação, e aparece um contrato particular que nunca foi registrado.
 >
-> O Código Civil responde à primeira dúvida. A propriedade de imóvel se transfere com o registro do título no Registro de Imóveis (art. 1.245), e, enquanto não há registro, quem vendeu continua sendo considerado o dono. O papel não é inútil: a promessa de compra e venda pode ser feita por instrumento particular (art. 1.417) e serve de base para pedir a escritura. Já a compra definitiva de imóvel acima de 30 salários mínimos depende de escritura pública para ter validade, salvo quando a lei dispuser de outro modo (art. 108).
+> O Código Civil responde à primeira dúvida. A propriedade de imóvel se transfere com o registro do título no Registro de Imóveis (art. 1.245), e, enquanto não há registro, quem vendeu continua sendo considerado o dono. O papel não é inútil: a promessa de compra e venda pode ser feita por instrumento particular (art. 1.417) e pode servir de base para pedir a escritura. Já a compra definitiva de imóvel acima de 30 salários mínimos depende de escritura pública para ter validade, salvo quando a lei dispuser de outro modo (art. 108).
 >
 > Para quem vai intermediar, a pergunta útil é que documentos ligam o último proprietário registrado na matrícula a quem está vendendo agora. A matrícula atualizada, a sequência de contratos e a prova de quitação de cada etapa dão a medida do trabalho.
 >
@@ -695,7 +695,7 @@ Tom: 65% formal (`05-voz.md`). Público: corretores, imobiliárias, síndicos, a
 
 > Audiência trabalhista: o que acontece quando alguém não comparece.
 >
-> Se quem entrou com a ação falta, a reclamação é arquivada (CLT, art. 844). Desde a reforma de 2017, essa pessoa também paga as custas do processo, a não ser que comprove, em 15 dias, que faltou por motivo legalmente justificável (§2º). E pagar essas custas é condição para propor uma nova ação (§3º).
+> Se quem entrou com a ação falta à primeira audiência, a reclamação é arquivada (CLT, art. 844). Desde a reforma de 2017, essa pessoa também paga as custas do processo, a não ser que comprove, em 15 dias, que faltou por motivo legalmente justificável (§2º). E pagar essas custas é condição para propor uma nova ação (§3º).
 >
 > Se a empresa falta, há revelia, além de confissão quanto aos fatos (art. 844). A consequência tem limites. A revelia não produz esse efeito em algumas situações, por exemplo quando há mais de uma empresa no processo e outra contesta, ou quando o que se alega contradiz a prova dos autos (§4º). E, se o advogado da empresa estiver na audiência, a contestação e os documentos são aceitos mesmo sem o representante (§5º).
 >
@@ -771,7 +771,7 @@ Tom: 65% formal (`05-voz.md`). Público: corretores, imobiliárias, síndicos, a
 >
 > A consulta comigo também é cobrada. O valor é informado em conversa privada, para quem perguntar.
 >
-> Se não dá para pagar advogado agora, a Defensoria Pública atende quem se enquadra nos critérios dela, e há núcleos de prática jurídica em faculdades de Direito. No Juizado Especial Cível, causas de até 20 salários mínimos podem ser levadas sem advogado.
+> Se não dá para pagar advogado agora, a Defensoria Pública atende quem se enquadra nos critérios dela, e há núcleos de prática jurídica em faculdades de Direito. No Juizado Especial Cível, causas de até 20 salários mínimos podem ser levadas sem advogado. Se houver recurso, o advogado é obrigatório.
 >
 > Como funciona o meu atendimento, passo a passo: jhulianadomingos.adv.br/contato (link na bio).
 >

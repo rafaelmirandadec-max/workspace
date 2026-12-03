@@ -4,7 +4,7 @@ Versão 1 — 03/12/2026 · Responsável: @content-strategist · Para: Rafael, q
 
 **Arquivo de dados:** `posts-lote-1.csv`, nesta pasta. UTF-8 com BOM, vírgula como separador, uma linha por post (P1 a P10), gerado por script a partir do `primeiros-posts.md` versão 2. Se o texto mudar no `primeiros-posts.md`, o CSV precisa ser gerado de novo; não edite os dois à mão.
 
-**Status:** P10 ainda volta ao `revisor`. Pode montar a arte, mas não agendar antes da liberação. Nada é publicado antes do Dia D.
+**Status:** P1 a P10 liberados pelo `revisor` em 03/12/2026, com validação técnica da Jhuliana nos pontos marcados. Nada é publicado antes do Dia D.
 
 ---
 
