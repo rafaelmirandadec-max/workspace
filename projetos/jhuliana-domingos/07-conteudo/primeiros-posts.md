@@ -228,7 +228,7 @@ Três de nove com fundo marrom, dentro da regra de no máximo 1 em 3 (`05-voz.md
    Ela pode vir junto com a cobrança dos aluguéis e encargos.
 6. **E o inquilino?**
    Depois do aviso oficial do processo (a citação), ele ou o fiador podem evitar a rescisão pagando o débito atualizado em 15 dias, por depósito judicial.
-   Não vale se ele já usou isso nos 24 meses anteriores.
+   Não vale se o inquilino já usou isso nos 24 meses anteriores.
 7. **Quanto tempo leva?**
    Depende das etapas, da garantia do contrato e de como cada lado responde.
    Não existe prazo único.
@@ -592,7 +592,7 @@ Três de nove com fundo marrom, dentro da regra de no máximo 1 em 3 (`05-voz.md
 - Exemplo de cálculo (multa × meses que faltam ÷ prazo total): bate com "proporcional ao período de cumprimento" (conferido pelo `revisor`). **Validar com a Jhuliana** só a forma de dizer, porque o contrato pode trazer outra forma de calcular.
 - A exceção do art. 54-A (contrato sob medida, "built to suit") ficou de fora por ser rara no público. **Validar** se ela quer citar.
 
-**Para o `revisor` conferir de novo:** a ressalva da lâmina 2 (41 palavras de teto? contei 40, ver Registro), "depois de 20 meses" na lâmina 4 e na legenda, "o inquilino" no lugar de "quem aluga" e o parágrafo novo do proprietário na legenda.
+**Para o `revisor` conferir de novo:** a ressalva da lâmina 2 (cabe no teto de 40 palavras; ver "Contagens"), "depois de 20 meses" na lâmina 4 e na legenda, "o inquilino" no lugar de "quem aluga" e o parágrafo novo do proprietário na legenda.
 
 ---
 
