@@ -224,3 +224,6 @@ Estão marcadas acima com [A PREENCHER].
   - **Cidades da área de atendimento:** a lista de dez sugerida no `04-funil.md`.
   - **E-mail de contato:** contato@jhulianadomingos.adv.br. FATO (Rafael).
 - **Artes e publicação:** o Rafael monta as artes no Canva (02/12/2026). Depois da revisão, os textos dos posts são entregues também em planilha (CSV) para a "Criação em massa" do Canva, com especificação de formato (1080×1350), fontes (Cormorant Garamond e Montserrat, ambas no Canva) e cores (#22100E, #F4F3F2 e o cobre).
+- **Drive (03/12/2026):** todos os documentos foram enviados para a pasta "JHU ADV", com uma subpasta por fase: 00 Briefing, 01 Pesquisa, 02 Avatar, 04 Funil, 05 Voz, 06 Copy, 07 Conteúdo (com a subpasta Canva), Site (código HTML) e Revisões.
+  - Os documentos de texto viraram Google Docs. O CSV do Canva, os blocos HTML e as imagens PNG foram enviados como arquivos originais.
+  - Daqui em diante, toda versão nova vai para o Drive, e a anterior passa para "Arquivo (versões antigas)".
