@@ -109,6 +109,27 @@ h1 .q{color:var(--plum);font-style:italic;white-space:nowrap}
 footer{background:var(--black);color:#cfc6d2;font-size:12.5px;padding:24px 0;text-align:center;line-height:1.55}
 footer p{margin:0 0 .45em}
 footer a{color:var(--pink)}
+
+/* fundo da ilha (v5) */
+main{position:relative;color:#fff;background:var(--plum-deep);overflow:hidden}
+main::before{content:"";position:absolute;inset:0;background:url(img/ikaria-seychelles.webp) 60% 40%/cover;opacity:.9}
+main::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(47,0,54,.97) 0%,rgba(47,0,54,.9) 42%,rgba(47,0,54,.35) 72%,rgba(47,0,54,.15) 100%)}
+@media(max-width:979px){main::after{background:linear-gradient(180deg,rgba(47,0,54,.05) 0%,rgba(47,0,54,.35) 200px,rgba(47,0,54,.97) 380px,#2f0036 100%)}}
+main .wrap{position:relative;z-index:1}
+main .logo{filter:brightness(0) invert(1);opacity:.95}
+main h1{color:#fff}
+main h1 .brand,main h1 .q{color:var(--pink)}
+main .sub,main .sub b{color:#fff}
+main .sub{border-left-color:var(--pink)}
+main .tag{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);color:#fff}
+main .list li{color:var(--ink)}
+main .form-card{border:0;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+main .form-card,main .ok{color:var(--ink)}
+.photo{background:transparent;box-shadow:none;overflow:visible}
+.photo .sea,.photo .fade{display:none}
+.photo .gio{filter:drop-shadow(0 20px 40px rgba(0,0,0,.35))}
+@media(min-width:980px){.photo .gio{height:auto;width:100%;max-width:520px;right:-8%}}
+@media(max-width:979px){main::before{background-position:62% 75%}}
 </style>
 </head>
 <body>
