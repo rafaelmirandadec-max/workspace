@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sã e Salva | Live gratuita com Giovanna Agostini | Menopausa Cancelada</title>
+<meta name="description" content="Live gratuita: como as mulheres de Ikaria, a ilha grega das Zonas Azuis, atravessam a menopausa e chegam inteiras do outro lado. Com a nutricionista Giovanna Agostini.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600;1,9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plum:#650070;--plum-dark:#4a0052;--plum-deep:#2f0036;--plum-soft:#f6e9f5;--plum-line:#e7cfe6;
+  --rose:#fbe9e7;--berry:#c2185b;--pink:#f3b8ea;--sea:#0f7fa6;
+  --ink:#2a2230;--ink-2:#4e4554;--ink-3:#6e6574;
+  --cream:#fff8f2;--line:#efe2d8;--black:#17121a;--wa:#1faa59;
+  --serif:"Fraunces",Georgia,serif;--sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --shadow:0 1px 2px rgba(42,34,48,.06),0 18px 40px rgba(42,34,48,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--plum)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #c77fd0;outline-offset:2px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 16px}
+@media(min-width:768px){.wrap{padding:0 32px}}
+p{margin:0 0 1em}
+h2{font-family:var(--serif);font-weight:800;font-size:clamp(28px,3.4vw,40px);line-height:1.1;letter-spacing:-.015em;margin:0 0 22px}
+h2 em{color:var(--plum)}
+.tbd{background:#ffe66d;color:#17121a;border-radius:4px;padding:0 5px;font-style:normal}
+
+/* ===== DOBRA (fundo ameixa) ===== */
+.hero{position:relative;color:#fff;background:var(--plum-deep);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:url(img/ikaria-seychelles.webp) 60% 40%/cover;opacity:.9}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(47,0,54,.97) 0%,rgba(47,0,54,.9) 40%,rgba(47,0,54,.35) 70%,rgba(47,0,54,.15) 100%)}
+@media(max-width:979px){.hero::after{background:linear-gradient(180deg,rgba(47,0,54,.05) 0%,rgba(47,0,54,.35) 120px,rgba(47,0,54,.97) 230px,var(--plum-deep) 100%)}}
+.hero .wrap{position:relative;z-index:1}
+.topline{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}
+.topline img{height:30px;width:auto;filter:brightness(0) invert(1);opacity:.95}
+.live{display:inline-flex;align-items:center;gap:8px;font:800 12px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 12px;white-space:nowrap}
+.live i{width:8px;height:8px;border-radius:50%;background:#ff3b5c;box-shadow:0 0 0 4px rgba(255,59,92,.3);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(255,59,92,0)}}
+@media(prefers-reduced-motion:reduce){.live i{animation:none}}
+
+.hero-grid{display:grid;gap:22px;padding:8px 0 48px}
+@media(min-width:980px){.hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;padding:24px 0 0;min-height:640px}}
+.h-copy{max-width:600px}
+@media(max-width:979px){.h-copy{padding-top:150px}.hero h1{font-size:30px}.when{max-width:215px}}
+.when{font:800 13px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--pink);margin:0 0 14px}
+.hero h1{font-family:var(--serif);font-weight:800;font-size:clamp(32px,4.3vw,54px);line-height:1.04;letter-spacing:-.02em;margin:0 0 18px}
+.hero h1 .brand{color:var(--pink)}
+.hero h1 em{font-style:italic;font-weight:600}
+.hero .sub{font-size:19px;line-height:1.55;color:rgba(255,255,255,.9);margin:0 0 24px}
+.hero .sub b{color:#fff}
+@media(max-width:979px){.hero .sub{font-size:16.5px;margin-bottom:20px}}
+
+/* formulário */
+.form-card{background:#fff;color:var(--ink);border-radius:22px;box-shadow:0 24px 60px rgba(0,0,0,.35);padding:22px 18px}
+@media(min-width:600px){.form-card{padding:24px 26px}}
+.form-card h3{font:800 19px/1.3 var(--sans);margin:0 0 12px}
+.fields{display:grid;gap:10px;margin-bottom:12px}
+@media(min-width:600px){.fields{grid-template-columns:1fr 1fr}}
+.field label{display:block;font-size:13.5px;font-weight:700;margin-bottom:4px}
+.field input{width:100%;font:500 16.5px/1.2 var(--sans);padding:13px 14px;border:1.5px solid #ddd0dc;border-radius:12px;background:#fff;color:var(--ink)}
+.field input:focus{border-color:var(--plum);outline:none;box-shadow:0 0 0 3px rgba(101,0,112,.15)}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;border:0;cursor:pointer;background:var(--berry);color:#fff;text-decoration:none;text-align:center;font:800 16.5px/1.25 var(--sans);letter-spacing:.02em;padding:17px 22px;min-height:58px;border-radius:14px;box-shadow:0 10px 22px rgba(194,24,91,.32);transition:background .15s,transform .15s}
+.btn:hover{background:#a3124c;transform:translateY(-1px)}
+.btn-auto{display:inline-flex;width:auto;padding:18px 34px}
+.btn-wa{background:var(--wa);box-shadow:0 10px 22px rgba(31,170,89,.30)}
+.btn-wa:hover{background:#178a47}
+.err{display:none;color:#a0182b;background:#fdecef;border-radius:10px;padding:8px 12px;font-size:14px;font-weight:700;margin:0 0 10px}
+.err.show{display:block}
+.fine{font-size:12.5px;color:var(--ink-3);margin:10px 0 0;text-align:center;line-height:1.5}
+.ok{display:none;text-align:center}
+.ok.show{display:block}
+.ok .check{width:52px;height:52px;border-radius:50%;background:#e3f6ea;color:var(--wa);display:grid;place-items:center;font:800 24px/1 var(--sans);margin:0 auto 10px}
+.ok h3{margin-bottom:6px}
+.ok p{color:var(--ink-2);font-size:15px}
+.linkbtn{background:none;border:0;color:var(--ink-3);font:600 13px var(--sans);text-decoration:underline;cursor:pointer;margin-top:10px}
+
+/* Giovanna na dobra (desktop) */
+.h-photo{position:relative;display:none}
+@media(min-width:980px){.h-photo{display:block;align-self:end}}
+.h-photo img{width:100%;max-width:480px;margin-left:auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.35))}
+.h-photo .tagname{position:absolute;left:12%;bottom:44px;background:#fff;color:var(--ink);border-radius:16px;padding:10px 16px;box-shadow:var(--shadow);line-height:1.3}
+.h-photo .tagname b{display:block;font-size:15.5px}
+.h-photo .tagname span{font-size:13px;color:var(--ink-3)}
+/* Giovanna no celular */
+.m-photo{position:absolute;right:4px;top:58px;width:150px;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 75%,transparent 100%);mask-image:linear-gradient(180deg,#000 75%,transparent 100%)}
+@media(min-width:980px){.m-photo{display:none}}
+@media(max-width:979px){.h-copy{position:relative;z-index:1}}
+
+/* ===== prova em números ===== */
+.facts{background:#fff;border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.fact{padding:22px 10px;text-align:center;border-left:1px solid var(--line)}
+.fact:first-child{border-left:0}
+.fact strong{display:block;font:800 clamp(24px,3vw,34px)/1.1 var(--serif);color:var(--plum)}
+.fact span{display:block;font-size:13.5px;color:var(--ink-2);line-height:1.35;margin-top:4px}
+@media(max-width:600px){.fact{padding:16px 6px}.fact span{font-size:12px}}
+
+.section{padding:60px 0}
+@media(min-width:900px){.section{padding:80px 0}}
+
+/* ===== o que vai descobrir ===== */
+.learn-grid{display:grid;gap:28px;align-items:start}
+@media(min-width:900px){.learn-grid{grid-template-columns:.85fr 1.15fr;gap:56px}}
+.learn-grid .pic{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3}
+.learn-grid .pic img{width:100%;height:100%;object-fit:cover}
+.learn-grid .pic-cap{font-size:13px;color:var(--ink-3);margin:8px 2px 0}
+.bul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.bul li{display:grid;grid-template-columns:36px 1fr;gap:14px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;font-size:16.5px;line-height:1.5;color:var(--ink-2)}
+.bul li b{color:var(--ink)}
+.bul .n{width:36px;height:36px;border-radius:11px;background:var(--plum-soft);color:var(--plum);display:grid;place-items:center;font:800 17px/1 var(--serif)}
+
+/* ===== quem + como funciona ===== */
+.who{display:grid;gap:24px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:28px;padding:24px;box-shadow:0 1px 2px rgba(42,34,48,.05)}
+@media(min-width:860px){.who{grid-template-columns:220px 1fr;gap:36px;padding:32px}}
+.who img{width:100%;max-width:220px;border-radius:20px;aspect-ratio:4/5;object-fit:cover;object-position:50% 15%}
+.who h3{font-family:var(--serif);font-size:26px;font-weight:800;margin:0 0 4px}
+.who .role{font-size:14px;font-weight:700;color:var(--berry);letter-spacing:.04em;text-transform:uppercase;margin:0 0 12px}
+.who p{color:var(--ink-2)}
+.steps{display:grid;gap:12px;margin-top:28px;counter-reset:s}
+@media(min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:start;font-size:15.5px;color:var(--ink-2);line-height:1.5}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--berry);color:#fff;font:800 15px/1 var(--sans)}
+.step b{color:var(--ink)}
+
+/* ===== fechamento ===== */
+.close{background:var(--plum);color:#fff;text-align:center}
+.close h2{color:#fff}
+.close h2 em{color:var(--pink)}
+.close p{font-size:18px;max-width:640px;margin:0 auto 26px;opacity:.92}
+
+footer{background:var(--black);color:#cfc6d2;font-size:12.5px;padding:28px 0 32px;text-align:center;line-height:1.55}
+footer p{margin:0 0 .5em}
+footer a{color:var(--pink)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topline">
+      <img src="img/logo.webp" alt="Menopausa Cancelada" width="220" height="48">
+      <span class="live"><i></i>Live gratuita</span>
+    </div>
+    <img class="m-photo" src="img/giovanna-recorte.webp" alt="" width="700" height="995" aria-hidden="true">
+    <div class="hero-grid">
+      <div class="h-copy">
+        <p class="when"><span class="tbd">[Dia, DD/MM]</span> · 19h30 · com Giovanna Agostini</p>
+        <h1><span class="brand">Sã e Salva:</span> como as mulheres de uma ilha grega atravessam a menopausa e <em>chegam inteiras do outro lado</em></h1>
+        <p class="sub">Em Ikaria, se vive em média <b>8 anos a mais</b> e quase não se veem casos de demência. Na live, a nutricionista <b>Giovanna Agostini</b> abre o prato da ilha e mostra como montar o seu com o que tem no mercado daqui.</p>
+
+        <div class="form-card" id="inscricao">
+          <div id="formBox">
+            <h3>Garanta sua vaga gratuita</h3>
+            <form id="captureForm" novalidate>
+              <div class="fields">
+                <div class="field"><label for="leadName">Primeiro nome</label><input id="leadName" type="text" autocomplete="given-name" placeholder="Ex.: Maria" required></div>
+                <div class="field"><label for="leadWhatsapp">WhatsApp com DDD</label><input id="leadWhatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 99999-9999" maxlength="15" required></div>
+              </div>
+              <p class="err" id="formError" role="alert"></p>
+              <button type="submit" class="btn">QUERO MINHA VAGA NA LIVE</button>
+            </form>
+            <p class="fine">Gratuita e sem spam. Você entra no grupo do WhatsApp e o link da live chega lá às 19h30.</p>
+          </div>
+          <div class="ok" id="okBox" aria-live="polite">
+            <div class="check">✓</div>
+            <h3><span id="confirmName">Prontinho</span>, falta só um passo!</h3>
+            <p>Toque no botão verde e entre no <b>grupo do WhatsApp</b>. É lá que o link da live <b>Sã e Salva</b> chega às 19h30.</p>
+            <a class="btn btn-wa" href="https://link.menopausacancelada.com.br/live-grupos" target="_blank" rel="noopener">ENTRAR NO GRUPO AGORA →</a>
+            <button type="button" class="linkbtn" id="editBtn">Corrigir meus dados</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="h-photo">
+        <img src="img/giovanna-recorte.webp" alt="Giovanna Agostini" width="700" height="995">
+        <div class="tagname"><b>Giovanna Agostini</b><span>Nutricionista funcional</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="facts" aria-label="Ikaria em números">
+  <div class="wrap">
+    <div class="fact"><strong>+8 anos</strong><span>de vida, em média, para quem vive em Ikaria</span></div>
+    <div class="fact"><strong>~20%</strong><span>do quanto se vive vem dos genes. O resto é rotina</span></div>
+    <div class="fact"><strong>1 de 5</strong><span>Zonas Azuis do mundo fica nessa ilha grega</span></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap learn-grid">
+    <div>
+      <h2>O que você vai <em>descobrir na live</em></h2>
+      <div class="pic"><img src="img/ikaria-vila-larga.webp" alt="Ruela da vila de Christos Raches, em Ikaria, com mesas de café" width="1280" height="958" loading="lazy"></div>
+      <p class="pic-cap">Christos Raches, uma das vilas de Ikaria.</p>
+    </div>
+    <ul class="bul">
+      <li><span class="n">1</span><span><b>Por que a mulher de Ikaria come mais gordura do que você</b>, e qual delas costuma faltar no prato da brasileira depois dos 40.</span></li>
+      <li><span class="n">2</span><span><b>O que é o "envelhecimento inflamado"</b> e por que ele pede mais atenção justamente quando a menopausa chega.</span></li>
+      <li><span class="n">3</span><span><b>O que a ciência já sabe, e o que ainda não sabe,</b> sobre azeite, feijão, ervas e o famoso cochilo da tarde da ilha.</span></li>
+      <li><span class="n">4</span><span><b>Como montar o prato de Ikaria no mercado brasileiro</b>, mesmo sem comprar nada importado nem mudar a casa inteira.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="who">
+      <img src="img/giovanna.webp" alt="Giovanna Agostini" width="448" height="560" loading="lazy">
+      <div>
+        <p class="role">Quem conduz a live</p>
+        <h3>Giovanna Agostini</h3>
+        <p>Nutricionista funcional e fundadora da Menopausa Cancelada. Na live, ela traduz o que a pesquisa encontrou em Ikaria para a cozinha de quem está atravessando a menopausa no Brasil, sem dieta da moda e sem lista impossível.</p>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step"><span><b>Inscreva-se</b> com nome e WhatsApp. Leva menos de um minuto.</span></div>
+      <div class="step"><span><b>Entre no grupo do WhatsApp</b> pelo botão verde que aparece na hora.</span></div>
+      <div class="step"><span><b>No dia, às 19h30,</b> o link chega no grupo. É só tocar e assistir pelo celular.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section close">
+  <div class="wrap">
+    <h2>Atravesse a menopausa <em>sã e salva</em></h2>
+    <p>Uma hora com a Giovanna, ao vivo e de graça, para levar o jeito de comer de Ikaria para a sua cozinha.</p>
+    <a class="btn btn-auto" href="#inscricao">QUERO PARTICIPAR · <span class="tbd" style="margin-left:6px">[DD/MM]</span> ÀS 19H30</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Menopausa Cancelada · CNPJ 47.019.967/0001-89 · Live educativa e gratuita. O conteúdo não substitui o acompanhamento com o seu médico ou nutricionista.</p>
+    <p>Fontes: Buettner D., Skemp S. Blue Zones: Lessons From the World’s Longest Lived. American Journal of Lifestyle Medicine, 2016. Santacroce L. et al. Healthy Diets and Lifestyles in the World: Mediterranean and Blue Zone People Live Longer, 2024.</p>
+    <p>Fotos de Ikaria (praia de Seychelles e vila de Christos Raches): Leeturtle, Wikimedia Commons, licença <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br" rel="noopener">CC BY-SA 4.0</a>.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var f=document.getElementById('captureForm'),n=document.getElementById('leadName'),w=document.getElementById('leadWhatsapp'),
+      e=document.getElementById('formError'),fb=document.getElementById('formBox'),ok=document.getElementById('okBox'),
+      cn=document.getElementById('confirmName');
+  function fmt(v){var d=v.replace(/\D/g,'').slice(0,11);if(d.length<=2)return d.length?'('+d:'';if(d.length<=7)return '('+d.slice(0,2)+') '+d.slice(2);return '('+d.slice(0,2)+') '+d.slice(2,7)+'-'+d.slice(7);}
+  w.addEventListener('input',function(){w.value=fmt(w.value)});
+  function err(m,el){e.textContent=m;e.classList.add('show');el.focus();}
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var name=n.value.trim(),d=w.value.replace(/\D/g,'');
+    if(name.length<2)return err('Digite seu primeiro nome para garantir a vaga.',n);
+    if(d.length<10)return err('Digite um WhatsApp válido, com DDD. Ex.: (11) 99999-9999.',w);
+    e.classList.remove('show');cn.textContent=name.split(' ')[0];fb.style.display='none';ok.classList.add('show');
+    document.getElementById('inscricao').scrollIntoView({behavior:'smooth',block:'center'});
+  });
+  document.getElementById('editBtn').addEventListener('click',function(){ok.classList.remove('show');fb.style.display='';n.focus();});
+})();
+</script>
+</body>
+</html>
