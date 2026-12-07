@@ -244,3 +244,7 @@
 .jd .jd-texto ul li::before { content: ""; position: absolute; left: 2px; top: .7em; width: 6px; height: 6px; border-radius: 50%; background: var(--cobre-1); }
 .jd .jd-container.jd-texto { max-width: var(--max); }
 .jd .jd-container.jd-texto > * { max-width: 760px; }
+
+/* Ocupa a largura toda da tela mesmo dentro da caixa da plataforma */
+html, body { overflow-x: hidden; }
+.jd { width: 100vw; max-width: 100vw; position: relative; left: 50%; margin-left: -50vw; }
