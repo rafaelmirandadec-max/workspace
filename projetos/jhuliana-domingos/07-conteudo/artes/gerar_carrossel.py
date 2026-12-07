@@ -82,6 +82,9 @@ li::before { content: ""; position: absolute; left: 0; top: .62em; width: 34px; 
 .final { display: flex; flex-direction: column; justify-content: center; height: 1100px; padding-top: 0; }
 .final .logo { width: 420px; margin-top: 90px; }
 .final p { font-size: 40px; }
+.dens p { font-size: 42px; line-height: 1.34; }
+.dens p + p { margin-top: 24px; }
+.dens h2 { font-size: 80px; margin-bottom: 36px; }
 
 /* layout "perfil" (P1): destaque grande, fundo alternado, anel de cobre, sem ícone */
 .dq { padding: 120px 110px 0; overflow: hidden; }
@@ -126,7 +129,7 @@ def lamina(d, i, total):
         cls = "l dq escura" if d.get("escura") else "l dq"
         ps = "".join(f"<p>{e(x)}</p>" for x in d.get("paragrafos", []))
         kick = f'<div class="kick">{e(d["kicker"])}</div>' if d.get("kicker") else ''
-        seta = '<div class="seta">ARRASTE →</div>' if i < total - 1 else ''
+        seta = '<div class="seta">ARRASTE →</div>' if i < total else ''
         return f'''<div class="{cls}"><div class="anel"></div><div class="anel2"></div><div class="topo"><span>{e(d.get("tag",""))}</span><span>{i:02d} / {total:02d}</span></div>
 <div class="miolo">{kick}<div class="big">{d["destaque"]}</div><div class="linha"></div>{ps}</div>{seta}{rod}</div>'''
     if t == "final_painel":
@@ -156,10 +159,11 @@ def lamina(d, i, total):
     if d.get("itens"): body += "<ul>" + "".join(f"<li>{e(x)}</li>" for x in d["itens"]) + "</ul>"
     if d.get("nota"): body += f'<div class="nota">{e(d["nota"])}</div>'
     if d.get("fonte"): body += f'<div class="fonte">{e(d["fonte"])}</div>'
-    seta = '<div class="seta">ARRASTE →</div>' if i < total - 1 else ''
+    seta = '<div class="seta">ARRASTE →</div>' if i < total else ''
     ilu = f'<div class="ilu{" grande" if d.get("grande") else ""}">{ILU[d["ilustra"]]}</div>' if d.get('ilustra') else ''
     marca = "" if ilu else f'<img class="marca" src="{uri(IMG/"monograma-preta.png")}">'
-    return f'<div class="l">{marca}{ilu}{head}{body}{seta}{rod}</div>'
+    dens = ' dens' if len(d.get('paragrafos', [])) >= 4 else ''
+    return f'<div class="l{dens}">{marca}{ilu}{head}{body}{seta}{rod}</div>'
 
 def main():
     import unicodedata

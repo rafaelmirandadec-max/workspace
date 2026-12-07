@@ -193,12 +193,12 @@ Três de nove com fundo marrom, dentro da regra de no máximo 1 em 3 (`05-voz.md
    Também atendo previdenciário e criminal.
    Não atuo em família e sucessões: divórcio, pensão, guarda e inventário.
    Nesses casos, indico colegas da área.
-7. Onde: São José, Florianópolis, Palhoça, Biguaçu e região. Online para quem preferir.
-   No site, há uma página por área: **jhulianadomingos.adv.br**
+7. Para São José (SC), Florianópolis, Palhoça, Biguaçu e região. Online, por videochamada, ou presencial em Campinas, São José (SC), com hora marcada.
+   Mais detalhes sobre cada área no site: **jhulianadomingos.adv.br**
 
 **Legenda**
 
-> "Advogado civil faz o quê?" É uma das perguntas que mais aparecem quando alguém procura advogado. Com exemplos, fica mais fácil responder. Estas são situações comuns em cada área em que eu atuo.
+> Estas são as áreas em que eu atuo, cada uma com situações comuns. Nome de área nem sempre diz muito, e com exemplos fica mais fácil saber se um assunto é de uma delas.
 >
 > Imóveis e aluguel: aluguel atrasado e multa por sair antes do prazo, para proprietário e para inquilino; imóvel sem escritura ou comprado com contrato de gaveta; atraso na entrega ou distrato na compra na planta; problemas com vizinho ou com o condomínio.
 >
@@ -210,7 +210,7 @@ Três de nove com fundo marrom, dentro da regra de no máximo 1 em 3 (`05-voz.md
 >
 > Também atendo previdenciário e criminal. Não atuo em família e sucessões: se o assunto for divórcio, pensão, guarda ou inventário, eu indico colegas da área.
 >
-> Atendo São José, Florianópolis, Palhoça, Biguaçu e região, online ou presencialmente em Campinas, São José (SC), com hora marcada. No site, há uma página por área, com as situações mais comuns. Link na bio.
+> Atendo São José (SC), Florianópolis, Palhoça, Biguaçu e região, online ou presencialmente em Campinas, São José (SC), com hora marcada. Mais detalhes sobre cada área no site, pelo link da bio.
 >
 > Conteúdo informativo. Jhuliana Domingos, advogada, OAB/SC 31.877.
 

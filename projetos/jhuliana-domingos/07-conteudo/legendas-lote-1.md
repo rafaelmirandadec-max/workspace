@@ -40,7 +40,7 @@ Jhuliana Domingos, advogada, OAB/SC 31.877.
 
 *v3, 07/12/2026: situações por área, a pedido do Rafael. Texto novo: aguarda o `revisor` antes de publicar.*
 
-"Advogado civil faz o quê?" É uma das perguntas que mais aparecem quando alguém procura advogado. Com exemplos, fica mais fácil responder. Estas são situações comuns em cada área em que eu atuo.
+Estas são as áreas em que eu atuo, cada uma com situações comuns. Nome de área nem sempre diz muito, e com exemplos fica mais fácil saber se um assunto é de uma delas.
 
 Imóveis e aluguel: aluguel atrasado e multa por sair antes do prazo, para proprietário e para inquilino; imóvel sem escritura ou comprado com contrato de gaveta; atraso na entrega ou distrato na compra na planta; problemas com vizinho ou com o condomínio.
 
@@ -52,7 +52,7 @@ Consumidor, contratos e indenizações: cobrança indevida, nome negativado por 
 
 Também atendo previdenciário e criminal. Não atuo em família e sucessões: se o assunto for divórcio, pensão, guarda ou inventário, eu indico colegas da área.
 
-Atendo São José, Florianópolis, Palhoça, Biguaçu e região, online ou presencialmente em Campinas, São José (SC), com hora marcada. No site, há uma página por área, com as situações mais comuns. Link na bio.
+Atendo São José (SC), Florianópolis, Palhoça, Biguaçu e região, online ou presencialmente em Campinas, São José (SC), com hora marcada. Mais detalhes sobre cada área no site, pelo link da bio.
 
 Conteúdo informativo. Jhuliana Domingos, advogada, OAB/SC 31.877.
 
