@@ -76,6 +76,9 @@ li::before { content: ""; position: absolute; left: 0; top: .62em; width: 34px; 
 .capa-ilu.grande-capa svg { stroke-width: 6; }
 .capa-ilu { left: auto !important; bottom: 170px !important; right: 110px; width: 260px !important; height: 260px !important; }
 .escura .ilu svg { stroke: #E09A66; }
+.full-foto { position: absolute; inset: 0; width: 1080px; height: 1350px; object-fit: cover; object-position: 50% 40%; }
+.full-fade { position: absolute; inset: 0; background: linear-gradient(0deg, #22100E 0%, rgba(34,16,14,.96) 38%, rgba(34,16,14,.35) 62%, rgba(34,16,14,.05) 85%); }
+.full-txt { position: absolute; left: 110px; right: 110px; bottom: 230px; z-index: 2; }
 .final { display: flex; flex-direction: column; justify-content: center; height: 1100px; padding-top: 0; }
 .final .logo { width: 420px; margin-top: 90px; }
 .final p { font-size: 40px; }
@@ -84,6 +87,9 @@ li::before { content: ""; position: absolute; left: 0; top: .62em; width: 34px; 
 def lamina(d, i, total):
     t = d["tipo"]; e = html.escape
     rod = '<div class="rod">Jhuliana Domingos · Advogada · OAB/SC 31.877</div>'
+    if t == "capa" and d.get("foto_full"):
+        return f'''<div class="l escura"><img class="full-foto" src="{jpg(d['foto_full'])}"><div class="full-fade"></div>
+<div class="full-txt"><div class="tag">{e(d.get("tag",""))}</div><h1>{d["titulo"]}</h1><div class="filete"></div><div class="sub">{e(d.get("sub",""))}</div></div><div class="seta" style="color:#E09A66;z-index:2">ARRASTE →</div>{rod}</div>'''
     if t == "capa" and d.get("foto"):
         return f'''<div class="l escura"><img class="capa-foto" src="{jpg(d['foto'])}" style="object-position:{d.get('foto_pos','40% 30%')}"><div class="capa-fade"></div>
 <div class="capa-txt"><div class="tag">{e(d.get("tag",""))}</div><h1>{d["titulo"]}</h1><div class="filete"></div><div class="sub">{e(d.get("sub",""))}</div></div><div class="seta" style="color:#E09A66;z-index:2">ARRASTE →</div>{rod}</div>'''
