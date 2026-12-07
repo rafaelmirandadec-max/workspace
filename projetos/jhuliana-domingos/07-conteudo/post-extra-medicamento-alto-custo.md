@@ -85,3 +85,7 @@ São José (SC) · Grande Florianópolis
 - **Texto alternativo da capa:** atualizar com o título novo.
 - **Fecho:** se ela não atua contra o poder público (A4), trocar a lâmina 7 ou o fim da legenda por uma indicação da Defensoria Pública da União, conferida na semana.
 
+
+---
+
+**Imagem da capa (07/12/2026):** foto de cartela de comprimidos, sem marca. Enviada pelo Rafael, do Pexels, cuja licença permite uso comercial sem atribuição. O arquivo fica fora do repositório. A última lâmina usa a foto real da Jhuliana na poltrona e o CTA pedido pelo Rafael: "Se tiver alguma dúvida, sinta-se à vontade para me mandar um direct."
