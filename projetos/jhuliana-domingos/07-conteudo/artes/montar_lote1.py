@@ -11,7 +11,7 @@ COM_NOME = str(FOTOS/"foto-poltrona-com-nome.jpg")  # poltrona com o nome dela d
 CFG = {
  "P1": dict(capa="foto_full", foto=COM_NOME, ilu="pessoa", fim=TERNO),
  "P2": dict(capa="escura", ilu="conversa", fim=TERNO),
- "P3": dict(capa="clara", ilu="pasta", fim=POLTRONA),
+ "P3": dict(capa="foto_full", foto=str(FOTOS/"p3-capa.jpg"), ilu="pasta", fim=POLTRONA),
  "P4": dict(capa="clara", busca=True, ilu="casa", fim=TERNO),
  "P5": dict(capa="escura", busca=True, ilu="tribunal", fim=POLTRONA),
  "P6": dict(capa="clara", ilu="cartao", fim=TERNO),
