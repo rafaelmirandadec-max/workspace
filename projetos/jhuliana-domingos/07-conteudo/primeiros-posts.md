@@ -6,6 +6,7 @@ Regras, pilares e modelo visual: `linha-editorial.md`. Fontes das pautas: `banco
 **Status:**
 - **Voltam ao `revisor` para nova conferência: P10, L3 e o roteiro da pauta 29** (fim deste arquivo). P10 e L3 estavam bloqueados; a pauta 29 é roteiro novo.
 - **P1 a P9, L1, L2, L4 e L5:** avisos do parecer aplicados. Seguem para a validação técnica da Jhuliana nos pontos marcados.
+- **P3 reescrito em 07/12/2026 (v3, situações por área, a pedido do Rafael): volta ao `revisor`** antes de publicar.
 - Nada é publicado antes do Dia D.
 
 ## O que mudou da versão 1 (parecer `revisoes/2026-12-02-conteudo-lote-1.md`)
@@ -155,52 +156,88 @@ Três de nove com fundo marrom, dentro da regra de no máximo 1 em 3 (`05-voz.md
 
 ## P3 — Em que eu atuo (e o que não atendo)
 
-- **Pilar:** 5, com base na pauta 27 ("advogado civil o que faz").
-- **Perfil e consciência:** porta B e indicadores; estágio 3 a 5; objeção 8 do avatar ("advogada de várias áreas").
-- **Etapa:** Confia.
-- **Formato e cor:** carrossel de 7 lâminas, off-white.
-- **Gancho:** "Em que eu atuo, e o que eu não atendo."
+**v3, 07/12/2026: situações por área, a pedido do Rafael.** Pedido: "no P3 eu achei a copy fraca de argumentos pra mostrar as areas". A versão 2 só listava nomes de áreas. Agora cada lâmina interna traz o nome da área e de 2 a 4 situações concretas, na linguagem do público, todas tiradas das páginas do site já aprovadas pelo `revisor`. **Volta ao `revisor` antes de publicar** (texto novo em nicho regulado).
 
-**Lâminas**
+- **Pilar:** 5, com base na pauta 27 ("advogado civil o que faz").
+- **Perfil e consciência:** porta B e indicadores; estágio 3 a 5; objeção 8 do avatar ("advogada de várias áreas"). As situações também falam com quem está no estágio 2 e ainda não sabe que o problema tem área.
+- **Etapa:** Confia.
+- **Formato e cor:** carrossel de 7 lâminas (capa, 5 internas e final), off-white.
+- **Gancho:** "Em que eu atuo, e o que eu não atendo."
+- **Por que mudou:** quem lê um nome de área ("consumidor", "direito médico") nem sempre se reconhece nele. Quem lê "nome negativado por dívida paga" ou "plano cancelado durante um tratamento" se reconhece. Essa leitura é SUPOSIÇÃO do método, apoiada nas buscas do dossiê cível (1.2 e 1.3), em que o público descreve a situação e não a área.
+
+**Lâminas** (máximo de 40 palavras por lâmina interna, contando o título; contagem feita em Python)
 1. *(capa "título", off-white)*
    Título: **Em que eu atuo**
    Subtítulo: e o que eu não atendo
-2. **Imóveis e aluguel**
-   Aluguel, dos dois lados. Contrato de gaveta e regularização. Compra na planta. Vizinhança e condomínio.
-3. **Plano de saúde e direito médico**
-   **Direito do trabalho**
-4. **Consumidor, contratos, seguros e indenizações**
-5. Também atendo previdenciário e criminal.
-6. Não atuo em família e sucessões: divórcio, pensão, guarda e inventário.
+2. **Imóveis e aluguel** (39 palavras)
+   Aluguel, dos dois lados: atraso e multa por sair antes do prazo.
+   Imóvel sem escritura ou comprado com contrato de gaveta.
+   Compra na planta: atraso na entrega ou distrato.
+   Problema com vizinho ou com o condomínio.
+3. **Plano de saúde e direito médico** (37 palavras)
+   Cirurgia, exame ou terapia negados, ou autorização que demora.
+   Plano cancelado ou trocado durante um tratamento.
+   Reajuste, inclusive por faixa etária, e reembolso.
+   Contratos de clínicas, prontuário e termo de consentimento.
+4. **Direito do trabalho** (37 palavras)
+   Rescisão: o que entra e em que prazo deve ser paga.
+   Depósitos do FGTS e quando é possível sacar.
+   Horas extras, banco de horas, mudança de horário ou de função.
+   Notificação de audiência trabalhista.
+5. **Consumidor, contratos e indenizações** (40 palavras)
+   Cobrança indevida ou nome negativado por dívida paga.
+   Produto com defeito ou serviço não entregue.
+   Contrato descumprido e dúvidas sobre a cobertura de um seguro.
+   Batida de carro e prejuízo que a outra parte não assume.
+6. **Outras áreas** (24 palavras)
+   Também atendo previdenciário e criminal.
+   Não atuo em família e sucessões: divórcio, pensão, guarda e inventário.
    Nesses casos, indico colegas da área.
 7. Onde: São José, Florianópolis, Palhoça, Biguaçu e região. Online para quem preferir.
    No site, há uma página por área: **jhulianadomingos.adv.br**
 
 **Legenda**
 
-> "Advogado civil faz o quê?" É uma das perguntas que mais aparecem quando alguém procura advogado.
+> "Advogado civil faz o quê?" É uma das perguntas que mais aparecem quando alguém procura advogado. Com exemplos, fica mais fácil responder. Estas são situações comuns em cada área em que eu atuo.
 >
-> Eu atuo em imóveis e aluguel, plano de saúde e direito médico, direito do trabalho, consumidor, contratos, seguros e indenizações. Também atendo previdenciário e criminal.
+> Imóveis e aluguel: aluguel atrasado e multa por sair antes do prazo, para proprietário e para inquilino; imóvel sem escritura ou comprado com contrato de gaveta; atraso na entrega ou distrato na compra na planta; problemas com vizinho ou com o condomínio.
 >
-> Não atuo em família e sucessões. Se o seu assunto for divórcio, pensão, guarda ou inventário, eu indico colegas da área.
+> Plano de saúde e direito médico: negativa ou demora na autorização de cirurgia, exame, terapia ou home care; cancelamento do plano durante um tratamento; reajuste e reembolso; contratos de clínicas e consultórios, prontuário e termo de consentimento.
 >
-> Atendo São José, Florianópolis, Palhoça, Biguaçu e região, online ou presencialmente em Campinas, São José (SC), com hora marcada.
+> Direito do trabalho: rescisão e prazo de pagamento, depósitos do FGTS, contrato de experiência, horas extras e banco de horas, audiência trabalhista.
 >
-> No site, há uma página por área, com as situações mais comuns. Link na bio.
+> Consumidor, contratos e indenizações: cobrança indevida, nome negativado por dívida paga, produto com defeito, contrato descumprido, dúvidas sobre a cobertura de um seguro, batida de carro e outros prejuízos que a outra parte não assume.
 >
-> Jhuliana Domingos, advogada, OAB/SC 31.877.
+> Também atendo previdenciário e criminal. Não atuo em família e sucessões: se o assunto for divórcio, pensão, guarda ou inventário, eu indico colegas da área.
+>
+> Atendo São José, Florianópolis, Palhoça, Biguaçu e região, online ou presencialmente em Campinas, São José (SC), com hora marcada. No site, há uma página por área, com as situações mais comuns. Link na bio.
+>
+> Conteúdo informativo. Jhuliana Domingos, advogada, OAB/SC 31.877.
 
-**Texto alternativo:** Lista das áreas de atuação de Jhuliana Domingos (imóveis e aluguel, plano de saúde e direito médico, direito do trabalho, consumidor, contratos, seguros e indenizações), com previdenciário e criminal como "também atendo" e família e sucessões como "não atuo".
+**Texto alternativo:** Carrossel com as áreas de atuação de Jhuliana Domingos e situações comuns em cada uma. Imóveis e aluguel: aluguel atrasado, imóvel sem escritura, compra na planta, vizinho e condomínio. Plano de saúde e direito médico: negativa de autorização, cancelamento, reajuste, reembolso, contratos de clínicas e prontuário. Direito do trabalho: rescisão, FGTS, jornada e audiência. Consumidor, contratos e indenizações: cobrança indevida, produto com defeito, contrato descumprido, seguro e batida de carro. Também atende previdenciário e criminal; não atua em família e sucessões.
 
 **Próximo passo:** página inicial do site, de onde a pessoa escolhe a área.
 
-**Conferência técnica:** áreas, FATO (briefing, Bloco 2). Busca "advogado civil o que faz | cuida do que", FATO (DC 1.3). Seguros neutro, igual ao site (`06-copy/site/outras-areas-civis.md`).
+**Conferência técnica**
+- Áreas, FATO (briefing, Bloco 2). Busca "advogado civil o que faz | cuida do que", FATO (DC 1.3).
+- Situações, todas tiradas das páginas do site aprovadas pelo `revisor` (parecer `revisoes/2026-12-02-site-textos.md`), sem área nova:
+  - imóveis: `06-copy/site/imoveis-e-aluguel.md`, cartões 1 a 4;
+  - saúde: `06-copy/site/plano-de-saude-e-direito-medico.md`, blocos "Plano de saúde" e "Responsabilidade e contratos na área da saúde";
+  - trabalho: `06-copy/site/trabalhista.md`, "Temas em que atuo" e pergunta sobre notificação de audiência;
+  - consumidor, contratos, seguros e indenizações: `06-copy/site/outras-areas-civis.md`, blocos de cada área.
+- Nenhuma regra jurídica nova: o post não diz prazo, valor nem resultado. "Em que prazo deve ser paga" só nomeia o tema; o prazo (CLT, art. 477, §6º) não aparece.
+- **Validar com a Jhuliana:** que ela atua em todas as situações listadas. As páginas do site já tinham essa SUPOSIÇÃO para as quatro frentes de imóveis e os cinco temas trabalhistas (`04-funil.md`); o post herda a mesma marca.
 
 **Cuidados**
-- "Também atendo previdenciário e criminal" só enquanto ela atuar em cada caso, com procuração (`05-voz.md`, seção 3). O parceiro não aparece.
-- Saúde e trabalho aparecem só como áreas, sem dizer a quem ela atende em cada uma (decisão de 02/12/2026).
-- "Aluguel, dos dois lados" fica: é imóveis, não saúde nem trabalho, e já foi liberado.
-- Sem "generalista", sem "várias áreas", sem "especialista".
+- **Saúde e trabalho sem lado** (decisão de 02/12/2026): as situações são temas, ditos sem "seu plano", "seu patrão" ou "seu funcionário". Em saúde, a lâmina junta situações de quem tem plano e de quem tem clínica sem dizer que ela atende os dois. Em trabalho, rescisão, FGTS, jornada e audiência servem a qualquer das partes. Ficaram fora, de propósito: "erro médico", "ações de responsabilidade civil" em atendimento de saúde (risco de soar como gancho contra profissionais) e as buscas do trabalhador que tomam lado ("meu patrão não deposita meu FGTS", "fui demitido na experiência").
+- **Seguros neutro:** "dúvidas sobre a cobertura de um seguro" vale para segurado e seguradora. Sem "seguro que não paga".
+- **"Aluguel, dos dois lados"** fica: é imóveis, já liberado. Na legenda, virou "para proprietário e para inquilino".
+- **"Batida de carro e prejuízo que a outra parte não assume"** vem da página de outras áreas (bloco Indenizações), em 3ª pessoa, sem voz de cliente (parecer do site, A10b).
+- "Também atendo previdenciário e criminal" só enquanto ela atuar em cada caso, com procuração (`05-voz.md`, seção 3). O parceiro não aparece, e as duas áreas não são detalhadas.
+- Família e sucessões só em "não atuo", com indicação de colegas.
+- "Home care" e "contrato de experiência" aparecem só na legenda, para a lâmina não passar de 40 palavras.
+- Sem "generalista", sem "várias áreas", sem "especialista", sem "resolver", "garantir" ou "seus direitos".
+- **Arte:** o `artes/montar_lote1.py` trocava a lâmina 3 do P3 por uma lista fixa da versão 2 ("Também atuo em: Plano de saúde e direito médico / Direito do trabalho"). A troca foi retirada em 07/12/2026; agora a lâmina 3 sai do CSV como as outras. Nas lâminas internas do P3, o ícone da pasta (canto inferior esquerdo) cobria a quarta situação; saiu, e no lugar fica a marca-d'água do monograma, que o gerador já usa quando não há ícone. Prévia gerada e conferida em 07/12/2026: a lâmina 5 é a mais cheia e cabe, com pouca folga acima da seta "Arraste". Não acrescentar palavras nela.
 
 ---
 

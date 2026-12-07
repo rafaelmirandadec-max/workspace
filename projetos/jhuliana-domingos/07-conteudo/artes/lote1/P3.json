@@ -12,40 +12,50 @@
    "tipo": "texto",
    "titulo": "Imóveis e <em>aluguel</em>",
    "paragrafos": [
-    "Aluguel, dos dois lados. Contrato de gaveta e regularização. Compra na planta. Vizinhança e condomínio."
-   ],
-   "ilustra": "pasta"
-  },
-  {
-   "tipo": "lista",
-   "titulo": "Também <em>atuo</em> em",
-   "itens": [
-    "Plano de saúde e direito médico",
-    "Direito do trabalho"
-   ],
-   "ilustra": "pasta"
+    "Aluguel, dos dois lados: atraso e multa por sair antes do prazo.",
+    "Imóvel sem escritura ou comprado com contrato de gaveta.",
+    "Compra na planta: atraso na entrega ou distrato.",
+    "Problema com vizinho ou com o condomínio."
+   ]
   },
   {
    "tipo": "texto",
+   "titulo": "Plano de saúde e direito <em>médico</em>",
    "paragrafos": [
-    "Consumidor, contratos, seguros e indenizações"
-   ],
-   "ilustra": "pasta"
+    "Cirurgia, exame ou terapia negados, ou autorização que demora.",
+    "Plano cancelado ou trocado durante um tratamento.",
+    "Reajuste, inclusive por faixa etária, e reembolso.",
+    "Contratos de clínicas, prontuário e termo de consentimento."
+   ]
   },
   {
    "tipo": "texto",
+   "titulo": "Direito do <em>trabalho</em>",
    "paragrafos": [
-    "Também atendo previdenciário e criminal."
-   ],
-   "ilustra": "pasta"
+    "Rescisão: o que entra e em que prazo deve ser paga.",
+    "Depósitos do FGTS e quando é possível sacar.",
+    "Horas extras, banco de horas, mudança de horário ou de função.",
+    "Notificação de audiência trabalhista."
+   ]
   },
   {
    "tipo": "texto",
+   "titulo": "Consumidor, contratos e <em>indenizações</em>",
    "paragrafos": [
+    "Cobrança indevida ou nome negativado por dívida paga.",
+    "Produto com defeito ou serviço não entregue.",
+    "Contrato descumprido e dúvidas sobre a cobertura de um seguro.",
+    "Batida de carro e prejuízo que a outra parte não assume."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Outras <em>áreas</em>",
+   "paragrafos": [
+    "Também atendo previdenciário e criminal.",
     "Não atuo em família e sucessões: divórcio, pensão, guarda e inventário.",
     "Nesses casos, indico colegas da área."
-   ],
-   "ilustra": "pasta"
+   ]
   },
   {
    "tipo": "final",

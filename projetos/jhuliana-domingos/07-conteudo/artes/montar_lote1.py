@@ -49,9 +49,9 @@ for r in [x for x in rows if not SO or x["post"] in SO]:
     lams = [capa]
     for k in ["lamina_2","lamina_3","lamina_4","lamina_5","lamina_6","lamina_7"]:
         if r.get(k, "").strip():
-            l = lamina(r[k]); l["ilustra"] = c["ilu"]; lams.append(l)
-    if pid == "P3":  # lâmina com duas áreas vira lista
-        lams[2] = {"tipo": "lista", "titulo": "Também <em>atuo</em> em", "itens": ["Plano de saúde e direito médico", "Direito do trabalho"], "ilustra": c["ilu"]}
+            l = lamina(r[k])
+            if pid != "P3": l["ilustra"] = c["ilu"]  # P3 v3: 4 situações por lâmina; o ícone cobria a última linha, fica a marca-d'água
+            lams.append(l)
     fim = [x.strip() for x in r["lamina_final"].split(" / ") if x.strip()]
     lams.append({"tipo": "final", "foto": c["fim"], "titulo": "Jhuliana <em>Domingos</em>", "paragrafos": fim})
     if pid == "P1":  # layout "perfil", diferente dos outros carrosséis

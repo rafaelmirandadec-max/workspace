@@ -38,19 +38,25 @@ Jhuliana Domingos, advogada, OAB/SC 31.877.
 
 ## P3 — Em que eu atuo (e o que não atendo)
 
-"Advogado civil faz o quê?" É uma das perguntas que mais aparecem quando alguém procura advogado.
+*v3, 07/12/2026: situações por área, a pedido do Rafael. Texto novo: aguarda o `revisor` antes de publicar.*
 
-Eu atuo em imóveis e aluguel, plano de saúde e direito médico, direito do trabalho, consumidor, contratos, seguros e indenizações. Também atendo previdenciário e criminal.
+"Advogado civil faz o quê?" É uma das perguntas que mais aparecem quando alguém procura advogado. Com exemplos, fica mais fácil responder. Estas são situações comuns em cada área em que eu atuo.
 
-Não atuo em família e sucessões. Se o seu assunto for divórcio, pensão, guarda ou inventário, eu indico colegas da área.
+Imóveis e aluguel: aluguel atrasado e multa por sair antes do prazo, para proprietário e para inquilino; imóvel sem escritura ou comprado com contrato de gaveta; atraso na entrega ou distrato na compra na planta; problemas com vizinho ou com o condomínio.
 
-Atendo São José, Florianópolis, Palhoça, Biguaçu e região, online ou presencialmente em Campinas, São José (SC), com hora marcada.
+Plano de saúde e direito médico: negativa ou demora na autorização de cirurgia, exame, terapia ou home care; cancelamento do plano durante um tratamento; reajuste e reembolso; contratos de clínicas e consultórios, prontuário e termo de consentimento.
 
-No site, há uma página por área, com as situações mais comuns. Link na bio.
+Direito do trabalho: rescisão e prazo de pagamento, depósitos do FGTS, contrato de experiência, horas extras e banco de horas, audiência trabalhista.
 
-Jhuliana Domingos, advogada, OAB/SC 31.877.
+Consumidor, contratos e indenizações: cobrança indevida, nome negativado por dívida paga, produto com defeito, contrato descumprido, dúvidas sobre a cobertura de um seguro, batida de carro e outros prejuízos que a outra parte não assume.
 
-**Texto alternativo da capa:** Lista das áreas de atuação de Jhuliana Domingos (imóveis e aluguel, plano de saúde e direito médico, direito do trabalho, consumidor, contratos, seguros e indenizações), com previdenciário e criminal como "também atendo" e família e sucessões como "não atuo".
+Também atendo previdenciário e criminal. Não atuo em família e sucessões: se o assunto for divórcio, pensão, guarda ou inventário, eu indico colegas da área.
+
+Atendo São José, Florianópolis, Palhoça, Biguaçu e região, online ou presencialmente em Campinas, São José (SC), com hora marcada. No site, há uma página por área, com as situações mais comuns. Link na bio.
+
+Conteúdo informativo. Jhuliana Domingos, advogada, OAB/SC 31.877.
+
+**Texto alternativo da capa:** Carrossel com as áreas de atuação de Jhuliana Domingos e situações comuns em cada uma. Imóveis e aluguel: aluguel atrasado, imóvel sem escritura, compra na planta, vizinho e condomínio. Plano de saúde e direito médico: negativa de autorização, cancelamento, reajuste, reembolso, contratos de clínicas e prontuário. Direito do trabalho: rescisão, FGTS, jornada e audiência. Consumidor, contratos e indenizações: cobrança indevida, produto com defeito, contrato descumprido, seguro e batida de carro. Também atende previdenciário e criminal; não atua em família e sucessões.
 
 ## P4 — Inquilino não paga o aluguel. E agora?
 
