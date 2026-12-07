@@ -233,3 +233,10 @@ Estão marcadas acima com [A PREENCHER].
   - **Foto na poltrona, fundo marrom** (real; nome e botões removidos pela conversa principal, sem alterar a pessoa): topo do Início, foto de perfil e recortes no feed.
   - **Foto da mesa (blazer vinho):** retirada a pedido do Rafael em 07/12/2026. Não é usada em lugar nenhum. O bloco "Quem atende" do Início passou a usar a foto do livro.
   - As fotos ficam fora do repositório. Estão no Drive, pasta "Site (código HTML) > Imagens para a mídia da Full Funnel".
+- **Site publicado (07/12/2026):** https://jhulianadomingos.adv.br/ está no ar, publicado pelo Rafael antes do Dia D. Conferido pela conversa principal no mesmo dia.
+  - **Funcionando:** as 8 páginas, o menu e a largura no computador e no celular.
+  - **Pendências:**
+    - os botões de WhatsApp ainda usam o marcador WHATSAPP_NUMERO, então o link está quebrado;
+    - "DATA_PUBLICACAO" aparece na Política de privacidade;
+    - as 7 páginas internas estão sem título e sem descrição de SEO;
+    - sobra uma faixa branca de cerca de 40 px no topo (espaçamento da seção da plataforma).
