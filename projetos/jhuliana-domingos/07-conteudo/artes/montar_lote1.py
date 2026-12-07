@@ -7,7 +7,7 @@ AQUI = pathlib.Path(__file__).parent
 FOTOS, SAIDA = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
 POLTRONA, LIVRO = str(FOTOS/"foto-poltrona-limpa.jpg"), str(FOTOS/"nova-8.jpg")
 CFG = {
- "P1": dict(capa="foto", foto=LIVRO, ilu="pessoa", fim=POLTRONA),
+ "P1": dict(capa="foto_full", foto=POLTRONA, ilu="pessoa", fim=LIVRO),
  "P2": dict(capa="escura", ilu="conversa", fim=LIVRO),
  "P3": dict(capa="clara", ilu="pasta", fim=POLTRONA),
  "P4": dict(capa="clara", busca=True, ilu="casa", fim=LIVRO),
@@ -32,11 +32,14 @@ def lamina(txt):
     d["paragrafos"] = segs
     return d
 rows = list(csv.DictReader(open(AQUI.parent/"canva"/"posts-lote-1.csv", encoding="utf-8-sig")))
-for r in rows:
+SO = sys.argv[3:]  # opcional: gerar só alguns posts (ex.: P1)
+for r in [x for x in rows if not SO or x["post"] in SO]:
     pid = r["post"]; c = CFG[pid]
     capa = {"tipo": "capa", "titulo": ital(r["capa_titulo"]), "ilustra": c["ilu"]}
     if c.get("busca"): capa["busca"] = r["capa_subtitulo"]
     else: capa["sub"] = r["capa_subtitulo"]
+    if c["capa"] == "foto_full":
+        capa["foto_full"] = c["foto"]; capa.pop("ilustra")
     if c["capa"] == "foto":
         capa["foto"] = c["foto"]; capa.pop("ilustra")
         capa["foto_pos"] = "88% 30%" if c["foto"] == LIVRO else "40% 30%"
