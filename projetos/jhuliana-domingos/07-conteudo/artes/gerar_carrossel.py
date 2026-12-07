@@ -39,8 +39,8 @@ h1 em, h2 em { font-style: italic; font-weight: 500; color: #A45D3B; }
 p { font-size: 48px; line-height: 1.38; }
 p + p { margin-top: 30px; }
 .fonte { font-size: 30px; margin-top: 44px; opacity: .75; }
-ul { list-style: none; display: grid; gap: 26px; }
-li { font-size: 46px; line-height: 1.32; padding-left: 58px; position: relative; }
+ul { list-style: none; display: grid; gap: 30px; }
+li { font-size: 44px; line-height: 1.32; padding-left: 58px; position: relative; }
 li::before { content: ""; position: absolute; left: 0; top: .62em; width: 34px; height: 4px; background: linear-gradient(100deg,#A45D3B,#E09A66); }
 .nota { font-size: 40px; margin-top: 44px; font-weight: 500; }
 .rod { position: absolute; left: 0; right: 0; bottom: 56px; text-align: center; font-size: 28px; font-weight: 500; letter-spacing: .02em; }
