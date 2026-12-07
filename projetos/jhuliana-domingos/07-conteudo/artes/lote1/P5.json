@@ -1,0 +1,65 @@
+{
+ "prefixo": "P5",
+ "laminas": [
+  {
+   "tipo": "capa",
+   "titulo": "Juizado Especial Cível: dá para ir sem <em>advogado</em>?",
+   "ilustra": "tribunal",
+   "busca": "juizado especial civel sao jose sc"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "O Juizado Especial Cível, o antigo \"pequenas causas\", julga causas cíveis de menor complexidade, como as de até 40 salários mínimos."
+   ],
+   "ilustra": "tribunal"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Até 20 salários mínimos, você pode ir sem advogado.",
+    "Acima de 20, a assistência de advogado é obrigatória.",
+    "Se houver recurso, as partes precisam de advogado, qualquer que seja o valor."
+   ],
+   "ilustra": "tribunal"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Atenção ao limite: quem escolhe o Juizado abre mão do que passar de 40 salários mínimos, a não ser que haja acordo."
+   ],
+   "ilustra": "tribunal"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Quem pode entrar com a ação: pessoas físicas capazes e, entre as empresas, microempreendedores individuais, microempresas e empresas de pequeno porte."
+   ],
+   "ilustra": "tribunal"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Nem tudo vai para o Juizado. Ficam fora, por exemplo, pensão alimentícia, falência, causas fiscais, causas de interesse da Fazenda Pública e acidente de trabalho."
+   ],
+   "ilustra": "tribunal"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Antes de decidir: junte os documentos, organize as datas e veja se cabe uma tentativa de acordo.",
+    "O valor do salário mínimo muda todo ano: confira o vigente."
+   ],
+   "ilustra": "tribunal"
+  },
+  {
+   "tipo": "final",
+   "foto": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/foto-poltrona-limpa.jpg",
+   "titulo": "Jhuliana <em>Domingos</em>",
+   "paragrafos": [
+    "Endereço e atendimento do Juizado de São José (SC): site do Tribunal de Justiça de Santa Catarina, tjsc.jus.br.",
+    "Conteúdo informativo."
+   ]
+  }
+ ]
+}

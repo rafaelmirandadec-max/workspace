@@ -1,0 +1,67 @@
+{
+ "prefixo": "P10",
+ "laminas": [
+  {
+   "tipo": "capa",
+   "titulo": "Quero sair antes do prazo. E a <em>multa</em>?",
+   "ilustra": "chave",
+   "busca": "rescisão contrato de aluguel multa proporcional",
+   "clara": true
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Durante o prazo do contrato, o proprietário não pode pedir o imóvel de volta, salvo nos casos previstos em lei, como falta de pagamento ou descumprimento do contrato.",
+    "O inquilino pode devolver pagando a multa combinada, proporcional ao tempo cumprido."
+   ],
+   "ilustra": "chave"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "E se o contrato não fala de multa? Nesse caso, ela pode ser fixada pelo juiz."
+   ],
+   "ilustra": "chave"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Como funciona a proporção, num exemplo com números redondos:",
+    "contrato de 30 meses, multa de 3 aluguéis, saída depois de 20 meses.",
+    "Falta um terço do contrato. A multa fica em um terço de 3 aluguéis: 1 aluguel."
+   ],
+   "ilustra": "chave"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Quando não há multa: se a saída for por transferência de trabalho, determinada pelo empregador, para outra cidade, e o inquilino avisar o proprietário por escrito com pelo menos 30 dias de antecedência."
+   ],
+   "ilustra": "chave"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Antes de sair: avise por escrito, combine a vistoria, fotografe o imóvel e guarde os recibos."
+   ],
+   "ilustra": "chave"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Do lado do proprietário: um contrato com multa, prazo de aviso e vistoria bem escritos evita boa parte da discussão."
+   ],
+   "ilustra": "chave"
+  },
+  {
+   "tipo": "final",
+   "foto": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/foto-poltrona-limpa.jpg",
+   "titulo": "Jhuliana <em>Domingos</em>",
+   "paragrafos": [
+    "Contratos têm cláusulas próprias. Leia o seu antes de decidir.",
+    "Mais sobre aluguel: link na bio.",
+    "Conteúdo informativo."
+   ]
+  }
+ ]
+}

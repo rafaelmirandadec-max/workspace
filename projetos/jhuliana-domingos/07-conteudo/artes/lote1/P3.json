@@ -1,0 +1,60 @@
+{
+ "prefixo": "P3",
+ "laminas": [
+  {
+   "tipo": "capa",
+   "titulo": "Em que eu <em>atuo</em>",
+   "ilustra": "pasta",
+   "sub": "e o que eu não atendo",
+   "clara": true
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Imóveis e <em>aluguel</em>",
+   "paragrafos": [
+    "Aluguel, dos dois lados. Contrato de gaveta e regularização. Compra na planta. Vizinhança e condomínio."
+   ],
+   "ilustra": "pasta"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Também <em>atuo</em> em",
+   "itens": [
+    "Plano de saúde e direito médico",
+    "Direito do trabalho"
+   ],
+   "ilustra": "pasta"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Consumidor, contratos, seguros e indenizações"
+   ],
+   "ilustra": "pasta"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Também atendo previdenciário e criminal."
+   ],
+   "ilustra": "pasta"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Não atuo em família e sucessões: divórcio, pensão, guarda e inventário.",
+    "Nesses casos, indico colegas da área."
+   ],
+   "ilustra": "pasta"
+  },
+  {
+   "tipo": "final",
+   "foto": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/foto-poltrona-limpa.jpg",
+   "titulo": "Jhuliana <em>Domingos</em>",
+   "paragrafos": [
+    "Onde: São José, Florianópolis, Palhoça, Biguaçu e região. Online para quem preferir.",
+    "No site, há uma página por área: jhulianadomingos.adv.br"
+   ]
+  }
+ ]
+}

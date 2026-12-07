@@ -1,0 +1,55 @@
+#!/usr/bin/env python3
+"""Monta os JSON dos posts P1-P10 a partir de canva/posts-lote-1.csv e gera os PNG.
+Uso: python3 montar_lote1.py PASTA_FOTOS PASTA_SAIDA
+PASTA_FOTOS precisa ter foto-poltrona-limpa.jpg e nova-8.jpg (livro). As fotos ficam fora do repositório."""
+import csv, json, sys, subprocess, pathlib, re
+AQUI = pathlib.Path(__file__).parent
+FOTOS, SAIDA = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
+POLTRONA, LIVRO = str(FOTOS/"foto-poltrona-limpa.jpg"), str(FOTOS/"nova-8.jpg")
+CFG = {
+ "P1": dict(capa="foto", foto=LIVRO, ilu="pessoa", fim=POLTRONA),
+ "P2": dict(capa="escura", ilu="conversa", fim=LIVRO),
+ "P3": dict(capa="clara", ilu="pasta", fim=POLTRONA),
+ "P4": dict(capa="clara", busca=True, ilu="casa", fim=LIVRO),
+ "P5": dict(capa="escura", busca=True, ilu="tribunal", fim=POLTRONA),
+ "P6": dict(capa="clara", ilu="cartao", fim=LIVRO),
+ "P7": dict(capa="clara", busca=True, ilu="nota", fim=POLTRONA),
+ "P8": dict(capa="escura", ilu="coracao", fim=LIVRO),
+ "P9": dict(capa="foto", foto=POLTRONA, ilu="lupa", fim=LIVRO),
+ "P10": dict(capa="clara", busca=True, ilu="chave", fim=POLTRONA),
+}
+def ital(t):
+    # último trecho significativo do título em itálico cobre
+    m = re.match(r"^(.*\s)(\S+[?.!]?)$", t.strip())
+    if not m: return t
+    w = m.group(2); pont = w[-1] if w[-1] in "?.!" else ""; w = w.rstrip("?.!")
+    return f"{m.group(1)}<em>{w}</em>{pont}"
+def lamina(txt):
+    segs = [x.strip() for x in txt.split(" / ") if x.strip()]
+    d = {"tipo": "texto"}
+    if segs and len(segs) > 1 and len(segs[0]) <= 48 and not re.match(r"^\d\.", segs[0]):
+        d["titulo"] = ital(segs[0].rstrip(":")); segs = segs[1:]
+    d["paragrafos"] = segs
+    return d
+rows = list(csv.DictReader(open(AQUI.parent/"canva"/"posts-lote-1.csv", encoding="utf-8-sig")))
+for r in rows:
+    pid = r["post"]; c = CFG[pid]
+    capa = {"tipo": "capa", "titulo": ital(r["capa_titulo"]), "ilustra": c["ilu"]}
+    if c.get("busca"): capa["busca"] = r["capa_subtitulo"]
+    else: capa["sub"] = r["capa_subtitulo"]
+    if c["capa"] == "foto":
+        capa["foto"] = c["foto"]; capa.pop("ilustra")
+        capa["foto_pos"] = "88% 30%" if c["foto"] == LIVRO else "40% 30%"
+    if c["capa"] == "clara": capa["clara"] = True
+    lams = [capa]
+    for k in ["lamina_2","lamina_3","lamina_4","lamina_5","lamina_6","lamina_7"]:
+        if r.get(k, "").strip():
+            l = lamina(r[k]); l["ilustra"] = c["ilu"]; lams.append(l)
+    if pid == "P3":  # lâmina com duas áreas vira lista
+        lams[2] = {"tipo": "lista", "titulo": "Também <em>atuo</em> em", "itens": ["Plano de saúde e direito médico", "Direito do trabalho"], "ilustra": c["ilu"]}
+    fim = [x.strip() for x in r["lamina_final"].split(" / ") if x.strip()]
+    lams.append({"tipo": "final", "foto": c["fim"], "titulo": "Jhuliana <em>Domingos</em>", "paragrafos": fim})
+    j = AQUI/"lote1"/f"{pid}.json"; j.parent.mkdir(exist_ok=True)
+    j.write_text(json.dumps({"prefixo": pid, "laminas": lams}, ensure_ascii=False, indent=1), encoding="utf-8")
+    subprocess.run([sys.executable, str(AQUI/"gerar_carrossel.py"), str(j), str(SAIDA/pid)], check=True, stdout=subprocess.DEVNULL)
+    print(pid, len(lams), "lâminas")

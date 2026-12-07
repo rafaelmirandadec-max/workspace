@@ -17,6 +17,12 @@ ILU = {
  "nota": '<svg viewBox="0 0 200 200"><path d="M50 20h72l32 32v128H50z"/><path d="M122 20v32h32"/><path d="M72 80h60M72 104h60M72 128h36"/><circle cx="140" cy="150" r="24"/><path d="M157 167l20 20"/></svg>',
  "tribunal": '<svg viewBox="0 0 200 200"><path d="M24 70 100 28l76 42z"/><path d="M34 70h132M34 160h132M26 176h148"/><path d="M52 82v66M82 82v66M118 82v66M148 82v66"/></svg>',
  "lista": '<svg viewBox="0 0 200 200"><rect x="40" y="24" width="120" height="156" rx="10"/><path d="M74 24v-8h52v8"/><path d="M62 66l8 8 14-16M96 68h44M62 104l8 8 14-16M96 106h44M62 142l8 8 14-16M96 144h44"/></svg>',
+ "casa": '<svg viewBox="0 0 200 200"><path d="M24 96 100 32l76 64"/><path d="M44 82v90h112V82"/><path d="M84 172v-50h32v50"/><circle cx="148" cy="44" r="0"/></svg>',
+ "cartao": '<svg viewBox="0 0 200 200"><rect x="20" y="50" width="160" height="104" rx="12"/><path d="M20 80h160M44 126h50M118 126h22"/></svg>',
+ "chave": '<svg viewBox="0 0 200 200"><circle cx="62" cy="100" r="34"/><circle cx="62" cy="100" r="10"/><path d="M96 100h84M150 100v24M170 100v18"/></svg>',
+ "lupa": '<svg viewBox="0 0 200 200"><circle cx="86" cy="86" r="52"/><path d="M124 124l52 52"/><path d="M62 86h48M86 62v48"/></svg>',
+ "pessoa": '<svg viewBox="0 0 200 200"><circle cx="100" cy="64" r="30"/><path d="M40 176c4-40 30-62 60-62s56 22 60 62"/></svg>',
+ "conversa": '<svg viewBox="0 0 200 200"><path d="M24 40h120v80H80l-32 28v-28H24z"/><path d="M144 72h32v76h-20v22l-26-22H96v-28"/></svg>',
  "pasta": '<svg viewBox="0 0 200 200"><path d="M20 54h56l14 16h90v100H20z"/><path d="M20 84h160"/><path d="M60 40h60v14"/><rect x="70" y="108" width="60" height="40" rx="4"/><path d="M84 122h32M84 134h20"/></svg>',
 }
 
@@ -47,7 +53,7 @@ li::before { content: ""; position: absolute; left: 0; top: .62em; width: 34px; 
 .marca { position: absolute; right: -140px; bottom: -120px; width: 620px; opacity: .07; }
 .seta { position: absolute; right: 110px; bottom: 130px; font-size: 30px; font-weight: 600; color: #8A4A2B; letter-spacing: .08em; }
 .mono { position: absolute; top: 120px; right: 110px; width: 110px; }
-.ilu { position: absolute; right: 100px; top: 100px; width: 190px; height: 190px; }
+.ilu { position: absolute; left: 110px; bottom: 150px; width: 150px; height: 150px; }
 .l h2 { max-width: 680px; }
 .ilu.grande { top: auto; bottom: 190px; right: auto; left: 110px; width: 340px; height: 340px; }
 .ilu.grande svg { stroke-width: 3; }
@@ -61,6 +67,11 @@ li::before { content: ""; position: absolute; left: 0; top: .62em; width: 34px; 
 .fim-txt { position: absolute; left: 110px; right: 110px; top: 800px; color: #F4F3F2; }
 .fim-txt h2 { color: #F4F3F2; font-size: 72px; margin-bottom: 18px; }
 .fim-txt p { font-size: 34px; opacity: .9; }
+.busca { display: flex; align-items: center; gap: 22px; background: #fff; border: 2px solid rgba(34,16,14,.22); border-radius: 999px; height: 112px; padding: 0 40px; font-size: 38px; color: #4a3a37; margin-bottom: 56px; white-space: nowrap; overflow: hidden; max-width: 860px; }
+.lupinha { width: 34px; height: 34px; border: 5px solid #A45D3B; border-radius: 50%; position: relative; flex: none; }
+.lupinha::after { content: ""; position: absolute; width: 16px; height: 5px; background: #A45D3B; right: -14px; bottom: -8px; transform: rotate(45deg); }
+.capa-ilu { left: auto !important; bottom: 170px !important; right: 110px; width: 260px !important; height: 260px !important; }
+.escura .ilu svg { stroke: #E09A66; }
 .final { display: flex; flex-direction: column; justify-content: center; height: 1100px; padding-top: 0; }
 .final .logo { width: 420px; margin-top: 90px; }
 .final p { font-size: 40px; }
@@ -70,12 +81,20 @@ def lamina(d, i, total):
     t = d["tipo"]; e = html.escape
     rod = '<div class="rod">Jhuliana Domingos · Advogada · OAB/SC 31.877</div>'
     if t == "capa" and d.get("foto"):
-        return f'''<div class="l escura"><img class="capa-foto" src="{jpg(d['foto'])}"><div class="capa-fade"></div>
+        return f'''<div class="l escura"><img class="capa-foto" src="{jpg(d['foto'])}" style="object-position:{d.get('foto_pos','40% 30%')}"><div class="capa-fade"></div>
 <div class="capa-txt"><div class="tag">{e(d.get("tag",""))}</div><h1>{d["titulo"]}</h1><div class="filete"></div><div class="sub">{e(d.get("sub",""))}</div></div><div class="seta" style="color:#E09A66;z-index:2">ARRASTE →</div>{rod}</div>'''
     if t == "final" and d.get("foto"):
         ps = "".join(f"<p>{e(x)}</p>" for x in d.get("paragrafos", []))
         return f'''<div class="l escura"><img class="fim-foto" src="{jpg(d['foto'])}"><div class="fim-fade"></div><div class="fim-txt"><h2>{d.get("titulo","")}</h2>{ps}</div>{rod}</div>'''
     if t == "capa":
+        clara = d.get("clara")
+        cls = "l" if clara else "l escura"
+        mono = IMG/('monograma-cobre.png')
+        busca = f'<div class="busca"><span class="lupinha"></span>{e(d["busca"])}</div>' if d.get("busca") else ''
+        ilu = f'<div class="ilu capa-ilu">{ILU[d["ilustra"]]}</div>' if d.get('ilustra') else ''
+        return f'''<div class="{cls}"><img class="mono" src="{uri(mono)}">{ilu}
+<div style="padding-top:{'230' if busca else '300'}px">{busca}<div class="tag">{e(d.get("tag",""))}</div><h1 style="max-width:860px">{d["titulo"]}</h1><div class="filete"></div><div class="sub">{e(d.get("sub",""))}</div></div><div class="seta" style="{'' if clara else 'color:#E09A66'}">ARRASTE →</div>{rod}</div>'''
+    if t == "capa_velha":
         return f'''<div class="l escura"><img class="mono" src="{uri(IMG/'monograma-cobre.png')}">
 <div class="seta" style="color:#E09A66">ARRASTE →</div><div style="padding-top:260px"><div class="tag">{e(d.get("tag",""))}</div><h1>{d["titulo"]}</h1><div class="filete"></div><div class="sub">{e(d.get("sub",""))}</div></div>{rod}</div>'''
     if t == "final":

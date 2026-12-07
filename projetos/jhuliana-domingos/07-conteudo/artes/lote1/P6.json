@@ -1,0 +1,57 @@
+{
+ "prefixo": "P6",
+ "laminas": [
+  {
+   "tipo": "capa",
+   "titulo": "FGTS: como conferir se os depósitos estão em <em>dia</em>",
+   "ilustra": "cartao",
+   "sub": "",
+   "clara": true
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Quanto e até quando. Em regra, o empregador deposita 8% da remuneração do mês anterior, até o dia 20 de cada mês, na conta do FGTS de quem trabalha.",
+    "No contrato de aprendizagem, são 2%."
+   ],
+   "ilustra": "cartao"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "O que entra no cálculo: o salário e as outras parcelas da remuneração, inclusive o 13º."
+   ],
+   "ilustra": "cartao"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Para quem trabalha: o extrato aparece no aplicativo oficial do FGTS. Confira mês a mês se houve depósito e se o valor bate com o contracheque."
+   ],
+   "ilustra": "cartao"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Para quem emprega: guarde o comprovante de cada recolhimento e confira se o valor declarado bate com a folha de pagamento."
+   ],
+   "ilustra": "cartao"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Achou diferença? O primeiro passo costuma ser pedir a explicação por escrito ao RH ou ao contador."
+   ],
+   "ilustra": "cartao"
+  },
+  {
+   "tipo": "final",
+   "foto": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/nova-8.jpg",
+   "titulo": "Jhuliana <em>Domingos</em>",
+   "paragrafos": [
+    "Mais sobre trabalho: link na bio.",
+    "Conteúdo informativo."
+   ]
+  }
+ ]
+}

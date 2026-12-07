@@ -1,0 +1,73 @@
+{
+ "prefixo": "P4",
+ "laminas": [
+  {
+   "tipo": "capa",
+   "titulo": "Inquilino não paga o aluguel. E <em>agora</em>?",
+   "ilustra": "casa",
+   "busca": "inquilino não paga aluguel o que fazer",
+   "clara": true
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Comece pelo <em>contrato</em>.",
+   "paragrafos": [
+    "Veja que garantia foi combinada: caução, fiança, seguro-fiança ou cessão fiduciária de quotas de fundo de investimento.",
+    "A garantia muda o caminho."
+   ],
+   "ilustra": "casa"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Registre a cobrança por <em>escrito</em>.",
+   "paragrafos": [
+    "Mensagem ou e-mail, com data. Guarde os recibos do que foi pago e a conta do que está em aberto."
+   ],
+   "ilustra": "casa"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que não <em>fazer</em>",
+   "paragrafos": [
+    "cortar luz ou água, trocar a fechadura, tirar os pertences do inquilino.",
+    "Resolver por conta própria pode trazer problema para quem fez."
+   ],
+   "ilustra": "casa"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "O caminho formal é a ação de despejo por falta de pagamento.",
+    "Ela pode vir junto com a cobrança dos aluguéis e encargos."
+   ],
+   "ilustra": "casa"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "E o <em>inquilino</em>?",
+   "paragrafos": [
+    "Depois do aviso do processo (a citação), ele ou o fiador podem evitar a rescisão pagando o débito atualizado em 15 dias, por depósito judicial.",
+    "Não vale se o inquilino já usou isso nos 24 meses anteriores."
+   ],
+   "ilustra": "casa"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Quanto tempo <em>leva</em>?",
+   "paragrafos": [
+    "Depende das etapas, da garantia do contrato e de como cada lado responde.",
+    "Não existe prazo único."
+   ],
+   "ilustra": "casa"
+  },
+  {
+   "tipo": "final",
+   "foto": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/nova-8.jpg",
+   "titulo": "Jhuliana <em>Domingos</em>",
+   "paragrafos": [
+    "Mais sobre aluguel, para proprietário e inquilino: link na bio.",
+    "Conteúdo informativo."
+   ]
+  }
+ ]
+}
