@@ -9,7 +9,9 @@ Marcadores que o Rafael troca na Full Funnel (procurar e substituir em cada bloc
   WHATSAPP_NUMERO  -> número com DDI e DDD, só dígitos (ex.: 5548999999999)
   LOGO_ESCURO_URL  -> logo-preta.png enviado à mídia da Full Funnel
   LOGO_CLARO_URL   -> logo-branca.png enviado à mídia da Full Funnel
-  FOTO_MESA_URL    -> foto da mesa enviada à mídia da Full Funnel
+  FOTO_MESA_URL    -> foto da mesa (Início, "Quem atende")
+  FOTO_PRINCIPAL_URL -> foto da poltrona, fundo marrom (topo do Início)
+  FOTO_LIVRO_URL   -> foto com o livro de Direito Civil (topo do Sobre)
   MONOGRAMA_ESCURO_URL -> monograma-preta.png (cabeçalho)
   MONOGRAMA_COBRE_URL  -> monograma-cobre.png (selo decorativo)
 """
@@ -119,6 +121,8 @@ def main():
             doc = bloco.replace("LOGO_ESCURO_URL", "img/logo-preta.png") \
                        .replace("LOGO_CLARO_URL", "img/logo-branca.png") \
                        .replace("FOTO_MESA_URL", "img/foto-mesa.webp") \
+                       .replace("FOTO_PRINCIPAL_URL", "img/foto-poltrona.jpg") \
+                       .replace("FOTO_LIVRO_URL", "img/foto-livro.jpg") \
                        .replace("MONOGRAMA_ESCURO_URL", "img/monograma-preta.png") \
                        .replace("MONOGRAMA_COBRE_URL", "img/monograma-cobre.png")
             # links internos apontam para os arquivos locais
