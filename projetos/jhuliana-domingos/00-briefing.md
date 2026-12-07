@@ -231,5 +231,5 @@ Estão marcadas acima com [A PREENCHER].
 - **Fotos (07/12/2026):** chegaram 5 fotos. Três foram editadas com IA, segundo o Rafael: terno creme, preto e branco de óculos no escritório, e óculos com vista noturna. Elas **não são usadas**, porque mostram cabelo diferente e cenários de escritório que não existem (Prov. 205, art. 6º, e confiança). Em uso:
   - **Foto com o livro "Curso de Direito Civil"** (real, preto e branco): topo da página Sobre e P1.
   - **Foto na poltrona, fundo marrom** (real; nome e botões removidos pela conversa principal, sem alterar a pessoa): topo do Início, foto de perfil e recortes no feed.
-  - **Foto da mesa** (real): bloco "Quem atende" do Início.
+  - **Foto da mesa (blazer vinho):** retirada a pedido do Rafael em 07/12/2026. Não é usada em lugar nenhum. O bloco "Quem atende" do Início passou a usar a foto do livro.
   - As fotos ficam fora do repositório. Estão no Drive, pasta "Site (código HTML) > Imagens para a mídia da Full Funnel".
