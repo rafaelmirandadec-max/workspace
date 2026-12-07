@@ -1,13 +1,82 @@
 {
-  "prefixo": "medicamento-alto-custo",
-  "laminas": [
-    {"tipo": "capa", "tag": "Saúde · SUS", "titulo": "Remédio de alto custo fora da lista do SUS: quando a <em>Justiça</em> manda fornecer?", "sub": "Um caso real, decidido pela Justiça Federal"},
-    {"tipo": "texto", "titulo": "Um direito de <em>todos</em>", "paragrafos": ["O acesso à saúde é um direito de todas as pessoas, garantido pela Constituição.", "Mas nem todo remédio está na lista do SUS. Quando o remédio não está na lista, a Justiça pode ser chamada a decidir."]},
-    {"tipo": "texto", "titulo": "O <em>caso</em>", "paragrafos": ["Uma paciente com câncer de pele em metástase precisava de um remédio para continuar o tratamento.", "O Tribunal Regional Federal da 5ª Região (TRF5) decidiu que o remédio deveria ser fornecido."], "fonte": "Fonte: Conselho da Justiça Federal (CJF)"},
-    {"tipo": "texto", "titulo": "Como o tribunal <em>decidiu</em>", "paragrafos": ["Antes de decidir, o tribunal analisou uma nota técnica do NatJus, o núcleo de apoio técnico do Judiciário, formado por profissionais de saúde.", "A nota mostrou que havia evidência científica para o tratamento. A compra deveria respeitar o preço máximo de venda ao governo."]},
-    {"tipo": "texto", "titulo": "O que é o <em>Tema 6</em> do STF", "paragrafos": ["É a decisão do Supremo Tribunal Federal que define quando a Justiça pode mandar fornecer um remédio registrado na Anvisa que não está na lista do SUS.", "A regra geral é que não pode. A exceção exige vários requisitos ao mesmo tempo."]},
-    {"tipo": "lista", "titulo": "Os requisitos, <em>todos juntos</em>", "itens": ["O pedido foi negado antes pelo SUS.", "Não há remédio equivalente na lista.", "Há evidência científica de que o remédio funciona e é seguro.", "Um laudo médico fundamentado mostra que ele é indispensável.", "A pessoa não tem como pagar."]},
-    {"tipo": "lista", "titulo": "O que <em>guardar</em>", "itens": ["Receita e laudo médico com a justificativa", "Pedido feito ao SUS e a resposta, de preferência por escrito", "Exames e histórico do tratamento", "Comprovantes de renda"], "nota": "Cada situação é analisada pelo juiz, com base nos documentos."},
-    {"tipo": "final", "paragrafos": ["Conteúdo informativo. Não substitui a análise de cada caso.", "Advogada civil em São José (SC) e na Grande Florianópolis."]}
-  ]
+ "prefixo": "medicamento-alto-custo",
+ "laminas": [
+  {
+   "tipo": "capa",
+   "tag": "Saúde · SUS",
+   "titulo": "Remédio de alto custo fora da lista do SUS: quando a <em>Justiça</em> manda fornecer?",
+   "sub": "Um caso real, decidido pela Justiça Federal",
+   "foto": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/foto-poltrona-limpa.jpg"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Um direito de <em>todos</em>",
+   "paragrafos": [
+    "O acesso à saúde é um direito de todas as pessoas, garantido pela Constituição.",
+    "Mas nem todo remédio está na lista do SUS. Quando o remédio não está na lista, a Justiça pode ser chamada a decidir."
+   ],
+   "ilustra": "coracao"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O <em>caso</em>",
+   "paragrafos": [
+    "Uma paciente com câncer de pele em metástase precisava de um remédio para continuar o tratamento.",
+    "O Tribunal Regional Federal da 5ª Região (TRF5) decidiu que o remédio deveria ser fornecido."
+   ],
+   "fonte": "Fonte: Conselho da Justiça Federal (CJF)",
+   "ilustra": "remedio"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Como o tribunal <em>decidiu</em>",
+   "paragrafos": [
+    "Antes de decidir, o tribunal analisou uma nota técnica do NatJus, o núcleo de apoio técnico do Judiciário, formado por profissionais de saúde.",
+    "A nota mostrou que havia evidência científica para o tratamento. A compra deveria respeitar o preço máximo de venda ao governo."
+   ],
+   "ilustra": "nota"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que é o <em>Tema 6</em> do STF",
+   "paragrafos": [
+    "É a decisão do Supremo Tribunal Federal que define quando a Justiça pode mandar fornecer um remédio registrado na Anvisa que não está na lista do SUS.",
+    "A regra geral é que não pode. A exceção exige vários requisitos ao mesmo tempo."
+   ],
+   "ilustra": "tribunal"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Os requisitos, <em>todos juntos</em>",
+   "itens": [
+    "O pedido foi negado antes pelo SUS.",
+    "Não há remédio equivalente na lista.",
+    "Há evidência científica de que o remédio funciona e é seguro.",
+    "Um laudo médico fundamentado mostra que ele é indispensável.",
+    "A pessoa não tem como pagar."
+   ],
+   "ilustra": "lista"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "O que <em>guardar</em>",
+   "itens": [
+    "Receita e laudo médico com a justificativa",
+    "Pedido feito ao SUS e a resposta, de preferência por escrito",
+    "Exames e histórico do tratamento",
+    "Comprovantes de renda"
+   ],
+   "nota": "Cada situação é analisada pelo juiz, com base nos documentos.",
+   "ilustra": "pasta"
+  },
+  {
+   "tipo": "final",
+   "foto": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/nova-8.jpg",
+   "titulo": "Jhuliana <em>Domingos</em>",
+   "paragrafos": [
+    "Advogada civil em São José (SC) e na Grande Florianópolis.",
+    "Conteúdo informativo. Não substitui a análise de cada caso."
+   ]
+  }
+ ]
 }

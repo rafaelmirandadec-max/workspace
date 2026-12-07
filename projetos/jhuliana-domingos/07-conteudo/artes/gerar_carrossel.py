@@ -7,7 +7,18 @@ import json, sys, html, base64, pathlib, subprocess, tempfile
 
 RAIZ = pathlib.Path(__file__).resolve().parents[2]
 IMG = RAIZ / "site" / "img"
+def jpg(p): return "data:image/jpeg;base64," + base64.b64encode(open(p, "rb").read()).decode()
 def uri(p): return "data:image/png;base64," + base64.b64encode(open(p, "rb").read()).decode()
+
+
+ILU = {
+ "remedio": '<svg viewBox="0 0 200 200"><rect x="40" y="30" width="120" height="140" rx="14"/><circle cx="75" cy="65" r="13"/><circle cx="125" cy="65" r="13"/><circle cx="75" cy="100" r="13"/><circle cx="125" cy="100" r="13"/><circle cx="75" cy="135" r="13"/><circle cx="125" cy="135" r="13"/></svg>',
+ "coracao": '<svg viewBox="0 0 200 200"><path d="M100 168C50 132 24 104 24 74c0-22 17-40 39-40 15 0 28 8 37 21 9-13 22-21 37-21 22 0 39 18 39 40 0 30-26 58-76 94z"/><path d="M58 96h24l10-20 16 40 10-20h26"/></svg>',
+ "nota": '<svg viewBox="0 0 200 200"><path d="M50 20h72l32 32v128H50z"/><path d="M122 20v32h32"/><path d="M72 80h60M72 104h60M72 128h36"/><circle cx="140" cy="150" r="24"/><path d="M157 167l20 20"/></svg>',
+ "tribunal": '<svg viewBox="0 0 200 200"><path d="M24 70 100 28l76 42z"/><path d="M34 70h132M34 160h132M26 176h148"/><path d="M52 82v66M82 82v66M118 82v66M148 82v66"/></svg>',
+ "lista": '<svg viewBox="0 0 200 200"><rect x="40" y="24" width="120" height="156" rx="10"/><path d="M74 24v-8h52v8"/><path d="M62 66l8 8 14-16M96 68h44M62 104l8 8 14-16M96 106h44M62 142l8 8 14-16M96 144h44"/></svg>',
+ "pasta": '<svg viewBox="0 0 200 200"><path d="M20 54h56l14 16h90v100H20z"/><path d="M20 84h160"/><path d="M60 40h60v14"/><rect x="70" y="108" width="60" height="40" rx="4"/><path d="M84 122h32M84 134h20"/></svg>',
+}
 
 CSS = """
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap');
@@ -36,6 +47,20 @@ li::before { content: ""; position: absolute; left: 0; top: .62em; width: 34px; 
 .marca { position: absolute; right: -140px; bottom: -120px; width: 620px; opacity: .07; }
 .seta { position: absolute; right: 110px; bottom: 130px; font-size: 30px; font-weight: 600; color: #8A4A2B; letter-spacing: .08em; }
 .mono { position: absolute; top: 120px; right: 110px; width: 110px; }
+.ilu { position: absolute; right: 100px; top: 100px; width: 190px; height: 190px; }
+.l h2 { max-width: 680px; }
+.ilu.grande { top: auto; bottom: 190px; right: auto; left: 110px; width: 340px; height: 340px; }
+.ilu.grande svg { stroke-width: 3; }
+.ilu svg { width: 100%; height: 100%; fill: none; stroke: #A45D3B; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+.capa-foto { position: absolute; right: 0; top: 0; width: 640px; height: 1350px; object-fit: cover; object-position: 40% 30%; }
+.capa-fade { position: absolute; right: 0; top: 0; width: 640px; height: 1350px; background: linear-gradient(90deg, #22100E 0%, rgba(34,16,14,.85) 22%, rgba(34,16,14,0) 60%), linear-gradient(0deg, #22100E 0%, rgba(34,16,14,0) 35%); }
+.capa-txt { position: relative; z-index: 2; width: 640px; padding-top: 300px; }
+.capa-txt h1 { font-size: 92px; }
+.fim-foto { position: absolute; left: 0; top: 0; width: 1080px; height: 860px; object-fit: cover; object-position: 50% 25%; filter: grayscale(1); }
+.fim-fade { position: absolute; left: 0; top: 0; width: 1080px; height: 860px; background: linear-gradient(0deg, #22100E 0%, rgba(34,16,14,0) 45%); }
+.fim-txt { position: absolute; left: 110px; right: 110px; top: 800px; color: #F4F3F2; }
+.fim-txt h2 { color: #F4F3F2; font-size: 72px; margin-bottom: 18px; }
+.fim-txt p { font-size: 34px; opacity: .9; }
 .final { display: flex; flex-direction: column; justify-content: center; height: 1100px; padding-top: 0; }
 .final .logo { width: 420px; margin-top: 90px; }
 .final p { font-size: 40px; }
@@ -44,6 +69,12 @@ li::before { content: ""; position: absolute; left: 0; top: .62em; width: 34px; 
 def lamina(d, i, total):
     t = d["tipo"]; e = html.escape
     rod = '<div class="rod">Jhuliana Domingos · Advogada · OAB/SC 31.877</div>'
+    if t == "capa" and d.get("foto"):
+        return f'''<div class="l escura"><img class="capa-foto" src="{jpg(d['foto'])}"><div class="capa-fade"></div>
+<div class="capa-txt"><div class="tag">{e(d.get("tag",""))}</div><h1>{d["titulo"]}</h1><div class="filete"></div><div class="sub">{e(d.get("sub",""))}</div></div><div class="seta" style="color:#E09A66;z-index:2">ARRASTE →</div>{rod}</div>'''
+    if t == "final" and d.get("foto"):
+        ps = "".join(f"<p>{e(x)}</p>" for x in d.get("paragrafos", []))
+        return f'''<div class="l escura"><img class="fim-foto" src="{jpg(d['foto'])}"><div class="fim-fade"></div><div class="fim-txt"><h2>{d.get("titulo","")}</h2>{ps}</div>{rod}</div>'''
     if t == "capa":
         return f'''<div class="l escura"><img class="mono" src="{uri(IMG/'monograma-cobre.png')}">
 <div class="seta" style="color:#E09A66">ARRASTE →</div><div style="padding-top:260px"><div class="tag">{e(d.get("tag",""))}</div><h1>{d["titulo"]}</h1><div class="filete"></div><div class="sub">{e(d.get("sub",""))}</div></div>{rod}</div>'''
@@ -56,7 +87,9 @@ def lamina(d, i, total):
     if d.get("nota"): body += f'<div class="nota">{e(d["nota"])}</div>'
     if d.get("fonte"): body += f'<div class="fonte">{e(d["fonte"])}</div>'
     seta = '<div class="seta">ARRASTE →</div>' if i < total - 1 else ''
-    return f'<div class="l"><img class="marca" src="{uri(IMG/"monograma-preta.png")}">{head}{body}{seta}{rod}</div>'
+    ilu = f'<div class="ilu{" grande" if d.get("grande") else ""}">{ILU[d["ilustra"]]}</div>' if d.get('ilustra') else ''
+    marca = "" if ilu else f'<img class="marca" src="{uri(IMG/"monograma-preta.png")}">'
+    return f'<div class="l">{marca}{ilu}{head}{body}{seta}{rod}</div>'
 
 def main():
     dados = json.load(open(sys.argv[1], encoding="utf-8"))
