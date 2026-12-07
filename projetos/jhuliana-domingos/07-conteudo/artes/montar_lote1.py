@@ -6,8 +6,9 @@ import csv, json, sys, subprocess, pathlib, re
 AQUI = pathlib.Path(__file__).parent
 FOTOS, SAIDA = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
 POLTRONA, LIVRO = str(FOTOS/"foto-poltrona-limpa.jpg"), str(FOTOS/"nova-8.jpg")
+TERNO = str(FOTOS/"nova-6.jpg")  # terno creme, editada com IA (uso autorizado pelo Rafael em 07/12/2026)
 CFG = {
- "P1": dict(capa="foto_full", foto=POLTRONA, ilu="pessoa", fim=LIVRO),
+ "P1": dict(capa="foto_full", foto=TERNO, ilu="pessoa", fim=LIVRO),
  "P2": dict(capa="escura", ilu="conversa", fim=LIVRO),
  "P3": dict(capa="clara", ilu="pasta", fim=POLTRONA),
  "P4": dict(capa="clara", busca=True, ilu="casa", fim=LIVRO),
