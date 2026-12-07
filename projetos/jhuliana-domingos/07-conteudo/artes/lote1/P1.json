@@ -8,47 +8,64 @@
    "foto_full": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/foto-poltrona-com-nome.jpg"
   },
   {
-   "tipo": "texto",
+   "tipo": "destaque",
+   "tag": "Quem atende",
+   "kicker": "Mais de",
+   "destaque": "<span class=\"n\">15</span><em>anos</em>",
    "paragrafos": [
     "Sou advogada civil, inscrita na OAB de Santa Catarina sob o nº 31.877.",
     "São mais de 15 anos de advocacia na área cível."
    ],
-   "ilustra": "pessoa"
+   "escura": false
   },
   {
-   "tipo": "texto",
+   "tipo": "destaque",
+   "tag": "Quem atende",
+   "kicker": "",
+   "destaque": "Online ou <em>presencial</em>",
    "paragrafos": [
     "Atendo online, por videochamada, ou presencialmente em Campinas, São José (SC), com hora marcada."
    ],
-   "ilustra": "pessoa"
+   "escura": true
   },
   {
-   "tipo": "texto",
+   "tipo": "destaque",
+   "tag": "Quem atende",
+   "kicker": "",
+   "destaque": "Você fala <em>direto</em> comigo",
    "paragrafos": [
     "Quem me procura fala comigo, do primeiro contato ao fim do trabalho.",
     "Eu explico cada etapa."
    ],
-   "ilustra": "pessoa"
+   "escura": false
   },
   {
-   "tipo": "texto",
+   "tipo": "destaque",
+   "tag": "Quem atende",
+   "kicker": "Resposta em até",
+   "destaque": "24 horas <em>úteis</em>",
    "paragrafos": [
     "Retorno as mensagens em até 24 horas úteis, de segunda a sexta."
    ],
-   "ilustra": "pessoa"
+   "escura": true
   },
   {
-   "tipo": "texto",
+   "tipo": "destaque",
+   "tag": "Quem atende",
+   "kicker": "",
+   "destaque": "Conteúdo <em>informativo</em>",
    "paragrafos": [
     "Aqui no perfil, você encontra conteúdo informativo sobre imóveis e aluguel, plano de saúde, trabalho, consumo, contratos e indenizações.",
     "Sempre a partir de perguntas que as pessoas fazem de verdade."
    ],
-   "ilustra": "pessoa"
+   "escura": false
   },
   {
-   "tipo": "final",
-   "foto": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/nova-8.jpg",
+   "tipo": "final_painel",
+   "foto": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/nova-6.jpg",
+   "foto_pos": "45% 15%",
    "titulo": "Jhuliana <em>Domingos</em>",
+   "cargo": "Advogada civil<br>OAB/SC 31.877",
    "paragrafos": [
     "Para conferir minha inscrição: cna.oab.org.br",
     "Site: jhulianadomingos.adv.br"

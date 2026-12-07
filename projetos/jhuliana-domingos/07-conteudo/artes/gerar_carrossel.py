@@ -82,6 +82,35 @@ li::before { content: ""; position: absolute; left: 0; top: .62em; width: 34px; 
 .final { display: flex; flex-direction: column; justify-content: center; height: 1100px; padding-top: 0; }
 .final .logo { width: 420px; margin-top: 90px; }
 .final p { font-size: 40px; }
+
+/* layout "perfil" (P1): destaque grande, fundo alternado, anel de cobre, sem ícone */
+.dq { padding: 120px 110px 0; overflow: hidden; }
+.dq .topo { display: flex; justify-content: space-between; font-size: 26px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: #8A4A2B; position: relative; z-index: 2; }
+.dq.escura .topo { color: #E09A66; }
+.dq .anel { position: absolute; width: 760px; height: 760px; border-radius: 50%; border: 3px solid #A45D3B; opacity: .28; right: -330px; top: -250px; }
+.dq .anel2 { position: absolute; width: 760px; height: 760px; border-radius: 50%; border: 3px solid #A45D3B; opacity: .14; right: -380px; top: -200px; }
+.dq .miolo { position: absolute; left: 110px; right: 110px; top: 400px; z-index: 2; }
+.dq .kick { font-size: 32px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; margin-bottom: 10px; opacity: .8; }
+.dq .big { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 132px; line-height: .98; letter-spacing: -.015em; }
+.dq .big em { font-style: italic; font-weight: 500; color: #A45D3B; }
+.dq.escura .big em { color: #E09A66; }
+.dq .big .n { font-size: 300px; line-height: .8; display: inline-block; margin-right: 18px; }
+.dq .linha { width: 100%; height: 2px; background: linear-gradient(90deg,#A45D3B,rgba(164,93,59,0)); margin: 56px 0 48px; }
+.dq p { font-size: 46px; line-height: 1.42; max-width: 820px; }
+.dq.escura p { color: #E9E1DC; }
+.dq .seta { bottom: 130px; }
+.dq.escura .seta { color: #E09A66; }
+.dq.escura .rod { color: #F4F3F2; opacity: .85; }
+.fp-foto { position: absolute; right: 0; top: 0; width: 540px; height: 1350px; object-fit: cover; object-position: 50% 20%; }
+.fp-fade { position: absolute; right: 0; top: 0; width: 540px; height: 1350px; background: linear-gradient(90deg, #22100E 0%, rgba(34,16,14,0) 30%); }
+.fp-txt { position: absolute; left: 90px; width: 470px; top: 0; height: 1350px; display: flex; flex-direction: column; justify-content: center; color: #F4F3F2; }
+.fp-txt h2 { font-size: 84px; line-height: 1.0; margin-bottom: 26px; color: #F4F3F2; }
+.fp-txt h2 em { color: #E09A66; }
+.fp-txt .cargo { font-size: 28px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #E09A66; margin-bottom: 60px; }
+.fp-txt p { font-size: 32px; line-height: 1.45; color: #E9E1DC; }
+.fp-txt p + p { margin-top: 22px; }
+.fp .rod { right: auto; left: 90px; width: 470px; text-align: left; font-size: 24px; }
+.fp-txt .filete { margin: 0 0 40px; width: 110px; }
 """
 
 def lamina(d, i, total):
@@ -93,6 +122,17 @@ def lamina(d, i, total):
     if t == "capa" and d.get("foto"):
         return f'''<div class="l escura"><img class="capa-foto" src="{jpg(d['foto'])}" style="object-position:{d.get('foto_pos','40% 30%')}"><div class="capa-fade"></div>
 <div class="capa-txt"><div class="tag">{e(d.get("tag",""))}</div><h1>{d["titulo"]}</h1><div class="filete"></div><div class="sub">{e(d.get("sub",""))}</div></div><div class="seta" style="color:#E09A66;z-index:2">ARRASTE →</div>{rod}</div>'''
+    if t == "destaque":
+        cls = "l dq escura" if d.get("escura") else "l dq"
+        ps = "".join(f"<p>{e(x)}</p>" for x in d.get("paragrafos", []))
+        kick = f'<div class="kick">{e(d["kicker"])}</div>' if d.get("kicker") else ''
+        seta = '<div class="seta">ARRASTE →</div>' if i < total - 1 else ''
+        return f'''<div class="{cls}"><div class="anel"></div><div class="anel2"></div><div class="topo"><span>{e(d.get("tag",""))}</span><span>{i:02d} / {total:02d}</span></div>
+<div class="miolo">{kick}<div class="big">{d["destaque"]}</div><div class="linha"></div>{ps}</div>{seta}{rod}</div>'''
+    if t == "final_painel":
+        ps = "".join(f"<p>{e(x)}</p>" for x in d.get("paragrafos", []))
+        return f'''<div class="l escura fp"><img class="fp-foto" src="{jpg(d['foto'])}" style="object-position:{d.get('foto_pos','50% 20%')}"><div class="fp-fade"></div>
+<div class="fp-txt"><div class="filete"></div><h2>{d.get("titulo","")}</h2><div class="cargo">{d.get("cargo","")}</div>{ps}</div><div class="rod">Jhuliana Domingos · OAB/SC 31.877</div></div>'''
     if t == "final" and d.get("foto"):
         ps = "".join(f"<p>{e(x)}</p>" for x in d.get("paragrafos", []))
         return f'''<div class="l escura"><img class="fim-foto" src="{jpg(d['foto'])}"><div class="fim-fade"></div><div class="fim-txt">{('<p class="cta">'+e(d["cta"])+'</p>') if d.get("cta") else ''}<h2>{d.get("titulo","")}</h2>{ps}</div>{rod}</div>'''
@@ -122,7 +162,8 @@ def lamina(d, i, total):
     return f'<div class="l">{marca}{ilu}{head}{body}{seta}{rod}</div>'
 
 def main():
-    dados = json.load(open(sys.argv[1], encoding="utf-8"))
+    import unicodedata
+    dados = json.loads(unicodedata.normalize("NFC", open(sys.argv[1], encoding="utf-8").read()))
     out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
     tmp = pathlib.Path(tempfile.mkdtemp())
     pags = []

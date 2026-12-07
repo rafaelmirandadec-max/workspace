@@ -240,3 +240,6 @@ Estão marcadas acima com [A PREENCHER].
     - "DATA_PUBLICACAO" aparece na Política de privacidade;
     - as 7 páginas internas estão sem título e sem descrição de SEO;
     - sobra uma faixa branca de cerca de 40 px no topo (espaçamento da seção da plataforma).
+- **Fotos, atualização (07/12/2026, Rafael):** a foto com o livro **não é mais postada** em nenhum post. O Rafael reenviou as fotos editadas com IA e escolheu usar duas: a da poltrona com o nome dela dos dois lados (capa do P1; botões do print removidos, pessoa sem alteração) e a do terno creme (fechamento de P1, P2, P4, P6, P8 e P9). As de óculos em escritório e com vista noturna seguem fora (mostram escritórios que não existem). PENDENTE: o site ainda usa a foto do livro no topo de "Sobre" e no bloco "Quem atende" do Início.
+- **P1 com layout próprio (07/12/2026):** lâminas internas com destaque grande, fundo alternando claro e escuro, anel de cobre e contador "02 / 07", sem ícone; fechamento com a foto à direita e o texto à esquerda. Os destaques repetem frases já liberadas (mais de 15 anos; online ou presencial; você fala direto comigo; 24 horas úteis; conteúdo informativo).
+

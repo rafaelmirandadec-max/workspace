@@ -9,15 +9,15 @@ POLTRONA, LIVRO = str(FOTOS/"foto-poltrona-limpa.jpg"), str(FOTOS/"nova-8.jpg")
 TERNO = str(FOTOS/"nova-6.jpg")  # terno creme, editada com IA
 COM_NOME = str(FOTOS/"foto-poltrona-com-nome.jpg")  # poltrona com o nome dela dos dois lados (botões do print removidos)
 CFG = {
- "P1": dict(capa="foto_full", foto=COM_NOME, ilu="pessoa", fim=LIVRO),
- "P2": dict(capa="escura", ilu="conversa", fim=LIVRO),
+ "P1": dict(capa="foto_full", foto=COM_NOME, ilu="pessoa", fim=TERNO),
+ "P2": dict(capa="escura", ilu="conversa", fim=TERNO),
  "P3": dict(capa="clara", ilu="pasta", fim=POLTRONA),
- "P4": dict(capa="clara", busca=True, ilu="casa", fim=LIVRO),
+ "P4": dict(capa="clara", busca=True, ilu="casa", fim=TERNO),
  "P5": dict(capa="escura", busca=True, ilu="tribunal", fim=POLTRONA),
- "P6": dict(capa="clara", ilu="cartao", fim=LIVRO),
+ "P6": dict(capa="clara", ilu="cartao", fim=TERNO),
  "P7": dict(capa="clara", busca=True, ilu="nota", fim=POLTRONA),
- "P8": dict(capa="escura", ilu="coracao", fim=LIVRO),
- "P9": dict(capa="foto", foto=POLTRONA, ilu="lupa", fim=LIVRO),
+ "P8": dict(capa="escura", ilu="coracao", fim=TERNO),
+ "P9": dict(capa="foto", foto=POLTRONA, ilu="lupa", fim=TERNO),
  "P10": dict(capa="clara", busca=True, ilu="chave", fim=POLTRONA),
 }
 def ital(t):
@@ -54,6 +54,13 @@ for r in [x for x in rows if not SO or x["post"] in SO]:
         lams[2] = {"tipo": "lista", "titulo": "Também <em>atuo</em> em", "itens": ["Plano de saúde e direito médico", "Direito do trabalho"], "ilustra": c["ilu"]}
     fim = [x.strip() for x in r["lamina_final"].split(" / ") if x.strip()]
     lams.append({"tipo": "final", "foto": c["fim"], "titulo": "Jhuliana <em>Domingos</em>", "paragrafos": fim})
+    if pid == "P1":  # layout "perfil", diferente dos outros carrosséis
+        DQ = [("Mais de", '<span class="n">15</span><em>anos</em>'), ("", 'Online ou <em>presencial</em>'),
+              ("", 'Você fala <em>direto</em> comigo'), ("Resposta em até", '24 horas <em>úteis</em>'), ("", 'Conteúdo <em>informativo</em>')]
+        for k, l in enumerate(lams[1:-1]):
+            kick, big = DQ[k]
+            lams[k+1] = {"tipo": "destaque", "tag": "Quem atende", "kicker": kick, "destaque": big, "paragrafos": l["paragrafos"], "escura": k % 2 == 1}
+        lams[-1] = {"tipo": "final_painel", "foto": c["fim"], "foto_pos": "45% 15%", "titulo": "Jhuliana <em>Domingos</em>", "cargo": "Advogada civil<br>OAB/SC 31.877", "paragrafos": fim}
     j = AQUI/"lote1"/f"{pid}.json"; j.parent.mkdir(exist_ok=True)
     j.write_text(json.dumps({"prefixo": pid, "laminas": lams}, ensure_ascii=False, indent=1), encoding="utf-8")
     subprocess.run([sys.executable, str(AQUI/"gerar_carrossel.py"), str(j), str(SAIDA/pid)], check=True, stdout=subprocess.DEVNULL)
