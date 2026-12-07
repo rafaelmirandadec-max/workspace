@@ -38,7 +38,7 @@ Jhuliana Domingos, advogada, OAB/SC 31.877.
 
 ## P3 — Em que eu atuo (e o que não atendo)
 
-*v3, 07/12/2026: situações por área, a pedido do Rafael. Texto novo: aguarda o `revisor` antes de publicar.*
+*v3, 07/12/2026: situações por área, a pedido do Rafael. Liberado pelo `revisor` com as correções aplicadas (revisoes/2026-12-07-p3-v3.md).*
 
 Estas são as áreas em que eu atuo, cada uma com situações comuns. Nome de área nem sempre diz muito, e com exemplos fica mais fácil saber se um assunto é de uma delas.
 
