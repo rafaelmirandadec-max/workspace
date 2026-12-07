@@ -228,3 +228,8 @@ Estão marcadas acima com [A PREENCHER].
   - Os documentos de texto viraram Google Docs. O CSV do Canva, os blocos HTML e as imagens PNG foram enviados como arquivos originais.
   - Daqui em diante, toda versão nova vai para o Drive, e a anterior passa para "Arquivo (versões antigas)".
 - **Instagram criado (03/12/2026):** @jhuliana.adv. FATO (print do Rafael). Substitui a sugestão @jhulianadomingos.adv nos materiais. Recomendação: conta privada, sem posts, até o Dia D.
+- **Fotos (07/12/2026):** chegaram 5 fotos. Três foram editadas com IA, segundo o Rafael: terno creme, preto e branco de óculos no escritório, e óculos com vista noturna. Elas **não são usadas**, porque mostram cabelo diferente e cenários de escritório que não existem (Prov. 205, art. 6º, e confiança). Em uso:
+  - **Foto com o livro "Curso de Direito Civil"** (real, preto e branco): topo da página Sobre e P1.
+  - **Foto na poltrona, fundo marrom** (real; nome e botões removidos pela conversa principal, sem alterar a pessoa): topo do Início, foto de perfil e recortes no feed.
+  - **Foto da mesa** (real): bloco "Quem atende" do Início.
+  - As fotos ficam fora do repositório. Estão no Drive, pasta "Site (código HTML) > Imagens para a mídia da Full Funnel".
