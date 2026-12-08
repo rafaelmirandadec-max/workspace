@@ -82,6 +82,16 @@ li::before { content: ""; position: absolute; left: 0; top: .62em; width: 34px; 
 .final { display: flex; flex-direction: column; justify-content: center; height: 1100px; padding-top: 0; }
 .final .logo { width: 420px; margin-top: 90px; }
 .final p { font-size: 40px; }
+
+/* lâmina de texto com foto de fundo (P3 v4) */
+.cf { background: #22100E; color: #F4F3F2; }
+.cf .bg { position: absolute; inset: 0; width: 1080px; height: 1350px; object-fit: cover; }
+.cf .veu { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(34,16,14,.93) 0%, rgba(34,16,14,.80) 55%, rgba(34,16,14,.93) 100%); }
+.cf > *:not(.bg):not(.veu) { position: relative; z-index: 2; }
+.cf .rod, .cf .seta { position: absolute; }
+.cf h2 em { color: #E09A66; }
+.cf .seta { color: #E09A66; }
+.cf p { color: #F1EBE7; }
 .dens p { font-size: 42px; line-height: 1.34; }
 .dens p + p { margin-top: 24px; }
 .dens h2 { font-size: 80px; margin-bottom: 36px; }
@@ -163,6 +173,9 @@ def lamina(d, i, total):
     ilu = f'<div class="ilu{" grande" if d.get("grande") else ""}">{ILU[d["ilustra"]]}</div>' if d.get('ilustra') else ''
     marca = "" if ilu else f'<img class="marca" src="{uri(IMG/"monograma-preta.png")}">'
     dens = ' dens' if len(d.get('paragrafos', [])) >= 4 else ''
+    if d.get('fundo'):
+        bg = f'<img class="bg" src="{jpg(d["fundo"])}" style="object-position:{d.get("fundo_pos","50% 50%")}"><div class="veu"></div>'
+        return f'<div class="l cf{dens}">{bg}{head}{body}{seta}{rod}</div>'
     return f'<div class="l{dens}">{marca}{ilu}{head}{body}{seta}{rod}</div>'
 
 def main():
