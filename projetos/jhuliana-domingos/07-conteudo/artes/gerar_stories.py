@@ -16,8 +16,8 @@ W, H, FPS, DUR, XF = 1080, 1920, 30, 4.5, 0.6
 CENAS = [
     dict(foto="foto-poltrona-com-nome.jpg", pos=(0.5, 0.35), caber=True, titulo="Advogada civil em<br>São José <em>(SC)</em>", sub="Imóveis, contratos, saúde, seguros, consumidor e trabalho"),
     dict(foto="nova-6.jpg", pos=(0.5, 0.25), titulo="Mais de <em>15 anos</em><br>de advocacia", sub="na área cível"),
-    dict(foto="foto-poltrona-limpa.jpg", pos=(0.55, 0.3), titulo="Online ou <em>presencial</em>", sub="Por videochamada ou em Campinas, São José (SC), com hora marcada"),
-    dict(foto="nova-6.jpg", pos=(0.5, 0.0), zoom_ini=1.45, topo=True, titulo="Você fala <em>direto</em><br>comigo", sub="Respondo às mensagens em até 24&nbsp;horas úteis, de segunda a sexta"),
+    dict(foto="nova-7.jpg", caixa=(0.53, 0.12, 0.66), quente=True, titulo="Online ou <em>presencial</em>", sub="Por videochamada ou em Campinas, São José (SC), com hora marcada"),
+    dict(foto="nova-10.jpg", caixa=(0.52, 0.0, 0.64), titulo="Você fala <em>direto</em><br>comigo", sub="Respondo às mensagens em até 24&nbsp;horas úteis, de segunda a sexta"),
     dict(cartao=True),
 ]
 
@@ -61,6 +61,14 @@ def fundo(c, destino):
         mask = Image.linear_gradient("L").resize((W * 2, 200))
         tela.paste(faixa, (0, im.height - 200), mask)
         tela.save(destino, quality=95); return
+    if c.get("caixa"):  # recorte fechado no rosto (cx, topo, largura em fração), tira cenário e objetos com marca
+        cx, topo, fr = c["caixa"]; cw = int(w * fr); ch = int(cw / alvo)
+        x = min(max(int(w * cx - cw / 2), 0), w - cw); y = min(int(h * topo), h - ch)
+        im = im.crop((x, y, x + cw, y + ch))
+        if c.get("quente"):  # P&B levemente aquecido para combinar com o marrom
+            from PIL import ImageOps
+            im = ImageOps.colorize(im.convert("L"), black="#1a0c0a", white="#f3e6dc", mid="#8a6a5a")
+        im.resize((W * 2, H * 2), Image.LANCZOS).save(destino, quality=95); return
     if w / h > alvo:
         cw = int(h * alvo); x = int((w - cw) * c["pos"][0]); im = im.crop((x, 0, x + cw, h))
     else:
