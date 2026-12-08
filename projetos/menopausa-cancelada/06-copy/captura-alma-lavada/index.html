@@ -110,33 +110,32 @@ footer{background:var(--black);color:#cfc6d2;font-size:12.5px;padding:24px 0;tex
 footer p{margin:0 0 .45em}
 footer a{color:var(--pink)}
 
-/* fundo: amanhecer no lago */
-main{position:relative;color:#fff;background:var(--plum-deep);overflow:hidden}
-main::before{content:"";position:absolute;inset:0;background:url(img/amanhecer-lago.webp) 70% 22%/cover;opacity:.95}
-main::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(47,0,54,.97) 0%,rgba(47,0,54,.9) 42%,rgba(47,0,54,.35) 72%,rgba(47,0,54,.15) 100%)}
-@media(max-width:979px){main::after{background:linear-gradient(180deg,rgba(47,0,54,.05) 0%,rgba(47,0,54,.35) 200px,rgba(47,0,54,.97) 380px,#2f0036 100%)}}
+/* fundo: amanhecer no lago, versão clara */
+main{position:relative;color:var(--ink);background:#fbf4f8;overflow:hidden}
+main::before{content:"";position:absolute;inset:0;background:url(img/amanhecer-lago.webp) 70% 22%/cover;filter:brightness(1.35) saturate(.85)}
+main::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,248,252,.96) 0%,rgba(255,248,252,.9) 40%,rgba(255,248,252,.45) 64%,rgba(255,248,252,.12) 100%)}
+@media(max-width:979px){main::after{background:linear-gradient(180deg,rgba(255,248,252,.0) 0%,rgba(255,248,252,.25) 200px,rgba(255,248,252,.96) 330px,#fbf4f8 100%)}}
 main .wrap{position:relative;z-index:1}
-main .logo{filter:brightness(0) invert(1);opacity:.95}
-main h1{color:#fff}
-main h1 .brand,main h1 .q{color:var(--pink)}
-main .sub,main .sub b{color:#fff}
-main .sub{border-left-color:var(--pink)}
-main .tag{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);color:#fff}
-main .list li{color:var(--ink)}
-main .form-card{border:0;box-shadow:0 24px 60px rgba(0,0,0,.35)}
-main .form-card,main .ok{color:var(--ink)}
+main h1{color:var(--plum-deep);font-size:clamp(27.5px,3.83vw,47.4px)}
+main h1 .brand{color:var(--berry)}
+main .sub{color:var(--ink);font-size:23px;border-left-color:var(--berry)}
+main .sub b{color:var(--plum);font-weight:800}
+main .sub mark{background:linear-gradient(180deg,transparent 55%,rgba(243,184,234,.85) 55%);color:var(--plum-deep);font-weight:800;padding:0 2px}
+main .tag{background:rgba(255,255,255,.75);border-color:var(--plum-line);color:var(--plum)}
+main .form-card{border:1px solid var(--plum-line);box-shadow:0 22px 50px rgba(74,0,82,.16)}
 .photo{background:transparent;box-shadow:none;overflow:visible}
 .photo .sea,.photo .fade{display:none}
-.photo .gio{filter:drop-shadow(0 20px 40px rgba(0,0,0,.35))}
+.photo .gio{filter:drop-shadow(0 20px 36px rgba(74,0,82,.25))}
+.photo .cap{background:rgba(61,0,69,.78);backdrop-filter:blur(4px);border-radius:14px;padding:10px 12px}
 @media(min-width:980px){.photo .gio{height:auto;width:100%;max-width:520px;right:-8%}}
-@media(max-width:979px){main::before{background-position:58% 0%;background-size:auto 520px;background-repeat:no-repeat}}
+@media(max-width:979px){main::before{background-position:58% 0%;background-size:auto 480px;background-repeat:no-repeat}}
 /* bullets em box compacto */
-main .list{background:#fff;border-radius:20px;padding:6px 18px;gap:0;box-shadow:0 18px 40px rgba(0,0,0,.22)}
+main .list{background:#fff;border:1px solid var(--plum-line);border-radius:20px;padding:6px 18px;gap:0;box-shadow:0 18px 40px rgba(74,0,82,.10)}
 main .list li{background:none;border:0;border-radius:0;padding:12px 0;border-bottom:1px solid var(--line)}
 main .list li:last-child{border-bottom:0}
 main .list .ic{width:36px;height:36px;font-size:18px}
 main .list li{grid-template-columns:36px 1fr}
-@media(max-width:979px){.photo{aspect-ratio:16/10}.sub{font-size:17.5px}main .list{margin-top:0}}
+@media(max-width:979px){.photo{aspect-ratio:16/10}main .sub{font-size:19.25px}main .list{margin-top:0}}
 </style>
 </head>
 <body>
@@ -151,7 +150,7 @@ main .list li{grid-template-columns:36px 1fr}
       <div class="text">
         <span class="tag"><i></i>Live · Menopausa Cancelada</span>
         <h1><span class="brand">De Alma Lavada:</span> O Segredo Pra Passar Pela Menopausa 5x Mais Leve</h1>
-        <p class="sub">Descubra na aula ao vivo com Giovanna Agostini como cuidar do sono, da energia, do intestino, do coração e do cérebro de uma só vez com uma rotina simples, sem dor de barriga e sem depender de tarja preta.</p>
+        <p class="sub">Descubra na aula ao vivo com Giovanna Agostini como cuidar do <b>sono</b>, da <b>energia</b>, do <b>intestino</b>, do <b>coração</b> e do <b>cérebro</b> <mark>de uma só vez</mark> com uma <mark>rotina simples</mark>, sem dor de barriga e sem depender de tarja preta.</p>
       </div>
 
       <ul class="list">
