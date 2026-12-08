@@ -1,0 +1,79 @@
+{
+ "prefixo": "medicamento-alto-custo",
+ "laminas": [
+  {
+   "tipo": "capa",
+   "tag": "Saúde · SUS",
+   "titulo": "Remédio fora da lista do SUS: quando a <em>Justiça</em> pode mandar fornecer?",
+   "sub": "O que o STF decidiu no Tema 6",
+   "foto_full": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/remedio.jpg"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Um direito de <em>todos</em>",
+   "paragrafos": [
+    "A saúde é direito de todos e dever do Estado (Constituição, art. 196).",
+    "Mas nem todo remédio com registro na Anvisa está nas listas do SUS. Para esses casos, valem o Tema 6 do STF e a Súmula Vinculante 61."
+   ],
+   "ilustra": "coracao"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A regra <em>geral</em>",
+   "paragrafos": [
+    "Se o remédio não está nas listas do SUS, a Justiça, como regra, não manda fornecer, qualquer que seja o custo.",
+    "A exceção exige que quem pede prove seis requisitos, todos ao mesmo tempo."
+   ],
+   "ilustra": "tribunal"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Requisitos <em>1 a 3</em>",
+   "itens": [
+    "1. O SUS negou o pedido.",
+    "2. A Conitec, que avalia o que entra no SUS, recusou o remédio de forma ilegal, não recebeu pedido ou passou do prazo.",
+    "3. Nenhum remédio do SUS pode substituí-lo."
+   ],
+   "ilustra": "lista"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Requisitos <em>4 a 6</em>",
+   "itens": [
+    "4. Estudos de alto nível (ensaios clínicos randomizados, revisão sistemática ou meta-análise) provam eficácia e segurança.",
+    "5. Laudo médico fundamentado prova que é indispensável e informa o tratamento já feito.",
+    "6. A pessoa não pode pagar."
+   ],
+   "ilustra": "remedio"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Como o juiz <em>decide</em>",
+   "paragrafos": [
+    "Não basta a receita ou o laudo. Antes de decidir, o juiz consulta o NatJus, núcleo técnico do Judiciário, onde houver.",
+    "Se mandar fornecer, a compra não pode passar do preço máximo de venda ao governo."
+   ],
+   "ilustra": "nota"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "O que costuma ser <em>pedido</em>",
+   "itens": [
+    "Receita e laudo médico, com a justificativa e o tratamento já feito",
+    "Pedido feito ao SUS e a resposta, de preferência por escrito",
+    "Exames e histórico do tratamento",
+    "Comprovantes de renda"
+   ],
+   "ilustra": "pasta"
+  },
+  {
+   "tipo": "final",
+   "foto": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/foto-poltrona-limpa.jpg",
+   "titulo": "Jhuliana <em>Domingos</em>",
+   "paragrafos": [
+    "Advogada civil em São José (SC) e na Grande Florianópolis."
+   ],
+   "cta": "Se tiver alguma dúvida, sinta-se à vontade para me mandar um direct."
+  }
+ ]
+}

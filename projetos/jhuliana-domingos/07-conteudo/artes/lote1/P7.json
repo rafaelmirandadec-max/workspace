@@ -1,0 +1,66 @@
+{
+ "prefixo": "P7",
+ "laminas": [
+  {
+   "tipo": "capa",
+   "titulo": "Contrato de gaveta tem <em>validade</em>?",
+   "ilustra": "nota",
+   "busca": "contrato de gaveta tem validade",
+   "clara": true
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "O que é: a compra e venda feita só num papel particular, sem escritura pública e sem registro no cartório de imóveis."
+   ],
+   "ilustra": "nota"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Entre quem assinou, o papel tem valor. A lei admite a promessa de compra e venda em contrato particular, e ela pode servir de base para pedir a escritura.",
+    "Mas o contrato não transfere a propriedade."
+   ],
+   "ilustra": "nota"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "O que a lei diz: a propriedade do imóvel passa de uma pessoa para outra com o registro do título no Registro de Imóveis.",
+    "Enquanto não registrar, quem vendeu continua sendo considerado o dono."
+   ],
+   "ilustra": "nota"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "E a escritura? Na compra definitiva de imóvel de valor acima de 30 salários mínimos, a escritura pública é essencial à validade do negócio, salvo quando a lei dispuser de outro modo."
+   ],
+   "ilustra": "nota"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Na prática, isso pode trazer riscos: dívidas do vendedor que alcançam o imóvel, o mesmo imóvel vendido a mais de uma pessoa, dificuldade para vender ou financiar."
+   ],
+   "ilustra": "nota"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Caminhos para regularizar, conforme o caso: escritura e registro com quem vendeu; adjudicação compulsória, por processo judicial ou direto no cartório de imóveis; usucapião, em situações específicas."
+   ],
+   "ilustra": "nota"
+  },
+  {
+   "tipo": "final",
+   "foto": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/foto-poltrona-limpa.jpg",
+   "titulo": "Jhuliana <em>Domingos</em>",
+   "paragrafos": [
+    "Se quem vendeu faleceu, o caminho pode passar por inventário, área em que eu não atuo. Nesse caso, indico colegas.",
+    "Mais sobre imóvel sem escritura: link na bio.",
+    "Conteúdo informativo."
+   ]
+  }
+ ]
+}

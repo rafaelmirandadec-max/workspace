@@ -1,0 +1,52 @@
+{
+ "prefixo": "P9",
+ "laminas": [
+  {
+   "tipo": "capa",
+   "titulo": "Como conferir se um advogado é inscrito na <em>OAB</em>",
+   "sub": "",
+   "foto": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/foto-poltrona-limpa.jpg",
+   "foto_pos": "40% 30%"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Todo advogado tem um número de inscrição na OAB, com a sigla do estado.",
+    "Na publicidade, esse número é obrigatório."
+   ],
+   "ilustra": "lupa"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "A consulta é aberta a qualquer pessoa, no Cadastro Nacional dos Advogados: cna.oab.org.br",
+    "Dá para buscar pelo nome ou pelo número de inscrição."
+   ],
+   "ilustra": "lupa"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Confira se o nome e o número batem com os que a pessoa informou."
+   ],
+   "ilustra": "lupa"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Recebeu mensagem de alguém dizendo ser advogado de um processo seu?",
+    "Antes de responder, confira o nome e o número no cadastro e procure o contato pelo canal que você já conhece."
+   ],
+   "ilustra": "lupa"
+  },
+  {
+   "tipo": "final",
+   "foto": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/nova-6.jpg",
+   "titulo": "Jhuliana <em>Domingos</em>",
+   "paragrafos": [
+    "Meus dados, para conferir: Jhuliana Domingos, OAB/SC 31.877.",
+    "Conteúdo informativo."
+   ]
+  }
+ ]
+}

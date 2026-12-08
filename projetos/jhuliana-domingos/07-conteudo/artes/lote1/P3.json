@@ -1,0 +1,74 @@
+{
+ "prefixo": "P3",
+ "laminas": [
+  {
+   "tipo": "capa",
+   "titulo": "Em que eu <em>atuo</em>",
+   "sub": "e o que eu não atendo",
+   "foto_full": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/p3-capa.jpg"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Imóveis e <em>aluguel</em>",
+   "paragrafos": [
+    "Aluguel, dos dois lados: atraso e multa por sair antes do prazo.",
+    "Imóvel sem escritura ou comprado com contrato de gaveta.",
+    "Compra na planta: atraso na entrega ou distrato.",
+    "Problema com vizinho ou com o condomínio."
+   ],
+   "fundo": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/p3-fundo-2.jpg"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Plano de saúde e direito <em>médico</em>",
+   "paragrafos": [
+    "Cirurgia, exame ou terapia negados, ou autorização que demora.",
+    "Plano cancelado ou trocado durante um tratamento.",
+    "Reajuste, inclusive por faixa etária, e reembolso.",
+    "Contratos de clínicas, prontuário e termo de consentimento."
+   ],
+   "fundo": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/p3-fundo-3.jpg"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Direito do <em>trabalho</em>",
+   "paragrafos": [
+    "Rescisão: o que entra e em que prazo deve ser paga.",
+    "Depósitos do FGTS e quando é possível sacar.",
+    "Horas extras, banco de horas, mudança de horário ou de função.",
+    "Notificação de audiência trabalhista."
+   ],
+   "fundo": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/p3-fundo-4.jpg"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Consumidor, contratos e <em>indenizações</em>",
+   "paragrafos": [
+    "Cobrança indevida ou nome negativado por dívida paga.",
+    "Produto com defeito ou serviço não entregue.",
+    "Contrato descumprido e dúvidas sobre a cobertura de um seguro.",
+    "Batida de carro e prejuízo que a outra parte não assume."
+   ],
+   "fundo": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/p3-fundo-5.jpg"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Outras <em>áreas</em>",
+   "paragrafos": [
+    "Também atendo previdenciário e criminal.",
+    "Não atuo em família e sucessões: divórcio, pensão, guarda e inventário.",
+    "Nesses casos, indico colegas da área."
+   ],
+   "fundo": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/p3-fundo-6.jpg"
+  },
+  {
+   "tipo": "final",
+   "foto": "/tmp/claude-0/-home-user-workspace/0bbbf2f5-14fe-5287-ab97-dfe4f9a3871c/scratchpad/fotos/foto-poltrona-limpa.jpg",
+   "titulo": "Jhuliana <em>Domingos</em>",
+   "paragrafos": [
+    "Para São José (SC), Florianópolis, Palhoça, Biguaçu e região. Online, por videochamada, ou presencial em Campinas, São José (SC), com hora marcada.",
+    "Mais detalhes sobre cada área no site: jhulianadomingos.adv.br"
+   ]
+  }
+ ]
+}
