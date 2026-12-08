@@ -86,9 +86,10 @@ li::before { content: ""; position: absolute; left: 0; top: .62em; width: 34px; 
 /* lâmina de texto com foto de fundo (P3 v4) */
 .cf { background: #22100E; color: #F4F3F2; }
 .cf .bg { position: absolute; inset: 0; width: 1080px; height: 1350px; object-fit: cover; }
-.cf .veu { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(34,16,14,.93) 0%, rgba(34,16,14,.80) 55%, rgba(34,16,14,.93) 100%); }
-.cf > *:not(.bg):not(.veu) { position: relative; z-index: 2; }
-.cf .rod, .cf .seta { position: absolute; }
+.cf .veu { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(34,16,14,.90) 0%, rgba(34,16,14,.74) 45%, rgba(34,16,14,.62) 75%, rgba(34,16,14,.85) 100%); }
+.cf > *:not(.bg):not(.veu):not(.rod):not(.seta) { position: relative; z-index: 2; }
+.cf .rod, .cf .seta { z-index: 2; }
+.cf.forte .veu { background: linear-gradient(180deg, rgba(34,16,14,.93) 0%, rgba(34,16,14,.86) 50%, rgba(34,16,14,.78) 78%, rgba(34,16,14,.90) 100%); }
 .cf h2 em { color: #E09A66; }
 .cf .seta { color: #E09A66; }
 .cf p { color: #F1EBE7; }
@@ -175,7 +176,10 @@ def lamina(d, i, total):
     dens = ' dens' if len(d.get('paragrafos', [])) >= 4 else ''
     if d.get('fundo'):
         bg = f'<img class="bg" src="{jpg(d["fundo"])}" style="object-position:{d.get("fundo_pos","50% 50%")}"><div class="veu"></div>'
-        return f'<div class="l cf{dens}">{bg}{head}{body}{seta}{rod}</div>'
+        from PIL import Image, ImageStat
+        lum = ImageStat.Stat(Image.open(d["fundo"]).convert("L")).mean[0]
+        forte = ' forte' if lum > 70 else ''  # foto clara: véu mais escuro para o texto
+        return f'<div class="l cf{dens}{forte}">{bg}{head}{body}{seta}{rod}</div>'
     return f'<div class="l{dens}">{marca}{ilu}{head}{body}{seta}{rod}</div>'
 
 def main():

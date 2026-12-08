@@ -51,6 +51,8 @@ for r in [x for x in rows if not SO or x["post"] in SO]:
         if r.get(k, "").strip():
             l = lamina(r[k])
             if pid != "P3": l["ilustra"] = c["ilu"]  # P3 v3: 4 situações por lâmina; o ícone cobria a última linha, fica a marca-d'água
+            else:  # P3 v4: foto de fundo por área (Unsplash, ver primeiros-posts.md)
+                l["fundo"] = str(FOTOS/f"p3-fundo-{len(lams)+1}.jpg")
             lams.append(l)
     fim = [x.strip() for x in r["lamina_final"].split(" / ") if x.strip()]
     lams.append({"tipo": "final", "foto": c["fim"], "titulo": "Jhuliana <em>Domingos</em>", "paragrafos": fim})
