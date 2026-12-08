@@ -58,10 +58,12 @@ for r in [x for x in rows if not SO or x["post"] in SO]:
     lams.append({"tipo": "final", "foto": c["fim"], "titulo": "Jhuliana <em>Domingos</em>", "paragrafos": fim})
     if pid == "P1":  # layout "perfil", diferente dos outros carrosséis
         DQ = [("Mais de", '<span class="n">15</span><em>anos</em>'), ("", 'Online ou <em>presencial</em>'),
-              ("", 'Você fala <em>direto</em> comigo'), ("Resposta em até", '24 horas <em>úteis</em>'), ("", 'Conteúdo <em>informativo</em>')]
+              ("", 'Você fala <em>direto</em> comigo'), ("Resposta em até", '24&nbsp;horas <em>úteis</em>'), ("", 'Conteúdo <em>informativo</em>')]
         for k, l in enumerate(lams[1:-1]):
             kick, big = DQ[k]
-            lams[k+1] = {"tipo": "destaque", "tag": "Quem atende", "kicker": kick, "destaque": big, "paragrafos": l["paragrafos"], "escura": k % 2 == 1}
+            pars = [x.replace("24 horas", "24\u00a0horas") for x in l["paragrafos"]]
+            if k == 4: pars = pars[:1]  # revisor 08/12, A1: a 2ª frase ficava sob o "Arraste"
+            lams[k+1] = {"tipo": "destaque", "tag": "Quem atende", "kicker": kick, "destaque": big, "paragrafos": pars, "escura": k % 2 == 1}
         lams[-1] = {"tipo": "final_painel", "foto": c["fim"], "foto_pos": "45% 15%", "titulo": "Jhuliana <em>Domingos</em>", "cargo": "Advogada civil<br>OAB/SC 31.877", "paragrafos": fim}
     j = AQUI/"lote1"/f"{pid}.json"; j.parent.mkdir(exist_ok=True)
     j.write_text(json.dumps({"prefixo": pid, "laminas": lams}, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -43,9 +43,9 @@
    "tipo": "destaque",
    "tag": "Quem atende",
    "kicker": "Resposta em até",
-   "destaque": "24 horas <em>úteis</em>",
+   "destaque": "24&nbsp;horas <em>úteis</em>",
    "paragrafos": [
-    "Retorno as mensagens em até 24 horas úteis, de segunda a sexta."
+    "Respondo às mensagens em até 24 horas úteis, de segunda a sexta."
    ],
    "escura": true
   },
@@ -55,8 +55,7 @@
    "kicker": "",
    "destaque": "Conteúdo <em>informativo</em>",
    "paragrafos": [
-    "Aqui no perfil, você encontra conteúdo informativo sobre imóveis e aluguel, plano de saúde, trabalho, consumo, contratos e indenizações.",
-    "Sempre a partir de perguntas que as pessoas fazem de verdade."
+    "Aqui no perfil, você encontra conteúdo informativo sobre imóveis e aluguel, plano de saúde, trabalho, consumo, contratos e indenizações."
    ],
    "escura": false
   },

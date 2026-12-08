@@ -8,7 +8,7 @@ Prazer, eu sou a Jhuliana Domingos, advogada civil em São José (SC).
 
 São mais de 15 anos de advocacia na área cível. Hoje atendo por conta própria: online, por videochamada, ou presencialmente em Campinas, São José (SC), com hora marcada.
 
-Quem me procura fala comigo. Eu explico cada etapa e retorno as mensagens em até 24 horas úteis, de segunda a sexta.
+Quem me procura fala comigo. Eu explico cada etapa e respondo às mensagens em até 24 horas úteis, de segunda a sexta.
 
 Por aqui, vou explicar em linguagem simples as dúvidas que mais aparecem sobre imóveis e aluguel, plano de saúde, trabalho, consumo e contratos.
 

@@ -10,14 +10,14 @@ AQUI = pathlib.Path(__file__).resolve().parent
 IMG = AQUI.parents[1] / "site" / "img"
 FOTOS, SAIDA = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
 SAIDA.mkdir(parents=True, exist_ok=True)
-W, H, FPS, DUR, XF = 1080, 1920, 30, 3.6, 0.6
+W, H, FPS, DUR, XF = 1080, 1920, 30, 4.5, 0.6
 
 # Textos repetidos do P1 e da bio, já liberados pelo revisor. Nada novo.
 CENAS = [
-    dict(foto="foto-poltrona-com-nome.jpg", pos=(0.5, 0.35), caber=True, titulo="Advogada civil em<br>São José <em>(SC)</em>", sub="OAB/SC 31.877"),
+    dict(foto="foto-poltrona-com-nome.jpg", pos=(0.5, 0.35), caber=True, titulo="Advogada civil em<br>São José <em>(SC)</em>", sub="Imóveis, contratos, saúde, seguros, consumidor e trabalho"),
     dict(foto="nova-6.jpg", pos=(0.5, 0.25), titulo="Mais de <em>15 anos</em><br>de advocacia", sub="na área cível"),
     dict(foto="foto-poltrona-limpa.jpg", pos=(0.55, 0.3), titulo="Online ou <em>presencial</em>", sub="Por videochamada ou em Campinas, São José (SC), com hora marcada"),
-    dict(foto="nova-6.jpg", pos=(0.5, 0.0), zoom_ini=1.45, topo=True, titulo="Você fala <em>direto</em><br>comigo", sub="Retorno as mensagens em até 24 horas úteis, de segunda a sexta"),
+    dict(foto="nova-6.jpg", pos=(0.5, 0.0), zoom_ini=1.45, topo=True, titulo="Você fala <em>direto</em><br>comigo", sub="Respondo às mensagens em até 24&nbsp;horas úteis, de segunda a sexta"),
     dict(cartao=True),
 ]
 
@@ -26,7 +26,7 @@ CSS = """@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamon
 .c{position:absolute;inset:0;font-family:Montserrat,sans-serif;color:#F4F3F2}
 .fade{position:absolute;left:0;right:0;bottom:0;height:1200px;background:linear-gradient(0deg,rgba(34,16,14,.97) 0%,rgba(34,16,14,.93) 50%,rgba(34,16,14,.55) 75%,rgba(34,16,14,0) 100%)}
 .t{position:absolute;left:100px;right:100px;bottom:470px}
-h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:108px;line-height:1.0}
+h1{font-variant-numeric:lining-nums;font-feature-settings:'lnum' 1;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:108px;line-height:1.0}
 h1 em{font-style:italic;font-weight:500;color:#E09A66}
 .f{width:150px;height:5px;background:linear-gradient(100deg,#A45D3B,#E09A66);margin:44px 0 36px}
 .s{font-size:44px;line-height:1.4;opacity:.95}

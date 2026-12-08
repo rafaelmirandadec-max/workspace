@@ -105,7 +105,7 @@ li::before { content: ""; position: absolute; left: 0; top: .62em; width: 34px; 
 .dq .anel2 { position: absolute; width: 760px; height: 760px; border-radius: 50%; border: 3px solid #A45D3B; opacity: .14; right: -380px; top: -200px; }
 .dq .miolo { position: absolute; left: 110px; right: 110px; top: 400px; z-index: 2; }
 .dq .kick { font-size: 32px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; margin-bottom: 10px; opacity: .8; }
-.dq .big { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 132px; line-height: .98; letter-spacing: -.015em; }
+.dq .big { font-variant-numeric: lining-nums; font-feature-settings: 'lnum' 1; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 132px; line-height: .98; letter-spacing: -.015em; }
 .dq .big em { font-style: italic; font-weight: 500; color: #A45D3B; }
 .dq.escura .big em { color: #E09A66; }
 .dq .big .n { font-size: 300px; line-height: .8; display: inline-block; margin-right: 18px; }

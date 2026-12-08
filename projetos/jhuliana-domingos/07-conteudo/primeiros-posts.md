@@ -63,7 +63,7 @@ Três de nove com fundo marrom, dentro da regra de no máximo 1 em 3 (`05-voz.md
 3. Atendo online, por videochamada, ou presencialmente em Campinas, São José (SC), com hora marcada.
 4. Quem me procura fala comigo, do primeiro contato ao fim do trabalho.
    Eu explico cada etapa.
-5. Retorno as mensagens em até 24 horas úteis, de segunda a sexta.
+5. Respondo às mensagens em até 24 horas úteis, de segunda a sexta.
 6. Aqui no perfil, você encontra conteúdo informativo sobre imóveis e aluguel, plano de saúde, trabalho, consumo, contratos e indenizações.
    Sempre a partir de perguntas que as pessoas fazem de verdade.
 7. Para conferir minha inscrição: **cna.oab.org.br**
@@ -75,7 +75,7 @@ Três de nove com fundo marrom, dentro da regra de no máximo 1 em 3 (`05-voz.md
 >
 > São mais de 15 anos de advocacia na área cível. Hoje atendo por conta própria: online, por videochamada, ou presencialmente em Campinas, São José (SC), com hora marcada.
 >
-> Quem me procura fala comigo. Eu explico cada etapa e retorno as mensagens em até 24 horas úteis, de segunda a sexta.
+> Quem me procura fala comigo. Eu explico cada etapa e respondo às mensagens em até 24 horas úteis, de segunda a sexta.
 >
 > Por aqui, vou explicar em linguagem simples as dúvidas que mais aparecem sobre imóveis e aluguel, plano de saúde, trabalho, consumo e contratos.
 >
@@ -677,7 +677,7 @@ Tom: 65% formal (`05-voz.md`). Público: corretores, imobiliárias, síndicos, a
 >
 > Não atuo em família e sucessões. Nesses casos, indico colegas da área.
 >
-> Quem me procura fala comigo do primeiro contato ao fim do trabalho, e eu explico cada etapa. Retorno as mensagens em até 24 horas úteis, de segunda a sexta.
+> Quem me procura fala comigo do primeiro contato ao fim do trabalho, e eu explico cada etapa. Respondo às mensagens em até 24 horas úteis, de segunda a sexta.
 >
 > O atendimento é online, por videochamada, ou presencial em Campinas, São José (SC), com hora marcada.
 >
