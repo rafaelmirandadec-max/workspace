@@ -7,8 +7,8 @@ description: "Briefing do projeto — pasta do projeto, blocos do briefing, marc
 ```yaml
 skill:
   id: briefing-arsenal
-  version: "5.0.0"
-  updated: "2026-10-13"
+  version: "6.0.0"
+  updated: "2026-12-09"
   category: planejamento-de-projeto
   agents: ["researcher", "todos os agentes leem"]
 ```
@@ -36,6 +36,7 @@ Data de abertura:
 Responsável:
 Status: [pesquisa | oferta | funil | copy | conteúdo | mídia | otimização]
 Canal: [orgânico | pago | os dois]
+Onde a venda fecha: [página e checkout | conversa no WhatsApp | ligação | consulta | presencial]
 Nicho regulado: [não | saúde | finanças | jurídico] → se sim, ver Bloco 10
 ```
 
@@ -46,6 +47,7 @@ Como é entregue (formato, duração, suporte):
 Promessa principal: [resultado] em [prazo], mesmo que [objeção], sem [sacrifício]
 Mecanismo único (nome + explicação):
 Prova disponível (casos, números, autoridade):
+Banco de provas: [arquivo] — cada prova com origem e autorização de uso (depoimento, print, número)
 O que o produto NÃO faz / não promete:
 ```
 
@@ -55,6 +57,9 @@ Nome do avatar:
 Retrato (idade, ocupação, renda, rotina):
 Dor priorizada:
 Desejo real:
+Trabalho a ser feito (o que ele "contrata" o produto para fazer):
+Gatilho (o que acontece na vida dele que faz procurar agora):
+Alternativas que ele considera (inclusive "não fazer nada"):
 O que já tentou e falhou:
 Objeções principais (top 5):
 Estágio de consciência: [1-5]
@@ -88,6 +93,9 @@ Escada de valor (isca → front → mid → back → recorrência):
 Ativos necessários (páginas, e-mails, vídeos, criativos):
 Ferramentas (plataforma de página, checkout, e-mail, CRM):
 Responsável por cada ativo:
+Atendimento: [quem responde, por qual canal, em que horário]
+Tempo de resposta atual no WhatsApp/Direct: [medido | SUPOSIÇÃO]
+WhatsApp: [app comum | app Business | API oficial via parceiro]
 ```
 
 ### Bloco 7 — Marca e Voz
@@ -103,12 +111,25 @@ Regras visuais (paleta, tipografia):
 ```markdown
 Meta de faturamento:
 Ticket médio esperado:
+Margem de contribuição (ou valor esperado por cliente, em serviço):
 Verba de mídia:
 CPL máximo aceitável:
 CPA máximo aceitável:
 Taxa de conversão-alvo por etapa:
 Prazo de lançamento:
 ```
+
+### Bloco 8.1 — Rastreamento
+```markdown
+Pixel da Meta instalado: [sim | não | não sei]
+API de Conversões: [sim | não | não sei]
+Categoria da conta/fonte de dados na Meta (saúde?): [ver conformidade 7.1]
+Google Ads com conversões configuradas: [sim | não | não sei]
+UTM padrão nos links: [sim | não]
+Onde o lead vira venda é registrado: [CRM | planilha | agenda | nada]
+Quem tem acesso às contas: [cliente | agência | Rafael]
+```
+Sem saber onde a venda é registrada, a mídia otimiza para o evento errado. Ver `trafego-e-anuncios`, seção 5, e `metricas-de-funil`.
 
 ### Bloco 9 — Restrições
 ```markdown
@@ -125,6 +146,8 @@ Responsável técnico ou advogado que aprova:
 O que não pode ser dito (garantias, nomes de remédio, antes/depois...):
 Obrigatórios em toda peça (nome, registro, avisos):
 Pendências do cliente que travam peças:
+Restrição de dados de saúde na Meta aplicada à conta: [sim | não | não sei]
+Autorizações de uso de imagem e depoimento: [arquivo ou A PREENCHER]
 ```
 Ver a skill `conformidade`.
 
@@ -152,7 +175,7 @@ Com o dossiê do `@researcher` pronto, o briefing pode ser preenchido automatica
 | Oferta | Gaps + faixa de preço do mercado |
 | Funil | Ticket + temperatura do público |
 
-Campos que **não** podem ser preenchidos por pesquisa (precisam do cliente): metas, verba, prazos, restrições de compliance e capacidade de operação.
+Campos que **não** podem ser preenchidos por pesquisa (precisam do cliente): metas, verba, margem, prazos, restrições de compliance, capacidade de operação, atendimento, rastreamento e autorizações de prova.
 
 ---
 
@@ -162,7 +185,7 @@ Campos que **não** podem ser preenchidos por pesquisa (precisam do cliente): me
 v1 — Depois da pesquisa (blocos 1 a 4)
 v2 — Depois da oferta definida (bloco 5)
 v3 — Depois da arquitetura do funil (blocos 6 e 7)
-v4 — Antes de subir mídia (bloco 8 e 9 fechados)
+v4 — Antes de subir mídia (blocos 8, 8.1 e 9 fechados)
 v5+ — Atualizado a cada ciclo de otimização com os números reais
 ```
 
@@ -177,6 +200,8 @@ O briefing é documento vivo. Cada versão registra data e o que mudou.
 3. Metas ausentes e mídia já rodando
 4. Campo "avatar" com apenas faixa etária e gênero
 5. Briefing congelado na v1 enquanto o projeto avançou três fases
+6. Mídia rodando sem saber onde a venda é registrada
+7. Prova usada em peça sem autorização registrada
 
 ---
 
@@ -188,4 +213,7 @@ O briefing é documento vivo. Cada versão registra data e o que mudou.
 - [ ] Objeções vindas de citações reais
 - [ ] Estágio de consciência e sofisticação definidos
 - [ ] Metas numéricas antes de qualquer investimento em mídia
+- [ ] Onde a venda fecha e quem atende definidos
+- [ ] Rastreamento conferido (bloco 8.1) antes de subir mídia
+- [ ] Cada prova com autorização registrada
 - [ ] Versão e data registradas

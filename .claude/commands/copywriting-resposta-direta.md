@@ -1,221 +1,290 @@
 ---
-description: "Copywriting de resposta direta — consciência, sofisticação, big idea, 8 motivações e ângulos, headlines, estruturas de página, VSL, e-mail e anúncio, estilo e marcas de texto de IA"
+description: "Copywriting de resposta direta (núcleo) — diagnóstico antes de escrever, consciência e sofisticação, big idea, crença única, mecanismo, headline e os 6 tipos de lead, argumento, prova, história, persuasão em nicho regulado, processo de escrita com candidatas, crítica e notas, e formato da entrega"
 ---
 
-# Skill: Copywriting de Resposta Direta
+# Skill: Copywriting de Resposta Direta — Núcleo
 
 ```yaml
 skill:
   id: copywriting-resposta-direta
-  version: "5.0.0"
-  updated: "2026-10-13"
+  version: "6.0.0"
+  updated: "2026-12-09"
   category: copy-e-conversao
   agents: ["copywriter", "avatar-strategist", "content-strategist", "traffic-strategist", "revisor"]
 ```
 
 ---
 
-## 1. A Regra Fundamental
+## 0. Mapa das skills de copy
 
-**Copy é pesquisa organizada.** Não é criatividade, é seleção e arranjo do material coletado antes. Redator que escreve sem pesquisa está inventando — e invenção não converte.
-
-O ideal antes da primeira linha: perfil do público, dor priorizada, oferta, estágio de consciência, sofisticação do mercado, provas disponíveis e a voz da marca. O que faltar não impede a escrita: declare no topo da peça o que foi assumido, marque como SUPOSIÇÃO e use marcadores como `[PROVA: caso real de X]` no lugar de prova que não existe. Nunca invente prova.
+| Precisa de | Skill |
+|---|---|
+| Pensar e escrever qualquer peça (esta) | `copywriting-resposta-direta` |
+| Estrutura de cada ativo: página longa, página de serviço ou consulta, captura, quiz, advertorial, VSL, aula, checkout, aplicação | `pecas-de-conversao` |
+| Anúncios, ganchos, ângulos, roteiros curtos de vídeo | `ganchos-e-criativos` |
+| E-mail, WhatsApp, Direct, venda por conversa, lembretes | `email-e-whatsapp` |
+| Lapidar um texto pronto (as 7 passadas e as notas) | `edicao-de-copy` |
+| Tirar as marcas de texto de IA | `texto-humano` |
+| Nicho regulado | `conformidade` (vence as demais) |
 
 ---
 
-## 2. Estágios de Consciência (Eugene Schwartz)
+## 1. A regra fundamental
 
-| Estágio | O que ele sabe | Onde a copy começa | Tamanho típico |
+**Copy é pesquisa organizada em torno de uma ideia.** O texto sai do material coletado antes (palavras do público, provas, objeções, fatos do especialista) e de uma ideia central que o leitor ainda não ouviu. Redator sem pesquisa inventa, e invenção não converte nem passa no revisor.
+
+O que faltar não impede a escrita. Diga no topo o que foi assumido (SUPOSIÇÃO), use `[PROVA: caso real de X]` no lugar da prova que não existe e escreva **o que destrava** cada marcador: "destrava com: print autorizado da conversa", "destrava com: número de atendimentos de 2025 informado pelo cliente". Marcador sem o que destrava é beco sem saída; com ele, vira tarefa para o cliente.
+
+**Afirmação sem lastro não volta disfarçada.** Quatro jeitos de ela voltar, todos proibidos:
+- **Condição cortada:** "até 40% no plano anual" não vira "até 40%" na headline com a condição no rodapé.
+- **Implicação vendida como fato:** "retorno incluído" não autoriza "acompanhamento completo".
+- **Versão mais mole da frase recusada:** se o número de clientes não tem fonte, "muitos clientes" também não entra.
+- **Credencial que ninguém informou:** "especialista", "certificado", "referência" são afirmações sobre pessoas. Sem documento, descreva o que o serviço faz.
+
+---
+
+## 2. Diagnóstico antes de escrever
+
+### 2.1 Que situação é esta
+| Situação | O que chegou | Quanto mudar |
+|---|---|---|
+| **A. Em branco ou genérico** | Pedido de uma linha, ou texto sem ponto de vista | Construa o argumento a partir da pesquisa. Liberdade no ângulo, nunca nos fatos |
+| **B. Voz real presente** | Rascunho com ângulo, opinião ou voz reconhecível, mesmo mal executado | Recupere. Mantenha o argumento e o vocabulário dele; conserte abertura enterrada, frase vaga, tique de IA e estrutura |
+| **C. Ajuste pontual** | "Melhora esta headline", "encurta este parágrafo" | Mude só o pedido e o mínimo em volta. Devolva o resto intacto |
+
+Declare a situação numa linha, com a evidência, antes de escrever.
+
+### 2.2 As seis perguntas
+1. **Quem lê?** Um perfil do `02-avatar.md`. Uma peça, um perfil.
+2. **De onde vem e o que acabou de ver?** Anúncio, Reels, e-mail, busca no Google, indicação. A primeira linha continua a promessa do que o trouxe; quebra de continuidade derruba a conversão mesmo com página boa.
+3. **O que ele já sabe?** Nível de consciência (2.3).
+4. **Quantas promessas parecidas ele já ouviu?** Sofisticação do mercado (2.4).
+5. **Qual é a única ação?** Comprar, agendar, chamar no WhatsApp, deixar o contato. Uma.
+6. **Que prova existe de verdade?** Liste antes de prometer. A promessa cresce até onde a prova alcança.
+
+### 2.3 Nível de consciência (Eugene Schwartz, *Breakthrough Advertising*, 1966)
+| Nível | O que ele sabe | A abertura pode conter | Tamanho típico |
 |---|---|---|---|
-| 1. Inconsciente | Não sabe que tem o problema | História, sintoma, identificação | Longa |
-| 2. Consciente do problema | Sente a dor, não conhece solução | Agitação + nomear o problema | Longa |
-| 3. Consciente da solução | Conhece o tipo de solução | Mecanismo único e diferenciação | Média |
-| 4. Consciente do produto | Conhece você, não comprou | Prova, comparação, objeções | Média |
-| 5. Totalmente consciente | Só falta o gatilho | Oferta direta e condição | Curta |
+| 1. Inconsciente | Não liga o incômodo a um problema | Identificação, história, cena, fato curioso; nada de produto | Longa |
+| 2. Consciente do problema | Sente a dor, não conhece saída | O problema nomeado com as palavras dele e a causa que ninguém explicou | Longa |
+| 3. Consciente da solução | Conhece o tipo de solução | O mecanismo: por que este caminho funciona onde os outros travaram | Média |
+| 4. Consciente do produto | Conhece você, ainda não comprou | Prova, comparação, resposta à objeção que segura a compra | Média a curta |
+| 5. Totalmente consciente | Só falta a condição | Oferta, preço, prazo, botão | Curta |
 
-Erro mais comum no Brasil: escrever copy de estágio 4 para tráfego frio de estágio 2.
+Erro mais comum: escrever peça de nível 4 (produto, preço, depoimento) para tráfego frio de nível 2.
 
----
-
-## 3. Sofisticação do Mercado
-
-| Nível | Estado | O que funciona |
+### 2.4 Sofisticação do mercado
+| Estágio | Estado | O que move |
 |---|---|---|
-| 1 | Promessa inédita | Promessa direta |
-| 2 | Promessa repetida | Ampliar (mais, mais rápido, mais fácil) |
-| 3 | Promessas saturadas | Mecanismo único |
-| 4 | Mecanismos saturados | Elaborar o mecanismo, mais específico |
-| 5 | Ceticismo total | Identificação, história, experiência e prova |
+| 1 | Promessa inédita | Dizer a promessa |
+| 2 | Promessa repetida | Promessa maior, mais rápida, mais específica |
+| 3 | Promessas saturadas | Mecanismo novo: o "como" |
+| 4 | Mecanismos saturados | Mecanismo mais preciso, demonstrado |
+| 5 | Ceticismo geral | Identificação com o leitor, história, experiência, prova; a promessa vai para segundo plano |
 
-Mercados brasileiros de emagrecimento, renda extra, marketing digital e inglês estão em geral em nível 4 ou 5.
-
----
-
-## 4. Big Idea
-
-Uma big idea forte reúne **novidade + relevância + credibilidade + tensão**. Uma por campanha — duas competem e ambas perdem.
-
-| Fórmula | Modelo |
-|---|---|
-| Inimigo comum | "Não é [culpa dele], é [vilão real]" |
-| Descoberta | "O que [autoridade] descobriu quando [evento]" |
-| Contradição | "Por que [prática aceita] está te afastando de [objetivo]" |
-| Atalho legítimo | "Como [resultado] sem [sacrifício esperado]" |
-| Bastidor | "O que [grupo] faz e ninguém conta" |
-| Custo oculto | "O erro de [prática] que custa [perda] por mês" |
+A maior parte dos mercados brasileiros de emagrecimento, renda, marketing digital, inglês e saúde sexual está em 4 ou 5 (referência do método; confirme com os anúncios ativos da pesquisa).
 
 ---
 
-## 4.1 Ângulos pelas 8 Motivações
+## 3. A ideia da peça
 
-Base: as 8 forças vitais descritas por Drew Eric Whitman em *Cashvertising*. Servem para gerar ângulos distintos para a mesma oferta.
+### 3.1 Big idea
+Uma ideia central que reúne **novidade, relevância, credibilidade e tensão**. Uma por campanha; duas competem e as duas perdem.
 
-1. Sobreviver, aproveitar a vida, viver mais
-2. Comer e beber
-3. Livrar-se de medo, dor e perigo
-4. Companhia sexual
-5. Condições de vida confortáveis
-6. Ser superior, vencer, não ficar para trás
-7. Cuidar e proteger quem se ama
-8. Aprovação social
+**Testes da ideia:**
+- Cabe numa mensagem de WhatsApp para um amigo?
+- O concorrente poderia assinar embaixo sem mudar nada? Se sim, não é ideia, é categoria.
+- Provoca "como assim?" no leitor do nível diagnosticado?
+- A prova que existe sustenta?
 
-**Método:**
-1. Com oferta e perfil definidos, escreva um ângulo por motivação para cada perfil.
-2. Pontue cada ângulo de 1 a 5: evidência (0 sem fonte, 1 pista ou suposição, 2 fato com fonte) + intensidade da motivação na cena (0 a 2) + espaço livre contra o que já está no ar (0 ou 1).
-3. Fique com os mais fortes que trazem algo novo; ângulo forte já gasto pelos concorrentes sai.
-4. Cada ângulo escolhido vira peça curta com **um** benefício: ganchos de 3 segundos, uma frase de teste e uma cena.
-5. Benefício não se lista, se torna vívido: o leitor vê, sente e experimenta a cena.
+**De onde ela costuma sair:** uma causa que tira a culpa do leitor (escreva como afirmação direta: "O que trava a maioria dos X é Y"); uma descoberta, estudo ou notícia recente com fonte; uma contradição com a prática aceita; um bastidor do mercado; um custo escondido; a história de origem do especialista; uma demonstração que o leitor pode conferir.
 
-O placar ordena hipóteses; quem decide é o teste. Em nicho regulado, a motivação 3 (medo) é a de maior risco e a cena mostra o processo, nunca o resultado — ver `conformidade`.
+### 3.2 Crença única
+A peça existe para instalar uma crença. Escreva-a antes de qualquer headline, no formato difundido pela escola de resposta direta da Agora:
 
----
+> **[A nova explicação ou oportunidade]** é a chave para **[o desejo do leitor]**, e só se chega a ela por **[o mecanismo da oferta]**.
 
-## 5. Fórmulas de Headline
+Depois liste as **crenças-ponte** que precisam cair para ela se instalar, na ordem em que o leitor as levanta: sobre o problema ("é falta de força de vontade"), sobre a solução ("já tentei de tudo"), sobre você ("é só mais um"), sobre si mesmo ("comigo não funciona"), sobre agora ("depois eu vejo"). Cada crença-ponte vira um bloco do corpo (seção 5).
 
-| Fórmula | Modelo |
-|---|---|
-| Como + resultado + sem objeção | "Como [resultado] sem [sacrifício]" |
-| Número + método + prazo | "Os 3 passos que [resultado] em [prazo]" |
-| Pergunta acusatória | "Por que você [problema] mesmo fazendo tudo certo?" |
-| Se/então | "Se você [situação], isto explica [problema]" |
-| Revelação | "A verdade sobre [tema] que [grupo] não conta" |
-| Prova social específica | "Como [pessoa] saiu de [antes] para [depois] em [prazo]" |
-| Negativa | "Pare de [prática comum] antes que [consequência]" |
+### 3.3 Mecanismo
+Em mercado de sofisticação 3 ou mais, o **como** vende mais que o **o quê**. Nomeie os dois:
+- **Mecanismo do problema:** a causa real pela qual ele ainda não conseguiu.
+- **Mecanismo da solução:** o processo que ataca essa causa.
 
-Processo: gerar várias headlines em ângulos realmente diferentes (referência: até 20), ranquear as melhores e justificar a escolha pelo estágio de consciência. Menos opções boas valem mais que muitas parecidas.
+Nome próprio para o mecanismo é proposta para o cliente aprovar, nunca decisão do redator (ver `oferta-irresistivel`).
 
 ---
 
-## 6. Estruturas por Ativo
+## 4. Abertura: headline, sub e lead
 
-### Página / carta de vendas
-1. Headline (promessa + especificidade)
-2. Lead — história ou identificação, definido pelo estágio de consciência
-3. Agitação do problema com as palavras do público
-4. Mecanismo do problema (por que ele ainda não conseguiu)
-5. Mecanismo da solução (o método com nome)
-6. Prova: casos, números, demonstração
-7. Oferta e stack de valor
-8. Bônus, cada um matando uma objeção
-9. Garantia
-10. Quebra das 5 objeções principais
-11. Urgência legítima
-12. CTA repetido, sempre com a mesma ação
-13. P.S. com o argumento mais forte
+A abertura é onde a peça ganha ou perde. Gaste nela a maior parte do tempo de escrita.
 
-### VSL — roteiro com marcação de tempo
-| Bloco | Tempo | Função |
+### 4.1 As duas tarefas da headline
+1. **Parar o leitor certo** (não qualquer leitor).
+2. **Fazer ler a próxima linha.**
+
+Headline que só descreve o serviço cumpre a primeira pela metade e falha na segunda.
+
+### 4.2 Nota dos 4 U (Michael Masterson, AWAI)
+Dê de 1 a 4 em cada: **Útil** (promete algo que ele quer), **Urgente** (motivo para ler agora), **Única** (o concorrente não diria), **Ultraespecífica** (número, nome, prazo, detalhe). Abaixo de 10 no total, reescreva. Em nicho regulado, "urgente" e "útil" vêm do processo e da situação, nunca do medo ou do resultado prometido.
+
+### 4.3 Técnicas para gerar candidatas
+Gere por técnica, não por inspiração. Ao menos cinco técnicas diferentes:
+
+| Técnica | De onde sai | Exemplo de forma |
 |---|---|---|
-| Gancho | 0–30s | Impedir a saída |
-| Promessa | 30s–2min | O que ele leva daqui |
-| História e credibilidade | 2–6min | Por que ouvir você |
-| Mecanismo | 6–12min | O como que muda tudo |
-| Prova | 12–18min | Que já funcionou |
-| Oferta | 18–25min | O que é e quanto é |
-| Objeções e garantia | 25–32min | Remoção de risco |
-| Fechamento | 32–38min | Urgência e CTA |
+| Frase literal do público | Pesquisa | "Já tentei de tudo." Faltou descobrir por quê. |
+| Mecanismo | Oferta | O que [processo] descobre que [alternativa comum] deixa passar |
+| Especificidade | Fatos do produto | 30 minutos por vídeo, o preço antes, a receita na sua mão |
+| Prova primeiro | Banco de provas | O número, o caso ou a demonstração na frente |
+| A pergunta que ele digita | Autocomplete, "as pessoas também perguntam" | A pergunta, exatamente como é buscada |
+| História | Especialista ou cliente | O momento da virada em uma linha |
+| Notícia ou estudo | Pesquisa com fonte | O fato novo e o que ele muda para o leitor |
+| Escolha | Situação do leitor | Duas opções que o público de fato pesa |
+| Custo escondido | Mecanismo do problema | O que [hábito comum] custa por mês sem ninguém perceber |
+| Como + resultado + condição | Promessa | Como [resultado] mesmo que [objeção principal] |
 
-### Página de captura
-- Uma promessa, um campo, um botão
-- Sem menu, sem link externo, sem rodapé com distração
-- A promessa da isca precisa ser o primeiro passo do produto pago
+### 4.4 Processo
+1. Gere de 20 a 30 candidatas em pelo menos cinco técnicas (quantidade é teto: se a pesquisa só sustenta 12, gere 12 e diga).
+2. Passe cada uma pelos filtros: teste da troca (`texto-humano`), consegue imaginar?, dá para provar?, combina com o nível?, passa na `conformidade`?, tem tique de IA?
+3. Escolha de 3 a 5 finalistas. Para cada uma: sobretítulo, sub-headline e o tipo de lead que ela pede.
+4. Ranqueie com o motivo e diga o que testar contra o quê (a pergunta que o teste responde).
 
-### Sequência de e-mails (7 dias)
-| Dia | Tema | Objetivo |
-|---|---|---|
-| 0 | Entrega da isca | Cumprir a promessa |
-| 1 | História de origem | Conexão |
-| 2 | O erro que todo mundo comete | Autoridade |
-| 3 | Caso real | Prova |
-| 4 | Apresentação da oferta | Venda |
-| 5 | Quebra da objeção nº 1 | Venda |
-| 6 | Últimas horas | Urgência |
+### 4.5 Sub-headline
+Faz o que a headline não fez: dá o **motivo para continuar**. Carrega o mecanismo, a prova ou a condição concreta (quem, como, quanto). Não repete a headline com outras palavras e não vira ficha técnica.
 
-Assunto de e-mail: curto, específico e sem promessa que o corpo não cumpre.
+### 4.6 Os 6 tipos de lead (Michael Masterson e John Forde, *Great Leads*, 2011)
+Do mais direto (público que já conhece) ao mais indireto (público frio):
 
-### Anúncio
-- Gancho na primeira linha (dor, curiosidade ou identificação)
-- 2 a 3 linhas de contexto
-- Prova ou número específico
-- CTA único
-- **5 ângulos diferentes**, não 5 variações da mesma frase
+| Tipo | Começa com | Melhor para | Esqueleto |
+|---|---|---|---|
+| **Oferta** | A condição: o que é, quanto, até quando | Níveis 4 e 5, lista quente, remarketing | Condição → por que agora → o que recebe → botão |
+| **Promessa** | O maior benefício, específico | Nível 3 e 4, sofisticação 1 e 2 | Promessa → por que acreditar → como funciona |
+| **Problema-solução** | O problema nas palavras dele | Nível 2 e 3 | Problema → por que persiste (mecanismo do problema) → existe saída |
+| **Grande segredo** | Algo que ele não sabe e quer saber | Nível 2 e 3, sofisticação 3 e 4 | Insinuação do segredo → por que importa → prova de que existe → revelação adiada |
+| **Proclamação** | Uma afirmação forte, surpreendente e verdadeira | Sofisticação 4 e 5 | Afirmação → prova imediata → o que ela significa para ele |
+| **História** | Uma pessoa numa situação | Nível 1 e 2, sofisticação 5 | Cena → tensão → virada → ponte para a ideia |
 
----
-
-## 7. Frameworks Clássicos
-
-| Framework | Sequência | Melhor uso |
-|---|---|---|
-| AIDA | Atenção → Interesse → Desejo → Ação | Anúncio e página curta |
-| PAS | Problema → Agitação → Solução | E-mail e anúncio de dor |
-| BAB | Antes → Depois → Ponte | Storytelling e depoimento |
-| 4 Ps | Promessa → Panorama → Prova → Push | Página de vendas |
-| PASTOR | Problema, Amplificação, História, Transformação, Oferta, Resposta | Carta longa |
+**Regras do lead:** entregar em até três linhas o que a headline prometeu; abrir um laço que só fecha adiante; pôr credibilidade cedo (quem fala e por que ouvir); falar com um perfil. Escreva sempre uma versão segura e uma ousada da abertura escolhida.
 
 ---
 
-## 8. Regras de Estilo (português brasileiro)
+## 5. Corpo: o argumento
 
-- Frases curtas. Parágrafos de 1 a 3 linhas.
-- Voz ativa, segunda pessoa ("você").
-- Números específicos e quebrados: R$ 4.870, não "cerca de 5 mil".
-- Zero jargão corporativo: "sinergia", "solução completa", "excelência".
-- Superlativo só acompanhado de prova.
-- Prova social com nome, contexto e número.
-- Acentuação e pontuação corretas — erro ortográfico destrói autoridade.
-- Ler em voz alta: onde tropeça, reescreve.
+### 5.1 Ordem
+Cada crença-ponte (3.2) vira um bloco, na ordem em que o leitor levanta as dúvidas. Cada bloco segue: **afirmação → explicação → prova → o que isso muda para ele**. Bloco sem prova encolhe ou sai.
 
-**Marcas de texto que soa a IA (evitar):**
-- Simetria excessiva (todo parágrafo do mesmo tamanho)
-- Listas infinitas sem hierarquia
-- Adjetivos empilhados sem substância
-- Transições mecânicas ("além disso", "por outro lado", "em suma")
-- Conclusão que repete a introdução com outras palavras
+### 5.2 Benefício vívido
+Característica → o que ela faz → o que muda na vida (com dimensão: horas, reais, dias, situações) → o que ele sente. Depois **mostre a cena**: o leitor vê, ouve e reconhece a situação. Benefício listado é lido; benefício em cena é sentido.
 
----
+### 5.3 Especificidade
+Números quebrados e reais (R$ 4.870, 37 minutos), nomes, lugares, horários, passos contados. Especificidade é a forma mais barata de credibilidade. Número inventado é a forma mais cara de destruí-la.
 
-## 9. Anti-Patterns
+### 5.4 Prova
+Tipos, do mais forte ao mais fraco no digital: demonstração que o leitor confere; caso com nome, contexto e número; depoimento em vídeo ou print autorizado; número próprio medido; avaliações públicas (Google, Reclame Aqui); autoridade de terceiros (estudo, órgão, imprensa) com fonte; credencial conferível (CRM, OAB, CNPJ); processo visível (o que acontece, quem faz, quanto custa); garantia.
 
-1. Headline que serviria para qualquer produto do nicho
-2. Falar do produto antes de o leitor reconhecer o problema
-3. Copy longa por hábito, sem estágio de consciência que justifique
-4. CTA diferente a cada bloco
-5. Depoimento genérico sem nome nem número
-6. Depoimento, caso ou número inventado — nunca
-7. Urgência falsa
+**Matriz promessa × prova:** liste cada promessa da peça e a prova ao lado. Promessa sem prova é cortada, rebaixada ou vira pendência.
+
+### 5.5 História
+Só com fatos reais da pasta. Estrutura curta: situação → o que tentou → o momento da virada → o que descobriu → hoje. A descoberta da história é a ponte para o mecanismo (é a "ponte da epifania" de Russell Brunson: o leitor acredita porque viveu a descoberta junto).
+
+### 5.6 Objeção onde ela nasce
+Responda a objeção no ponto do texto em que ela aparece na cabeça do leitor, não só no FAQ. Resposta = reconhecer a dúvida + fato + prova.
+
+### 5.7 Embalo
+- Laços abertos: prometa algo que vem adiante e cumpra.
+- Subtítulos que contam a história sozinhos: quem só escaneia entende o argumento.
+- Transições naturais em vez de conectivos de enchimento: "Foi aí que...", "O detalhe é que...", "Na prática...", "Por isso...", "Só que...". Evite "Além disso", "Vale ressaltar", "Nesse sentido".
+- **Racione o impacto:** uma página tem um ou dois momentos de efeito (a headline e mais um). Quando toda linha tenta impressionar, nenhuma impressiona, e o acúmulo soa a IA.
 
 ---
 
-## 10. Checklist
+## 6. Oferta, fechamento e botão
 
-- [ ] Suposições e marcadores de prova declarados no topo
-- [ ] Big idea única declarada no topo
-- [ ] Estrutura coerente com o estágio de consciência
-- [ ] Expressões literais da pesquisa incorporadas, quando a pesquisa existe
-- [ ] Um perfil e um nível de consciência por peça
-- [ ] Nicho regulado: skill `conformidade` aplicada
-- [ ] Toda promessa lastreada na oferta
-- [ ] Toda prova real e verificável
-- [ ] CTA único, repetido
-- [ ] Revisão de acentuação, crase e pontuação
-- [ ] Leitura em voz alta sem tropeço
+- **Oferta apresentada como resposta** ao argumento, nunca como interrupção. O que recebe, por que custa isso, como paga (Pix, cartão, parcelas), o que acontece logo depois do clique, qual o risco (garantia) e por que agora (razão real). Método em `oferta-irresistivel`.
+- **Botão:** verbo + o que recebe ("Agendar minha consulta", "Quero o plano de 7 dias"). Mesma ação em toda a peça. Ao lado do botão, uma ou duas linhas que reduzem o risco (remarcação, reembolso, sigilo, "pagamento na próxima tela").
+- **Página construída:** o botão funciona. Sem URL do cliente, ligue o botão a uma seção da página e avise, num comentário do código ou na nota de entrega, o que trocar. Nunca invente URL nem desative o botão.
+- **P.S.:** o argumento mais forte, ou a condição e o prazo, em duas ou três linhas.
+
+---
+
+## 7. Persuasão dentro da regra (nicho regulado)
+
+O erro do squad em saúde não foi a falta de cuidado, foi o excesso de cautela: texto correto, informativo e sem tensão, que ninguém termina de ler. A norma proíbe prometer resultado, usar medo como motor e afirmar a condição do leitor. Ela não proíbe interesse. Fontes de tensão permitidas:
+
+1. **A situação, na voz de um terceiro ou do público**, tirada da pesquisa: "Muitos homens chegam à consulta depois de testar remédio da farmácia, suplemento e spray."
+2. **Curiosidade sobre a causa:** o porquê é a pergunta que o leitor nunca teve respondida. Promete explicação, não efeito.
+3. **Especificidade do processo:** o que acontece, em que ordem, quanto tempo, com quem, quanto custa. Para o cético, o detalhe é a prova.
+4. **Contraste com a experiência do próprio leitor**, contado como fato da vivência dele (o que já tentou, o que já ouviu), sem atacar colegas nem concorrentes.
+5. **O custo de adiar**, dito como informação geral com fonte, sem pânico.
+6. **Prova de acesso e de honestidade:** CRM conferível, preço aberto, o que fica de fora, para quem não é. Dizer o limite compra crédito.
+7. **A voz do especialista:** as frases reais dele, das lives e consultas, valem mais que qualquer frase do redator.
+8. **A pergunta que o público digita** no Google e no ChatGPT, respondida com clareza.
+
+**Dois testes por frase:** o revisor de conformidade aceita? O leitor cético continua lendo? As duas respostas precisam ser sim. Se a frase só passa no primeiro, ainda não é copy.
+
+---
+
+## 8. Processo de escrita (obrigatório)
+
+1. **Diagnóstico** (seção 2) em até cinco linhas no topo do arquivo.
+2. **Banco de matéria-prima:** as frases literais da pesquisa que vai usar (com fonte), as provas disponíveis, as objeções na ordem, os fatos do especialista (com fonte). Se for pouco, diga.
+3. **Ideia:** big idea, crença única, crenças-ponte e mecanismo.
+4. **Decomponha** a peça em unidades: sobretítulo, headline, sub, botão, cada seção, cada prova, P.S.
+5. **Para cada unidade:** escreva 2 ou 3 candidatas, escolha a melhor, conserte o pior defeito dela e trave. Na situação B, o que já funciona entra travado.
+6. **Monte** a peça e leia inteira uma vez, só pelo fluxo.
+7. **Edite** com as 7 passadas da `edicao-de-copy` (peça curta: a passada rápida).
+8. **Rode a autochecagem** da `texto-humano`.
+9. **Conformidade**, se o nicho é regulado.
+10. **Painel de notas** (`edicao-de-copy`, seção 5): leitor cético do perfil, copywriter de resposta direta e, se regulado, revisor de conformidade. Abaixo de 7 em qualquer um, reescreva a unidade mais fraca antes de entregar. Registre as notas no cabeçalho, sem inflar.
+11. **Teste do "deixe quieto"** (situações B e C): cada mudança no texto de outra pessoa tem um motivo. Sem motivo, desfaça.
+
+---
+
+## 9. Formato da entrega
+
+Um arquivo por peça em `06-copy/`. Cabeçalho:
+- Perfil, nível de consciência, estágio de sofisticação, etapa do funil, origem do tráfego e o que o leitor acabou de ver
+- Situação (A, B ou C)
+- Big idea, crença única e tipo de lead
+- Suposições e o que muda se estiverem erradas
+- Marcadores `[PROVA: ...]` e o que destrava cada um
+- Notas do painel e a unidade mais fraca
+- Conformidade: obrigatórios incluídos e riscos (se regulado)
+
+Depois, o texto final em ordem. Depois, as alternativas ranqueadas (headline, sub, botão) com o motivo. Por fim, o **plano de teste**, com hipóteses que podem perder: métrica, comparação, direção esperada ("a headline 2 supera a 1 na taxa de clique para o WhatsApp entre quem vem do anúncio A").
+
+---
+
+## 10. O que mais derruba uma peça
+
+1. Headline que serviria para qualquer concorrente
+2. Sub-headline que repete a headline ou vira ficha técnica
+3. Abertura que fala da empresa antes do leitor
+4. Texto correto e sem tensão (o erro típico em nicho regulado)
+5. Fórmula de IA: "Não é X, é Y", "Sem X. Sem Y.", "O resultado? ..."
+6. Promessa maior que a prova
+7. Depoimento, caso ou número inventado (bloqueio)
+8. Peça que mistura perfis ou níveis
+9. Primeira linha que não continua o anúncio que trouxe o leitor
+10. Botão diferente em cada bloco
+11. Copy longa por hábito, ou curta demais para público frio
+12. Urgência falsa
+
+---
+
+## 11. Checklist
+
+- [ ] Situação, perfil, nível, sofisticação, origem e ação única no topo
+- [ ] Big idea e crença única escritas antes da headline
+- [ ] Headlines geradas por técnica, filtradas e ranqueadas com motivo
+- [ ] Tipo de lead coerente com o nível
+- [ ] Cada crença-ponte com bloco, prova e "o que muda para ele"
+- [ ] Matriz promessa × prova sem promessa órfã
+- [ ] Palavras literais da pesquisa usadas, com fonte
+- [ ] Marcadores de prova com o que destrava
+- [ ] 7 passadas da `edicao-de-copy` e autochecagem da `texto-humano`
+- [ ] Nicho regulado: `conformidade` aplicada e tensão vinda das fontes permitidas
+- [ ] Painel de notas registrado
+- [ ] Botão único, funcionando, com redução de risco ao lado
+- [ ] Plano de teste com hipótese que pode perder

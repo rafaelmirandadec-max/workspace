@@ -7,10 +7,10 @@ description: "Imersão e eventos — formatos (masterclass, workshop, desafio, i
 ```yaml
 skill:
   id: imersao-e-eventos
-  version: "5.0.0"
-  updated: "2026-10-13"
+  version: "6.0.0"
+  updated: "2026-12-09"
   category: arquitetura-de-funil
-  agents: ["funnel-architect", "offer-architect", "copywriter"]
+  agents: ["funnel-architect", "offer-architect", "copywriter", "traffic-strategist", "metrics-analyst"]
 ```
 
 ---
@@ -85,15 +85,22 @@ Nunca culpe o participante. O gap é de estrutura, não de capacidade.
 
 ## 6. Aquecimento (da inscrição ao evento)
 
-| Momento | Mensagem | Objetivo |
-|---|---|---|
-| Imediato | Confirmação e o que preparar | Reduzir ausência |
-| D-3 | História de quem já passou por isso | Conexão |
-| D-1 | O que ele vai sair sabendo fazer | Antecipação |
-| Manhã do evento | Link e horário | Presença |
-| 15 min antes | "Estamos começando" | Presença |
+| Momento | Mensagem | Canal | Objetivo |
+|---|---|---|---|
+| Imediato | Confirmação, data no calendário e o que preparar | E-mail e WhatsApp | Reduzir ausência |
+| Imediato | Pedido para entrar no grupo ou na lista de avisos | Página de obrigado | Canal de lembrete |
+| D-3 | História de quem já passou por isso | E-mail | Conexão |
+| D-1 | O que ele vai sair sabendo fazer, e uma tarefa curta de preparação | E-mail e WhatsApp | Antecipação e compromisso |
+| Manhã do evento | Link e horário | WhatsApp | Presença |
+| 15 min antes | "Estamos começando", com o link | WhatsApp | Presença |
 
 Ausência é a métrica que mais destrói evento. Referência do método para evento pago com aquecimento: presença entre 40% e 75%. Meça a sua.
+
+**WhatsApp no evento** (regras completas em `email-e-whatsapp`):
+- Lembrete por WhatsApp só para quem deu opt-in na inscrição, nomeando a empresa e o canal.
+- Grupo de evento: só administradores mandam mensagem (modo avisos), no máximo 1 a 2 mensagens por dia, e o grupo é encerrado ou convertido em lista depois do carrinho. Grupo aberto vira spam de participante e tira a atenção da oferta.
+- Pela API oficial, lembrete de evento gratuito em que se vende algo é mensagem de **marketing**, não utilidade. Confirme a categoria antes de montar a régua.
+- Uma tarefa de preparação ("traga a sua última fatura", "anote os três maiores gargalos") aumenta presença: quem fez a tarefa quer usar.
 
 ---
 
@@ -106,11 +113,15 @@ Ausência é a métrica que mais destrói evento. Referência do método para ev
 - **Últimas horas:** encerramento com condição que termina de fato.
 - **D+7:** degrau menor para quem não comprou.
 
+**Conversa no carrinho.** Em ticket médio e alto, boa parte da venda fecha em conversa, não no botão. Deixe um caminho "quero tirar uma dúvida antes" para WhatsApp ou ligação, com alguém treinado no roteiro de venda por conversa (`email-e-whatsapp`, seção 6). Quem levantou a mão no chat ao vivo, assistiu até a oferta e não comprou é a primeira lista a contatar.
+
+As peças (e-mails de carrinho, mensagens de WhatsApp, roteiro do palco) são do `copywriter`, com `pecas-de-conversao` (seção da aula ou webinário) e `email-e-whatsapp`.
+
 ---
 
 ## 8. Métricas do evento
 
-Inscrições, custo por inscrição, presença (presentes ÷ inscritos), permanência até a oferta, conversão de palco (compras ÷ presentes na oferta), receita por participante. Ver `metricas-de-funil`.
+Inscrições, custo por inscrição, entrada no grupo ou opt-in de WhatsApp (÷ inscritos), presença (presentes ÷ inscritos), permanência até a oferta, conversão de palco (compras ÷ presentes na oferta), vendas no carrinho por canal (página, e-mail, conversa), receita por participante. Ver `metricas-de-funil`.
 
 ---
 
@@ -120,6 +131,8 @@ Inscrições, custo por inscrição, presença (presentes ÷ inscritos), perman�
 - [ ] Roteiro com objetivo único por bloco
 - [ ] Primeira vitória antes da oferta
 - [ ] Virada de chave nos 4 passos, sem culpar o participante
-- [ ] Aquecimento definido
+- [ ] Aquecimento definido, com canal de lembrete e opt-in
+- [ ] Grupo, se houver, em modo avisos e com data para encerrar
 - [ ] Carrinho com prazo real e follow-ups definidos
+- [ ] Caminho de conversa para quem quer tirar dúvida antes de comprar
 - [ ] Nicho regulado: evento revisado pela skill `conformidade` (ao vivo também é publicidade)

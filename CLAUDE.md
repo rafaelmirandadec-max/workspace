@@ -23,7 +23,7 @@ A conversa principal é quem coordena o squad: faz a triagem, conversa com o Raf
 | Promessa, mecanismo único, stack, garantia, preço, bônus | `offer-architect` |
 | Escada de valor, tipo de funil, mapa de páginas e e-mails, evento ou imersão | `funnel-architect` |
 | Posicionamento, tom de voz, Perfil de Comunicação, personagem atraente | `brand-architect` |
-| Peças de conversão: página, VSL, e-mail, anúncio, roteiro, ângulos | `copywriter` |
+| Peças de conversão: página, quiz, VSL, e-mail, WhatsApp e roteiro de atendimento, anúncio e roteiro de criativo, ângulos; edição de copy pronta | `copywriter` |
 | Instagram e conteúdo orgânico: linha editorial, pilares, pautas, Reels, carrosséis | `content-strategist` |
 | Plano de mídia paga, estrutura de conta, públicos, briefing de criativo | `traffic-strategist` |
 | KPIs, gargalo do funil, unit economics, projeção, teste A/B | `metrics-analyst` |
@@ -37,6 +37,7 @@ Palavras que confundem: **"lead"** pode ser o contato captado (funil/métricas) 
 - **Peça pontual:** vá direto ao copywriter ou ao content-strategist; ele usa o que já houver na pasta.
 - **Funil que não vende:** metrics-analyst acha o gargalo → o agente da etapa corrige.
 - **Evento ou imersão paga:** researcher → funnel-architect (skill `imersao-e-eventos`) → offer-architect → copywriter.
+- **Serviço local com venda no WhatsApp** (clínica, consultório): researcher → avatar-strategist → offer-architect → funnel-architect (onde a venda fecha) → copywriter (anúncios, página de serviço, roteiro de atendimento) e content-strategist → traffic-strategist → metrics-analyst (conversa, agendamento, comparecimento).
 - **Revisão:** toda entrega que vai ao cliente ou a público passa pelo `revisor`. Em nicho regulado, sempre.
 
 ## Como montar o pedido para um agente
