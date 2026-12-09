@@ -1,5 +1,5 @@
 ---
-description: "Conformidade em nichos regulados — saúde (CFM e outros conselhos, Anvisa), finanças, advocacia, CDC, LGPD e políticas de anúncio; o que muda na oferta, na copy e no conteúdo"
+description: "Conformidade em nichos regulados — saúde (CFM e outros conselhos, Anvisa), finanças, advocacia, CDC, LGPD, políticas de anúncio, restrição de dados de saúde na Meta, influenciadores e conteúdo feito com IA (CONAR 2026), WhatsApp e e-mail; o que muda na oferta, na copy, no conteúdo e no atendimento"
 ---
 
 # Skill: Conformidade — Nichos Regulados
@@ -7,10 +7,10 @@ description: "Conformidade em nichos regulados — saúde (CFM e outros conselho
 ```yaml
 skill:
   id: conformidade
-  version: "5.0.0"
-  updated: "2026-10-13"
+  version: "6.0.0"
+  updated: "2026-12-09"
   category: risco-e-regulacao
-  agents: ["offer-architect", "copywriter", "content-strategist", "traffic-strategist", "brand-architect", "revisor"]
+  agents: ["offer-architect", "copywriter", "content-strategist", "traffic-strategist", "brand-architect", "funnel-architect", "revisor"]
 ```
 
 > Esta skill é lista de pontos de atenção para o squad, **não parecer jurídico**. Antes de citar um artigo numa entrega, confira no texto oficial (links na seção 8) e diga se conferiu. Peça de nicho regulado vai ao advogado ou ao responsável técnico do cliente antes de publicar.
@@ -21,7 +21,9 @@ skill:
 
 Sempre que o projeto envolver: médico, clínica, hospital, telemedicina, odontologia, nutrição, psicologia, fisioterapia, farmácia, manipulação, suplemento, estética; investimento, crédito, renda; advocacia. Nesses casos, as regras daqui **prevalecem** sobre as skills de oferta, copy, conteúdo e tráfego.
 
-Post orgânico, live, Story, bio e e-mail também são publicidade. Não existe "é só conteúdo".
+Post orgânico, live, Story, bio, e-mail e mensagem de WhatsApp também são publicidade. Não existe "é só conteúdo".
+
+**Regra não é desculpa para texto sem tensão.** A norma proíbe prometer resultado, usar medo como motor e afirmar a condição do leitor; não proíbe interesse. As fontes de tensão permitidas estão em `copywriting-resposta-direta`, seção 7.
 
 ---
 
@@ -85,10 +87,35 @@ Cada conselho tem código de publicidade próprio (CFO, CFN, CFP, COFFITO, CFF, 
 
 ## 7. Políticas de anúncio (Meta e Google)
 
-- Meta proíbe texto que afirme ou insinue atributo pessoal de quem lê (saúde, sexualidade, situação financeira, entre outros): "você tem…", "seu problema de…".
+- Meta proíbe texto que afirme ou insinue atributo pessoal de quem lê (saúde, sexualidade, situação financeira, entre outros): "você tem…", "seu problema de…", "Cansado de acordar sem energia?".
 - Saúde sexual, perda de peso, suplementos, serviços financeiros e produtos farmacêuticos têm restrições e públicos mínimos de idade; conferir a política vigente.
 - Antes/depois e imagens de corpo têm limites próprios.
 - Anúncio reprovado repetidamente prejudica a conta inteira.
+
+### 7.1 Restrição de dados de saúde na Meta
+PISTA (blogs de agências e de marketing médico; conferir na Central de Ajuda da Meta): desde janeiro de 2025, anunciantes classificados como saúde e bem-estar têm parâmetros de URL e dados personalizados cortados no Pixel e na API de Conversões, e eventos do fundo do funil podem ficar indisponíveis para otimização. Na prática:
+- Não mandar dado de saúde (sintoma, tratamento, remédio) em evento, URL ou parâmetro.
+- Conferir a categoria da fonte de dados no Gerenciador de Eventos.
+- Otimizar por lead, conversa ou agendamento e medir a venda no CRM (`trafego-e-anuncios`, seção 5).
+
+## 7.2 Influenciadores, depoimentos e conteúdo feito com IA
+
+PISTA (resumos de escritórios de advocacia e da imprensa de mercado sobre a nova edição do Guia de Publicidade por Influenciadores Digitais do CONAR, publicada em maio de 2026; conferir o texto oficial em conar.org.br antes de citar):
+- Publicidade feita por influenciador precisa ser identificável; o guia passou a preferir a **ferramenta nativa de parceria paga** da plataforma, ou expressão clara como "publicidade" ou "#publi".
+- Conteúdo publicitário **feito ou alterado com IA** segue as mesmas regras de identificação, veracidade e transparência; avatares e influenciadores virtuais precisam ser transparentes.
+- Afiliados e proteção de crianças e adolescentes ganharam regras próprias.
+
+Regras do squad, valem com ou sem o guia:
+- **Depoimento** só de pessoa real, com autorização por escrito, sem editar o sentido. Ator interpretando cliente é identificado como encenação.
+- **Rosto ou voz de pessoa real** (médico, celebridade, cliente) gerado ou clonado por IA sem autorização: nunca. Além de antiético, é a forma mais comum de golpe com anúncio de saúde.
+- **Imagem gerada por IA que pareça real** (pessoa, consultório, resultado) é identificada, e em saúde não mostra resultado.
+
+## 7.3 Mensagens: WhatsApp e e-mail
+
+- **Opt-in** antes de mandar marketing, nomeando a empresa e o canal (LGPD). Saída fácil em toda mensagem de marketing.
+- **Atendimento de saúde por WhatsApp:** quem vende ou agenda não diagnostica, não indica tratamento nem remédio, e não pede detalhe clínico por escrito sem necessidade. Dado de saúde vai para o prontuário, não para planilha de vendas nem CRM de marketing.
+- **Lead que conta diagnóstico próprio ou de terceiro** em comentário, caixinha ou Direct: não repostar, não guardar em CRM de marketing, responder levando para o canal certo.
+- **E-mail em volume:** autenticação do domínio e descadastro com um clique (ver `email-e-whatsapp`, seção 2.4).
 
 ---
 
@@ -98,9 +125,10 @@ Cada conselho tem código de publicidade próprio (CFO, CFN, CFP, COFFITO, CFF, 
 - Planalto — leis federais (CDC, LGPD, Lei 9.294): https://www.planalto.gov.br/
 - Anvisa — legislação: https://www.gov.br/anvisa/
 - OAB — provimentos: https://www.oab.org.br/
-- CONAR — código: https://www.conar.org.br/
+- CONAR — código e guias (inclusive o de influenciadores): https://www.conar.org.br/
 - Meta — Padrões de Publicidade: https://transparency.meta.com/policies/ad-standards/
 - Google Ads — políticas: https://support.google.com/adspolicy/
+- WhatsApp Business — preços e categorias de mensagem: https://developers.facebook.com/docs/whatsapp/pricing
 
 ---
 
@@ -123,4 +151,9 @@ Em toda peça de nicho regulado:
 - [ ] Depoimento, imagem de paciente e antes/depois conferidos ou fora
 - [ ] Captação de dados conforme LGPD
 - [ ] Política da plataforma conferida para anúncios
+- [ ] Saúde: nenhum dado sensível em evento, URL ou parâmetro de anúncio
+- [ ] Depoimento e imagem de pessoa real com autorização; conteúdo de IA que pareça real identificado
+- [ ] Publicidade com influenciador identificada (ferramenta nativa de parceria)
+- [ ] WhatsApp e e-mail com opt-in e saída fácil; atendimento de saúde sem diagnóstico
+- [ ] Texto com tensão vinda das fontes permitidas, não texto apenas informativo
 - [ ] Aprovação do responsável indicada

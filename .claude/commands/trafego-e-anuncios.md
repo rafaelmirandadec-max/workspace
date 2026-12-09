@@ -1,5 +1,5 @@
 ---
-description: "Tráfego e anúncios — Meta Ads e Google Ads: estrutura de conta, ângulos, briefing de criativo, fases de verba, leitura de métricas, corte e escala"
+description: "Tráfego e anúncios — Meta Ads na era Andromeda (criativo como segmentação, estrutura consolidada, campanha de escala e de teste, teto de anúncios, corte e escala por múltiplos do CPA-alvo, fadiga), sinal de conversão (API de Conversões, evento qualificado, restrição de dados em saúde), formulário instantâneo, clique para WhatsApp, anúncios de parceria, Google Ads (AI Max, Performance Max, Demand Gen, busca local), leitura de métricas e conformidade"
 ---
 
 # Skill: Tráfego e Anúncios — Meta Ads e Google Ads
@@ -7,154 +7,172 @@ description: "Tráfego e anúncios — Meta Ads e Google Ads: estrutura de conta
 ```yaml
 skill:
   id: trafego-e-anuncios
-  version: "5.0.0"
-  updated: "2026-10-13"
+  version: "6.0.0"
+  updated: "2026-12-09"
   category: midia-paga
   agents: ["traffic-strategist", "metrics-analyst", "copywriter"]
 ```
 
----
-
-## 1. Princípios
-
-1. **O criativo pesa mais que a segmentação** (heurística do método). Segmentação não salva anúncio ruim.
-2. **Ângulo, não variação.** Cinco ângulos distintos valem mais que vinte versões da mesma frase.
-3. **Meta antes de verba.** Sem CPL e CPA-alvo, não existe otimização — existe opinião.
-4. **Deixe aprender.** Mexer todo dia impede a saída da fase de aprendizado.
-5. **Escalar é multiplicar o que provou**, não apostar mais no que talvez funcione.
+O texto dos criativos e a matriz de ângulos estão em `ganchos-e-criativos`. Metas e volumes em `metricas-de-funil`.
 
 ---
 
-## 2. Estrutura de Conta — Meta Ads
+## 1. Princípios de 2026
 
+1. **O criativo é a segmentação.** Na Meta, quem vê o anúncio é decidido em grande parte pelo próprio anúncio (PISTA: ver `ganchos-e-criativos`, seção 1). Interesse fino em conta pequena mais atrapalha que ajuda.
+2. **Consolidar.** Menos campanhas e conjuntos, mais criativos realmente diferentes. Verba espalhada nunca sai do aprendizado.
+3. **Sinal de qualidade.** A plataforma otimiza para o evento que você manda. Se manda "lead" e metade é lixo, ela traz mais lixo. Mande de volta o que importa: lead qualificado, agendamento, comparecimento, compra.
+4. **Meta antes de verba.** Sem CPA-alvo (ou custo por lead qualificado alvo), não há otimização, há opinião.
+5. **Deixe aprender.** Editar anúncio em veiculação reinicia o aprendizado; pausar não reinicia.
+6. **Escalar o que provou**, nunca o que talvez funcione.
+
+---
+
+## 2. Meta: estrutura de conta
+
+### 2.1 Conta com verba para testar (PISTA: padrão de praticantes, biblioteca `marketingskills`, 2026)
 ```
-CAMPANHA (objetivo: conversão ou cadastro)
-├── CONJUNTO — Frio · amplo / advantage+
-│   ├── Anúncio A — ângulo 1
-│   ├── Anúncio B — ângulo 2
-│   └── Anúncio C — ângulo 3
-├── CONJUNTO — Frio · interesses + lookalike 1%
-├── CONJUNTO — Morno · engajamento 30d, vídeo 50%
-└── CONJUNTO — Quente · lista, visitantes 14d, checkout abandonado
+CAMPANHA DE ESCALA (~80% da verba) — Advantage+ ou CBO, público amplo
+   └── só anúncios que se formaram no teste
+CAMPANHA DE TESTE (~20% da verba, protegida) — mesmo público amplo
+   └── conceitos novos e iterações
 ```
+Por quê: dentro de uma campanha só, os anúncios provados sempre comem a verba dos novos, e o teste nunca recebe gasto suficiente para ser julgado. A separação protege o orçamento de teste; não é segmentação.
 
-Regras:
-- 3 a 5 anúncios por conjunto — nunca 15
-- Público estimado acima de 500 mil no frio
-- Sem sobreposição de públicos entre conjuntos da mesma campanha
-- Orçamento diário por conjunto ≥ 3x o CPA-alvo
-- Um teste por vez: mudar criativo **ou** público, nunca os dois
+### 2.2 Conta pequena
+Uma campanha, um conjunto amplo, de 3 a 6 anúncios de **conceitos diferentes**. Otimize para o evento mais alto do funil que ainda alcança volume: a Meta orienta cerca de 50 eventos de otimização em 7 dias para sair do aprendizado (referência da Central de Ajuda da Meta; confirme). Se compra não chega a isso, otimize para lead ou para conversa e meça a venda no CRM.
 
----
+### 2.3 Interesses e semelhantes
+Funcionam como sugestão para o sistema, não como cerca. Remarketing separado só quando há volume que justifique; em conta pequena, o público amplo já alcança quem visitou.
 
-## 3. Matriz de Ângulos
-
-| # | Ângulo | Gancho | Temperatura | Formato |
-|---|---|---|---|---|
-| 1 | Dor principal | Sintoma literal do avatar | Frio | Vídeo 30s |
-| 2 | Inimigo comum | "O problema não é você" | Frio | Estático |
-| 3 | Prova e caso | Número específico | Frio/morno | UGC |
-| 4 | Mecanismo único | "O jeito que funciona" | Morno | Vídeo 60s |
-| 5 | Objeção principal | "Mesmo que você já tenha tentado" | Morno/quente | Carrossel |
-| 6 | Contraste | "Todo mundo faz X; faça Y" | Frio | Estático |
-| 7 | Bastidor | "O que ninguém conta sobre" | Morno | Vídeo |
-
-Cada ângulo nasce de uma dor ou objeção real da pesquisa — nunca de improviso.
+### 2.4 Teto de anúncios ativos
+**Teto = (verba diária × 14) ÷ (2 × CPA-alvo).** Em 14 dias, cada anúncio precisa de pelo menos 2 vezes o CPA-alvo de gasto para ser julgado (PISTA: fórmula de praticantes). Exemplo: R$ 300 por dia e CPA-alvo de R$ 150 → teto de 14 anúncios; rode de 6 a 10 (vencedores e 2 ou 3 vagas de teste). No teto, para entrar um teste, algum anúncio sai.
 
 ---
 
-## 4. Briefing de Criativo
+## 3. Meta: corte, formatura e escala
+
+Regras de praticantes (PISTA), expressas em múltiplos do CPA-alvo. Ajuste à conta e escreva-as **antes** de subir.
+
+**Entrega (dia 7):** anúncio que não recebeu nem metade da sua parte justa de gasto (verba da campanha ÷ anúncios ativos × 7 × 0,5) foi rebaixado pela própria Meta → corte. Ao iterar sobre ele, mude a abertura, a imagem ou o formato (o público nem chegou a ler o resto).
+
+**Qualidade (semanal, últimos 14 dias):**
+1. Gasto abaixo de 3× o CPA-alvo → espere.
+2. Zero conversão com 3× o CPA-alvo gasto → troque e abandone o conceito.
+3. Conversão sem qualidade (lead que não responde, não agenda, não compra) → mantenha o formato, troque o ângulo e acrescente texto que filtre o perfil.
+4. Custo até 1× o alvo → candidato a vencedor; de 1× a 1,5× → observe; acima de 1,5× → troque.
+
+**Formatura (do teste para a escala):** pelo menos 5 conversões qualificadas, custo dentro do alvo, 14 dias rodando e conversão nos últimos 7 dias.
+
+**Escala:** +20% de verba a cada 3 a 5 dias, com custo estável e substitutos prontos. Nunca dobrar de uma vez. Se o custo passar de 1,5× o alvo depois de um aumento, volte 20% a 30% e estabilize.
+
+**Fadiga** (bandas de praticantes para público frio): frequência de 1 a 2,5 segura, de 2,5 a 4 atenção, acima de 4 crítica. Outros sinais: CTR caindo 20% em 7 dias, CPM subindo 30% em 2 semanas. **Nunca pause sem substituto**: tenha 2 ou 3 iterações prontas. Conceito esgotado (CTR 30% abaixo do pico) se aposenta; conceito cansado ganha execução nova.
+
+**Produção:** taxa de acerto de referência de praticantes, cerca de 1 vencedor a cada 6 testes (iteração de vencedor acerta mais que conceito novo). Não dá para escalar verba antes de ter criativo para sustentá-la.
+
+---
+
+## 4. Meta: formatos de campanha que mais importam
+
+- **Conversão no site:** padrão para página de vendas e captura com Pixel e API de Conversões.
+- **Formulário instantâneo:** lead barato e, muitas vezes, fraco. Use a versão de **maior intenção** (com etapa de revisão), inclua uma ou duas perguntas que filtrem e mande de volta quem se qualificou.
+- **Clique para o WhatsApp:** padrão para serviço local, clínica e venda por conversa. Conversa iniciada pelo anúncio abre janela gratuita de mensagens (FATO, página de preços do WhatsApp; ver `email-e-whatsapp`). Otimize por conversa e meça conversa → agendamento.
+- **Anúncios de parceria (com criadores):** o anúncio sai pelo perfil do criador e alcança gente nova; formato apontado por praticantes como o melhor para abrir público quando o alcance cai (PISTA).
+- **Advantage+ (vendas, leads, criativo):** automação de público, posicionamento e variações. Bom com criativos diversos e sinal limpo; ruim quando o evento otimizado é lixo.
+
+---
+
+## 5. Sinal e mensuração
+
+- **Pixel + API de Conversões** (servidor). Sem a API, parte das conversões some.
+- **Evento de qualidade:** mande de volta lead qualificado, agendamento, comparecimento e venda (pelo CRM ou importação offline). É assim que a plataforma aprende a trazer gente parecida com quem compra.
+- **Saúde e bem-estar** (PISTA: blogs de agências e marketing médico, a partir de janeiro de 2025): a Meta aplica restrição a anunciantes de saúde e outras categorias sensíveis. Parâmetros de URL e dados personalizados podem ser cortados no Pixel e na API de Conversões, e eventos do fundo do funil podem ficar indisponíveis para otimização. **Consequência para clínicas:** não mande dado de saúde em evento ou URL; otimize por lead, conversa ou agendamento; meça a venda no CRM; prefira clique para WhatsApp e formulário. Confira a categoria da fonte de dados no Gerenciador de Eventos.
+- **UTM em tudo** e a pergunta "como nos conheceu?" no atendimento: a plataforma atribui a venda a si mesma; o CRM e a pergunta direta corrigem.
+
+---
+
+## 6. Briefing de criativo
 
 ```markdown
-Ângulo: [qual da matriz]
-Temperatura: [frio | morno | quente]
-Formato: [vídeo 30s | vídeo 60s | estático | carrossel | UGC]
-Gancho (3 primeiros segundos): [texto exato, palavra por palavra]
-Desenvolvimento: [o que mostrar, em que ordem]
-Prova: [número, caso ou demonstração]
-CTA: [ação única]
-Copy do anúncio: [texto completo do post]
-Regras visuais: [paleta e tipografia do brandbook]
-Legenda queimada: [sim — grande parte assiste sem som]
+Conceito e ângulo: [da matriz, com a evidência]
+Perfil e motivação: [frase literal e fonte]
+Formato: [especialista à câmera | depoimento | demonstração | estático | carrossel | VSL de anúncio | parceria]
+Gancho: imagem (0–3 s) | fala | legenda na tela (as três, sem repetir)
+Rampa (3–15 s): [continua a premissa do gancho]
+Desenvolvimento e prova: [o que mostrar, em que ordem]
+Chamada: [ação única, texto aprovado]
+Texto do anúncio: [dentro dos limites; abertura nos primeiros 125 caracteres]
+Legenda queimada: sim
+Hipótese: [métrica, comparação, direção]
+Nível de produção: [baixo custo para hipótese | produção para ângulo validado]
+Conformidade e autorizações: [o que precisa]
 ```
 
-**Regras de gancho:** os 3 primeiros segundos decidem tudo. Começar com o sintoma, com um número inesperado ou com uma afirmação que contraria o senso comum. Nunca com logo, vinheta ou "fala pessoal, tudo bem?".
+---
+
+## 7. Google Ads
+
+**Quando:** existe demanda ativa, gente buscando o problema ou a solução. Meta cria demanda; Google colhe a que existe.
+
+- **Pesquisa:** campanha por intenção → grupo por tema → anúncios responsivos. Palavras negativas desde o primeiro dia (grátis, download, curso grátis, vagas, salário, concurso, e as do nicho). A página repete o termo buscado.
+- **AI Max para Pesquisa** (PISTA: saiu do beta e ganhou relatórios de termos e páginas): amplia termos e textos a partir da página e dos anúncios. Use com exclusões de marca, de termos e de páginas, e leia o relatório de termos toda semana.
+- **Performance Max:** multicanal, automação alta; ganhou relatório de termos de pesquisa em 2025 (PISTA, citação de página oficial do Google). Bom com sinal de conversão limpo e catálogo ou várias ofertas.
+- **Demand Gen:** YouTube, Discover, Gmail e parte do Display numa campanha (PISTA: absorveu as antigas campanhas Discovery e de ação em vídeo). Para gerar demanda com vídeo e imagem.
+- **Negócio local** (clínica, consultório, serviço): Perfil da Empresa no Google completo, com avaliações reais respondidas; anúncio de pesquisa com local e chamada; página por serviço. Ver `conteudo-organico`, seção 10.
+- **Conversões otimizadas** e **importação de conversões offline** do CRM, para o Google aprender com venda e não com clique.
 
 ---
 
-## 5. Fases de Verba
+## 8. Leitura de métricas
 
-| Fase | Duração | % da verba | Objetivo | Regra de decisão |
-|---|---|---|---|---|
-| Validação | 5 a 7 dias | 20% | Achar 1 ou 2 ângulos vencedores | Cortar o que estiver 50% acima da meta |
-| Otimização | 7 a 14 dias | 40% | Reduzir custo por resultado | Duplicar vencedores, testar variações |
-| Escala | contínuo | 40% | Volume mantendo CPA | Subir 20% a cada 48h, ou duplicar conjunto |
-
-Escalar dobrando a verba de uma vez costuma reiniciar o aprendizado e destruir o custo.
-
----
-
-## 6. Leitura de Métricas — Meta
-
-| Métrica | Sinal | Ação |
+| Sinal | Leitura provável | Ação |
 |---|---|---|
-| CTR (link) < 1% | Gancho ou criativo fraco | Trocar o gancho, não o público |
-| CPM muito acima da média do nicho | Público disputado ou baixa relevância | Ampliar público, melhorar criativo |
-| CTR bom + conversão baixa | Quebra entre anúncio e página | Alinhar promessa com o copywriter |
-| Frequência > 2,5 no frio | Saturação criativa | Novo criativo, não mais verba |
-| CPL bom + venda baixa | Lead desqualificado | Rever isca e promessa de captura |
-| Custo sobe depois de dias estáveis | Fadiga ou concorrência sazonal | Renovar criativo, checar leilão |
+| Taxa de gancho baixa | Abertura não para o polegar | Nova abertura visual, resto igual |
+| Taxa de gancho boa e retenção baixa | Rampa quebra a premissa | Reescrever segundos 3 a 15 |
+| CTR de link baixo com boa retenção | Promessa, prova ou chamada pouco clara | Ajustar promessa e chamada com o copywriter |
+| CPM muito acima do histórico | Público saturado, criativo pouco relevante ou sazonalidade | Criativo novo; checar calendário |
+| CTR bom e conversão baixa | A página não continua o anúncio, ou a oferta | Alinhar com copywriter e offer-architect |
+| Frequência alta no frio | Saturação | Conceito novo ou formato de abertura (parceria, especialista) |
+| CPL bom e venda baixa | Lead desqualificado | Filtro no anúncio e no formulário; evento qualificado de volta |
+| Muitas conversas e poucos agendamentos | Atendimento | Tempo de resposta e roteiro (`email-e-whatsapp`) |
+| Custo sobe depois de dias estáveis | Fadiga ou leilão | Iteração do vencedor; checar sazonalidade |
 
-Referências de mercado (Brasil, ponto de partida — não promessa):
-CTR de link 1% a 2,5% · CPM R$ 15 a R$ 60 · opt-in 25% a 45% · conversão de página fria 1% a 5%.
-
----
-
-## 7. Google Ads — Quando e Como
-
-**Quando usar:** existe demanda ativa — gente buscando pelo problema ou pela solução.
-
-- Estrutura: campanha por intenção → grupo por tema → 3 anúncios responsivos por grupo
-- Palavras-chave por intenção: informacional, comparativa e transacional em campanhas separadas
-- Lista de palavras negativas desde o dia 1 (grátis, download, torrent, salário, vagas, concurso)
-- Extensões preenchidas: sitelinks, chamada, local, snippets
-- Página de destino precisa repetir a palavra-chave da busca — coerência derruba CPC
-
-Meta Ads gera demanda; Google Ads colhe demanda existente. Nichos com busca clara costumam ter CPL menor no Google e volume maior no Meta.
+Referências de mercado (Brasil, ponto de partida, não promessa): CTR de link de 1% a 2,5%; CPM de R$ 15 a R$ 60; opt-in de captura de 25% a 45%; conversão de página fria de 1% a 5%. Dado do próprio projeto substitui a referência.
 
 ---
 
-## 8. Conformidade
+## 9. Conformidade
 
-Em nicho regulado ou com atributo pessoal (saúde, sexualidade, finanças), a skill `conformidade` manda. Mínimo para qualquer nicho:
+Em nicho regulado ou com atributo pessoal (saúde, sexualidade, finanças), `conformidade` manda. Mínimo para qualquer nicho:
+- Não afirmar nem insinuar atributo pessoal de quem vê ("Você tem...?", "Seu problema de...").
+- Não prometer resultado garantido nem renda sem prova e ressalva.
+- Antes e depois e imagem de corpo só dentro das regras da plataforma e do conselho.
+- Contador e escassez verdadeiros.
+- Depoimento e imagem de pessoa real com autorização; conteúdo de IA que pareça real identificado.
 
-- Não prometer resultado garantido nem renda específica sem prova e ressalva
-- Não usar antes/depois em nichos restritos (saúde, emagrecimento, finanças) fora das regras da plataforma
-- Não usar segmentação que implique atributo sensível do usuário
-- Contador de tempo e escassez precisam corresponder à realidade
-- Toda prova social usada em anúncio precisa de autorização de quem aparece
-
-Reprovação recorrente por política costuma custar mais que o ângulo agressivo entrega.
+Reprovação repetida prejudica a conta inteira e custa mais que o ângulo agressivo rende.
 
 ---
 
-## 9. Anti-Patterns
+## 10. Anti-patterns
 
 1. Culpar a segmentação por criativo ruim
-2. Vinte anúncios que são a mesma ideia em cores diferentes
-3. Verba pulverizada em conjuntos que nunca saem do aprendizado
-4. Escalar campanha com dois dias bons
-5. Ignorar frequência e insistir no criativo saturado
-6. Mudar criativo e público na mesma alteração
+2. Vinte anúncios com a mesma ideia em cores diferentes
+3. Conta pequena fatiada em conjuntos de interesse que nunca saem do aprendizado
+4. Editar anúncio em veiculação
+5. Escalar com dois dias bons, ou dobrar a verba de uma vez
+6. Pausar o vencedor cansado sem substituto pronto
+7. Otimizar para clique ou para lead barato e medir sucesso só no Gerenciador
+8. Mandar dado de saúde em evento ou URL
 
----
+## 11. Checklist
 
-## 10. Checklist
-
-- [ ] CPL e CPA-alvo definidos antes de subir
-- [ ] Estrutura de conta desenhada sem sobreposição de públicos
-- [ ] Ângulos realmente distintos na matriz, cada um ligado a uma dor ou objeção (referência: 5)
-- [ ] Briefing de criativo com gancho escrito palavra por palavra
-- [ ] Verba dividida em validação, otimização e escala
-- [ ] Regras de corte e de escala declaradas antes do primeiro real investido
-- [ ] Conformidade com as políticas da plataforma verificada
+- [ ] CPA-alvo (ou custo por lead qualificado alvo) definido antes de subir
+- [ ] Estrutura consolidada; teste com verba protegida quando há verba
+- [ ] Teto de anúncios respeitado
+- [ ] Criativos realmente diferentes, cada um com hipótese (`ganchos-e-criativos`)
+- [ ] Pixel e API de Conversões; evento de qualidade mandado de volta
+- [ ] Saúde: categoria da fonte de dados conferida; nenhum dado sensível em evento
+- [ ] Regras de corte, formatura e escala escritas antes do primeiro real
+- [ ] Clique para WhatsApp só com atendimento e roteiro prontos
+- [ ] Política da plataforma e conformidade conferidas

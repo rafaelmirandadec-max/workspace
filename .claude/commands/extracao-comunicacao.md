@@ -7,10 +7,10 @@ description: "Extração de comunicação — Perfil de Comunicação do especia
 ```yaml
 skill:
   id: extracao-comunicacao
-  version: "5.0.0"
-  updated: "2026-10-13"
+  version: "6.0.0"
+  updated: "2026-12-09"
   category: identidade-verbal
-  agents: ["brand-architect", "copywriter", "content-strategist"]
+  agents: ["brand-architect", "copywriter", "content-strategist", "revisor"]
 ```
 
 ---
@@ -146,31 +146,41 @@ Instruções ao especialista: responda como você fala. Quanto mais espontâneo,
 - Explicação:
 - Motivação:
 - Fechamento:
+
+## Redator construído (ver `texto-humano`, seção 10)
+- Quem escreve: [o especialista, em uma frase concreta: profissão, anos, o que já viu]
+- Fala com: [uma pessoa específica, não "o público"]
+- Ritmo real: [comprimento médio de frase nas amostras; se usa frase curta solta ou não]
+- Bordões verdadeiros (máx. 1 por peça):
+- Marcas de IA que ele nunca faria: [ex.: contraste "não é X, é Y", tríades, travessão]
 ```
 
 ---
 
 ## 6. Como Alimentar a IA
 
-**Método 1 — Instrução permanente**
-Colar o Perfil completo como instrução de sistema:
-> "Você é [Nome]. Comunique-se exatamente com este perfil: [perfil]. Nunca saia deste tom. Se não souber algo, diga que não sabe — não invente."
+O que funciona hoje, em ordem de peso:
 
-**Método 2 — Documento de referência**
-Salvar o Perfil como arquivo e referenciá-lo quando necessário. Indicado quando a mesma IA atende vários especialistas.
+1. **Amostras literais junto com o pedido.** Três a cinco trechos reais do especialista (do tipo mais próximo da peça: post para post, e-mail para e-mail) ensinam mais do que qualquer descrição de tom. Descrição diz "direto e bem-humorado"; amostra mostra como.
+2. **O Perfil como arquivo de referência**, salvo na pasta do projeto (em `05-voz.md` ou num arquivo citado nele) e lembrado no pedido de cada peça. Os agentes do squad leem o arquivo; não precisa colar.
+3. **O redator construído** (bloco acima) no topo do pedido, para fixar quem escreve e para quem.
+4. **A lista do que ele nunca diria**, somada ao catálogo da `texto-humano`.
 
-**Método 3 — Ajuste fino (avançado)**
-Com 50+ amostras de texto, é possível ajustar um modelo para o estilo. Exige conhecimento técnico e resultado só compensa em operação de alto volume.
+O que não fazer:
+- Pedir "imite o tom de [Nome]" sem amostra: o resultado é a média do nicho.
+- Copiar todos os bordões em toda peça. Bordão real usado demais vira caricatura; use no máximo um por peça.
+- Ajuste fino de modelo: raramente compensa para uma marca pessoal. Amostras boas resolvem.
 
 ---
 
 ## 7. Validação
 
 Nenhum Perfil entra em produção sem teste:
-1. Gerar 5 textos de tipos diferentes (e-mail, post, abertura de aula, resposta a objeção, anúncio)
-2. O especialista lê e marca o que **não soa como ele**
-3. Ajustar o Perfil com base no que foi marcado
-4. Repetir até o especialista aprovar sem ressalvas
+1. Gerar 5 textos de tipos diferentes (e-mail, post, abertura de aula, resposta a objeção, anúncio ou mensagem de WhatsApp)
+2. Passar os 5 pela autochecagem da `texto-humano` antes de mostrar
+3. O especialista lê e marca o que **não soa como ele**
+4. Ajustar o Perfil com base no que foi marcado (cada frase marcada vira item em "nunca diria")
+5. Repetir até o especialista aprovar sem ressalvas
 
 ---
 
@@ -181,6 +191,8 @@ Nenhum Perfil entra em produção sem teste:
 3. Perfil que descreve como a pessoa **gostaria** de soar, não como soa
 4. Usar o Perfil sem validação do especialista
 5. Perfil genérico que serviria para qualquer pessoa do nicho
+6. Bordões repetidos em toda peça até virar paródia
+7. Tom descrito em adjetivos ("autêntico, próximo, inspirador") sem nenhuma amostra
 
 ---
 
@@ -191,6 +203,8 @@ Nenhum Perfil entra em produção sem teste:
 - [ ] Divergências entre questionário e amostra resolvidas a favor da amostra
 - [ ] Template preenchido por inteiro
 - [ ] Exemplos de saída são trechos literais, não paráfrases
+- [ ] Redator construído preenchido
+- [ ] Lista "nunca diria" inclui as marcas de IA que não combinam com ele
 - [ ] 5 saídas testadas e validadas pelo especialista
 
 ---
