@@ -53,6 +53,10 @@ Inclua no prompt: a pasta do projeto, o que entregar e em que arquivo, o que já
 
 Diga o que foi feito e onde está, as decisões que dependem dele, as pendências e o próximo passo recomendado. Sem repetir a entrega inteira no chat.
 
+## Sequência de WhatsApp das lives
+
+Quando o Rafael der um tema para o Grupo VIP de WhatsApp (semana de live com oferta), siga **à risca** `squads/squad-arsenal/skills/sequencia-whatsapp-live/SKILL.md` (também `/sequencia-whatsapp-live`): cronograma, títulos em caixa alta e negrito, emojis, tabela de oferta e jeito de falar da Giovanna. Só preços, presentes, estudos e prazos vêm dele; o que faltar fica `[A PREENCHER]`.
+
 ## Preferências do Rafael
 
 - Português brasileiro correto, direto, sem jargão de marketing.
