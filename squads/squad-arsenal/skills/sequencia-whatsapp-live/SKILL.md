@@ -7,7 +7,7 @@ description: "Sequência de mensagens do Grupo VIP de WhatsApp da Menopausa Canc
 ```yaml
 skill:
   id: sequencia-whatsapp-live
-  version: "1.0.0"
+  version: "1.1.0"
   updated: "2026-12-09"
   fonte: "Exportação do grupo '🔥🖤 COLÁGENO +50% OFF #90' (01/10 a 04/11/2026), 47 mensagens"
   quem_usa: "conversa principal ou copywriter"
@@ -59,6 +59,141 @@ Variações vistas: semana de lançamento ("abertura da Black") troca a mensagem
 - Promoção ativa: `🔥🖤 [PRODUTO] +50% OFF #90`
 - Último dia, à noite: `FALTAM 3 HORAS #90` → `RESTAM 2 HORAS #90` → `VAI ACABAR - 23:59H #90`
 - Depois de 00h: volta para `Grupo VIP [menopausa] #90`
+
+---
+
+## 1b. Mensagens de aquecimento com conteúdo
+
+No meio da sequência, várias mensagens **entregam conteúdo antes de chamar**: um estudo, uma pergunta de diagnóstico, uma linha do tempo, um relato. A chamada vem depois, às vezes só com a data da live. Elas não são um bloco à parte: ocupam slots do cronograma ou entram entre eles.
+
+**Onde entram (padrão observado):**
+- **Véspera (M1):** em vez de "AMANHÃ TEM LIVE", pode ser um **gancho de curiosidade** (C1).
+- **Pré-live (M2/M3):** **estudo-história com a resposta guardada** (C2) ou **pergunta de diagnóstico** com vídeo (C3).
+- **Durante a live (M5):** a repescagem pode **entregar um pedaço da aula** (C4) em vez de só "cadê você".
+- **Quarta e quinta (M8 a M11):** **relato de aluna** (C7), **trecho da aula** em vídeo (C8), **linha do tempo semana a semana** (C5), **estudo com número** (C6), **gancho de data** (C9).
+
+Em cada semana, use pelo menos **3 mensagens de conteúdo**: uma antes da live (C1, C2 ou C3), uma durante (C4) e uma depois (C5, C6, C7 ou C8).
+
+**Regras próprias:**
+- O conteúdo vem **primeiro**; preço só aparece no fim, ou não aparece.
+- **Laço aberto:** antes da live, conte o começo e guarde a resposta pra aula ("Hoje à noite eu te conto que país é esse").
+- **Nome do conceito em caixa alta e aspas:** `*"JANELA DA MEMÓRIA"*`, "3 quedas", "a fábrica que fecha".
+- Frase-carimbo de ciência: `Não é exagero. *É ciência.*` ou `(não é achismo, é ciência: ...)`.
+- Estudo sempre com **número concreto**: quantas mulheres, quantos anos, quanto por cento.
+- Estudos, números e efeitos só os que o Rafael passar (ou que estejam na aula). Sem fonte, `[A PREENCHER]`.
+
+**C1 · Gancho de curiosidade (véspera)**
+```
+⏳ *[AFIRMAÇÃO-SINTOMA EM CAIXA ALTA QUE ELA RECONHECE]* 🤭
+   (ex.: *VOCÊ ESQUECE ONDE DEIXOU A CHAVE. MAS LEMBRA DE TUDO QUE ACONTECEU HÁ 20 ANOS*)
+
+A menopausa *mexe no [órgão/área]* de verdade. Mas tem um período chamado *"[NOME DO CONCEITO]"* em que dá pra [virar o jogo].
+
+Não é exagero. *É ciência.* E a maioria das mulheres descobre tarde demais. 💜
+
+*Amanhã, [dia da semana], dia [DD/MM], 19h30* eu te explico [o conceito] e o que fazer enquanto [ainda dá tempo]. 🔎
+```
+
+**C2 · Estudo-história com a resposta guardada (pré-live)**
+```
+✨🔥 *É DAQUI A POUCOO, MINHA LINDA! ÀS 19H30: [TEMA]!* 💜
+
+Não é [o que ela já tentou], não é [outra coisa]. Um estudo comparou [N] mulheres de [grupo A] com [N] de [grupo B]...
+
+Mesma idade, [mesmo fator], [mesmo avaliador]… em um dos grupos elas [resultado em CAIXA ALTA]. 😳
+
+Hoje à noite eu te conto [qual é o grupo], o que [o corpo delas] tem… e o que você pode fazer a partir de amanhã, em [tempo curto]. ✨
+
+🎁 [Roleta da Sorte]
+
+📲 *Às 19h30 o link vem AQUI no grupo.* Coloca o alarme. ⏰
+```
+
+**C3 · Pergunta de diagnóstico (pré-live, com vídeo)**
+```
+🔥🌸 *DAQUI A POUCO! [PERGUNTA A OU B EM CAIXA ALTA]?*
+   (ex.: *O QUE SUMIU PRIMEIRO: A VONTADE OU A LUBRIFICAÇÃO?*)
+
+Parece a mesma coisa. Não é. E [a resposta dela] diz exatamente *por onde começar* pra [resolver].
+
+Hoje às *19h30* eu te mostro [o conteúdo da aula], [sem remédio e sem hormônio / outro diferencial]. 🌷
+
+👇🏻 O link sai aqui no grupo às 19h30. Deixa a notificação ligada! 🔔
+```
+Variante curta, com vídeo: `Assiste o vídeo até o final e me responde: *[A] ou [B], qual dos dois já te preocupa?*` + o que ela entende hoje à noite + link às 19h30.
+
+**C4 · Pedaço da aula durante a live (repescagem com conteúdo)**
+```
+💜🧬 *[A REVELAÇÃO DA AULA EM CAIXA ALTA].*
+   (ex.: *SEU CORPO NÃO PAROU DE PRODUZIR HORMÔNIO. ELE SÓ FICOU SEM MATÉRIA-PRIMA.*)
+
+A sala tá cheia de mulher descobrindo [o quê]... e eu ainda não te vi aqui dentro!
+
+Já mostrei [o primeiro ponto]. E agora tô explicando [o ponto atual, em 1–2 frases que já ensinam algo]. 🌷
+
+Os [segredos/pontos] que faltam são os mais importantes. *Entra agora que você ainda pega tudo.*
+
+📲 [link da live]
+
+*Vem, eu te espero!* 💜
+```
+
+**C5 · Linha do tempo semana a semana (depois da live)**
+```
+✨ *O que acontece com o seu corpo se você tomar [PRODUTO] TODOS os dias? Eu te conto semana por semana:* 👆
+
+🗓️ *Semana 1* → [o que começa]
+
+🗓️ *Semana 2* → [...]
+
+🗓️ *Semana 3* → [...]
+
+🗓️ *Semana 4* → [o conjunto]
+
+O segredo não é milagre: é *constância + o material certo.* 💜
+
+⚠️ Mas atenção: *HOJE é a ÚLTIMA chance dessa condição.* [Depois disso...]
+
+Sua *semana 1* começa hoje… ou não começa. 👇🏻
+
+📲 [link da oferta]
+```
+Única mensagem de conteúdo com título em frase normal (negrito, só a palavra-chave em caixa alta). Cada semana precisa de base no rótulo ou em estudo que o Rafael passar.
+
+**C6 · Estudo com número (fechamento)**
+```
+🔬 *[Estudo de N anos/N mulheres]: [achado com número].* ❗
+
+E a pergunta que fica: daqui a [N] anos, você quer estar *[A] ou [B]* do que hoje? 🕐
+
+Você viu na aula: [o mecanismo em 1 frase]. Quem escolhe [o rumo] dali pra frente é você. ⏩
+
+[Ponte para o produto/kit em 1 frase.] 🧩
+
+🔒 *[Prazo real em negrito].* [O que deixa de valer.]
+
+👇🏻 *Últimas horas pra garantir:*
+📲 [link da oferta]
+```
+
+**C7 · Relato de aluna**
+```
+[Pergunta-dor de abertura]? 😮‍💨
+
+Ontem uma mulher escreveu na aula: _"Gio, [frase dela]."_ 🥹
+
+Eu li aquilo e pensei em você. [Ligação com o tema.]
+```
+(Entra como abertura de M8 ou M9; a fala precisa ser real.)
+
+**C8 · Trecho da aula (vídeo)**
+```
+Esse é o trecho da aula que eu queria que toda mulher desse grupo visse de novo. 🎥
+```
+(Frase de entrada; o resto segue M11.)
+
+**C9 · Gancho de data**
+Título com contagem real: `⏳ *FALTAM [N] DIAS PRO ANO ACABAR. E A CONDIÇÃO DE [PRODUTO] SÓ VALE ATÉ HOJE* 💜`, e no corpo: "Dá pra chegar em [ano] com [N] meses de [produto] no corpo, ou do mesmo jeito que você começou o ano."
 
 ---
 
@@ -394,6 +529,7 @@ Por isso eu segurei o [produto] nessa condição. Hoje é o último:
 ## 5. Antes de entregar, confira
 
 - [ ] Todas as mensagens do cronograma, na ordem, com dia, horário e mídia indicados.
+- [ ] Pelo menos 3 mensagens de conteúdo (seção 1b): uma antes, uma durante e uma depois da live.
 - [ ] Título de cada uma em `*CAIXA ALTA E NEGRITO*` com emoji antes e depois (exceto a repescagem "Cadê você").
 - [ ] "minha linda" presente nas mensagens de live e bom dia.
 - [ ] Tabela de oferta no formato 💥/🔥/🌸 + 📦, igual nas mensagens que a repetem.
