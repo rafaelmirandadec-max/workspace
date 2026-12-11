@@ -234,7 +234,7 @@ O prazo começa na reunião de início, sempre numa segunda-feira, com o materia
 6. **Cada peça revisada pela regra da sua profissão** e aprovada por você por escrito. Uma mensagem serve.
 7. **Roteiro de atendimento** no WhatsApp Business do seu número, com respostas rápidas e etiquetas configuradas.
 8. **Treino de 60 minutos** feito com quem atende.
-9. **Mapa das Chaves:** um documento com cada conta que está no seu nome (Google Ads, Meta, Perfil no Google, domínio e WhatsApp), quem tem acesso a ela e o passo a passo para tirar o meu acesso. Ele também diz onde a página está hospedada, na minha plataforma, e o que acontece com ela se você sair. Se um dia você sair, o mapa é atualizado.
+9. **Mapa das Chaves:** um documento com cada conta que está no seu nome (Google Ads, Meta, Perfil no Google, domínio e WhatsApp), quem tem acesso a ela e o passo a passo para tirar o meu acesso. Ele também diz onde a página está hospedada (na minha plataforma) e registra que, se você sair, eu transfiro a página para uma conta sua. Na saída, o mapa é atualizado.
 
 ### O que depende do Google e da Meta
 
@@ -445,21 +445,36 @@ Quem atende os seus pacientes e clientes é a sua equipe, no seu número. Não c
 - **Tenho consultório, clínica ou loja, fotos reais do local e verba a partir de R$ 1.500:** Completo.
 - **Ainda em dúvida:** a gente decide na primeira conversa.
 
+### Condição para os 5 primeiros clientes
+
+Preciso de casos para mostrar neste trabalho novo, e não vou inventar nenhum. Por isso, os 5 primeiros clientes pagam a implantação com 40% de desconto:
+- **Essencial:** R$ 900 em vez de R$ 1.500.
+- **Completo:** R$ 1.500 em vez de R$ 2.500.
+
+A mensalidade é a cheia: R$ 1.200 no Essencial e R$ 1.800 no Completo.
+
+Em troca, você autoriza que eu descreva o seu trabalho nesta página como caso sem nome (tipo de negócio, estado e o que foi feito, sem números) e conversa comigo por 20 minutos no 90º dia.
+
+**Vagas restantes:** `[A PREENCHER: número, atualizado à mão]`. Quando acabarem, esta condição sai da página.
+
 ### Por que este preço
 
 A implantação é paga na frente porque o trabalho é feito na frente, em 7 dias, e é ela que tem garantia de prazo. A mensalidade paga uma rotina com data marcada, não horas soltas: revisão toda semana, relatório e reunião. Custa mais que um pacote só de Perfil no Google ou só de posts porque inclui anúncio, roteiro para a sua equipe e a contagem até a agenda.
 
 ### Agenda de implantação
 
-Cada implantação tem prazo de 7 dias com garantia e treino com a sua equipe, e eu reviso cada uma. Por isso abro `[A PREENCHER: número real, P1]` implantações por semana.
+Eu faço pessoalmente cada implantação e cada revisão semanal. Por isso começo uma implantação por semana, sempre na segunda-feira, e atendo no máximo 10 clientes na mensalidade ao mesmo tempo. Com os 10 lugares ocupados, a próxima data só abre quando um lugar vagar.
 
-**Próxima data de início:** `[A PREENCHER: data, atualizada à mão]`
+**Próxima data de início:** `[A PREENCHER: segunda-feira, atualizada à mão]`
+
+`[CONFIRMAR]` Uma implantação por semana e teto de 10 clientes ativos são sugestão do coordenador, aceita como base; o Rafael pode mudar os números.
 
 `[NOTA PARA O DESIGN]`
 - Sai "Um funil completo que paga por si mesmo" e "R$ 10.000 + 1%".
 - Dois cartões lado a lado no desktop e empilhados no celular, com a frase "Para quem" no topo de cada um, antes do nome e do preço.
-- Sem preço riscado, sem "de R$" e sem selo de "mais vendido" ou "recomendado": a escolha é pela situação, e o "Qual é o meu caso?" fica logo abaixo dos cartões.
-- A data de início é texto editado à mão. Nada de contador. Se a P1 não for respondida, o bloco "Agenda de implantação" sai inteiro.
+- Sem preço riscado nos cartões, sem "de R$" e sem selo de "mais vendido" ou "recomendado": a escolha é pela situação, e o "Qual é o meu caso?" fica logo abaixo dos cartões.
+- A condição para os 5 primeiros clientes fica num cartão próprio, abaixo de "Qual é o meu caso?". As vagas restantes são texto editado à mão. Nada de contador, "últimas vagas" ou barra de progresso. Com zero vagas, o cartão sai inteiro, e a frase sobre a condição na seção 15 também.
+- A data de início é texto editado à mão. Nada de contador. Se a data não estiver atualizada, a linha sai.
 
 ---
 
@@ -489,7 +504,7 @@ Não prometo custo por clique, por contato ou por consulta marcada. O que eu fa�
 **Título:** O que não está no preço
 
 - Verba de anúncio, paga por você direto ao Google e à Meta.
-- Domínio e plataforma da página, no seu nome e por sua conta `[A PREENCHER: custo mensal estimado da plataforma, P3]`.
+- Domínio, registrado no seu nome e pago por você. (A plataforma da página é minha e não tem custo para você enquanto for meu cliente `[CONFIRMAR]`.)
 - Responder as mensagens. Quem atende é a sua equipe; não há IA respondendo nem atendente de fora.
 - Posts, Reels, gestão do seu Instagram, fotos e vídeos profissionais.
 - Site de várias páginas, blog, sistema de agenda e integração com o software da clínica ou do escritório.
@@ -509,7 +524,8 @@ Não prometo custo por clique, por contato ou por consulta marcada. O que eu fa�
 - Sem fidelidade e sem multa. A mensalidade é pré-paga, mês a mês.
 - Para sair, basta avisar pelo WhatsApp ou pelo e-mail `[A PREENCHER: e-mail de contato]`. O serviço vai até o fim do mês já pago, e não há cobrança seguinte.
 - No dia da saída, as campanhas são pausadas, ou continuam, se você pedir por escrito. O Mapa das Chaves é atualizado, e os meus acessos saem em até 2 dias úteis, com comprovante.
-- Tudo é seu desde o primeiro dia: contas do Google e da Meta, Perfil, domínio, página `[CONFIRMAR: P3]`, número de WhatsApp, roteiro e relatórios.
+- Ficam no seu nome desde o primeiro dia, e continuam com você: as contas de anúncio do Google e da Meta, o Perfil no Google, o domínio e o número de WhatsApp. O roteiro e os relatórios também ficam com você.
+- Enquanto você é cliente, a página roda na minha plataforma, publicada no seu domínio. Se você sair, eu transfiro a página para uma conta sua, em até `[A PREENCHER (Rafael): prazo da transferência]`. Quem paga a plataforma depois da saída: `[A PREENCHER (Rafael)]`.
 - Mês pago não é devolvido, a não ser pela garantia do mês (abaixo).
 - Se você voltar em até 3 meses, com a estrutura intacta, não paga nova implantação. `[A PREENCHER: o Rafael confirma, P8]`
 - Reajuste: `[A PREENCHER, P8. Proposta: uma vez por ano, com aviso de 60 dias.]`
