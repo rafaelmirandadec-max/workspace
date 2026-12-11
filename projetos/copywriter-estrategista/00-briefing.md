@@ -6,6 +6,7 @@ Marcas: **FATO** (com fonte), **PISTA**, **SUPOSIÇÃO**, `[A PREENCHER]` (só o
 
 ## Histórico de versões
 - **v0 — 11/12/2026 (abertura).** Pedido do Rafael e leitura da página atual (`01-pesquisa/pagina-atual-2026-12-11.txt`).
+- **v0.1 — 11/12/2026 (pesquisa e avatar).** Bloco 4 pelo @researcher; Bloco 5 a partir de `02-avatar.md`.
 
 ## Pedido do Rafael (palavras dele, 11/12/2026)
 "Melhore a minha página de vendas: https://copywriterestrategista.com.br/. Reescreva a copy dessa página de vendas. Agora não quero mais trabalhar com lançamento. Quero fazer marketing para o comércio local, como dentista, advogado, terapeuta..."
@@ -52,3 +53,12 @@ Concluída (@researcher, 11/12/2026). Consolidado em `01-pesquisa/dossie.md`; de
 - **Limites para a página (FATO, normas):** não prometer número de pacientes, clientes ou "agenda cheia"; para advogado, anúncio de serviço só na busca do Google; sem preço, promoção ou avaliação grátis nos anúncios de dentista, psicólogo e advogado; sem remarketing no Google para saúde.
 - **Contra a hipótese:** a maioria dos dentistas já atende no particular (CFO, 2024), então "sair do convênio" serve para psicólogo, não para dentista; "marketing local" genérico tem oferta a partir de R$ 149 a R$ 697/mês (PISTA e FATO).
 - **Pendências:** volume de busca e custo por clique `[medir]`; fala pública de dentista e de terapeuta holístico não achada; vigência do Código de Ética Odontológico e Nota Técnica CFP 1/2022 não conferidas no original; outros conselhos (nutrição, fisioterapia, veterinária) não pesquisados.
+
+## Bloco 5 — Avatar (11/12/2026, @avatar-strategist)
+Versão completa, com cartões, matriz de objeções, conversa mental e vocabulário: `02-avatar.md`.
+- **Quatro perfis, todos de quem já pagou marketing e não viu paciente ou cliente chegar:** dentista dono de consultório particular (principal); psicólogo e terapeuta; dono de outro negócio local de serviço preso em contrato; advogado de escritório pequeno (último a testar).
+- **Abertura pela situação, não pela profissão:** "pagou, veio contato, não veio ninguém". O consultório com recepção é o primeiro exemplo e o primeiro teste. Logo depois, blocos por profissão com os mesmos campos (o que já tentou, como a estrutura fica no ramo dele, o que o conselho permite, o que é medido, caso sem nome).
+- **Ressalva:** o dentista abre pelo encaixe com a oferta, não pela quantidade de fala colhida (só 3 falas). O psicólogo tem mais fala (21 de 42), mas a régua de preço dele é de R$ 150 a R$ 897/mês.
+- **Sofisticação nível 5:** sem números nos casos, a prova vem do processo mostrado dia a dia, das condições escritas e das regras de cada conselho demonstradas.
+- **Objeções novas:** "depois que eu pagar, ninguém me responde" (1 fala e 2 títulos de reclamação); "você não fazia lançamento?" (SUPOSIÇÃO).
+- **Pendências:** conversas com 5 a 10 dentistas que já pagaram agência podem trocar o perfil principal; quem segue o Rafael hoje `[A PREENCHER] (Rafael)`.
