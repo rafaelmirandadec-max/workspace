@@ -2,7 +2,7 @@
 
 Versão **v1** · 11/12/2026 · @copywriter · Para o @revisor e para decisão do Rafael
 
-Como ler: o texto que vai para a página está nas seções 0 a 18, na ordem em que aparece. Rótulos em negrito (Sobretítulo, Título, Texto, Botão) indicam a função de cada trecho. Marcadores entre colchetes não vão ao ar: `[A PREENCHER]` (só o Rafael responde), `[CONFIRMAR]` (depende de pendência da oferta), `[OPCIONAL]` (o Rafael aprova ou tira), `[PROVA]` (espaço para caso real) e `[NOTA PARA O DESIGN]`.
+Como ler: o texto que vai para a página está nas seções 0 a 18, na ordem em que aparece. Rótulos em negrito (Sobretítulo, Título, Texto, Botão) indicam a função de cada trecho. Marcadores entre colchetes não vão ao ar: `[A PREENCHER]` (só o Rafael responde), `[CONFIRMAR]` (o Rafael confirma o que está escrito), `[DECISÃO DO RAFAEL]` (ele aprova ou tira), `[PROVA]` (espaço para caso real) e `[NOTA PARA O DESIGN]`.
 
 ---
 
@@ -18,18 +18,18 @@ Por que a regra "um perfil por peça" foi adaptada: a página do serviço é uma
 **Big idea:** contato sem dono. "Muitas vezes o problema não é o anúncio. É o contato sem dono." Quem anuncia para no contato, quem atende não foi preparado e ninguém conta até a agenda. Fórmula: inimigo comum. O vilão não é o leitor nem a recepção dele, é o trecho que ninguém assume.
 **Ângulo:** clareza e controle. Mostrar o caminho inteiro, quem cuida de cada trecho, em nome de quem fica cada conta e como sair. Responde ao "gostaria de entender como funciona o mecanismo, pra saber onde estou pisando" (dono de escritório de contabilidade, r/empreendedorismo, Frente 2) e ao fundo do porquê do dentista ("me sinto feito de bobo", SUPOSIÇÃO do avatar). Motivação 3 de Whitman (livrar-se do medo de ser enganado de novo), escrita como controle e nunca como medo.
 
-**Voz.** Primeira pessoa do Rafael ("eu monto", "eu reviso"). Não existe `05-voz.md`. Segui a recomendação da coordenação por três motivos: é o que a operação sustenta (o Rafael responde por todas as entregas); não sugere um time de pessoas; e é a voz que a página atual já usa na garantia ("se ao final dos 7 dias eu não apresentar [...] devolvo"). O ritmo de frases curtas e afirmativas vem da página atual. Os travessões longos dela saíram.
+**Voz.** Primeira pessoa do Rafael ("eu monto", "eu reviso"). Não existe `05-voz.md`. Segui a recomendação da coordenação por três motivos: é o que a operação sustenta (o Rafael faz cada implantação e revisa ele mesmo as campanhas toda semana, FATO); não sugere um time de pessoas; e é a voz que a página atual já usa na garantia ("se ao final dos 7 dias eu não apresentar [...] devolvo"). O ritmo de frases curtas e afirmativas vem da página atual. Os travessões longos dela saíram.
 
-**Respostas do Rafael incorporadas (11/12/2026, via coordenação):** ele mesmo revisa as contas de Google e Meta de cada cliente toda semana (FATO); capacidade de uma implantação por semana, sempre na segunda-feira, com teto de 10 clientes ativos (sugestão do coordenador, o Rafael pode mudar); a página do cliente roda na conta Full Funnel do Rafael, publicada no domínio do cliente (FATO), sem custo de plataforma enquanto ele for cliente (SUPOSIÇÃO, a confirmar); condição de fundador fixa na página (5 vagas, 40% na implantação); CNPJ no rodapé.
+**Respostas do Rafael incorporadas (11/12/2026, via coordenação):** ele mesmo revisa as contas de Google e Meta de cada cliente toda semana (FATO); capacidade de uma implantação por semana, sempre na segunda-feira, com teto de 10 clientes ativos (sugestão do coordenador, o Rafael pode mudar); a página do cliente roda na conta Full Funnel do Rafael, publicada no domínio do cliente (FATO), sem custo de plataforma enquanto ele for cliente (SUPOSIÇÃO, a confirmar); na saída, o Rafael transfere a página para uma conta do cliente (FATO); condição de fundador fixa na página (5 vagas, 40% na implantação); CNPJ no rodapé. Os detalhes burocráticos ficaram com `[A PREENCHER]` curto, a pedido do Rafael.
 
 **Principais suposições e marcadores pendentes** (lista completa e efeito de cada um no fim do arquivo):
 - Nenhum caso real deste serviço existe ainda: todos os campos de caso estão como `[PROVA]`, com texto de transparência no lugar.
-- "No seu nome" vale para contas de anúncio do Google e da Meta, Perfil no Google, domínio e número de WhatsApp. **Não vale para a página**, que roda na plataforma do Rafael. O que acontece com a página na saída está `[A PREENCHER]`, e a página não promete transferência.
-- Prazo de resposta, próxima data de início, vagas restantes de fundador, formas de pagamento, dia do relatório, número de anúncios, prazo de devolução, destino da página na saída e número do CNPJ estão `[A PREENCHER]`.
+- "No seu nome" vale para contas de anúncio do Google e da Meta, Perfil no Google, domínio e número de WhatsApp. **Não vale para a página** enquanto o cliente é cliente: ela roda na plataforma do Rafael e é transferida para uma conta do cliente se ele sair.
+- Prazo de resposta, próxima data de início, vagas restantes de fundador, formas de pagamento, dia do relatório, número de anúncios, forma de devolução e número do CNPJ estão `[A PREENCHER]`.
 - As condições de saída e a garantia só podem ir ao ar com o contrato no mesmo texto (P5).
 
 **Fichas da biblioteca usadas** (estrutura, nenhuma frase copiada). A biblioteca não tem página de serviço para negócio local vendido a profissional; usei as quatro mais próximas:
-- **Smart Fit (planos):** cartões de nível com uma frase de perfil no topo ("para quem é") antes do preço; perguntas frequentes sobre fidelidade, multa e cancelamento; link para o contrato. Não modelei o "100% OFF" nem o selo de plano destacado.
+- **Smart Fit (planos):** cartões de nível com uma frase de perfil no topo ("para quem é") antes do preço; perguntas frequentes sobre fidelidade, multa e cancelamento; condições escritas em bloco próprio. Não modelei o "100% OFF" nem o selo de plano destacado.
 - **G4 Gestão e Estratégia:** o problema contado como cenas que o dono reconhece; "para quem é" com critério concreto; cartão-resumo no fechamento; ressalva honesta do que pode mudar. A data vencida no fechamento do G4 virou regra aqui: próxima data editada à mão, e o bloco sai se não houver data. Não modelei o preço fora da página.
 - **Alice (plano PME):** prova de estrutura no lugar de depoimento de resultado; rodapé com os dados legais. Não modelei a comparação com concorrentes nomeados nem o superlativo da dobra.
 - **Marcenaria 4.0:** método em quatro etapas com verbo; página que faz o trabalho todo para quem não conhece o autor. Não modelei o "de/por" nem o caso com números (decisão do Rafael).
@@ -40,8 +40,8 @@ Por que a regra "um perfil por peça" foi adaptada: a página do serviço é uma
 - *Avaliações do Google na página:* fora. Não há avaliações deste serviço `[A PREENCHER se existirem]`.
 - *Página curta que leva a uma conversa:* não cumprido. Nível 3 desconfiado e sofisticação 5 pedem processo, condições e regras por profissão. Para a leitura não pesar, os blocos por profissão, o material de entrada e as perguntas frequentes ficam recolhidos (abas e acordeão).
 - *Onde e com quem (endereço):* endereço não se aplica, o serviço é remoto. Rosto, nome e WhatsApp do Rafael estão na página.
-- *Parcela e total à vista lado a lado:* pendente (formas de pagamento, P8).
-- *Rodapé com razão social e CNPJ:* pendente (P12).
+- *Parcela e total à vista lado a lado:* pendente (formas de pagamento `[A PREENCHER]`).
+- *Rodapé com razão social e CNPJ:* o CNPJ entra; o número está `[A PREENCHER]`.
 - *Aviso de que resultados variam junto ao depoimento:* não se aplica, não há depoimento.
 - Cumpridos: processo em etapas com duração; para quem é e para quem não é; entregas em cartões iguais; nenhum preço "de"; garantia com prazo e condição escritas; perguntas frequentes com objeções reais; botão sempre igual; sem menu; sem contador; todo número com fonte.
 
@@ -110,11 +110,11 @@ Promessa de medição. Depende de a equipe do cliente marcar as etiquetas (P6); 
 
 **Título:** Você pagou marketing. Chegou gente mandando “oi” no WhatsApp. E a agenda continuou a mesma.
 
-**Subtítulo:** Muitas vezes o problema não é o anúncio. É o contato sem dono, que chega e ninguém leva até a agenda. Eu monto esse caminho inteiro em 7 dias, da busca no Google até o horário marcado, com roteiro para quem responde o seu WhatsApp. As contas de anúncio, o Perfil, o domínio e o número ficam no seu nome.
+**Subtítulo:** Muitas vezes o problema não é o anúncio. É o contato sem dono, que chega e ninguém leva até a agenda. Eu monto esse caminho inteiro em 7 dias, da busca no Google até o horário marcado, com roteiro para quem responde o seu WhatsApp.
 
 **Botão:** Chamar no WhatsApp
 
-**Abaixo do botão:** Você fala direto comigo. Na primeira conversa, eu pergunto a sua profissão, a sua cidade e quem responde o seu WhatsApp, e digo se o seu caso encaixa. Resposta em até `[A PREENCHER: prazo real de resposta, P7]`.
+**Abaixo do botão:** Você fala direto comigo. Na primeira conversa, eu pergunto a sua profissão, a sua cidade e quem responde o seu WhatsApp, e digo se o seu caso encaixa. Resposta em até `[A PREENCHER: prazo]`.
 
 **Faixa de fatos:**
 - **7 dias** · para a estrutura ficar pronta, ou a implantação volta para você
@@ -227,7 +227,7 @@ O prazo começa na reunião de início, sempre numa segunda-feira, com o materia
 
 É ela que vale para a garantia.
 1. **Perfil no Google** criado ou corrigido, no seu nome, com a verificação pedida. Não se aplica a quem atende só online.
-2. **Página única**, montada na minha plataforma e publicada no seu domínio, com a identificação do seu conselho, botão de WhatsApp e aviso de privacidade. Enquanto você for meu cliente, não há custo de plataforma para você `[CONFIRMAR: o Rafael confirma o "sem custo"]`.
+2. **Página única**, montada na minha plataforma e publicada no seu domínio, com a identificação do seu conselho, botão de WhatsApp e aviso de privacidade. Enquanto você for meu cliente, não há custo de plataforma para você `[CONFIRMAR]`.
 3. **Medição** instalada e testada: clique no WhatsApp e ligação contam como contato.
 4. **Conta do Google Ads no seu nome**, paga com o seu cartão, com a campanha de busca local montada e enviada para análise. Você é o dono; eu entro como administrador.
 5. **Só no Completo: conta de anúncios da Meta no seu nome**, com a campanha montada e enviada para análise e até `[A PREENCHER: 4]` anúncios.
@@ -283,7 +283,7 @@ Os anúncios passam pela análise das plataformas antes de aparecer. No Google, 
 - Toda peça nova passa pela regra da sua profissão e pela sua aprovação.
 - Relatório em linguagem simples até o dia `[A PREENCHER: 10]`: quanto foi gasto, cliques, conversas iniciadas, horários marcados (pela contagem da sua equipe), quanto custou cada conversa e cada horário marcado, o que mudou e o que vou testar.
 - Reunião de 30 minutos por vídeo.
-- Suporte pelo WhatsApp em dias úteis, com resposta em até `[A PREENCHER: prazo real, P7]`.
+- Suporte pelo WhatsApp em dias úteis, com resposta em até `[A PREENCHER: prazo]`.
 
 `[NOTA PARA O DESIGN]` Se houver modelo real de relatório (pendência do avatar e P4), mostrar uma imagem dele com os campos vazios, ou com traço no lugar dos números, e o selo "modelo, sem dados de cliente". Nenhum número que pareça resultado.
 
@@ -389,7 +389,7 @@ Estética, academia, pet, oficina, imobiliária, contabilidade e afins.
 
 **Título:** Eu mesmo faço cada implantação
 
-**Texto:** Faço pessoalmente cada implantação, da reunião de início ao treino, e eu mesmo reviso as suas campanhas do Google e da Meta toda semana. Nenhuma peça chega até você sem passar por mim. É por isso que atendo no máximo 10 clientes ao mesmo tempo. O trabalho é dividido em frentes:
+**Texto:** Faço pessoalmente cada implantação, da reunião de início ao treino, e eu mesmo reviso as suas campanhas do Google e da Meta toda semana. É por isso que atendo no máximo 10 clientes ao mesmo tempo. Nenhuma peça chega até você sem passar por mim. O trabalho é dividido em frentes:
 - **Página:** texto, montagem e a identificação exigida pelo seu conselho.
 - **Anúncios no Google:** palavras, palavras bloqueadas, anúncios e medição.
 - **Anúncios no Instagram e no Facebook,** no Completo: feitos com as suas fotos.
@@ -435,7 +435,7 @@ Quem atende os seus pacientes e clientes é a sua equipe, no seu número. Não c
 
 **Nos dois níveis:** sem fidelidade e sem multa, mensalidade pré-paga mês a mês, garantia de execução na implantação e no mês.
 
-**Formas de pagamento:** `[A PREENCHER, P8. Proposta da oferta: implantação à vista no Pix ou em até 3 vezes no cartão; mensalidade pré-paga por Pix, boleto ou cartão recorrente. Se houver parcelamento, mostrar a parcela e o total à vista lado a lado.]`
+**Formas de pagamento:** `[A PREENCHER]`
 
 ### Qual é o meu caso?
 
@@ -522,17 +522,15 @@ Não prometo custo por clique, por contato ou por consulta marcada. O que eu fa�
 **Título:** Como sair, escrito antes de entrar
 
 - Sem fidelidade e sem multa. A mensalidade é pré-paga, mês a mês.
-- Para sair, basta avisar pelo WhatsApp ou pelo e-mail `[A PREENCHER: e-mail de contato]`. O serviço vai até o fim do mês já pago, e não há cobrança seguinte.
+- Para sair, basta avisar pelo WhatsApp. O serviço vai até o fim do mês já pago, e não há cobrança seguinte.
 - No dia da saída, as campanhas são pausadas, ou continuam, se você pedir por escrito. O Mapa das Chaves é atualizado, e os meus acessos saem em até 2 dias úteis, com comprovante.
 - Ficam no seu nome desde o primeiro dia, e continuam com você: as contas de anúncio do Google e da Meta, o Perfil no Google, o domínio e o número de WhatsApp. O roteiro e os relatórios também ficam com você.
-- Enquanto você é cliente, a página roda na minha plataforma, publicada no seu domínio. Se você sair, eu transfiro a página para uma conta sua, em até `[A PREENCHER (Rafael): prazo da transferência]`. Quem paga a plataforma depois da saída: `[A PREENCHER (Rafael)]`.
+- Enquanto você é cliente, a página roda na minha plataforma, publicada no seu domínio. Se você sair, eu transfiro a página para uma conta sua.
 - Mês pago não é devolvido, a não ser pela garantia do mês (abaixo).
-- Se você voltar em até 3 meses, com a estrutura intacta, não paga nova implantação. `[A PREENCHER: o Rafael confirma, P8]`
-- Reajuste: `[A PREENCHER, P8. Proposta: uma vez por ano, com aviso de 60 dias.]`
 
-Estas condições são as mesmas do contrato. **Link:** Ler o contrato `[A PREENCHER: link para o modelo de contrato, se o Rafael quiser publicar]`
+Estas condições são as mesmas do contrato.
 
-`[CONDIÇÃO PARA PUBLICAR]` O contrato precisa ter este mesmo texto, revisado pelo advogado do Rafael (P5). A oferta divulgada integra o contrato (CDC, art. 30), e "sem fidelidade" com cláusula diferente no contrato é o erro mais grave achado na pesquisa.
+`[CONDIÇÃO PARA PUBLICAR]` O contrato precisa ter este mesmo texto (P5). A oferta divulgada integra o contrato (CDC, art. 30).
 
 `[NOTA PARA O DESIGN]` Cartão próprio, com o mesmo peso visual do preço.
 
@@ -553,7 +551,7 @@ Estas condições são as mesmas do contrato. **Link:** Ler o contrato `[A PREEN
 - Os dias em que a aprovação passou de 24 horas, o material de entrada ficou incompleto ou o treino foi remarcado. O prazo para e volta a contar depois.
 - Bloqueio de conta por histórico anterior ao serviço, como uma conta que já estava suspensa.
 
-**Como a devolução é feita:** `[A PREENCHER, P8. Proposta: Pix em até 7 dias úteis.]`
+**Como a devolução é feita:** `[A PREENCHER]`
 
 **Texto:** Não é garantia de resultado. É garantia de execução. Ninguém controla quantas pessoas vão marcar: depende da sua cidade, do seu serviço, da verba e do atendimento. Eu garanto o que depende de mim.
 
@@ -616,27 +614,14 @@ Não vou usar resultado de lançamento como prova para você. É outro negócio 
 
 **Título:** Os primeiros casos
 
-**Texto, enquanto não houver caso autorizado:** este serviço, no formato desta página, é novo. Os casos entram aqui conforme os clientes autorizarem: sem nome e sem números, só o tipo de negócio, o estado e o que foi feito.
+**Texto, enquanto não houver caso autorizado:** este serviço, no formato desta página, é novo. Os casos entram aqui conforme os clientes autorizarem: sem nome e sem números, só o tipo de negócio, o estado e o que foi feito. Os 5 primeiros clientes têm uma condição especial na implantação em troca dessa autorização (veja em "Quanto custa").
 
 **Formato de cada caso** `[PROVA: caso real e autorizado. Nunca preencher com exemplo inventado. AndroClinic e GrandCare não são implantação deste serviço e não entram aqui.]`
 - **Tipo de negócio:** `[ ]`
 - **Estado:** `[ ]`
 - **O que foi feito:** `[ ]`
 
-### Condição para os primeiros clientes
-
-`[BLOCO OPCIONAL: proposta da oferta, seção 2.7. O Rafael aprova ou tira. Se aprovar, preencher os números e retirar o bloco quando as vagas acabarem.]`
-
-**Título:** Condição para os primeiros clientes
-
-**Texto:**
-Preciso de casos para mostrar neste trabalho novo, e não vou inventar nenhum. Por isso, os primeiros `[A PREENCHER: número de vagas; proposta: 5]` clientes pagam a implantação com `[A PREENCHER: desconto; proposta: 40%]` de desconto: R$ 900 no Essencial e R$ 1.500 no Completo `[recalcular se o desconto mudar]`. A mensalidade é a mesma.
-
-Em troca, você autoriza que eu descreva o seu trabalho aqui como caso sem nome (tipo de negócio, estado e o que foi feito, sem números) e conversa comigo por 20 minutos no 90º dia.
-
-**Vagas restantes:** `[A PREENCHER: atualizado à mão]`. Quando acabarem, esta condição sai da página.
-
-`[NOTA PARA O DESIGN]` Cartões de caso iguais aos da lista de entregas. Enquanto não houver caso, a seção mostra só o texto de transparência e, se aprovada, a condição para os primeiros clientes. Sem contador.
+`[NOTA PARA O DESIGN]` Cartões de caso iguais aos da lista de entregas. Enquanto não houver caso, a seção mostra só o texto de transparência. A última frase do texto (sobre os 5 primeiros clientes) sai junto com o cartão da condição, quando as vagas acabarem. Sem contador.
 
 ---
 
@@ -651,7 +636,10 @@ Não. Ninguém controla quantas pessoas vão marcar: depende da sua cidade, do s
 A verba é à parte e vai direto do seu cartão para o Google e a Meta. O mínimo que eu recomendo é R$ 1.000 por mês no Essencial e R$ 1.500 no Completo, e ele sobe em cidade grande e em serviço disputado. O custo do clique varia por cidade e por serviço, então eu estimo a sua verba antes de você pagar qualquer coisa. Começar pela busca ajuda: o anúncio aparece para quem já está procurando o que você faz.
 
 **Tem fidelidade? E se eu quiser parar?**
-Não tem fidelidade nem multa. A mensalidade é pré-paga, mês a mês. Você avisa, o serviço vai até o fim do mês pago, as campanhas são pausadas e os meus acessos saem em até 2 dias úteis. Tudo continua no seu nome.
+Não tem fidelidade nem multa. A mensalidade é pré-paga, mês a mês. Você avisa, o serviço vai até o fim do mês pago, as campanhas são pausadas e os meus acessos saem em até 2 dias úteis. As contas de anúncio, o Perfil, o domínio e o número continuam no seu nome, e eu transfiro a página para uma conta sua.
+
+**A página fica no meu nome?**
+Enquanto você é meu cliente, não. Ela roda na minha plataforma e é publicada no seu domínio, que é seu. Se você sair, eu transfiro a página para uma conta sua. No seu nome, desde o primeiro dia, ficam as contas de anúncio do Google e da Meta, o Perfil no Google, o domínio e o número de WhatsApp.
 
 **Você não fazia lançamento?**
 Fazia. Por 5 anos montei lançamentos de produtos digitais, e decidi parar. Não uso resultado de lançamento como prova para você, porque é outro negócio. O que eu trago de lá é o jeito de trabalhar: prazo curto com garantia, entrega por escrito e cada texto pensado para quem vai ler. Os casos deste trabalho entram nesta página conforme os clientes autorizarem.
@@ -663,7 +651,7 @@ Cada peça passa pela regra da sua profissão, com anotação do que foi conferi
 Você ou a sua equipe, no seu número. Eu escrevo o roteiro, configuro respostas rápidas e etiquetas e treino quem atende. Não coloco IA respondendo nem atendente de fora.
 
 **Dá para fazer sozinho?**
-Dá. Tem quem coloque pouco dinheiro num anúncio e consiga alguns contatos. Onde costuma travar é no meio: quem responde e o que responde, como saber quantos viraram horário marcado, a regra do seu conselho e o tempo que você não tem. Se um dia quiser tocar sozinho, está tudo no seu nome, e o Mapa das Chaves mostra onde fica cada coisa.
+Dá. Tem quem coloque pouco dinheiro num anúncio e consiga alguns contatos. Onde costuma travar é no meio: quem responde e o que responde, como saber quantos viraram horário marcado, a regra do seu conselho e o tempo que você não tem. Se um dia quiser tocar sozinho, as contas, o Perfil e o domínio já estão no seu nome, a página vai para uma conta sua, e o Mapa das Chaves mostra onde fica cada coisa.
 
 **Atendo só online. Dá para ter Perfil no Google?**
 Não. O Google só aceita Perfil de quem tem um local para receber clientes ou atende no endereço deles, e escritório virtual não vale. Para quem atende só online, a estrutura é página, anúncio na busca e roteiro, no Essencial. Se você tem consultório e também atende online, o Perfil usa o endereço do consultório.
@@ -681,7 +669,7 @@ Depois da análise das plataformas. No Google, a maioria dos anúncios é analis
 Não necessariamente. No Dia 0 eu olho o que você já tem. Perfil e contas são corrigidos ou recuperados quando dá, e o que já está no seu nome continua no seu nome.
 
 **Depois que eu contratar, quem me responde?**
-Eu, pelo WhatsApp, em dias úteis, em até `[A PREENCHER: prazo real, P7]`. Todo mês tem relatório até o dia `[A PREENCHER: 10]` e reunião de 30 minutos. Se a rotina do mês não for cumprida, o mês não é cobrado.
+Eu, pelo WhatsApp, em dias úteis, em até `[A PREENCHER: prazo]`. Eu mesmo reviso as suas campanhas toda semana, e todo mês tem relatório até o dia `[A PREENCHER: 10]` e reunião de 30 minutos. Se a rotina do mês não for cumprida, o mês não é cobrado.
 
 `[NOTA PARA O DESIGN]` Acordeão em duas colunas no desktop (título à esquerda, perguntas à direita). Saem as seis perguntas atuais, todas de lançamento.
 
@@ -698,28 +686,27 @@ Agora você sabe o que fica pronto em 7 dias, em nome de quem fica, quanto custa
 
 Se fizer sentido, me chama. Na primeira conversa, eu pergunto a sua profissão, a sua cidade e quem responde o seu WhatsApp, e digo se o seu caso encaixa. Se não encaixar, eu falo.
 
-**Próxima data de início:** `[A PREENCHER: data, atualizada à mão; sai se a P1 não for respondida]`
+**Próxima data de início:** `[A PREENCHER: segunda-feira, atualizada à mão]`
 
 **Botão:** Chamar no WhatsApp
 
-**Abaixo do botão:** Você vai para o WhatsApp do Rafael Miranda · Resposta em até `[A PREENCHER: prazo real, P7]`
+**Abaixo do botão:** Você vai para o WhatsApp do Rafael Miranda · Resposta em até `[A PREENCHER: prazo]`
 
-**P.S.:** No pior caso, você paga a implantação, um mês e a verba que já rodou, sai e leva tudo o que foi montado, no seu nome.
+**P.S.:** No pior caso, você paga a implantação, um mês e a verba que já rodou. Sai com as contas de anúncio, o Perfil, o domínio e o número no seu nome, e eu transfiro a página para uma conta sua.
 
-`[NOTA PARA O DESIGN]` Sai "Seu lançamento pode começar essa semana." Ao lado do botão, um cartão-resumo opcional: 7 dias · no seu nome · sem multa · a partir de R$ 1.500 + R$ 1.200 por mês, verba à parte · próxima data de início.
+`[NOTA PARA O DESIGN]` Sai "Seu lançamento pode começar essa semana." Ao lado do botão, um cartão-resumo: 7 dias · contas no seu nome · sem multa · a partir de R$ 1.500 + R$ 1.200 por mês, verba à parte · próxima data de início (segunda-feira).
 
 ---
 
 ## Seção 18 · Rodapé
 
 Copywriter Estrategista · Rafael Miranda
-CNPJ ou CPF: `[A PREENCHER, P12]`
-WhatsApp: +55 48 98850-8064 · E-mail: `[A PREENCHER]`
+CNPJ: `[A PREENCHER]`
+WhatsApp: +55 48 98850-8064
 copywriterestrategista.com.br
-Condições e contrato `[A PREENCHER: link, P5]` · Aviso de privacidade `[A PREENCHER: link]`
-© `[ano de publicação]`
+Aviso de privacidade `[A PREENCHER: link]`
 
-`[NOTA PARA O DESIGN]` Identificação completa no rodapé (checklist de `padroes.md`). Se a página tiver pixel ou ferramenta de análise, o aviso de privacidade precisa existir antes de publicar.
+`[NOTA PARA O DESIGN]` Identificação no rodapé (checklist de `padroes.md`).
 
 ---
 
@@ -732,7 +719,7 @@ Condições e contrato `[A PREENCHER: link, P5]` · Aviso de privacidade `[A PRE
 3. **Anúncios do Meta feitos com fotos do cliente, sem vídeo** (oferta, seção 2.3). Se o Rafael quiser vídeo do profissional, a pergunta "Preciso gravar vídeo?" muda.
 4. **Valor tratado na conversa individual** quando o paciente do dentista pergunta. É SUPOSIÇÃO da oferta que conversa privada não é publicidade; o bloco diz "se o seu CRO orientar diferente, o roteiro segue o CRO".
 5. **Sem Perfil para quem atende só online.** A Central de Ajuda do Google (lida por mim em 11/12/2026) exige local para receber clientes ou atendimento no endereço deles e exclui escritório virtual; não fala de quem atende só online. A conclusão é dedução a partir da regra.
-6. **"Reviso cada peça e aprovo"** é verdade no volume atual. Com mais clientes, precisa continuar verdadeiro (marcado na seção 7).
+6. **"Eu mesmo faço cada implantação e reviso as campanhas toda semana"** é FATO dito pelo Rafael (11/12/2026). Continua verdadeiro com o teto de 10 clientes ativos e uma implantação por semana, que são sugestão do coordenador; se o Rafael aumentar esses números, a seção 7 e a "Agenda de implantação" precisam ser relidas.
 7. **A equipe do cliente marca as etiquetas** (P6). Sem isso, o passo 4 e o relatório param no clique. A página diz que a contagem depende da equipe.
 8. **"O que você provavelmente já tentou" do médico** não tem fala colhida; é leitura genérica. O do dentista se apoia em 2 reclamações; o do advogado, em um tópico de 4 anos atrás.
 9. **"Agenda" e "horário marcado"** servem a todos os ramos como destino (avatar, vocabulário). Para imobiliária e oficina, o bloco troca por "visita" e "orçamento".
@@ -741,21 +728,18 @@ Condições e contrato `[A PREENCHER: link, P5]` · Aviso de privacidade `[A PRE
 
 ## Pendências e o que cada uma muda
 
-- **P7 · Prazo real de resposta.** Aparece no topo, na rotina mensal, nas perguntas e no fechamento. Sem ele, as quatro menções saem; não pode ficar "24h" sem operação por trás.
-- **P1 · Capacidade por semana e próxima data de início.** Sem isso, o bloco "Agenda de implantação" e a linha de data no fechamento saem, e a página fica sem urgência (o que é melhor do que urgência falsa).
-- **P9 · Condição de fundador.** Sem decisão, o bloco sai. Com ela, preencher vagas e desconto e recalcular os R$ 900 e R$ 1.500.
-- **P10 · Casos sem nome reais e autorizados.** Sem eles, a seção 15 fica só com o texto de transparência, e os campos de caso nos blocos por profissão saem. Também decide a linha opcional sobre trabalhos em saúde na seção 14.
-- **P3 · Plataforma da página no nome do cliente e o custo dela.** Sem isso, "Tudo no seu nome" sai do subtítulo, a faixa troca "página" por "domínio", e o item 2 da lista e as condições de saída precisam dizer de quem é a conta da página.
-- **P5 · Contrato com o mesmo texto, revisado por advogado.** Sem ele, as seções 11 e 12 não podem ir ao ar. É condição para publicar a página.
-- **P12 · CNPJ ou CPF e e-mail.** Sem eles, o rodapé fica incompleto; necessário antes de publicar.
-- **P8 · Formas de pagamento, número de anúncios (4 e 2 por mês), dia do relatório, prazo e forma da devolução, retorno sem nova implantação, reajuste.** Sem formas de pagamento, o preço fica sem parcela e total lado a lado (CDC, art. 31). Os outros mudam a lista de entregas, a rotina, a garantia e as condições.
-- **P2 · Quem opera as contas de anúncio.** Muda a redação da seção 7 se não for o Rafael.
-- **P4 · Modelo real de roteiro e de relatório.** Sem eles, as imagens das seções 3 e 5 saem; a página continua de pé, com menos prova de processo.
-- **P11 · Normas a conferir** (Código de Ética Odontológica vigente, Nota Técnica CFP 1/2022, art. 40 do Código de Ética e Disciplina da OAB, Resolução CFM 2.314/2022). Sem elas, o guia de regras (seção 4) não entra; os blocos ficam como estão, com as fontes já citadas.
-- **Motivo da mudança de lançamento para negócio local.** Opcional; sem ele, a frase da seção 14 fica sem explicação, o que é aceitável.
-- **Divulgar o uso de ferramentas de IA (seção 7).** Decisão do Rafael. Recomendo publicar a linha (ver conformidade).
-- **Descritor do logo (seção 0).** Decisão do Rafael.
-- **Âncora "quanto custaria contratar cada parte separado".** Ficou fora desta versão. A oferta tem referência com fonte (2,4 a 3,4 vezes no Completo), mas parte vem de PISTA e convida à comparação com ofertas mais baratas. Se o Rafael quiser, entra com fonte e data, sem nome de concorrente.
+Já resolvidas pelo Rafael (11/12/2026) e incorporadas: quem opera os anúncios (P2, o próprio Rafael); capacidade (P1, uma implantação por semana às segundas e teto de 10 clientes, sugestão do coordenador); página na plataforma do Rafael, transferida para uma conta do cliente na saída (P3); condição de fundador fixa, 5 vagas e 40% na implantação (P9); CNPJ no rodapé (P12).
+
+O que ainda falta, por peso na página:
+- **Casos sem nome reais e autorizados (P10).** Sem eles, a seção 15 fica só com o texto de transparência e os campos de caso dos blocos saem. É a maior fraqueza de prova da página, e a condição de fundador é o caminho para resolver.
+- **Vagas restantes de fundador e próxima data de início.** Texto editado à mão. Sem número, a linha sai; nunca vai ao ar com número inventado.
+- **Prazo de resposta (P7).** Aparece no topo, nas perguntas e no fechamento. Sem ele, a frase "Resposta em até" sai.
+- **Contrato com o mesmo texto (P5).** Condição para publicar as seções 11 e 12.
+- **Detalhes que o Rafael pediu para deixar para depois, marcados com `[A PREENCHER]` curto:** formas de pagamento, como a devolução é feita, dia do relatório, número de anúncios (4 e 2 por mês), "sem custo de plataforma" enquanto cliente `[CONFIRMAR]`, número do CNPJ e link do aviso de privacidade. Prazo da transferência da página e quem paga a plataforma depois da saída ficaram fora da página por enquanto.
+- **Modelo real de roteiro e de relatório (P4).** Sem eles, as imagens das seções 3 e 5 saem; a página fica de pé, com menos prova de processo.
+- **Normas a conferir (P11).** Sem elas, o guia de regras da seção 4 não entra; os blocos ficam como estão.
+- **Decisões do Rafael:** publicar a linha sobre ferramentas de IA (seção 7; recomendo publicar); descritor sob o logo (seção 0); motivo da mudança na seção 14 (opcional).
+- **Fora desta versão:** âncora "quanto custaria contratar cada parte separado". Tem referência com fonte na oferta, mas parte é PISTA e convida à comparação com ofertas mais baratas.
 
 ## Checagem de conformidade (skill `conformidade`)
 
@@ -763,11 +747,11 @@ Esta página é publicidade do próprio Rafael, que não é profissional regulad
 
 ### Na página do Rafael
 - **CDC, art. 30 (oferta integra o contrato):** condições de saída, garantia, lista de entregas e preços estão escritos. Publicação condicionada à P5.
-- **CDC, art. 31 (informação clara):** preço dos dois níveis, verba à parte com piso, total do mês, o que não está no preço, exceções da garantia. Falta a forma de pagamento (P8).
-- **CDC, art. 37 (enganosa e abusiva):** nenhum preço "de" inventado; nenhum número de resultado; nenhum caso, depoimento ou painel; nenhuma frase que sugira time de pessoas; sem medo como motor; sem escassez sem número real (capacidade e vagas `[A PREENCHER]`, sem contador). O desconto de fundador é sobre o preço de lista desta página; o @revisor confere se a forma "R$ 900 no Essencial" está correta.
+- **CDC, art. 31 (informação clara):** preço dos dois níveis, verba à parte com piso, total do mês, o que não está no preço, exceções da garantia, onde a página fica e o que acontece com ela na saída. Falta a forma de pagamento `[A PREENCHER]`.
+- **CDC, art. 37 (enganosa e abusiva):** nenhum preço "de" inventado; nenhum número de resultado; nenhum caso, depoimento ou painel; nenhuma frase que diga que a página é do cliente enquanto ele é cliente; sem medo como motor. A escassez tem razão real escrita (o Rafael faz cada implantação; uma por semana; teto de 10 clientes; 5 vagas de fundador), sem contador e com números editados à mão. O desconto de fundador ("R$ 900 em vez de R$ 1.500") é sobre o preço de lista desta página, cobrado de todos depois das 5 vagas; o @revisor confere a forma.
 - **CDC, art. 49 (arrependimento):** não aparece como diferencial. Como fica no contrato é com o advogado do Rafael.
-- **Decreto 7.962/2013 (identificação em oferta pela internet):** rodapé com CNPJ ou CPF pendente (P12). Não conferi o decreto; o @revisor confere.
-- **Uso de IA na produção:** a página não diz nem sugere que o trabalho é feito por pessoas. A linha opcional da seção 7 resolve a omissão de forma direta; recomendo publicar.
+- **Decreto 7.962/2013 (identificação em oferta pela internet):** rodapé com CNPJ, número `[A PREENCHER]`. Não conferi o decreto; o @revisor confere.
+- **Uso de IA na produção:** a página diz que o Rafael faz cada implantação e não sugere outras pessoas. A linha da seção 7 sobre ferramentas de IA tira qualquer dúvida por omissão; recomendo publicar.
 - **LGPD:** o relatório recebe números, não nomes nem conversas; o Rafael não recebe captura de tela de paciente; nenhum formulário na página. Se houver pixel ou ferramenta de análise, o aviso de privacidade precisa existir.
 - **CONAR (testemunho):** se algum cliente da condição de fundador der depoimento, a condição especial precisa ser dita junto (SUPOSIÇÃO da oferta, não conferida; o @revisor confere).
 
@@ -782,9 +766,9 @@ Esta página é publicidade do próprio Rafael, que não é profissional regulad
 - **Perfil no Google.** Regra de qualificação lida por mim na Central de Ajuda em 11/12/2026; prazos de verificação e de análise de anúncios, lidos pelo @offer-architect na mesma data.
 
 ### Riscos
-- **Verde:** promessa de estrutura e prazo, sem resultado; preço e condições públicos; garantia de execução com exceções escritas; contas e Perfil no nome do cliente; blocos por profissão com "pode / não pode" e nota de que não é parecer.
-- **Laranja:** condições e garantia antes do contrato revisado (P5); "tudo no seu nome" para a página (P3); valor informado pelo dentista na conversa; Perfil para quem atende só online (dedução); normas não conferidas (P11); condição de fundador com desconto sobre preço de lista e eventual depoimento; divulgação do uso de IA; "reviso cada peça" com o volume futuro; prazo de resposta (P7).
-- **Vermelho:** nenhum, se as pendências forem resolvidas antes de publicar. Fica vermelho publicar "sem fidelidade" com contrato diferente, preencher um caso que não existe ou manter "resposta em até 24h" sem esse prazo na operação.
+- **Verde:** promessa de estrutura e prazo, sem resultado; preço e condições públicos; garantia de execução com exceções escritas; contas, Perfil, domínio e número no nome do cliente; página na plataforma do Rafael dita com clareza, com transferência na saída; blocos por profissão com "pode / não pode" e nota de que não é parecer.
+- **Laranja:** condições e garantia antes do contrato com o mesmo texto (P5); "sem custo de plataforma" enquanto cliente `[CONFIRMAR]`; valor informado pelo dentista na conversa; Perfil para quem atende só online (dedução); normas não conferidas (P11); desconto de fundador e eventual depoimento de quem o recebeu; divulgação do uso de IA; prazo de resposta (P7).
+- **Vermelho:** nenhum, se as pendências forem resolvidas antes de publicar. Fica vermelho publicar "sem fidelidade" com contrato diferente, preencher um caso que não existe, escrever "tudo no seu nome" ou "a página é sua", ou manter "resposta em até 24h" sem esse prazo na operação.
 
 ### Quem aprova
 O advogado do Rafael (condições, garantia, contrato, art. 49 e identificação no rodapé); o @revisor (página inteira, antes de ir ao designer); o Rafael (as decisões marcadas).
@@ -799,15 +783,15 @@ O advogado do Rafael (condições, garantia, contrato, art. 49 e identificação
 6. Anúncio com preço, desconto ou avaliação grátis para dentista, psicólogo e advogado; consulta grátis para médico: os blocos dizem que não pode. **OK**
 7. Antes e depois e depoimento de paciente como entrega: fora da entrega e na lista do que não está no preço. **OK**
 8. IA respondendo pacientes ou atendimento pelo time do Rafael: negado nas seções 3, 7, 10 e nas perguntas. **OK**
-9. "16 especialistas", "6-7 dígitos", painel, frase que sugira time de pessoas: ausentes; frentes sem fotos nem nomes. **OK**
-10. "De R$ X por R$ Y" sem preço cobrado: ausente. O desconto de fundador é sobre o preço de lista (laranja, @revisor). **OK com ressalva**
+9. "16 especialistas", "6-7 dígitos", painel, frase que sugira time de pessoas: ausentes; o Rafael aparece fazendo o trabalho, e as frentes não têm fotos nem nomes. **OK**
+10. "De R$ X por R$ Y" sem preço cobrado: ausente. O "em vez de" da condição de fundador usa o preço de lista desta página (laranja, @revisor). **OK com ressalva**
 11. "Anúncios no ar em 7 dias" sem ressalva; "Perfil verificado em 7 dias": a página diz "enviada para análise" e "verificação pedida", com os prazos do Google. **OK**
 12. Perfil para quem atende só online: negado. **OK**
 13. Remarketing no Google para saúde: negado na abertura da seção 6. **OK**
 14. "Mais avaliações" com brinde ou desconto: ausente. **OK**
 15. "Garantia de satisfação": retirada. **OK**
 16. "Sem fidelidade" com contrato diferente: condição P5 para publicar. **OK com condição**
-17. Escassez sem número real; contador: capacidade e vagas `[A PREENCHER]`, sem contador, blocos saem se não houver número. **OK**
+17. Escassez sem número real; contador: limite com razão real (uma implantação por semana, teto de 10 clientes, 5 vagas de fundador), números editados à mão, sem contador; a linha sai se não houver número. **OK**
 18. Dado de outro nicho como se fosse deste: nenhum dado de mercado na página. **OK**
 19. "Resposta em até 24h" sem prazo real: virou `[A PREENCHER]`. **OK**
 20. Medo como motor: ausente. **OK**
