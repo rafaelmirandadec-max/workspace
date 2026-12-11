@@ -39,7 +39,9 @@ Respostas do Rafael em 11/12/2026 (FATO):
 - **Área atendida:** remoto, Brasil todo (FATO, Rafael, 11/12/2026).
 - **Prazo de implantação:** mantém os 7 dias (FATO, Rafael, 11/12/2026).
 
-Ainda em aberto `[A PREENCHER] (Rafael)`: composição real do time ("16 especialistas"); garantia; verba de anúncio à parte ou não; valores finais.
+- **Time:** sai o número "16 especialistas". A página mostra o time pelo que ele faz (frentes de trabalho), sem contagem e sem dizer que são pessoas (FATO, Rafael, 11/12/2026).
+
+Ainda em aberto `[A PREENCHER] (Rafael)`: garantia; verba de anúncio à parte ou não; valores finais.
 
 ## Bloco 4 — Pesquisa
 Em andamento (@researcher, 11/12/2026): concorrentes de marketing para dentista, advogado e terapeuta; preços e modelos; linguagem desses profissionais sobre marketing e agências; regras de publicidade de cada conselho. Saída: `01-pesquisa/dossie.md`.
