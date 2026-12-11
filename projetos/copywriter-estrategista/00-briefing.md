@@ -8,6 +8,7 @@ Marcas: **FATO** (com fonte), **PISTA**, **SUPOSIÇÃO**, `[A PREENCHER]` (só o
 - **v0 — 11/12/2026 (abertura).** Pedido do Rafael e leitura da página atual (`01-pesquisa/pagina-atual-2026-12-11.txt`).
 - **v0.1 — 11/12/2026 (pesquisa e avatar).** Bloco 4 pelo @researcher; Bloco 5 a partir de `02-avatar.md`.
 - **v0.2 — 11/12/2026 (oferta decidida).** Bloco 3 com preço, garantia, advogado e nome do método escolhidos pelo Rafael.
+- **v0.3 — 11/12/2026 (página v1).** `06-copy/pagina-de-vendas-v1.md` entregue pelo @copywriter. Revisão do @revisor dispensada pelo Rafael. Cópia no Google Drive: 4. Copywriter Estrategista > 06 Copy.
 
 ## Pedido do Rafael (palavras dele, 11/12/2026)
 "Melhore a minha página de vendas: https://copywriterestrategista.com.br/. Reescreva a copy dessa página de vendas. Agora não quero mais trabalhar com lançamento. Quero fazer marketing para o comércio local, como dentista, advogado, terapeuta..."
