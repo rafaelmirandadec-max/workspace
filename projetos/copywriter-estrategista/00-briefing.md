@@ -44,4 +44,11 @@ Respostas do Rafael em 11/12/2026 (FATO):
 Ainda em aberto `[A PREENCHER] (Rafael)`: garantia; verba de anúncio à parte ou não; valores finais.
 
 ## Bloco 4 — Pesquisa
-Em andamento (@researcher, 11/12/2026): concorrentes de marketing para dentista, advogado e terapeuta; preços e modelos; linguagem desses profissionais sobre marketing e agências; regras de publicidade de cada conselho. Saída: `01-pesquisa/dossie.md`.
+Concluída (@researcher, 11/12/2026). Consolidado em `01-pesquisa/dossie.md`; detalhe em `frente-1-concorrentes.md`, `frente-2-publico.md`, `frente-3-regras.md` e `frente-4-mercado.md`. 55 fontes: 15 páginas de concorrentes, Biblioteca de Anúncios do Meta, 12 páginas do Reclame Aqui, 6 tópicos do Reddit, normas oficiais e dados de CFO, OAB, CFP e Sebrae.
+
+- **Preço da praça (FATO, páginas lidas em 11/12/2026):** para escopo parecido com o do Rafael, R$ 1.470 a R$ 2.970/mês (Local On, com implantação cobrada à parte e contrato mínimo de 6 meses). Só tráfego para advogado, R$ 997 a R$ 1.797, sem implantação e sem fidelidade (F10). Só Google orgânico, R$ 590 a R$ 1.497. Implantação publicada de R$ 0 a R$ 2.500. Verba de anúncio à parte em todas as páginas que tratam disso, menos a Consulte-se, que inclui crédito.
+- **Ângulos livres (nas 12 páginas lidas):** garantia de implantação com prazo; contas, perfil e página no nome do cliente; roteiro de WhatsApp para a equipe do cliente e acompanhamento até a consulta marcada; regras do conselho mostradas por profissão; preço público de estrutura completa.
+- **Objeções mais documentadas na fala do público (FATO, Frente 2):** "paguei e não veio paciente/cliente" (13 menções), contato que não vira cliente (6), contrato preso e multa (6).
+- **Limites para a página (FATO, normas):** não prometer número de pacientes, clientes ou "agenda cheia"; para advogado, anúncio de serviço só na busca do Google; sem preço, promoção ou avaliação grátis nos anúncios de dentista, psicólogo e advogado; sem remarketing no Google para saúde.
+- **Contra a hipótese:** a maioria dos dentistas já atende no particular (CFO, 2024), então "sair do convênio" serve para psicólogo, não para dentista; "marketing local" genérico tem oferta a partir de R$ 149 a R$ 697/mês (PISTA e FATO).
+- **Pendências:** volume de busca e custo por clique `[medir]`; fala pública de dentista e de terapeuta holístico não achada; vigência do Código de Ética Odontológico e Nota Técnica CFP 1/2022 não conferidas no original; outros conselhos (nutrição, fisioterapia, veterinária) não pesquisados.
