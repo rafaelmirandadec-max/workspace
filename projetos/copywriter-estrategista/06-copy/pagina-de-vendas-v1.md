@@ -77,10 +77,11 @@ Promessa de medição. Depende de a equipe do cliente marcar as etiquetas (P6); 
 - **Processo:** sai Dia 0 / Dias 1 a 5 / Dias 6 e 7; entra a conversa de encaixe antes de cobrar e os 7 dias em cinco etapas, com o que depende do Google e da Meta dito à parte.
 - **Preço:** sai "R$ 10.000 + 1% do faturamento"; entram dois níveis (implantação + mensalidade), verba de anúncio à parte com piso e o total do mês.
 - **Garantia:** sai o "se não estiver satisfeito" e o "sem perguntas"; entram as exceções escritas e a garantia do mês.
-- **Time:** sai "16 especialistas" e "squad"; entram as frentes de trabalho, na voz do Rafael, sem contagem e sem sugerir pessoas.
+- **Time:** sai "16 especialistas" e "squad"; entram as frentes de trabalho, na voz do Rafael, que faz cada implantação e revisa as campanhas toda semana, sem contagem e sem sugerir outras pessoas.
+- **Capacidade:** entra a razão real do limite: uma implantação por semana, sempre na segunda-feira, e no máximo 10 clientes na mensalidade, com a próxima data editada à mão.
 - **Sobre o Rafael:** saem "funis de 6 e 7 dígitos" e a lista de métodos de copy; os 5 anos de lançamento viram experiência, não prova.
-- **Novas seções:** "contato sem dono", rotina mensal, blocos por profissão, verba, o que não está no preço, condições de saída, casos sem nome, condição de fundador (opcional).
-- **Perguntas frequentes:** as seis de lançamento saem; entram treze do público novo.
+- **Novas seções:** "contato sem dono", rotina mensal, blocos por profissão, condição para os 5 primeiros clientes, verba, o que não está no preço, condições de saída, casos sem nome.
+- **Perguntas frequentes:** as seis de lançamento saem; entram catorze do público novo.
 - **"Resposta em até 24h":** vira `[A PREENCHER]` até o prazo ser confirmado.
 - **Jargão que sai:** funil, lançamento, ROAS, CPL, CVR, squad, Big Idea, pitch, D-5, GHL, "6 e 7 dígitos", lead.
 - **O que foi reaproveitado da página atual:** a ideia "não é garantia de faturamento, é garantia de execução"; "garantimos a entrega, não as vendas", reescrito; a revisão e aprovação de cada entrega pelo cliente; o processo por dias; e a ideia dos "freelancers desconexos", reescrita na seção 2.
@@ -186,7 +187,7 @@ Essa contagem depende de a sua equipe marcar as etiquetas, e é por isso que ela
 **Por que os passos 3 e 4 fazem diferença:** sem roteiro, o contato que custou caro morre no “oi”. Sem contagem até a agenda, ninguém sabe se o problema está no anúncio ou no atendimento, e quem cuida dos anúncios passa a buscar o que é fácil de medir: clique e contato. É justamente o que traz curioso.
 
 **Duas condições valem para os quatro passos:**
-- Tudo fica no seu nome desde o primeiro dia.
+- As contas de anúncio do Google e da Meta, o Perfil no Google, o domínio e o número de WhatsApp ficam no seu nome desde o primeiro dia.
 - Cada peça passa pela regra da sua profissão e só vai ao ar depois da sua aprovação.
 
 **Botão:** Chamar no WhatsApp
@@ -214,9 +215,9 @@ Se algum desses pontos não fechar, eu digo antes. Prefiro não começar um trab
 
 ### Os 7 dias
 
-O prazo começa na reunião de início, com o material de entrada completo (lista mais abaixo).
+O prazo começa na reunião de início, sempre numa segunda-feira, com o material de entrada completo (lista mais abaixo). Faço uma implantação por semana, então o Dia 7 cai na segunda-feira seguinte.
 
-- **Dia 0 · Reunião de início.** Até 90 minutos, por vídeo. Olho o que você já tem ou já pagou: perfil, página, contas e campanhas antigas. Assinamos a lista de entregas, que é a mesma lista da garantia.
+- **Dia 0 · Reunião de início, na segunda-feira.** Até 90 minutos, por vídeo. Olho o que você já tem ou já pagou: perfil, página, contas e campanhas antigas. Assinamos a lista de entregas, que é a mesma lista da garantia.
 - **Dias 1 a 3 · Montagem.** Perfil no Google criado ou corrigido, com a verificação pedida. Página escrita e montada. Contas de anúncio criadas ou recuperadas no seu nome. Palavras, palavras bloqueadas e anúncios da busca. No Completo, anúncios do Instagram e do Facebook feitos com as suas fotos. Rascunho do roteiro.
 - **Dia 4 · A sua aprovação.** Tudo vai para você, com a revisão pela regra da sua profissão anotada peça por peça. Você responde em até 24 horas.
 - **Dias 5 e 6 · Ajustes e medição.** Os ajustes que você pediu. Medição instalada e testada: clique no botão do WhatsApp e ligação. Campanhas enviadas para análise do Google e da Meta.
@@ -226,14 +227,14 @@ O prazo começa na reunião de início, com o material de entrada completo (list
 
 É ela que vale para a garantia.
 1. **Perfil no Google** criado ou corrigido, no seu nome, com a verificação pedida. Não se aplica a quem atende só online.
-2. **Página única**, publicada no seu domínio e numa conta sua `[CONFIRMAR: plataforma da página no nome do cliente, P3]`, com a identificação do seu conselho, botão de WhatsApp e aviso de privacidade.
+2. **Página única**, montada na minha plataforma e publicada no seu domínio, com a identificação do seu conselho, botão de WhatsApp e aviso de privacidade. Enquanto você for meu cliente, não há custo de plataforma para você `[CONFIRMAR: o Rafael confirma o "sem custo"]`.
 3. **Medição** instalada e testada: clique no WhatsApp e ligação contam como contato.
 4. **Conta do Google Ads no seu nome**, paga com o seu cartão, com a campanha de busca local montada e enviada para análise. Você é o dono; eu entro como administrador.
 5. **Só no Completo: conta de anúncios da Meta no seu nome**, com a campanha montada e enviada para análise e até `[A PREENCHER: 4]` anúncios.
 6. **Cada peça revisada pela regra da sua profissão** e aprovada por você por escrito. Uma mensagem serve.
 7. **Roteiro de atendimento** no WhatsApp Business do seu número, com respostas rápidas e etiquetas configuradas.
 8. **Treino de 60 minutos** feito com quem atende.
-9. **Mapa das Chaves:** um documento com cada conta (Google, Meta, Perfil, domínio, página, WhatsApp), quem é o dono, quem tem acesso e o passo a passo para tirar o meu acesso. Se um dia você sair, ele é atualizado.
+9. **Mapa das Chaves:** um documento com cada conta que está no seu nome (Google Ads, Meta, Perfil no Google, domínio e WhatsApp), quem tem acesso a ela e o passo a passo para tirar o meu acesso. Ele também diz onde a página está hospedada, na minha plataforma, e o que acontece com ela se você sair. Se um dia você sair, o mapa é atualizado.
 
 ### O que depende do Google e da Meta
 
@@ -274,7 +275,7 @@ Os anúncios passam pela análise das plataformas antes de aparecer. No Google, 
 **Texto:** A primeira mensalidade começa quando a primeira campanha é aprovada e entra no ar, não no 7º dia. Você não paga a gestão enquanto a plataforma analisa.
 
 **Todo mês, nos dois níveis** (no Essencial, sem a parte do Instagram e do Facebook):
-- Toda semana, reviso as campanhas: as pesquisas que mostraram o seu anúncio, novas palavras para bloquear, orçamento e anúncios reprovados.
+- Toda semana, eu mesmo reviso as suas campanhas: as pesquisas que mostraram o seu anúncio, novas palavras para bloquear, orçamento e anúncios reprovados.
 - Ajusto palavras e anúncios pelo que virou horário marcado.
 - Reviso o seu Perfil no Google: dados, horários, fotos novas que você mandar, perguntas e respostas.
 - No Completo, até `[A PREENCHER: 2]` anúncios novos por mês para o Instagram e o Facebook.
@@ -386,9 +387,9 @@ Estética, academia, pet, oficina, imobiliária, contabilidade e afins.
 
 **Sobretítulo:** Quem faz
 
-**Título:** Eu respondo por cada entrega
+**Título:** Eu mesmo faço cada implantação
 
-**Texto:** Defino a estratégia na reunião de início, reviso cada peça e aprovo antes de ela chegar até você `[CONFIRMAR: continua verdadeiro com o volume de clientes que o Rafael pretende atender]`. O trabalho é dividido em frentes:
+**Texto:** Faço pessoalmente cada implantação, da reunião de início ao treino, e eu mesmo reviso as suas campanhas do Google e da Meta toda semana. Nenhuma peça chega até você sem passar por mim. É por isso que atendo no máximo 10 clientes ao mesmo tempo. O trabalho é dividido em frentes:
 - **Página:** texto, montagem e a identificação exigida pelo seu conselho.
 - **Anúncios no Google:** palavras, palavras bloqueadas, anúncios e medição.
 - **Anúncios no Instagram e no Facebook,** no Completo: feitos com as suas fotos.
@@ -398,11 +399,11 @@ Estética, academia, pet, oficina, imobiliária, contabilidade e afins.
 
 Quem atende os seus pacientes e clientes é a sua equipe, no seu número. Não coloco IA respondendo nem atendente de fora no seu WhatsApp.
 
-`[OPCIONAL, recomendado · decisão do Rafael]` Uso ferramentas de inteligência artificial para produzir parte do material. Nenhuma delas conversa com quem procura você, e nada chega às suas mãos sem a minha revisão.
+`[DECISÃO DO RAFAEL · recomendo publicar]` Uso ferramentas de inteligência artificial para produzir parte do material. Nenhuma delas conversa com quem procura você, e nada chega às suas mãos sem a minha revisão.
 
-`[CONFIRMAR P2]` Quem opera as contas de anúncio na rotina semanal. Se for outra pessoa contratada pelo Rafael, "eu reviso" continua valendo, mas nenhuma frase pode dizer que o Rafael opera cada conta pessoalmente.
+`[FATO, Rafael, 11/12/2026]` O próprio Rafael cuida toda semana das contas de Google e Meta de cada cliente. O teto de 10 clientes é sugestão do coordenador; se o Rafael mudar o número, ajustar aqui e na seção 8.
 
-`[NOTA PARA O DESIGN]` Sai "16 especialistas" e qualquer referência a squad. As frentes aparecem como lista com ícones de linha, sem fotos, avatares, nomes ou cargos, para não sugerir pessoas.
+`[NOTA PARA O DESIGN]` Sai "16 especialistas" e qualquer referência a squad. As frentes aparecem como lista com ícones de linha, sem fotos, avatares, nomes ou cargos, para não sugerir outras pessoas.
 
 ---
 
@@ -420,7 +421,7 @@ Quem atende os seus pacientes e clientes é a sua equipe, no seu número. Não c
 - **Implantação:** R$ 1.500, uma vez
 - **Mensalidade:** R$ 1.200 por mês
 - **Verba de anúncio:** a partir de R$ 1.000 por mês, paga por você direto ao Google
-- **O que entra:** Perfil no Google (se você tem local de atendimento), página, anúncio na busca do Google, medição, roteiro de WhatsApp com treino, Mapa das Chaves e a rotina mensal
+- **O que entra:** Perfil no Google (se você tem local de atendimento), página no seu domínio (na minha plataforma, sem custo de plataforma para você `[CONFIRMAR]`), anúncio na busca do Google, medição, roteiro de WhatsApp com treino, Mapa das Chaves e a rotina mensal
 - **Botão:** Chamar no WhatsApp
 
 **Cartão 2**
