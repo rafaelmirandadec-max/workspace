@@ -56,7 +56,9 @@ Respostas do Rafael às pendências, 11/12/2026:
 - **Capacidade (sugestão do coordenador, a confirmar):** uma implantação começa por semana, às segundas; teto de 10 clientes ativos na mensalidade.
 - **Condição de fundador (sugestão do coordenador, a confirmar):** 5 primeiras vagas com 40% de desconto na implantação (Completo R$ 1.500; Essencial R$ 900), mensalidade cheia, em troca de autorização para caso sem nome e conversa de 20 minutos no 90º dia.
 
-Ainda em aberto `[A PREENCHER] (Rafael)`: o que acontece com a página quando o cliente sai (cópia ou transferência, conforme o Full Funnel permitir); custo da plataforma para o cliente (SUPOSIÇÃO: nenhum); número do CNPJ; casos sem nome reais e autorizados; contrato revisado por advogado. Lista completa em `03-oferta.md`, seção 2.13.
+- **Página na saída:** é transferida para uma conta do cliente (FATO, Rafael, 11/12/2026).
+
+Ainda em aberto `[A PREENCHER] (Rafael)`: prazo da transferência da página e quem paga a plataforma depois da saída; custo da plataforma enquanto é cliente (SUPOSIÇÃO: nenhum); número do CNPJ; casos sem nome reais e autorizados; contrato revisado por advogado. Lista completa em `03-oferta.md`, seção 2.13.
 
 ## Bloco 4 — Pesquisa
 Concluída (@researcher, 11/12/2026). Consolidado em `01-pesquisa/dossie.md`; detalhe em `frente-1-concorrentes.md`, `frente-2-publico.md`, `frente-3-regras.md` e `frente-4-mercado.md`. 55 fontes: 15 páginas de concorrentes, Biblioteca de Anúncios do Meta, 12 páginas do Reclame Aqui, 6 tópicos do Reddit, normas oficiais e dados de CFO, OAB, CFP e Sebrae.
