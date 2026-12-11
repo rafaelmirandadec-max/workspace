@@ -49,7 +49,14 @@ Decisões do Rafael sobre a proposta do @offer-architect (`03-oferta.md`), 11/12
 - **Advogado:** mesmo produto, nível Essencial, adaptado ao Provimento 205 (anúncio de serviço só na busca do Google; Meta só para conteúdo informativo; roteiro sem preço).
 - **Nome do método:** "Da Busca à Agenda". Sai o "Método EST".
 
-Ainda em aberto `[A PREENCHER] (Rafael)`: capacidade de implantações por semana; quem opera as contas de anúncio; plataforma da página no nome do cliente; condição de fundador; CNPJ ou CPF na página; casos sem nome reais e autorizados. Lista completa em `03-oferta.md`, seção 2.13.
+Respostas do Rafael às pendências, 11/12/2026:
+- **Anúncios:** o próprio Rafael cuida toda semana das contas de Google e Meta dos clientes (FATO).
+- **Página do cliente:** fica na conta Full Funnel do Rafael, no domínio do cliente (FATO). Por isso "tudo no seu nome" não vale para a página: ficam no nome do cliente as contas de anúncio, o Perfil no Google, o domínio e o WhatsApp.
+- **Rodapé:** mostra o CNPJ (FATO); número `[A PREENCHER] (Rafael)`.
+- **Capacidade (sugestão do coordenador, a confirmar):** uma implantação começa por semana, às segundas; teto de 10 clientes ativos na mensalidade.
+- **Condição de fundador (sugestão do coordenador, a confirmar):** 5 primeiras vagas com 40% de desconto na implantação (Completo R$ 1.500; Essencial R$ 900), mensalidade cheia, em troca de autorização para caso sem nome e conversa de 20 minutos no 90º dia.
+
+Ainda em aberto `[A PREENCHER] (Rafael)`: o que acontece com a página quando o cliente sai (cópia ou transferência, conforme o Full Funnel permitir); custo da plataforma para o cliente (SUPOSIÇÃO: nenhum); número do CNPJ; casos sem nome reais e autorizados; contrato revisado por advogado. Lista completa em `03-oferta.md`, seção 2.13.
 
 ## Bloco 4 — Pesquisa
 Concluída (@researcher, 11/12/2026). Consolidado em `01-pesquisa/dossie.md`; detalhe em `frente-1-concorrentes.md`, `frente-2-publico.md`, `frente-3-regras.md` e `frente-4-mercado.md`. 55 fontes: 15 páginas de concorrentes, Biblioteca de Anúncios do Meta, 12 páginas do Reclame Aqui, 6 tópicos do Reddit, normas oficiais e dados de CFO, OAB, CFP e Sebrae.
