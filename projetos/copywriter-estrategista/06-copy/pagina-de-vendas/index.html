@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Da Busca à Agenda · Rafael Miranda</title>
+<meta name="description" content="Para consultório, clínica, escritório e negócio de serviço: o caminho do Google até o horário marcado, pronto em 7 dias, com roteiro para quem responde o seu WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,500;1,8..60,600&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F7F5F0;--paper-2:#EFEBE1;--card:#fff;
+  --ink:#141C24;--ink-2:#3E4954;--ink-3:#5D6772;
+  --night:#111A22;--night-2:#18242F;--night-line:rgba(255,255,255,.12);
+  --line:#E0DBCF;--gold:#C8A84B;--gold-2:#E2C677;--bronze:#7D5F17;
+  --btn:#1F7A52;--btn-h:#18633F;--no:#A23B2C;--leak:#D2553F;
+  --pend-bg:#FFF1B8;--pend-line:#B58A06;
+  --serif:"Source Serif 4",Georgia,serif;--sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --wrap:1160px;--r:18px;--shadow:0 1px 2px rgba(20,28,36,.05),0 10px 30px rgba(20,28,36,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--paper)}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.narrow{max-width:760px}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.2vw,46px)}
+h3{font-size:24px}
+h2 em,h1 em{font-style:italic;font-weight:600;color:var(--bronze)}
+p{margin:0 0 1em}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--bronze);margin-bottom:16px}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--gold)}
+.lead{font-size:20px;color:var(--ink-2);max-width:720px}
+.pend{background:var(--pend-bg);border:1px dashed var(--pend-line);border-radius:6px;padding:0 6px;font-weight:700;font-size:.88em;color:#6b5200;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+section{padding:96px 0}
+.sec-head{margin-bottom:44px}
+.sec-head .lead{margin-top:16px}
+.alt{background:var(--paper-2)}
+
+/* botão: uma cor só na página inteira */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--btn);color:#fff;text-decoration:none;font-weight:800;font-size:18px;padding:18px 30px;border-radius:12px;box-shadow:0 6px 18px rgba(31,122,82,.28);transition:background .15s,transform .15s}
+.btn:hover{background:var(--btn-h);transform:translateY(-1px)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-sm{font-size:15px;padding:10px 18px;box-shadow:none}
+.cta-row{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.cta-row small{color:var(--ink-3);font-size:15px;max-width:420px;line-height:1.45}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* topo */
+.top{position:sticky;top:0;z-index:50;background:rgba(17,26,34,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--night-line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+.brand .mk{width:36px;height:36px;border-radius:9px;background:var(--gold);color:var(--night);display:grid;place-items:center;font-family:"Playfair Display",serif;font-style:italic;font-weight:700;font-size:22px}
+.brand b{font-family:var(--serif);font-size:17px;display:block;line-height:1.1}
+.brand span{font-size:12.5px;color:rgba(255,255,255,.6)}
+
+/* dobra */
+.hero{background:radial-gradient(1200px 600px at 85% 10%,rgba(200,168,75,.16),transparent 60%),var(--night);color:#fff;padding:72px 0 0;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:end}
+.hero .eyebrow{color:var(--gold-2)}
+.hero h1{font-size:clamp(36px,5.2vw,62px);line-height:1.06}
+.hero h1 em{color:var(--gold-2);display:block;margin-top:.12em}
+.hero .lead{color:rgba(255,255,255,.82);margin-top:26px;font-size:21px}
+.hero .lead b{color:#fff}
+.hero .cta-row small{color:rgba(255,255,255,.62)}
+.hero-photo{position:relative;align-self:end}
+.hero-photo img{border-radius:22px 22px 0 0;width:100%;max-height:600px;object-fit:cover;object-position:50% 20%}
+.hero-photo .tagname{position:absolute;left:18px;bottom:18px;background:rgba(17,26,34,.86);border:1px solid var(--night-line);color:#fff;border-radius:12px;padding:10px 14px;font-size:14px;line-height:1.35}
+.hero-photo .tagname b{display:block;font-family:var(--serif);font-size:17px}
+.hero-pad{padding-bottom:72px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);background:var(--night-2);border-top:1px solid var(--night-line)}
+.facts div{padding:26px 24px;border-right:1px solid var(--night-line);color:rgba(255,255,255,.72);font-size:15.5px;line-height:1.45}
+.facts div:last-child{border-right:0}
+.facts b{display:block;color:#fff;font-family:var(--serif);font-size:22px;margin-bottom:4px}
+.facts b i{color:var(--gold-2);font-style:normal}
+.cases{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14.5px;color:rgba(255,255,255,.6)}
+.cases a{color:#fff;text-decoration:none;border:1px solid var(--night-line);border-radius:999px;padding:6px 13px;font-size:14px}
+.cases a:hover{border-color:var(--gold)}
+
+/* dor */
+.pain{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.pain .c{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px;box-shadow:var(--shadow)}
+.pain .c .n{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:30px;line-height:1;margin-bottom:12px}
+.pain .c p{margin:0;font-size:17px;color:var(--ink-2)}
+.pain .c p b{color:var(--ink)}
+.after{margin-top:34px;font-size:20px;max-width:760px;color:var(--ink-2)}
+.after b{color:var(--ink)}
+
+/* mecanismo */
+.mech{background:var(--night);color:#fff}
+.mech h2 em{color:var(--gold-2)}
+.mech .lead{color:rgba(255,255,255,.78)}
+.flow{display:grid;grid-template-columns:1fr 70px 1fr 70px 1fr;align-items:stretch;margin:48px 0 40px}
+.flow .st{background:var(--night-2);border:1px solid var(--night-line);border-radius:var(--r);padding:26px 24px}
+.flow .st .k{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-2)}
+.flow .st h3{font-size:22px;margin:8px 0 10px}
+.flow .st p{margin:0;font-size:16.5px;color:rgba(255,255,255,.72)}
+.flow .gap{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--leak);font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;text-align:center}
+.flow .gap svg{width:34px;height:34px}
+.mech-close{display:grid;grid-template-columns:1fr 1fr;gap:32px;font-size:18.5px;color:rgba(255,255,255,.8)}
+.mech-close p b{color:#fff}
+.quote{border-left:3px solid var(--gold);padding-left:20px;font-family:var(--serif);font-style:italic;font-size:22px;line-height:1.4;color:#fff}
+
+/* passos */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;box-shadow:var(--shadow);position:relative}
+.step .tag{display:inline-block;font-size:12.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--btn);background:#E6F2EC;border-radius:999px;padding:4px 11px}
+.step .num{position:absolute;top:18px;right:22px;font-family:var(--serif);font-size:44px;line-height:1;color:#EAE4D4;font-weight:700}
+.step h3{font-size:22px;margin:16px 0 10px}
+.step p{font-size:16px;color:var(--ink-2);margin:0}
+.callout{margin-top:28px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:22px 26px;font-size:17.5px;color:var(--ink-2)}
+.callout b{color:var(--ink)}
+.two-cond{margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.two-cond div{display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;font-size:16.5px;color:var(--ink-2)}
+.ck{flex:none;width:24px;height:24px;border-radius:50%;background:var(--btn);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:800;margin-top:2px}
+
+/* 7 dias */
+.fit{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px 32px;box-shadow:var(--shadow);margin-bottom:40px}
+.fit h3{margin-bottom:6px}
+.fit ol{margin:18px 0 10px;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;counter-reset:f}
+.fit li{counter-increment:f;position:relative;padding-left:40px;font-size:16.5px;color:var(--ink-2)}
+.fit li::before{content:counter(f);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--gold);color:var(--bronze);display:grid;place-items:center;font-weight:800;font-size:14px}
+.fit li b{color:var(--ink)}
+.timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative;margin:10px 0 36px}
+.timeline::before{content:"";position:absolute;left:0;right:0;top:21px;height:2px;background:linear-gradient(90deg,var(--gold),var(--btn))}
+.tl{position:relative;padding:0 14px 0 0}
+.tl .dot{width:44px;height:44px;border-radius:50%;background:var(--paper);border:2px solid var(--gold);display:grid;place-items:center;font-weight:800;font-size:13px;color:var(--bronze);position:relative;z-index:1}
+.tl:last-child .dot{background:var(--btn);border-color:var(--btn);color:#fff}
+.tl .d{display:block;margin-top:14px;font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--bronze)}
+.tl h4{font-size:19px;margin:4px 0 8px}
+.tl p{font-size:15.5px;color:var(--ink-2);margin:0}
+.note{font-size:16px;color:var(--ink-3)}
+
+/* acordeões */
+details.acc{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-top:12px}
+details.acc>summary{list-style:none;cursor:pointer;padding:20px 24px;font-weight:700;font-size:18px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+details.acc>summary::-webkit-details-marker{display:none}
+details.acc>summary::after{content:"+";font-size:26px;font-weight:400;color:var(--bronze);line-height:1;flex:none}
+details.acc[open]>summary::after{content:"–"}
+details.acc>summary small{display:block;font-weight:400;font-size:15px;color:var(--ink-3);margin-top:2px}
+details.acc .in{padding:0 24px 22px;font-size:16.5px;color:var(--ink-2)}
+.list{list-style:none;margin:0;padding:0}
+.list li{position:relative;padding-left:30px;margin:0 0 11px}
+.list li::before{content:"";position:absolute;left:4px;top:.55em;width:9px;height:9px;border-radius:50%;background:var(--gold)}
+.list li b{color:var(--ink)}
+.list.no li::before{background:none;content:"×";color:var(--no);font-weight:800;top:-.05em;left:3px;width:auto;height:auto;font-size:20px}
+.list.yes li::before{background:none;content:"✓";color:var(--btn);font-weight:800;top:0;left:2px;width:auto;height:auto}
+.cols2{columns:2;column-gap:36px}
+.cols2 li{break-inside:avoid}
+
+/* garantia */
+.guar{background:var(--night);color:#fff;position:relative;overflow:hidden}
+.guar-grid{display:grid;grid-template-columns:240px 1fr;gap:56px;align-items:start}
+.seal{width:220px;height:220px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;position:relative;text-align:center}
+.seal::before{content:"";position:absolute;inset:12px;border-radius:50%;border:1px dashed rgba(226,198,119,.5)}
+.seal b{font-family:var(--serif);font-size:84px;line-height:.9;color:var(--gold-2);display:block}
+.seal span{font-size:14px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+.seal small{display:block;font-size:12px;color:rgba(255,255,255,.6);letter-spacing:.06em;margin-top:6px}
+.guar h2 em{color:var(--gold-2)}
+.guar p{color:rgba(255,255,255,.8)}
+.guar p b{color:#fff}
+.guar .box{background:var(--night-2);border:1px solid var(--night-line);border-radius:14px;padding:22px 24px;margin:22px 0}
+.guar .box h4{font-size:18px;margin-bottom:10px;color:var(--gold-2)}
+.guar .list li{color:rgba(255,255,255,.78);font-size:16.5px}
+.guar .strong{font-family:var(--serif);font-size:24px;line-height:1.35;color:#fff;margin-top:26px}
+.guar .pend{color:#6b5200}
+
+/* rotina */
+.routine{display:grid;grid-template-columns:1fr 1fr;gap:12px 40px}
+.routine li{font-size:17px;color:var(--ink-2)}
+
+/* preço */
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px 32px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.plan.feat{border:2px solid var(--gold);position:relative}
+.plan .who{min-height:100px;font-size:15.5px;color:var(--ink-3);background:var(--paper);border-radius:10px;padding:12px 14px;margin-bottom:22px}
+.plan .who b{color:var(--ink)}
+.plan h3{font-size:30px}
+.plan h3 small{display:block;font-family:var(--sans);font-size:15px;font-weight:600;color:var(--bronze);margin-top:6px;letter-spacing:.02em}
+.price{margin:24px 0 8px;display:grid;gap:14px}
+.price div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:1px solid var(--line);padding-bottom:12px;font-size:16px;color:var(--ink-3)}
+.price div b{font-family:var(--serif);font-size:28px;color:var(--ink);white-space:nowrap}
+.price div b small{font-family:var(--sans);font-size:15px;color:var(--ink-3);font-weight:600}
+.price div.verba{display:block;font-size:15.5px}
+.price div.verba strong{color:var(--ink)}
+.plan .inc{font-size:16px;color:var(--ink-2);margin:14px 0 26px;flex:1}
+.plan .btn{width:100%}
+.under-plans{margin-top:22px;text-align:center;font-size:16.5px;color:var(--ink-2)}
+.chooser{margin-top:56px;display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.chooser div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;font-size:15.5px;color:var(--ink-2)}
+.chooser div b{display:block;color:var(--ink);font-size:16px;margin-bottom:6px}
+.chooser div em{font-style:normal;font-weight:800;color:var(--btn)}
+.founder{margin-top:48px;background:linear-gradient(135deg,#FBF4DD,#F4E8C2);border:1px solid #E4D29C;border-radius:22px;padding:36px 38px;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+.founder h3{font-size:30px;margin-bottom:12px}
+.founder p{color:var(--ink-2);font-size:17px}
+.founder .deal{background:#fff;border-radius:16px;padding:22px 24px;box-shadow:var(--shadow)}
+.founder .deal div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+.founder .deal div:last-of-type{border-bottom:0}
+.founder .deal s{color:var(--ink-3)}
+.founder .deal b{font-family:var(--serif);font-size:24px}
+.founder .deal p{font-size:14.5px;margin:10px 0 0;color:var(--ink-3)}
+.why{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.why>div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px 28px}
+.why h4{font-size:21px;margin-bottom:10px}
+.why p{font-size:16.5px;color:var(--ink-2);margin:0 0 .7em}
+
+/* verba */
+.budget{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+.money{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:var(--shadow)}
+.money h4{font-size:15px;font-family:var(--sans);font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--bronze);margin-bottom:16px}
+.money .row{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:16.5px;color:var(--ink-2)}
+.money .row b{color:var(--ink);font-family:var(--serif);font-size:21px;white-space:nowrap}
+.money .tot{margin-top:16px;background:var(--paper);border-radius:12px;padding:16px 18px;font-size:16.5px}
+.money .tot b{color:var(--ink)}
+
+/* profissões */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tabs button{font:inherit;font-size:15.5px;font-weight:700;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:10px 18px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--night);color:#fff;border-color:var(--night)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:32px 34px;box-shadow:var(--shadow);scroll-margin-top:90px}
+.js .panel{display:none}.js .panel.on{display:block}
+.no-js .panel{margin-bottom:18px}
+.panel h3{font-size:28px;margin-bottom:6px}
+.panel .sub{color:var(--ink-3);margin-bottom:20px}
+.pr{display:grid;grid-template-columns:230px 1fr;gap:20px;padding:16px 0;border-top:1px solid var(--line);font-size:16.5px;color:var(--ink-2)}
+.pr>b{color:var(--ink);font-size:15px;letter-spacing:.02em}
+.pr.hi{background:#F3F8F5;margin:0 -34px;padding:16px 34px}
+.health{background:#fff;border:1px solid var(--line);border-left:4px solid var(--btn);border-radius:12px;padding:18px 22px;font-size:16.5px;color:var(--ink-2);margin-bottom:22px}
+.small-note{font-size:14.5px;color:var(--ink-3);margin-top:18px}
+
+/* sair / fora */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.split>div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px 30px 20px}
+.split h3{margin-bottom:18px;font-size:26px}
+.split .list li{font-size:16.5px;color:var(--ink-2)}
+
+/* para quem */
+.fitfor{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.fitfor>div{border-radius:22px;padding:30px}
+.fitfor .y{background:#EEF6F1;border:1px solid #CFE5D8}
+.fitfor .n{background:#F8EEEB;border:1px solid #EBD3CC}
+.fitfor h3{font-size:24px;margin-bottom:18px}
+.fitfor li{font-size:16.5px;color:var(--ink-2)}
+
+/* quem */
+.who-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.who-grid img{border-radius:22px;box-shadow:var(--shadow);width:100%;aspect-ratio:4/5;object-fit:cover}
+.who-grid .lead{font-size:19px}
+.fronts{margin:24px 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fronts div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:15.5px;color:var(--ink-2)}
+.fronts div b{display:block;color:var(--ink);font-size:16px}
+.ia{font-size:16px;color:var(--ink-3);border-top:1px solid var(--line);padding-top:16px}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:48px;align-items:start}
+.faq-grid h2{position:sticky;top:100px}
+
+/* fechamento */
+.close{background:var(--night);color:#fff;text-align:center}
+.close h2{max-width:820px;margin:0 auto}
+.close h2 em{color:var(--gold-2)}
+.close .lead{color:rgba(255,255,255,.8);margin:22px auto 0}
+.close .cta-row{justify-content:center}
+.close .cta-row small{color:rgba(255,255,255,.6)}
+.recap{margin:40px auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:900px}
+.recap span{border:1px solid var(--night-line);border-radius:999px;padding:8px 16px;font-size:15px;color:rgba(255,255,255,.82)}
+.ps{max-width:720px;margin:40px auto 0;font-size:17px;color:rgba(255,255,255,.72);text-align:left;border-top:1px solid var(--night-line);padding-top:24px}
+.ps b{color:var(--gold-2)}
+footer{background:#0B1117;color:rgba(255,255,255,.6);font-size:14.5px;padding:40px 0 110px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer a{color:#fff}
+footer .pend{color:#6b5200}
+
+/* barra fixa no celular */
+.mbar{display:none}
+
+@media(max-width:1020px){
+  .pain,.steps{grid-template-columns:1fr 1fr}
+  .chooser{grid-template-columns:1fr 1fr}
+  .timeline{grid-template-columns:1fr;gap:22px}
+  .timeline::before{left:21px;right:auto;top:0;bottom:0;width:2px;height:auto;background:linear-gradient(180deg,var(--gold),var(--btn))}
+  .tl{display:grid;grid-template-columns:44px 1fr;gap:0 18px;padding:0}
+  .tl .dot{grid-row:span 3}
+  .tl .d{margin-top:2px}
+}
+@media(max-width:860px){
+  body{font-size:17px}
+  section{padding:64px 0}
+  .wrap{padding:0 18px}
+  .hero{padding-top:40px}
+  .hero-grid{grid-template-columns:1fr;gap:0}
+  .hero-photo{display:none}
+  .hero-pad{padding-bottom:44px}
+  .hero .lead{font-size:18.5px}
+  .facts{grid-template-columns:1fr 1fr}
+  .facts div{padding:18px 16px;font-size:14.5px}
+  .facts div:nth-child(2){border-right:0}
+  .facts div:nth-child(-n+2){border-bottom:1px solid var(--night-line)}
+  .facts b{font-size:19px}
+  .flow{grid-template-columns:1fr;gap:0}
+  .flow .gap{flex-direction:row;padding:10px 0}
+  .flow .gap svg{transform:rotate(90deg);width:26px;height:26px}
+  .mech-close,.two-cond,.why,.budget,.split,.fitfor,.who-grid,.faq-grid,.plans,.founder,.guar-grid{grid-template-columns:1fr}
+  .guar-grid{gap:28px}
+  .seal{width:170px;height:170px;margin:0 auto}
+  .seal b{font-size:64px}
+  .fit{padding:24px 20px}
+  .fit ol{grid-template-columns:1fr}
+  .routine{grid-template-columns:1fr}
+  .cols2{columns:1}
+  .plan{padding:26px 22px}.plan .who{min-height:0}
+  .founder{padding:26px 22px;gap:22px}
+  .panel{padding:24px 20px}
+  .pr{grid-template-columns:1fr;gap:4px}
+  .pr.hi{margin:0 -20px;padding:16px 20px}
+  .faq-grid h2{position:static}
+  .fronts{grid-template-columns:1fr}
+  .who-grid img{max-width:360px}
+  .btn{width:100%}
+  .top .btn-sm{width:auto}
+  .brand span{display:none}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(17,26,34,.96);border-top:1px solid var(--night-line);transform:translateY(110%);transition:transform .25s}
+  .mbar.show{transform:none}
+  .mbar .btn{padding:14px 18px;font-size:16.5px}
+}
+@media(max-width:520px){
+  .pain,.steps,.chooser{grid-template-columns:1fr}
+  .hero h1{font-size:34px}
+  h2{font-size:30px}
+}
+</style>
+</head>
+<body class="no-js">
+<script>document.body.classList.replace('no-js','js')</script>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Copywriter Estrategista, início">
+      <span class="mk" aria-hidden="true">C</span>
+      <span><b>Copywriter Estrategista</b><span>Rafael Miranda · marketing para negócio local de serviço</span></span>
+    </a>
+    <a class="btn btn-sm" href="https://wa.me/5548988508064?text=Ol%C3%A1%2C%20Rafael.%20Vim%20pela%20p%C3%A1gina%20e%20quero%20saber%20se%20o%20meu%20caso%20encaixa." target="_blank" rel="noopener">WhatsApp<span class="sr"> (abre em nova aba)</span></a>
+  </div>
+</header>
+
+<main id="inicio">
+
+<!-- DOBRA -->
+<section class="hero" style="padding-bottom:0">
+  <div class="wrap hero-grid">
+    <div class="hero-pad">
+      <span class="eyebrow">Para consultório, clínica, escritório e negócio de serviço</span>
+      <h1>Você pagou marketing. Chegou gente mandando “oi” no WhatsApp. <em>E a agenda continuou a mesma.</em></h1>
+      <p class="lead">O dinheiro raramente se perde no anúncio. Ele se perde <b>entre o “oi” e o horário marcado</b>, num trecho que ninguém assume. Em 7 dias, eu monto o caminho inteiro, da busca no Google até a agenda, e treino quem responde o seu WhatsApp.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://wa.me/5548988508064?text=Ol%C3%A1%2C%20Rafael.%20Vim%20pela%20p%C3%A1gina%20e%20quero%20saber%20se%20o%20meu%20caso%20encaixa." target="_blank" rel="noopener" id="cta-topo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>Ver se o meu caso encaixa<span class="sr"> (abre o WhatsApp em nova aba)</span></a>
+        <small>Você fala direto comigo. Eu pergunto a sua profissão, a sua cidade e quem responde o seu WhatsApp, e digo se encaixa. Resposta em até <span class="pend">[A PREENCHER: prazo]</span>.</small>
+      </div>
+      <div class="cases">Veja como fica para:
+        <a href="#p-odonto" data-tab="p-odonto">Dentista</a><a href="#p-psi" data-tab="p-psi">Psicólogo e terapeuta</a><a href="#p-adv" data-tab="p-adv">Advogado</a><a href="#p-med" data-tab="p-med">Médico</a><a href="#p-outros" data-tab="p-outros">Outros serviços</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="img/rafael-calcada.webp" alt="Rafael Miranda, de colete escuro e camiseta branca, caminhando na calçada com um notebook na mão" width="880" height="1100">
+      <div class="tagname"><b>Rafael Miranda</b>faz pessoalmente cada implantação</div>
+    </div>
+  </div>
+  <div class="facts">
+    <div><b><i>7</i> dias</b>para a estrutura ficar pronta, ou a implantação volta para você</div>
+    <div><b>No seu nome</b>contas de anúncio, Perfil no Google, domínio e número de WhatsApp</div>
+    <div><b>Sem multa</b>mensalidade mês a mês, sem fidelidade</div>
+    <div><b>Preço aberto</b>a partir de R$ 1.500 de implantação + R$ 1.200 por mês, verba à parte</div>
+  </div>
+</section>
+
+<!-- DOR -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Talvez você já tenha passado por isso</span>
+      <h2>Você pagou. E no fim <em>ninguém soube dizer</em> onde o dinheiro foi parar.</h2>
+    </div>
+    <div class="pain">
+      <div class="c"><div class="n">1.</div><p><b>Pagou adiantado por contatos.</b> Chegou cadastro que não atende, número errado ou gente procurando outra coisa.</p></div>
+      <div class="c"><div class="n">2.</div><p><b>Chegou gente no WhatsApp.</b> Mandou “oi”, você respondeu, e a pessoa nunca mais apareceu.</p></div>
+      <div class="c"><div class="n">3.</div><p><b>O relatório falava de cliques,</b> alcance e seguidores. Quantos viraram horário marcado, ninguém sabia.</p></div>
+      <div class="c"><div class="n">4.</div><p><b>Na hora de sair, veio multa,</b> parcela ou canseira. E a campanha continuou rodando no seu cartão.</p></div>
+    </div>
+    <p class="after">Quem passa por isso costuma concluir que <b>marketing não funciona para o seu ramo</b>. Antes de concluir, vale olhar onde o caminho quebrou.</p>
+  </div>
+</section>
+
+<!-- MECANISMO -->
+<section class="mech">
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--gold-2)">Onde o caminho quebra</span>
+    <h2>O nome disso é <em>contato sem dono.</em></h2>
+    <p class="lead" style="margin-top:16px">Um cuida do anúncio, outro fez o site, quem atende faz o que pode. Cada um olha o seu pedaço, e o caminho inteiro fica sem ninguém.</p>
+    <div class="flow" aria-label="Anúncio, WhatsApp e agenda, com o contato se perdendo entre cada trecho">
+      <div class="st"><span class="k">Anúncio</span><h3>“Já chamou, meu trabalho acabou.”</h3><p>Quem cuida do anúncio considera o trabalho feito quando a pessoa chama.</p></div>
+      <div class="gap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 12h12M12 6l6 6-6 6"/></svg>contato<br>se perde</div>
+      <div class="st"><span class="k">WhatsApp</span><h3>“Oi, tudo bem? Como posso ajudar?”</h3><p>Quem responde não foi preparado para aquela conversa.</p></div>
+      <div class="gap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 12h12M12 6l6 6-6 6"/></svg>contato<br>se perde</div>
+      <div class="st"><span class="k">Agenda</span><h3>“Quantos marcaram? Ninguém sabe.”</h3><p>E ninguém conta quantas conversas viraram horário marcado.</p></div>
+    </div>
+    <div class="mech-close">
+      <p>O dinheiro some nesse meio, e cada lado aponta para o outro. <b>Eu não vou te dizer que o problema é a sua recepção.</b> O atendimento é um trecho do caminho. Por isso ele entra no meu trabalho, junto com o anúncio e a contagem até a agenda.</p>
+      <p class="quote">Um caminho só, com dono em cada trecho: da busca no Google até o horário marcado.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MÉTODO -->
+<section id="metodo">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Da Busca à Agenda</span>
+      <h2>O caminho inteiro, <em>com dono em cada trecho</em></h2>
+      <p class="lead">Para você saber onde está pisando, aqui está o que eu faço, passo a passo.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="num">1</span><span class="tag">Busca</span><h3>Ser encontrado por quem já procura</h3><p>O seu Perfil no Google (o antigo Google Meu Negócio) e um anúncio na busca da sua cidade, com as palavras de quem quer o seu serviço. E uma lista de palavras bloqueadas para quem não vai virar cliente: grátis, curso, vaga, emprego, conforme a sua profissão. Instagram e Facebook entram como complemento, onde a regra da sua profissão deixa.</p></div>
+      <div class="step"><span class="num">2</span><span class="tag">Página</span><h3>Filtrar antes do contato</h3><p>Uma página que diz o que você faz, para quem, onde, como é o primeiro atendimento e quem atende, com a identificação que o seu conselho exige. Quem chama no WhatsApp já sabe do que se trata. Se a sua profissão não pode anunciar preço, o filtro é por serviço, região, modalidade e convênio.</p></div>
+      <div class="step"><span class="num">3</span><span class="tag">WhatsApp</span><h3>Atender com roteiro, com a sua equipe</h3><p>Um roteiro escrito para a sua profissão: a primeira resposta, as perguntas que levam a conversa adiante, o que dizer quando perguntam o valor e o retorno para quem sumiu. Respostas rápidas e etiquetas no seu aparelho, e 60 minutos de treino com quem atende. Sem IA respondendo e sem atendente de fora.</p></div>
+      <div class="step"><span class="num">4</span><span class="tag">Agenda</span><h3>Contar até a agenda</h3><p>A sua equipe marca cada conversa: novo, agendado, compareceu. No fim do mês, o relatório mostra quantas conversas viraram horário marcado e quanto custou cada um. Os anúncios do mês seguinte são ajustados pelo que virou agenda, não pelo que virou clique.</p></div>
+    </div>
+    <div class="callout"><b>Por que os passos 3 e 4 fazem diferença:</b> sem roteiro, o contato que custou caro morre no “oi”. Sem contagem até a agenda, ninguém sabe se o problema está no anúncio ou no atendimento, e quem cuida dos anúncios passa a buscar o que é fácil de medir: clique e contato. É justamente o que traz curioso.<br><br>A contagem depende de a sua equipe marcar as etiquetas, por isso ela entra no treino. O relatório recebe números, nunca nomes nem conversas: o que é dito no seu WhatsApp fica no seu aparelho.</div>
+    <div class="two-cond">
+      <div><span class="ck">✓</span><span>As contas de anúncio do Google e da Meta, o Perfil no Google, o domínio e o número de WhatsApp ficam <b>no seu nome desde o primeiro dia</b>.</span></div>
+      <div><span class="ck">✓</span><span>Cada peça passa pela <b>regra da sua profissão</b> e só vai ao ar depois da sua aprovação.</span></div>
+    </div>
+    <div class="cta-row"><a class="btn" href="https://wa.me/5548988508064?text=Ol%C3%A1%2C%20Rafael.%20Vim%20pela%20p%C3%A1gina%20e%20quero%20saber%20se%20o%20meu%20caso%20encaixa." target="_blank" rel="noopener">Ver se o meu caso encaixa<span class="sr"> (abre o WhatsApp em nova aba)</span></a></div>
+  </div>
+</section>
+
+<!-- 7 DIAS -->
+<section class="alt" id="implantacao">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Implantação</span>
+      <h2>O que fica pronto <em>em 7 dias</em></h2>
+      <p class="lead">O prazo começa na reunião de início, sempre numa segunda-feira, com o material de entrada completo. Faço uma implantação por semana, então o Dia 7 cai na segunda-feira seguinte.</p>
+    </div>
+
+    <div class="fit">
+      <h3>Antes de tudo: a conversa de encaixe</h3>
+      <p class="note" style="margin:0">Antes de você pagar qualquer coisa, eu confiro cinco pontos e digo se o seu caso não encaixa.</p>
+      <ol>
+        <li><b>A sua profissão e o seu conselho.</b> Se for um conselho que eu ainda não estudei, leio o código antes de fechar.</li>
+        <li><b>Onde você atende.</b> O Google só aceita Perfil de quem tem local para receber clientes ou atende no endereço deles. Quem atende só online fica com página, busca e roteiro.</li>
+        <li><b>Quem responde o seu WhatsApp,</b> e se essa pessoa tem 60 minutos para o treino.</li>
+        <li><b>A verba mínima de anúncio</b> para a sua cidade e o seu serviço.</li>
+        <li><b>Se você consegue aprovar as peças</b> em até 24 horas.</li>
+      </ol>
+      <p class="note" style="margin:0">Se algum desses pontos não fechar, eu digo antes. Prefiro não começar um trabalho que não vai ficar pronto no prazo.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="tl"><span class="dot">D0</span><span class="d">Segunda-feira</span><h4>Reunião de início</h4><p>Até 90 minutos, por vídeo. Olho o que você já tem ou já pagou: perfil, página, contas e campanhas antigas. Assinamos a lista de entregas, que é a mesma da garantia.</p></div>
+      <div class="tl"><span class="dot">D1–3</span><span class="d">Dias 1 a 3</span><h4>Montagem</h4><p>Perfil no Google criado ou corrigido, com a verificação pedida. Página escrita e montada. Contas de anúncio no seu nome. Palavras, palavras bloqueadas e anúncios da busca. No Completo, anúncios do Instagram e do Facebook com as suas fotos. Rascunho do roteiro.</p></div>
+      <div class="tl"><span class="dot">D4</span><span class="d">Dia 4</span><h4>A sua aprovação</h4><p>Tudo vai para você, com a revisão pela regra da sua profissão anotada peça por peça. Você responde em até 24 horas.</p></div>
+      <div class="tl"><span class="dot">D5–6</span><span class="d">Dias 5 e 6</span><h4>Ajustes e medição</h4><p>Os ajustes que você pediu. Medição instalada e testada: clique no botão do WhatsApp e ligação. Campanhas enviadas para análise do Google e da Meta.</p></div>
+      <div class="tl"><span class="dot">D7</span><span class="d">Dia 7</span><h4>Treino e entrega</h4><p>60 minutos de treino com quem atende. Respostas rápidas e etiquetas no seu aparelho. Mapa das Chaves entregue. Conferimos a lista juntos.</p></div>
+    </div>
+
+    <details class="acc">
+      <summary><span>A lista de entregas<small>É ela que vale para a garantia</small></span></summary>
+      <div class="in"><ul class="list">
+        <li><b>Perfil no Google</b> criado ou corrigido, no seu nome, com a verificação pedida. Não se aplica a quem atende só online.</li>
+        <li><b>Página única,</b> montada na minha plataforma e publicada no seu domínio, com a identificação do seu conselho, botão de WhatsApp e aviso de privacidade. Enquanto você for meu cliente, não há custo de plataforma para você.</li>
+        <li><b>Medição instalada e testada:</b> clique no WhatsApp e ligação contam como contato.</li>
+        <li><b>Conta do Google Ads no seu nome,</b> paga com o seu cartão, com a campanha de busca local montada e enviada para análise. Você é o dono; eu entro como administrador.</li>
+        <li><b>Só no Completo:</b> conta de anúncios da Meta no seu nome, com a campanha montada e enviada para análise e até <span class="pend">[A PREENCHER: 4]</span> anúncios.</li>
+        <li><b>Cada peça revisada</b> pela regra da sua profissão e aprovada por você por escrito. Uma mensagem serve.</li>
+        <li><b>Roteiro de atendimento</b> no WhatsApp Business do seu número, com respostas rápidas e etiquetas configuradas.</li>
+        <li><b>Treino de 60 minutos</b> feito com quem atende.</li>
+        <li><b>Mapa das Chaves:</b> um documento com cada conta que está no seu nome (Google Ads, Meta, Perfil no Google, domínio e WhatsApp), quem tem acesso a ela e o passo a passo para tirar o meu acesso. Ele também diz onde a página está hospedada (na minha plataforma) e registra que, se você sair, eu transfiro a página para uma conta sua. Na saída, o mapa é atualizado.</li>
+      </ul></div>
+    </details>
+    <details class="acc">
+      <summary><span>O que eu preciso de você<small>O material de entrada, que destrava o prazo</small></span></summary>
+      <div class="in"><ul class="list">
+        <li>Nome, número no conselho e, se for clínica, o responsável técnico e a inscrição dele. Especialidades registradas.</li>
+        <li>Endereço onde atende, ou a região que atende, e os horários.</li>
+        <li>Conta Google da empresa, acesso de administrador ao Facebook e ao Instagram, e o cartão para a verba.</li>
+        <li>WhatsApp Business no número da empresa, com o aparelho em mãos na hora da configuração.</li>
+        <li>Domínio no seu nome, ou autorização para registrar no seu CPF ou CNPJ.</li>
+        <li>Fotos reais do local e da equipe, e a logomarca. Sem foto, eu uso o que houver. Foto de banco de imagens não aparece como se fosse do seu local.</li>
+        <li>O que você quer anunciar e o que não quer.</li>
+        <li>O nome de quem atende o WhatsApp e 60 minutos para o treino.</li>
+      </ul></div>
+    </details>
+    <details class="acc">
+      <summary><span>O que depende do Google e da Meta<small>E por que eu não prometo o que não controlo</small></span></summary>
+      <div class="in"><p>Os anúncios passam pela análise das plataformas antes de aparecer. No Google, a maioria é analisada em até um dia útil, segundo a Central de Ajuda do Google Ads. A verificação do Perfil é feita pelo Google e pode levar até 5 dias úteis; por carta, a maioria dos códigos chega em até 14 dias.</p><p style="margin:0">Por isso a lista diz “enviada para análise” e “verificação pedida”. Essa parte não depende de mim.</p></div>
+    </details>
+    <details class="acc">
+      <summary><span>Junto com a implantação: revisão do atendimento no 30º dia<small>45 minutos com quem atende, no fim do primeiro mês</small></span></summary>
+      <div class="in"><p style="margin:0">Para ajustar o roteiro com as dúvidas que apareceram de verdade. As conversas não saem do seu aparelho: a sua equipe conta as situações, e eu não recebo captura de tela de paciente ou cliente.</p></div>
+    </details>
+  </div>
+</section>
+
+<!-- GARANTIA -->
+<section class="guar" id="garantia">
+  <div class="wrap guar-grid">
+    <div class="seal" aria-hidden="true"><div><b>7</b><span>dias</span><small>ou a implantação volta</small></div></div>
+    <div>
+      <span class="eyebrow" style="color:var(--gold-2)">Garantia de execução</span>
+      <h2>Pronto em 7 dias, <em>ou a implantação volta para você.</em></h2>
+      <p style="margin-top:22px"><b>Na implantação:</b> se no 7º dia a lista de entregas não estiver completa, eu devolvo 100% do que você pagou pela implantação. O que já estiver pronto fica com você: as contas de anúncio, o Perfil, o domínio e o número já estão no seu nome, e a página eu transfiro para uma conta sua.</p>
+      <p><b>Na mensalidade:</b> o mês em que a rotina combinada não for cumprida (revisão toda semana, relatório até o dia <span class="pend">[A PREENCHER: 10]</span>, reunião do mês) não é cobrado.</p>
+      <div class="box">
+        <h4>O que não conta no prazo, e por quê</h4>
+        <ul class="list">
+          <li>O tempo de análise e de verificação do Google e da Meta. Não depende de mim.</li>
+          <li>Os dias em que a aprovação passou de 24 horas, o material de entrada ficou incompleto ou o treino foi remarcado. O prazo para e volta a contar depois.</li>
+          <li>Bloqueio de conta por histórico anterior ao serviço, como uma conta que já estava suspensa.</li>
+        </ul>
+        <p style="margin:12px 0 0;font-size:16px">Como a devolução é feita: <span class="pend">[A PREENCHER]</span></p>
+      </div>
+      <p>Não é garantia de resultado. É garantia de execução. Ninguém controla quantas pessoas vão marcar: depende da sua cidade, do seu serviço, da verba e do atendimento. <b>Eu garanto o que depende de mim.</b></p>
+      <p class="strong">No pior caso, você paga a implantação, um mês e a verba que já rodou. E sai com tudo no seu nome.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ROTINA -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Depois da implantação</span>
+      <h2>A rotina de <em>todo mês</em></h2>
+      <p class="lead">A primeira mensalidade começa quando a primeira campanha é aprovada e entra no ar, não no 7º dia. Você não paga a gestão enquanto a plataforma analisa.</p>
+    </div>
+    <p class="note">Nos dois níveis (no Essencial, sem a parte do Instagram e do Facebook):</p>
+    <ul class="list routine">
+      <li><b>Toda semana, eu mesmo reviso as suas campanhas:</b> as pesquisas que mostraram o seu anúncio, novas palavras para bloquear, orçamento e anúncios reprovados.</li>
+      <li><b>Ajusto palavras e anúncios</b> pelo que virou horário marcado.</li>
+      <li><b>Reviso o seu Perfil no Google:</b> dados, horários, fotos novas que você mandar, perguntas e respostas.</li>
+      <li><b>No Completo,</b> até <span class="pend">[A PREENCHER: 2]</span> anúncios novos por mês para o Instagram e o Facebook.</li>
+      <li><b>Ajusto o texto da página e do roteiro</b> quando os números pedirem. Página nova é orçamento à parte.</li>
+      <li><b>Toda peça nova</b> passa pela regra da sua profissão e pela sua aprovação.</li>
+      <li><b>Relatório em linguagem simples</b> até o dia <span class="pend">[A PREENCHER: 10]</span>: quanto foi gasto, cliques, conversas iniciadas, horários marcados (pela contagem da sua equipe), quanto custou cada conversa e cada horário marcado, o que mudou e o que vou testar.</li>
+      <li><b>Reunião de 30 minutos</b> por vídeo.</li>
+      <li><b>Suporte pelo WhatsApp</b> em dias úteis, com resposta em até <span class="pend">[A PREENCHER: prazo]</span>.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- PREÇO -->
+<section class="alt" id="preco">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Quanto custa</span>
+      <h2>Dois níveis, <em>as mesmas condições</em></h2>
+      <p class="lead">A única diferença entre eles é o Instagram e o Facebook.</p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <div class="who"><b>Para quem:</b> atende só online, é advogado ou vai começar com verba de R$ 1.000 a R$ 1.500 por mês</div>
+        <h3>Essencial<small>Só Google</small></h3>
+        <div class="price">
+          <div>Implantação <b>R$ 1.500 <small>uma vez</small></b></div>
+          <div>Mensalidade <b>R$ 1.200 <small>por mês</small></b></div>
+          <div class="verba"><strong>Verba de anúncio:</strong> a partir de R$ 1.000 por mês, paga por você direto ao Google</div>
+        </div>
+        <p class="inc"><b>O que entra:</b> Perfil no Google (se você tem local de atendimento), página no seu domínio (na minha plataforma, sem custo de plataforma para você), anúncio na busca do Google, medição, roteiro de WhatsApp com treino, Mapa das Chaves e a rotina mensal.</p>
+        <a class="btn" href="https://wa.me/5548988508064?text=Ol%C3%A1%2C%20Rafael.%20Vim%20pela%20p%C3%A1gina%20e%20quero%20saber%20se%20o%20meu%20caso%20encaixa." target="_blank" rel="noopener">Ver se o meu caso encaixa<span class="sr"> (abre o WhatsApp em nova aba)</span></a>
+      </div>
+      <div class="plan feat">
+        <div class="who"><b>Para quem:</b> tem consultório, clínica ou loja com fotos reais do local, pode anunciar no Instagram e no Facebook pela regra da sua profissão e tem verba a partir de R$ 1.500 por mês</div>
+        <h3>Completo<small>Google + Instagram e Facebook</small></h3>
+        <div class="price">
+          <div>Implantação <b>R$ 2.500 <small>uma vez</small></b></div>
+          <div>Mensalidade <b>R$ 1.800 <small>por mês</small></b></div>
+          <div class="verba"><strong>Verba de anúncio:</strong> a partir de R$ 1.500 por mês (R$ 1.000 no Google e R$ 500 na Meta), paga por você direto às plataformas</div>
+        </div>
+        <p class="inc"><b>O que entra:</b> tudo do Essencial, mais a conta de anúncios da Meta no seu nome, até <span class="pend">[A PREENCHER: 4]</span> anúncios na implantação e até <span class="pend">[A PREENCHER: 2]</span> novos por mês.</p>
+        <a class="btn" href="https://wa.me/5548988508064?text=Ol%C3%A1%2C%20Rafael.%20Vim%20pela%20p%C3%A1gina%20e%20quero%20saber%20se%20o%20meu%20caso%20encaixa." target="_blank" rel="noopener">Ver se o meu caso encaixa<span class="sr"> (abre o WhatsApp em nova aba)</span></a>
+      </div>
+    </div>
+    <p class="under-plans"><b>Nos dois níveis:</b> sem fidelidade e sem multa, mensalidade pré-paga mês a mês, garantia de execução na implantação e no mês.<br>Formas de pagamento: <span class="pend">[A PREENCHER]</span></p>
+
+    <h3 style="margin-top:56px">Qual é o meu caso?</h3>
+    <div class="chooser" style="margin-top:18px">
+      <div><b>Atendo só online</b><em>Essencial.</em> Sem endereço de atendimento, não há Perfil no Google, e a busca é onde você aparece.</div>
+      <div><b>Sou advogado</b><em>Essencial.</em> A OAB não permite oferecer serviço no Instagram e no Facebook.</div>
+      <div><b>Verba entre R$ 1.000 e R$ 1.500</b><em>Essencial.</em> Verba pequena dividida em duas plataformas rende pouco nas duas; a busca vem primeiro.</div>
+      <div><b>Local, fotos reais e verba a partir de R$ 1.500</b><em>Completo.</em></div>
+      <div><b>Ainda em dúvida</b>A gente decide na primeira conversa.</div>
+    </div>
+
+    <div class="founder">
+      <div>
+        <span class="eyebrow">Condição para os 5 primeiros clientes</span>
+        <h3>Seja um dos primeiros casos desta página</h3>
+        <p>Este serviço, no formato desta página, é novo. Preciso de casos para mostrar, e não vou inventar nenhum. Por isso, os 5 primeiros clientes pagam a implantação com 40% de desconto.</p>
+        <p style="margin:0">Em troca, você autoriza que eu descreva o seu trabalho aqui como caso sem nome (tipo de negócio, estado e o que foi feito, sem números) e conversa comigo por 20 minutos no 90º dia.</p>
+      </div>
+      <div class="deal">
+        <div><span>Essencial</span><span><s>R$ 1.500</s> <b>R$ 900</b></span></div>
+        <div><span>Completo</span><span><s>R$ 2.500</s> <b>R$ 1.500</b></span></div>
+        <p>A mensalidade é a cheia: R$ 1.200 no Essencial e R$ 1.800 no Completo.<br>Vagas restantes: <span class="pend">[A PREENCHER: número, atualizado à mão]</span>. Quando acabarem, esta condição sai da página.</p>
+      </div>
+    </div>
+
+    <div class="why">
+      <div><h4>Por que este preço</h4><p>A implantação é paga na frente porque o trabalho é feito na frente, em 7 dias, e é ela que tem garantia de prazo. A mensalidade paga uma rotina com data marcada, não horas soltas: revisão toda semana, relatório e reunião.</p><p style="margin:0">Custa mais que um pacote só de Perfil no Google ou só de posts porque inclui anúncio, roteiro para a sua equipe e a contagem até a agenda.</p></div>
+      <div><h4>Agenda de implantação</h4><p>Eu faço pessoalmente cada implantação e cada revisão semanal. Por isso começo uma implantação por semana, sempre na segunda-feira, e atendo no máximo 10 clientes na mensalidade ao mesmo tempo. Com os 10 lugares ocupados, a próxima data só abre quando um lugar vagar.</p><p style="margin:0"><b>Próxima data de início:</b> <span class="pend">[A PREENCHER: segunda-feira, atualizada à mão]</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- VERBA -->
+<section>
+  <div class="wrap budget">
+    <div>
+      <span class="eyebrow">Verba de anúncio</span>
+      <h2>O dinheiro do anúncio vai do seu cartão <em>direto para o Google e a Meta</em></h2>
+      <p class="lead" style="margin-top:18px">A verba não passa por mim. Você paga direto às plataformas, no seu cartão e nas suas contas. Assim você acompanha o gasto na própria conta, e nada fica preso comigo.</p>
+      <p class="note">Esse número é piso, não regra. Em cidade grande e em serviço muito disputado, o mínimo sobe. Antes de você pagar qualquer coisa, eu estimo a verba da sua cidade e do seu serviço no Planejador de Palavras-chave do Google e digo o número na conversa de encaixe.</p>
+      <p class="note" style="margin:0">Não prometo custo por clique, por contato ou por consulta marcada. O que eu faço é começar pela busca, onde a pessoa já está procurando, e bloquear as pesquisas de quem não vai virar cliente.</p>
+    </div>
+    <div class="money">
+      <h4>Mínimo que eu recomendo</h4>
+      <div class="row"><span>Essencial<br><small>no Google, cerca de R$ 33 por dia</small></span><b>R$ 1.000/mês</b></div>
+      <div class="row"><span>Completo<br><small>R$ 1.000 no Google e R$ 500 na Meta</small></span><b>R$ 1.500/mês</b></div>
+      <div class="tot">Somando a mensalidade, o mês fica <b>a partir de R$ 2.200 no Essencial</b> e <b>a partir de R$ 3.300 no Completo</b>.</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROFISSÕES -->
+<section class="alt" id="profissoes">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Como fica para a sua profissão</span>
+      <h2>O mesmo caminho, <em>com a regra de cada conselho</em></h2>
+      <p class="lead">A estrutura é a mesma para todos. O que muda é o que o seu conselho deixa anunciar, como é a página e o que o roteiro pode dizer.</p>
+    </div>
+    <div class="health"><b>Vale para todo negócio de saúde:</b> no Google, quem anuncia serviço de saúde não pode mostrar anúncio para quem já visitou a página nem usar lista de clientes. Por isso, em saúde, a estrutura no Google é busca e Perfil. E nenhum formulário pergunta sintoma: dado de saúde é dado sensível pela LGPD.</div>
+    <div class="tabs" role="tablist" aria-label="Profissões">
+      <button role="tab" aria-selected="true" aria-controls="p-odonto" data-tab="p-odonto">Consultório odontológico</button>
+      <button role="tab" aria-selected="false" aria-controls="p-psi" data-tab="p-psi">Psicólogo e terapeuta</button>
+      <button role="tab" aria-selected="false" aria-controls="p-adv" data-tab="p-adv">Escritório de advocacia</button>
+      <button role="tab" aria-selected="false" aria-controls="p-med" data-tab="p-med">Médico</button>
+      <button role="tab" aria-selected="false" aria-controls="p-outros" data-tab="p-outros">Outros negócios de serviço</button>
+    </div>
+
+    <div class="panel on" id="p-odonto" role="tabpanel">
+      <h3>Consultório odontológico</h3>
+      <div class="pr"><b>Nível indicado</b><span>Essencial ou Completo</span></div>
+      <div class="pr"><b>O que você provavelmente já tentou</b><span>Uma agência de odontologia ou um pacote de contatos, às vezes pago adiantado, com promessa de retorno. Chegou cadastro que não atendia, ou gente que só queria saber o preço. Talvez tenha passado o atendimento para uma central de fora, e os agendamentos caíram.</span></div>
+      <div class="pr hi"><b>Como a estrutura fica</b><span>Perfil no Google e anúncio na busca da sua cidade, com os tratamentos que você quer atender. Página com o seu nome, o número no CRO e, em clínica, o responsável técnico. No Completo, anúncios no Instagram e no Facebook com fotos reais do consultório. Roteiro para a sua recepção: a primeira resposta, o retorno para quem sumiu e o que dizer quando o paciente pergunta o valor, na conversa e nunca no anúncio. Se o seu CRO orientar diferente, o roteiro segue o CRO.</span></div>
+      <div class="pr"><b>O que o CFO permite e o que não permite</b><span>Pode anunciar no Google e nas redes. Toda peça leva o seu nome, o número de inscrição e o nome da profissão; clínica informa também o responsável técnico e a inscrição dele. Especialidade, só se registrada. Não pode: preço, forma de pagamento, desconto, avaliação gratuita, a palavra “popular”. Antes e depois fica fora da entrega: as normas do CFO tratam do assunto de jeitos diferentes, e na dúvida o caminho é consultar o seu CRO. (Código de Ética Odontológica e Resolução CFO-196/2019.)</span></div>
+      <div class="pr"><b>O que é medido</b><span>Consulta marcada, contada pela sua recepção.</span></div>
+    </div>
+
+    <div class="panel" id="p-psi" role="tabpanel">
+      <h3>Psicólogo e terapeuta</h3>
+      <div class="pr"><b>Nível indicado</b><span>Essencial, na maioria dos casos</span></div>
+      <div class="pr"><b>O que você provavelmente já tentou</b><span>Pagou plataforma em plano anual e quase não teve procura. Postou por anos no Instagram. Talvez tenha testado o Google Ads sozinho e achado o clique caro. Quase tudo o que chega vem por indicação.</span></div>
+      <div class="pr hi"><b>Como a estrutura fica</b><span>Começa pela busca do Google, onde a pessoa já está procurando terapia, e não depende de você postar. Página informativa: a sua abordagem, se atende presencial ou online, a região e como é o primeiro atendimento. Perfil no Google só se você tem consultório físico; quem atende só online fica com página, busca e roteiro. O roteiro serve para quem responde o WhatsApp, que muitas vezes é você mesmo, e inclui como informar o valor em particular, antes do atendimento.</span></div>
+      <div class="pr"><b>O que o CFP permite e o que não permite</b><span>Pode anunciar no Google e nas redes, com texto informativo. Toda peça leva nome completo, a palavra psicólogo ou psicóloga, a sigla do CRP e o número de inscrição. Não pode: preço como propaganda, primeira sessão grátis, pacote, desconto, preço social, previsão de resultado ou chamada que induza a pessoa a procurar você. Depoimento de paciente não é recomendado e fica fora. (Código de Ética Profissional do Psicólogo; cartilha de publicidade do CRP-MG, abril de 2026.)</span></div>
+      <div class="pr"><b>Terapeuta sem conselho (holístico, integrativo)</b><span>Pode anunciar e mostrar preço, com informação clara. Não pode prometer cura nem dar diagnóstico a quem lê, e no Instagram e no Facebook o anúncio não afirma a condição de saúde de quem vê. Se você é psicólogo e também terapeuta holístico, os perfis ficam separados. Se a sua terapia tem conselho próprio (fisioterapia, nutrição, terapia ocupacional), eu leio o código dele antes de fechar.</span></div>
+      <div class="pr"><b>Faça a conta antes</b><span>Com o Essencial e a verba mínima, o mês fica a partir de R$ 2.200. Compare com o que um paciente novo representa para você por mês. Se a conta não fechar hoje, eu digo isso na primeira conversa.</span></div>
+      <div class="pr"><b>O que é medido</b><span>Primeira sessão marcada, contada por você ou por quem responde o WhatsApp. O relatório recebe só números, nunca nomes: o sigilo continua com você.</span></div>
+    </div>
+
+    <div class="panel" id="p-adv" role="tabpanel">
+      <h3>Escritório de advocacia</h3>
+      <div class="pr"><b>Nível indicado</b><span>Essencial</span></div>
+      <div class="pr"><b>O que você provavelmente já tentou</b><span>Impulsionou publicações com pouco dinheiro. Talvez tenha contratado assessoria de marketing jurídico com plano anual. Atende muita gente que não segue adiante.</span></div>
+      <div class="pr hi"><b>Como a estrutura fica</b><span>Anúncio só na busca do Google, que aparece para quem pesquisou o assunto. Perfil no Google como presença informativa, sem campanha para pedir avaliações. Página informativa: áreas de atuação, onde atende e como é a primeira consulta, sem honorários, sem casos e sem resultados. Roteiro de WhatsApp para atendimento pessoal, sem preço e sem responder consulta jurídica de quem ainda não é cliente; honorários são tratados na consulta. No Instagram e no Facebook, a OAB só permite impulsionar conteúdo informativo, sem oferta de serviço. Esse conteúdo não faz parte do meu serviço, e por isso o escritório de advocacia fica no Essencial.</span></div>
+      <div class="pr"><b>O que o Provimento 205/2021 da OAB permite e o que não permite</b><span>Pode anúncio por palavra-chave quando ele responde a uma busca iniciada pela pessoa, e impulsionar conteúdo informativo sem oferta de serviço. Não pode: honorários, forma de pagamento, gratuidade ou desconto; casos concretos e resultados; expressões persuasivas, de autoengrandecimento ou de comparação; anúncio ostensivo em plataforma de vídeo; aplicativo respondendo consulta jurídica automaticamente. As informações divulgadas são de responsabilidade do advogado identificado.</span></div>
+      <div class="pr"><b>O que é medido</b><span>Consulta marcada.</span></div>
+    </div>
+
+    <div class="panel" id="p-med" role="tabpanel">
+      <h3>Médico</h3>
+      <div class="pr"><b>Nível indicado</b><span>Essencial ou Completo</span></div>
+      <div class="pr"><b>O que você provavelmente já tentou</b><span>Plataforma de agendamento com mensalidade, agência, ou redes sociais por conta própria.</span></div>
+      <div class="pr hi"><b>Como a estrutura fica</b><span>Perfil no Google, busca, página e roteiro, como nos outros casos. A página leva o seu nome, CRM com UF, a palavra MÉDICO e, se citar especialidade, o RQE; clínica informa o diretor técnico. Entre os conselhos desta página, o CFM é o que dá mais espaço: o anúncio pode informar o valor da consulta e as formas de pagamento.</span></div>
+      <div class="pr"><b>O que o CFM permite e o que não permite</b><span>Pode anunciar nas suas redes para formar e aumentar a clientela, informar o valor da consulta e as formas de pagamento, e fazer campanha promocional dentro dos limites da resolução. Não pode: anunciar consulta gratuita no consultório particular, prometer ou insinuar resultado, causar medo. Antes e depois, só em conjunto educativo, nas condições da resolução. Se você atende a distância, eu leio a resolução de telemedicina antes de fechar. (Resolução CFM 2.336/2023.)</span></div>
+      <div class="pr"><b>O que é medido</b><span>Consulta marcada.</span></div>
+    </div>
+
+    <div class="panel" id="p-outros" role="tabpanel">
+      <h3>Outros negócios de serviço</h3>
+      <p class="sub">Estética, academia, pet, oficina, imobiliária, contabilidade e afins.</p>
+      <div class="pr"><b>Nível indicado</b><span>Completo, quando há fotos do local e verba a partir de R$ 1.500 por mês; senão, Essencial</span></div>
+      <div class="pr"><b>O que você provavelmente já tentou</b><span>Contratou agência ou gestor de tráfego. Chegou contato que não tinha nada a ver com o que você vende. Na hora de sair, teve multa, parcela ou canseira.</span></div>
+      <div class="pr hi"><b>Como a estrutura fica</b><span>É a mais completa das cinco. Preço e promoção podem ir no anúncio, com informação clara. O que é medido muda conforme o ramo.</span></div>
+      <div class="pr"><b>O que muda por ramo</b><span>Vale o Código de Defesa do Consumidor: o que o anúncio oferece obriga quem anuncia, e preço e condições precisam estar claros. Estética e academia: no Instagram e no Facebook, anúncio só para maiores de 18 anos e nada que ataque a aparência de quem vê. Imobiliária: o Google trata como categoria “Habitação”, com restrição de público, e a Meta pode exigir categoria especial. Estética com procedimento feito por profissional de saúde (biomédico, dentista, médico) segue o conselho de quem faz o procedimento.</span></div>
+      <div class="pr"><b>Conselhos que eu ainda não estudei</b><span>Nutrição, fisioterapia, veterinária, biomedicina. Se for o seu caso, eu leio o código antes de fechar e digo se encaixa.</span></div>
+      <div class="pr"><b>O que é medido</b><span>Orçamento, visita ou horário marcado.</span></div>
+    </div>
+    <p class="small-note">Este quadro resume pontos de atenção, não é parecer jurídico. As normas foram lidas em dezembro de 2026, e o seu conselho regional pode ter orientação própria. Quem responde pela publicidade perante o conselho é o profissional; por isso nada vai ao ar sem a sua aprovação.</p>
+  </div>
+</section>
+
+<!-- COMO SAIR / FORA DO PREÇO -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Condições</span>
+      <h2>Como sair, <em>escrito antes de entrar</em></h2>
+    </div>
+    <div class="split">
+      <div>
+        <h3>Para sair</h3>
+        <ul class="list yes">
+          <li>Sem fidelidade e sem multa. A mensalidade é pré-paga, mês a mês.</li>
+          <li>Basta avisar pelo WhatsApp. O serviço vai até o fim do mês já pago, e não há cobrança seguinte.</li>
+          <li>No dia da saída, as campanhas são pausadas, ou continuam, se você pedir por escrito. O Mapa das Chaves é atualizado, e os meus acessos saem em até 2 dias úteis, com comprovante.</li>
+          <li>Ficam no seu nome desde o primeiro dia, e continuam com você: as contas de anúncio do Google e da Meta, o Perfil no Google, o domínio e o número de WhatsApp. O roteiro e os relatórios também ficam com você.</li>
+          <li>Enquanto você é cliente, a página roda na minha plataforma, publicada no seu domínio. Se você sair, eu transfiro a página para uma conta sua.</li>
+          <li>Mês pago não é devolvido, a não ser pela garantia do mês.</li>
+        </ul>
+        <p class="note">Estas condições são as mesmas do contrato.</p>
+      </div>
+      <div>
+        <h3>O que não está no preço</h3>
+        <ul class="list no">
+          <li>Verba de anúncio, paga por você direto ao Google e à Meta.</li>
+          <li>Domínio, registrado no seu nome e pago por você. (A plataforma da página é minha e não tem custo para você enquanto for meu cliente.)</li>
+          <li>Responder as mensagens. Quem atende é a sua equipe; não há IA respondendo nem atendente de fora.</li>
+          <li>Posts, Reels, gestão do seu Instagram, fotos e vídeos profissionais.</li>
+          <li>Site de várias páginas, blog, sistema de agenda e integração com o software da clínica ou do escritório.</li>
+          <li>Responder avaliações em seu nome. Você recebe um modelo; em saúde, a resposta não confirma que a pessoa é paciente.</li>
+          <li>Antes e depois e depoimento de paciente.</li>
+          <li>Parecer jurídico. Eu reviso pela norma e você aprova; quem responde perante o conselho é você.</li>
+          <li>Outras plataformas: YouTube, TikTok, Doctoralia, Waze e semelhantes.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUEM -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head"><h2>Para quem é, <em>e para quem não é</em></h2></div>
+    <div class="fitfor">
+      <div class="y"><h3>É para você se:</h3><ul class="list yes">
+        <li>Tem consultório, clínica, escritório ou outro negócio de serviço que atende pessoas da sua cidade ou região. Psicólogo e terapeuta que atendem online também.</li>
+        <li>Já pagou marketing e quer, desta vez, saber o que está sendo feito e onde o contato se perde.</li>
+        <li>Tem alguém para responder o WhatsApp no horário de atendimento, que pode ser você, e 60 minutos para o treino.</li>
+        <li>Pode investir a verba mínima de anúncio, além da mensalidade.</li>
+        <li>Consegue aprovar as peças em até 24 horas.</li>
+      </ul></div>
+      <div class="n"><h3>Não é para você se:</h3><ul class="list no">
+        <li>Quer número garantido de pacientes ou clientes. Eu garanto a entrega, não a agenda.</li>
+        <li>Não tem quem responda o WhatsApp no horário.</li>
+        <li>Quer que alguém de fora responda quem procura você.</li>
+        <li>Não pode investir a verba mínima agora.</li>
+        <li>Não consegue aprovar peças em 24 horas.</li>
+        <li>Procura quem faça posts e cuide do seu Instagram.</li>
+        <li>É de um conselho que eu ainda não estudei e precisa começar já.</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUEM FAZ -->
+<section id="rafael">
+  <div class="wrap who-grid">
+    <img src="img/rafael-estudio.webp" alt="Rafael Miranda em pé, de colete e calça escuros e camisa azul-clara, em fundo neutro" width="800" height="1000" loading="lazy">
+    <div>
+      <span class="eyebrow">Quem faz</span>
+      <h2>20 anos em vendas. <em>Agora, negócio local de serviço.</em></h2>
+      <p class="lead" style="margin-top:20px">Sou Rafael Miranda. Trabalhei mais de 20 anos com vendas no mundo corporativo, aprendendo na prática o que faz uma oferta funcionar. Depois, passei 5 anos no digital montando e executando lançamentos de cursos e mentorias: estratégia, páginas, anúncios, mensagens de WhatsApp e e-mail.</p>
+      <p>Decidi parar de fazer lançamento e trabalhar com negócio local de serviço. <span class="pend">[A PREENCHER: o motivo, em uma ou duas frases, se você quiser contar]</span></p>
+      <p>Não vou usar resultado de lançamento como prova para você: é outro negócio e outro público. O que eu trago de lá é o jeito de trabalhar: prazo curto com garantia, tudo por escrito, cada página e cada anúncio pensados para quem vai ler. E, dos anos de venda, a atenção ao trecho entre o primeiro contato e o sim, <b>que é o que mais fica sem dono.</b></p>
+      <p><b>Faço pessoalmente cada implantação</b>, da reunião de início ao treino, e eu mesmo reviso as suas campanhas toda semana. É por isso que atendo no máximo 10 clientes ao mesmo tempo. Nenhuma peça chega até você sem passar por mim.</p>
+      <div class="fronts">
+        <div><b>Página</b>texto, montagem e a identificação exigida pelo seu conselho</div>
+        <div><b>Anúncios no Google</b>palavras, palavras bloqueadas, anúncios e medição</div>
+        <div><b>Instagram e Facebook, no Completo</b>anúncios feitos com as suas fotos</div>
+        <div><b>Roteiro de atendimento</b>mensagens, respostas rápidas, etiquetas e treino</div>
+        <div><b>Revisão pela regra da profissão</b>cada peça conferida contra a norma, com anotação</div>
+        <div><b>Relatório</b>a contagem do mês e o que muda no mês seguinte</div>
+      </div>
+      <p class="ia">Quem atende os seus pacientes e clientes é a sua equipe, no seu número. Uso ferramentas de inteligência artificial para produzir parte do material, mas nenhuma delas conversa com quem procura você, e nada chega às suas mãos sem a minha revisão.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="alt" id="faq">
+  <div class="wrap faq-grid">
+    <h2>Perguntas <em>frequentes</em></h2>
+    <div>
+      <details class="acc"><summary>Você garante que vão vir pacientes ou clientes?</summary><div class="in">Não. Ninguém controla quantas pessoas vão marcar: depende da sua cidade, do seu serviço, da verba e do atendimento. Também não prometo primeira posição no Google nem no Maps, porque quem decide a posição é o Google. O que eu garanto está escrito: a estrutura pronta em 7 dias, a rotina do mês cumprida e um relatório que vai até o horário marcado, pela contagem da sua equipe.</div></details>
+      <details class="acc"><summary>Quanto vou gastar de anúncio além da mensalidade? O clique não é caro?</summary><div class="in">A verba é à parte e vai direto do seu cartão para o Google e a Meta. O mínimo que eu recomendo é R$ 1.000 por mês no Essencial e R$ 1.500 no Completo, e ele sobe em cidade grande e em serviço disputado. O custo do clique varia por cidade e por serviço, então eu estimo a sua verba antes de você pagar qualquer coisa. Começar pela busca ajuda: o anúncio aparece para quem já está procurando o que você faz.</div></details>
+      <details class="acc"><summary>Tem fidelidade? E se eu quiser parar?</summary><div class="in">Não tem fidelidade nem multa. A mensalidade é pré-paga, mês a mês. Você avisa, o serviço vai até o fim do mês pago, as campanhas são pausadas e os meus acessos saem em até 2 dias úteis. As contas de anúncio, o Perfil, o domínio e o número continuam no seu nome, e eu transfiro a página para uma conta sua.</div></details>
+      <details class="acc"><summary>A página fica no meu nome?</summary><div class="in">Enquanto você é meu cliente, não. Ela roda na minha plataforma e é publicada no seu domínio, que é seu. Se você sair, eu transfiro a página para uma conta sua. No seu nome, desde o primeiro dia, ficam as contas de anúncio do Google e da Meta, o Perfil no Google, o domínio e o número de WhatsApp.</div></details>
+      <details class="acc"><summary>Isso me complica com o conselho?</summary><div class="in">Cada peça passa pela regra da sua profissão, com anotação do que foi conferido, e só vai ao ar depois da sua aprovação. As normas dizem que a responsabilidade pela publicidade é do profissional; por isso nada sai sem o seu ok. Se ficar dúvida sobre algum ponto, a orientação do seu conselho regional vale mais que a minha leitura.</div></details>
+      <details class="acc"><summary>Quem vai responder quem me chama no WhatsApp?</summary><div class="in">Você ou a sua equipe, no seu número. Eu escrevo o roteiro, configuro respostas rápidas e etiquetas e treino quem atende. Não coloco IA respondendo nem atendente de fora.</div></details>
+      <details class="acc"><summary>Dá para fazer sozinho?</summary><div class="in">Dá. Tem quem coloque pouco dinheiro num anúncio e consiga alguns contatos. Onde costuma travar é no meio: quem responde e o que responde, como saber quantos viraram horário marcado, a regra do seu conselho e o tempo que você não tem. Se um dia quiser tocar sozinho, as contas, o Perfil e o domínio já estão no seu nome, a página vai para uma conta sua, e o Mapa das Chaves mostra onde fica cada coisa.</div></details>
+      <details class="acc"><summary>Você não fazia lançamento?</summary><div class="in">Fazia. Por 5 anos montei lançamentos de produtos digitais, e decidi parar. Não uso resultado de lançamento como prova para você, porque é outro negócio. O que eu trago de lá é o jeito de trabalhar: prazo curto com garantia, entrega por escrito e cada texto pensado para quem vai ler. Os casos deste trabalho entram nesta página conforme os clientes autorizarem.</div></details>
+      <details class="acc"><summary>Atendo só online. Dá para ter Perfil no Google?</summary><div class="in">Não. O Google só aceita Perfil de quem tem um local para receber clientes ou atende no endereço deles, e escritório virtual não vale. Para quem atende só online, a estrutura é página, anúncio na busca e roteiro, no Essencial. Se você tem consultório e também atende online, o Perfil usa o endereço do consultório.</div></details>
+      <details class="acc"><summary>Você atende a minha cidade? Como funciona a distância?</summary><div class="in">Atendo o Brasil todo, a distância. A reunião de início, o treino e a reunião do mês são por vídeo; as aprovações e o dia a dia, pelo WhatsApp. O anúncio é feito para a sua cidade ou região, com a verba estimada para ela.</div></details>
+      <details class="acc"><summary>Preciso gravar vídeo ou postar no Instagram?</summary><div class="in">Não. A estrutura começa onde a pessoa já está procurando: Google e Maps. No Completo, os anúncios do Instagram e do Facebook são feitos com fotos reais do seu local e da sua equipe. Posts e gestão do seu perfil não estão no serviço.</div></details>
+      <details class="acc"><summary>Quando os anúncios começam a aparecer?</summary><div class="in">Depois da análise das plataformas. No Google, a maioria dos anúncios é analisada em até um dia útil, segundo a Central de Ajuda do Google Ads. A primeira mensalidade só começa quando a primeira campanha é aprovada e entra no ar.</div></details>
+      <details class="acc"><summary>Já tenho perfil, site ou conta de anúncio. Começa do zero?</summary><div class="in">Não necessariamente. No Dia 0 eu olho o que você já tem. Perfil e contas são corrigidos ou recuperados quando dá, e o que já está no seu nome continua no seu nome.</div></details>
+      <details class="acc"><summary>Depois que eu contratar, quem me responde?</summary><div class="in">Eu, pelo WhatsApp, em dias úteis, em até <span class="pend">[A PREENCHER: prazo]</span>. Eu mesmo reviso as suas campanhas toda semana, e todo mês tem relatório até o dia <span class="pend">[A PREENCHER: 10]</span> e reunião de 30 minutos. Se a rotina do mês não for cumprida, o mês não é cobrado.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- FECHAMENTO -->
+<section class="close">
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--gold-2)">Próximo passo</span>
+    <h2>Antes de contratar marketing de novo, <em>saiba onde está pisando.</em></h2>
+    <p class="lead">Agora você sabe o que fica pronto em 7 dias, em nome de quem fica, quanto custa, quanto vai de anúncio, o que é medido e como sair. Se fizer sentido, me chama. Se o seu caso não encaixar, eu falo.</p>
+    <div class="cta-row">
+      <a class="btn" href="https://wa.me/5548988508064?text=Ol%C3%A1%2C%20Rafael.%20Vim%20pela%20p%C3%A1gina%20e%20quero%20saber%20se%20o%20meu%20caso%20encaixa." target="_blank" rel="noopener">Ver se o meu caso encaixa<span class="sr"> (abre o WhatsApp em nova aba)</span></a>
+    </div>
+    <p style="margin-top:14px;font-size:15px;color:rgba(255,255,255,.6)">Você vai para o WhatsApp do Rafael Miranda · Resposta em até <span class="pend">[A PREENCHER: prazo]</span></p>
+    <div class="recap">
+      <span>7 dias</span><span>Contas no seu nome</span><span>Sem multa</span><span>A partir de R$ 1.500 + R$ 1.200 por mês, verba à parte</span><span>Próxima data de início: <span class="pend">[A PREENCHER: segunda-feira]</span></span>
+    </div>
+    <p class="ps"><b>P.S.:</b> No pior caso, você paga a implantação, um mês e a verba que já rodou. Sai com as contas de anúncio, o Perfil, o domínio e o número no seu nome, e eu transfiro a página para uma conta sua.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Copywriter Estrategista · Rafael Miranda<br>CNPJ: <span class="pend">[A PREENCHER]</span></div>
+    <div>WhatsApp: <a href="https://wa.me/5548988508064" target="_blank" rel="noopener">+55 48 98850-8064<span class="sr"> (abre em nova aba)</span></a><br>copywriterestrategista.com.br · Aviso de privacidade <span class="pend">[A PREENCHER: link]</span></div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar"><a class="btn" href="https://wa.me/5548988508064?text=Ol%C3%A1%2C%20Rafael.%20Vim%20pela%20p%C3%A1gina%20e%20quero%20saber%20se%20o%20meu%20caso%20encaixa." target="_blank" rel="noopener">Ver se o meu caso encaixa<span class="sr"> (abre o WhatsApp em nova aba)</span></a></div>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tabs button'));
+  function show(id,scroll){
+    tabs.forEach(function(b){b.setAttribute('aria-selected',b.dataset.tab===id?'true':'false')});
+    [].forEach.call(document.querySelectorAll('.panel'),function(p){p.classList.toggle('on',p.id===id)});
+    if(scroll){var el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})}
+  }
+  tabs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.tab)})});
+  [].forEach.call(document.querySelectorAll('.cases a'),function(a){a.addEventListener('click',function(e){e.preventDefault();show(a.dataset.tab,true)})});
+  var bar=document.getElementById('mbar'),top=document.getElementById('cta-topo'),close=document.querySelector('.close');
+  if('IntersectionObserver' in window){
+    var vis={top:true,close:false};
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){vis[e.target===top?'top':'close']=e.isIntersecting});bar.classList.toggle('show',!vis.top&&!vis.close)});
+    io.observe(top);io.observe(close);
+  }
+})();
+</script>
+</body>
+</html>
