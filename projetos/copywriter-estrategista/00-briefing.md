@@ -36,7 +36,10 @@ Respostas do Rafael em 11/12/2026 (FATO):
 - **Público da página:** qualquer negócio local de serviço. Dentista, advogado e terapeuta são os exemplos que ele deu; entram também estética, academia, pet, oficina, imobiliária e afins.
 - **Prova:** casos sem nome (tipo de negócio e de trabalho, sem marca e sem números). "16 especialistas", "6-7 dígitos faturados" e o painel de ROAS saem se não houver caso real por trás.
 
-Ainda em aberto `[A PREENCHER] (Rafael)`: composição real do time; prazo de implantação que a operação sustenta; área atendida (SUPOSIÇÃO: remoto, Brasil todo); garantia; verba de anúncio à parte ou não; valores finais.
+- **Área atendida:** remoto, Brasil todo (FATO, Rafael, 11/12/2026).
+- **Prazo de implantação:** mantém os 7 dias (FATO, Rafael, 11/12/2026).
+
+Ainda em aberto `[A PREENCHER] (Rafael)`: composição real do time ("16 especialistas"); garantia; verba de anúncio à parte ou não; valores finais.
 
 ## Bloco 4 — Pesquisa
 Em andamento (@researcher, 11/12/2026): concorrentes de marketing para dentista, advogado e terapeuta; preços e modelos; linguagem desses profissionais sobre marketing e agências; regras de publicidade de cada conselho. Saída: `01-pesquisa/dossie.md`.
