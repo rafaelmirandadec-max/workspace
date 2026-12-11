@@ -7,6 +7,7 @@ Marcas: **FATO** (com fonte), **PISTA**, **SUPOSIÇÃO**, `[A PREENCHER]` (só o
 ## Histórico de versões
 - **v0 — 11/12/2026 (abertura).** Pedido do Rafael e leitura da página atual (`01-pesquisa/pagina-atual-2026-12-11.txt`).
 - **v0.1 — 11/12/2026 (pesquisa e avatar).** Bloco 4 pelo @researcher; Bloco 5 a partir de `02-avatar.md`.
+- **v0.2 — 11/12/2026 (oferta decidida).** Bloco 3 com preço, garantia, advogado e nome do método escolhidos pelo Rafael.
 
 ## Pedido do Rafael (palavras dele, 11/12/2026)
 "Melhore a minha página de vendas: https://copywriterestrategista.com.br/. Reescreva a copy dessa página de vendas. Agora não quero mais trabalhar com lançamento. Quero fazer marketing para o comércio local, como dentista, advogado, terapeuta..."
@@ -42,7 +43,13 @@ Respostas do Rafael em 11/12/2026 (FATO):
 
 - **Time:** sai o número "16 especialistas". A página mostra o time pelo que ele faz (frentes de trabalho), sem contagem e sem dizer que são pessoas (FATO, Rafael, 11/12/2026).
 
-Ainda em aberto `[A PREENCHER] (Rafael)`: garantia; verba de anúncio à parte ou não; valores finais.
+Decisões do Rafael sobre a proposta do @offer-architect (`03-oferta.md`), 11/12/2026 (FATO):
+- **Preço, dois níveis, mesmas condições:** Essencial (só Google) R$ 1.500 de implantação + R$ 1.200/mês; Completo (Google + Meta) R$ 2.500 + R$ 1.800/mês. Sem fidelidade e sem multa, mensalidade pré-paga mês a mês. Verba de anúncio à parte, paga pelo cliente direto ao Google e ao Meta; piso recomendado de R$ 1.000/mês no Essencial e R$ 1.500/mês no Completo, revisto por cidade.
+- **Garantia:** implantação pronta em 7 dias ou 100% da implantação de volta, e o que estiver pronto fica com o cliente; na mensalidade, o mês em que a rotina combinada não for cumprida não é cobrado. Sai o "se não estiver satisfeito".
+- **Advogado:** mesmo produto, nível Essencial, adaptado ao Provimento 205 (anúncio de serviço só na busca do Google; Meta só para conteúdo informativo; roteiro sem preço).
+- **Nome do método:** "Da Busca à Agenda". Sai o "Método EST".
+
+Ainda em aberto `[A PREENCHER] (Rafael)`: capacidade de implantações por semana; quem opera as contas de anúncio; plataforma da página no nome do cliente; condição de fundador; CNPJ ou CPF na página; casos sem nome reais e autorizados. Lista completa em `03-oferta.md`, seção 2.13.
 
 ## Bloco 4 — Pesquisa
 Concluída (@researcher, 11/12/2026). Consolidado em `01-pesquisa/dossie.md`; detalhe em `frente-1-concorrentes.md`, `frente-2-publico.md`, `frente-3-regras.md` e `frente-4-mercado.md`. 55 fontes: 15 páginas de concorrentes, Biblioteca de Anúncios do Meta, 12 páginas do Reclame Aqui, 6 tópicos do Reddit, normas oficiais e dados de CFO, OAB, CFP e Sebrae.
