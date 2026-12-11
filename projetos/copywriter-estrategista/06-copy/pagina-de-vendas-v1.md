@@ -544,7 +544,7 @@ Estas condições são as mesmas do contrato. **Link:** Ler o contrato `[A PREEN
 
 **Título:** Pronto em 7 dias, ou a implantação volta para você
 
-**Na implantação:** se no 7º dia a lista de entregas não estiver completa, eu devolvo 100% do que você pagou pela implantação. O que já estiver pronto continua seu, porque já está no seu nome.
+**Na implantação:** se no 7º dia a lista de entregas não estiver completa, eu devolvo 100% do que você pagou pela implantação. O que já estiver pronto fica com você: as contas de anúncio, o Perfil, o domínio e o número já estão no seu nome, e a página eu transfiro para uma conta sua, como em qualquer saída.
 
 **Na mensalidade:** o mês em que a rotina combinada não for cumprida (revisão toda semana, relatório até o dia `[A PREENCHER: 10]`, reunião do mês) não é cobrado.
 
@@ -557,7 +557,7 @@ Estas condições são as mesmas do contrato. **Link:** Ler o contrato `[A PREEN
 
 **Texto:** Não é garantia de resultado. É garantia de execução. Ninguém controla quantas pessoas vão marcar: depende da sua cidade, do seu serviço, da verba e do atendimento. Eu garanto o que depende de mim.
 
-No pior caso, você paga a implantação, um mês e a verba que já rodou, sai e leva tudo o que foi montado.
+No pior caso, você paga a implantação, um mês e a verba que já rodou. Sai com as contas, o Perfil, o domínio e o número no seu nome, e eu transfiro a página para uma conta sua.
 
 **Botão:** Chamar no WhatsApp
 
@@ -604,7 +604,7 @@ Decidi parar de fazer lançamento e trabalhar com negócio local de serviço. `[
 
 Não vou usar resultado de lançamento como prova para você. É outro negócio e outro público. O que eu trago de lá é o jeito de trabalhar: prazo curto com garantia, tudo por escrito, cada página e cada anúncio pensados para quem vai ler. E, dos anos de venda, a atenção ao trecho entre o primeiro contato e o sim, que é o que mais fica sem dono.
 
-`[OPCIONAL, só com autorização dos clientes, P10]` Em negócio de saúde, já escrevi a página de consulta de uma clínica de telemedicina e fiz pesquisa e conteúdo de Instagram para uma empresa de home care. Nenhum dos dois foi uma implantação deste serviço.
+`[SÓ COM AUTORIZAÇÃO DOS CLIENTES, P10; sem ela, a frase sai]` Em negócio de saúde, já escrevi a página de consulta de uma clínica de telemedicina e fiz pesquisa e conteúdo de Instagram para uma empresa de home care. Nenhum dos dois foi uma implantação deste serviço.
 
 `[NOTA PARA O DESIGN]` Foto real do Rafael. Sai a lista de métodos de copy (RMBC, John Forde & Rocky Vega, E.P.I.C., Copy Canvas, Light Copy, Método CIA). Sai "5 anos em lançamentos digitais" como segundo título e a frase sobre "funis de lançamento de 6 e 7 dígitos".
 
