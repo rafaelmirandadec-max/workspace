@@ -1,0 +1,25 @@
+# Briefing — Música no Suno inspirada em DK 47
+
+Data: 13/12/2026
+
+## Pedido do Rafael (palavras dele)
+"Faça uma análise completa do rapper brasileiro chamado DK 47. Quero criar uma música no Suno com base e inspiração no som e nas letras do DK47, nas punchlines dele, nas rimas, nas sacadas inteligentes e trazer para adaptar para a minha realidade."
+
+## Objetivo
+1. Dossiê completo sobre DK 47: quem é, carreira, som, letras, técnica de rima, punchlines, temas, percepção do público.
+2. Guia de estilo para compor uma música ORIGINAL no Suno com a mesma pegada (sem copiar versos nem usar o nome do artista no prompt).
+3. Adaptar à realidade do Rafael (copywriter estrategista) — [A PREENCHER: história, temas e momento de vida que ele quer na letra].
+
+## Regras
+- Citações de letra: só trechos curtos (1 a 2 versos) para ilustrar técnica, sempre com a fonte. Nada de letra inteira.
+- A música final será original: inspiração de estilo, técnica e atitude, não cópia.
+- O Suno não aceita nome de artista real no prompt de estilo: o prompt descreve o som (gênero, BPM, timbre, instrumentos).
+
+## Estrutura
+- 01-pesquisa/ — frentes de pesquisa e dossiê consolidado
+- 06-copy/ — letra e prompt do Suno (fase seguinte)
+
+## Decisões do Rafael (13/12/2026)
+- Temas: política (corruptos no Brasil que não ajudam o povo, conservadores hipócritas) + trajetória e superação.
+- Uso: lançar nas plataformas (Spotify etc.).
+- Cuidados para lançamento: conferir os termos de uso comercial do plano do Suno; na letra, criticar condutas e tipos (o político que..., o "cidadão de bem" que...) sem acusar pessoa real identificada de crime sem condenação (risco de calúnia/difamação).
