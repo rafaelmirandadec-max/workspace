@@ -23,4 +23,5 @@ Data: 13/12/2026
 - Temas: política (corruptos no Brasil que não ajudam o povo, conservadores hipócritas) + trajetória e superação.
 - Uso: lançar nas plataformas (Spotify etc.).
 - Cuidados para lançamento: conferir os termos de uso comercial do plano do Suno; na letra, criticar condutas e tipos (o político que..., o "cidadão de bem" que...) sem acusar pessoa real identificada de crime sem condenação (risco de calúnia/difamação).
+- Letra v1 (13/12/2026, copywriter): `06-copy/01-letra-e-suno-v1.md`. Big idea: "o político é o pior copywriter do país". Título recomendado: "Voto de Silêncio". Sem nomes, partidos nem palavrão. O verso 3 tem 4 marcas [PERSONALIZAR] que dependem da história do Rafael.
 - Suno: plano Pro (pago), interface em português, modelo v6. Entrega formatada para o modo "Avançado" (campos de letra, estilo, estilos a excluir e título). O plano pago permite uso comercial das faixas geradas durante a assinatura; mesmo assim, conferir os termos atuais antes de distribuir.
