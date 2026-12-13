@@ -25,3 +25,11 @@ Data: 13/12/2026
 - Cuidados para lançamento: conferir os termos de uso comercial do plano do Suno; na letra, criticar condutas e tipos (o político que..., o "cidadão de bem" que...) sem acusar pessoa real identificada de crime sem condenação (risco de calúnia/difamação).
 - Letra v1 (13/12/2026, copywriter): `06-copy/01-letra-e-suno-v1.md`. Big idea: "o político é o pior copywriter do país". Título recomendado: "Voto de Silêncio". Sem nomes, partidos nem palavrão. O verso 3 tem 4 marcas [PERSONALIZAR] que dependem da história do Rafael.
 - Suno: plano Pro (pago), interface em português, modelo v6. Entrega formatada para o modo "Avançado" (campos de letra, estilo, estilos a excluir e título). O plano pago permite uso comercial das faixas geradas durante a assinatura; mesmo assim, conferir os termos atuais antes de distribuir.
+
+## História do Rafael para a letra (respostas dele, 13/12/2026)
+1. Origem: Grande Florianópolis (São José). Foi adotado por uma família narcisista.
+2. Momento mais baixo: dificuldade de aprendizado (TDAH e autismo leve), reprovado no colégio, chamado de burro, de "desligado" e de "Pateta"; a família não o entendia; apanhava por tirar nota baixa; os pais achavam que era preguiça, mas ele não conseguia se concentrar nem estudar por causa da dificuldade. Os pais eram conservadores na época: "tinha que parecer uma família linda por fora, mas por dentro era brigas diárias".
+3. Virada: "Ainda não teve virada, estou na luta." (A letra NÃO pode narrar uma virada que não aconteceu.)
+4. Hoje e o que quer provar: "você vale pelo que você é e não pelo que você tem". Cansado da "máquina vazia do capitalismo que precisa ostentar e que matou uma geração de millennials com promessas e fez um cemitério de talentos promissores com mentiras".
+5. Alvos políticos: o político que só aparece na eleição; o discurso de "Deus, pátria e família" de quem desvia verba; a reforma que tira do pobre.
+6. Sem citar ninguém: "criticar sem citar protege o lançamento e atinge mais gente."
