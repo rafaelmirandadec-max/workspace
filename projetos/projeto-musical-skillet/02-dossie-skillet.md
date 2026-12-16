@@ -113,14 +113,13 @@ Leitura da tabela (SUPOSIÇÃO): as rápidas têm dois "motores". Um de pegada r
 5. **Original, não versão.** Nada de traduzir Skillet como carro-chefe; versão só com autorização da editora.
 6. **Transparência sobre a IA:** "escrito e cantado por nós; a IA é o nosso estúdio". Mostrar o bastidor das gravações reais.
 7. **Composto para o uso:** gancho nos primeiros 15 segundos, refrão que caiba num corte de 30 segundos e versão instrumental para quem faz edits.
-8. **Nomes:** nem "Skillet" nem "Sandy" em prompt ou título de música. O nome da Sandy também fica fora da divulgação: o timbre é descrito, e a voz feminina final é sempre a da cantora real. Citar o Skillet como referência no texto de divulgação ("para quem cresceu com rock de anime") é decisão sua.
+8. **Nomes:** nem "Skillet" nem "Sandy" em prompt ou título de música. O nome da Sandy também fica fora da divulgação: o timbre é descrito, e a voz feminina final é sempre a da cantora real. O Skillet pode ser citado como referência no texto de divulgação, de forma honesta ("para fãs de Skillet", "inspirado no rock de arena dos anos 2010"), mas nunca no título da música (decisão do Rafael, 16/12/2026).
 
 ---
 
 ## Pendências
 
 - `[A PREENCHER]` Temas sensíveis que ficam de fora (suicídio, automutilação, luto). Sem resposta, os arquétipos "a voz no escuro" e "luto" ficam como opção.
-- `[A PREENCHER]` O nome Skillet pode aparecer como referência no texto de divulgação (nunca no título)?
 - `[ouvir]` Se a dobra do refrão é em oitava ou harmonia; a divisão de Lions, Comatose, Whispers in the Dark e outras não mapeadas (Genius e wiki de fãs bloquearam).
 - `[medir]` Parcela de ouvintes brasileiros do Skillet no Spotify; tom real de Hero.
 - `[conferir]` Certificações na RIAA (há uma data de Rise que não bate dentro da própria Wikipedia).
