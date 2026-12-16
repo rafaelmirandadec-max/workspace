@@ -269,7 +269,7 @@ Projota fica fora, conforme pedido.
 
 ## 8. Os arquétipos de letra do Skillet, com equivalentes originais em português
 
-Cada cartão traz o arquétipo, as músicas que o usam e uma ideia de tema novo, escrita para o português e para o dueto. As ideias são minhas e não reaproveitam frase nem título do Skillet.
+Cada cartão traz o arquétipo, as músicas que o usam e uma ideia de tema novo, escrita para o português e para o dueto. As ideias são minhas e não reaproveitam frase do Skillet. **Correção da revisão (16/12/2026):** "Sinal Vital" (cartão 2) é a tradução de *Vital Signs*, coletânea do Skillet de 2014; o título foi trocado na letra-piloto do guia.
 
 **1. A fera dentro de mim**
 Skillet: "Monster", "Psycho in My Head".
@@ -279,7 +279,7 @@ Ideia original: **"Inquilino"**. A raiva é um morador que entrou sem pedir e n�
 **2. Acordar vivo**
 Skillet: "Awake and Alive", "Comatose", "Rebirthing".
 Como funciona: estar vivo sem estar vivo; o despertar vem de "você".
-Ideia original: **"Sinal Vital"**. Quarto de UTI; o monitor está em linha reta no verso e volta a bipar no refrão. Ela é a voz que ele ouve do lado de fora do coma. Imagem brasileira de plantão, sem guerra.
+Ideia original: **"Sinal Vital"** (título a evitar, ver nota acima). Quarto de UTI; o monitor está em linha reta no verso e volta a bipar no refrão. Ela é a voz que ele ouve do lado de fora do coma. Imagem brasileira de plantão, sem guerra.
 
 **3. Levanta e luta (coletivo)**
 Skillet: "Rise", "Not Gonna Die", "Lions", "The Resistance".

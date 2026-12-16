@@ -1,6 +1,6 @@
 # Guia prático — músicas no estilo Skillet, em português, no Suno
 
-Versão 1, 16/12/2026. Feito para o **plano Pro** e para **lançar no Spotify**, decisões do Rafael de 16/12/2026. Base: `02-dossie-skillet.md` e as frentes 02 a 05 de `01-pesquisa/`.
+Versão 1, 16/12/2026. Feito para o **plano Pro** e para **lançar no Spotify**, decisões do Rafael de 16/12/2026. Base: `02-dossie-skillet.md` e as frentes 02 a 05 de `01-pesquisa/`. Revisado em 16/12/2026 (`revisoes/2026-12-16-dossie-e-guia.md`).
 
 **Nada aqui foi testado no app ainda.** Os prompts seguem o que a pesquisa achou, mas o modelo atual (v6.1) saiu em 14/12/2026 e ainda não há teste independente dele em português nem em dueto. Trate a primeira rodada como teste e anote o que funcionou (seção 8).
 
@@ -29,13 +29,15 @@ Versão 1, 16/12/2026. Feito para o **plano Pro** e para **lançar no Spotify**,
 
 ## 3. Descrever as vozes
 
-**A sua (masculina, grave com drive).** Base: `raspy gritty male rock vocals`. Para o refrão ter força: `powerful belted chorus with grit`. Para o peso pontual: `short harsh screamed lines in the bridge`, `distorted vocal effect in breakdown`.
-Atenção: "deep" e "baritone" puxam a melodia para baixo e podem tirar a energia do refrão. Use só se o Suno estiver cantando alto demais para a sua voz. O Suno tende a amaciar gritos; para o som do Skillet isso ajuda, porque o John mais rasga do que grita.
+**A sua (masculina, grave com drive).** Base: `raspy gritty baritone rock vocals`. Para o refrão ter força: `powerful belted chorus with grit`. Para o peso pontual: `short harsh screamed lines in the bridge`, `distorted vocal effect in breakdown`.
+O registro grave (baritone) está nos prompts porque o contraste de registro com a voz dela é o que mais ajuda o Suno a separar as vozes, e porque é a sua voz. Há uma suspeita, ainda não testada, de que "baritone" e "deep" tirem energia do refrão. **Teste o E1 com e sem "baritone"** e fique com o que soar melhor. O Suno tende a amaciar gritos (PISTA); para o som do Skillet isso ajuda, porque o John mais rasga do que grita.
 
 **A dela (timbre tipo Sandy).** Núcleo: `light airy soprano, sweet bell-like voice, clear crystalline tone, precise pitch`. Para introdução e ponte: `soft breathy and intimate`.
 Evite `operatic`, `powerful diva` e `belting female vocals`, que puxam para lírico ou potência, o oposto desse timbre. Descreva a doçura **na voz dela**, não no arranjo: "gentle" e "smooth" soltos no estilo amolecem a música inteira.
 
 **O contraste é o que faz o Suno separar as vozes.** Sempre descreva as duas, com timbre e registro diferentes. Nunca escreva só "duet".
+
+Se a voz dela sair com cara de pop brasileiro demais, teste tirar o "Brazilian" do começo do estilo e deixar o idioma só na letra e no Exclude.
 
 ---
 
@@ -43,9 +45,9 @@ Evite `operatic`, `powerful diva` e `belting female vocals`, que puxam para lír
 
 Todos abaixo de 1.000 caracteres (o que passa disso é cortado sem aviso).
 
-**E1. Hino de arena, o som central (546 caracteres)**
+**E1. Hino de arena, o som central (550 caracteres)**
 ```
-Brazilian Portuguese vocals, symphonic hard rock, 2010s arena rock, 135 BPM, minor key, soaring violin and cello section, staccato strings, drop C chugging palm-muted guitars, crunchy high-gain rhythm guitar, subtle synth layers, punchy live drums, male and female duet, male lead: raspy gritty male rock vocals, powerful belted chorus with grit, female co-lead: light airy soprano, sweet bell-like voice, clear crystalline tone, precise pitch, female sings pre-chorus, both voices on the chorus, massive anthemic chorus, polished modern rock mix
+Brazilian Portuguese vocals, symphonic hard rock, 2010s arena rock, 135 BPM, minor key, soaring violin and cello section, staccato strings, drop C chugging palm-muted guitars, crunchy high-gain rhythm guitar, subtle synth layers, punchy live drums, male and female duet, male lead: raspy gritty baritone rock vocals, powerful belted chorus with grit, female co-lead: light airy soprano, sweet bell-like voice, clear crystalline tone, precise pitch, female sings pre-chorus, both voices on the chorus, massive anthemic chorus, polished modern rock mix
 ```
 
 **E2. Balada que começa no piano e explode (502)**
@@ -53,19 +55,19 @@ Brazilian Portuguese vocals, symphonic hard rock, 2010s arena rock, 135 BPM, min
 Brazilian Portuguese vocals, symphonic rock power ballad, 90 BPM, solo piano intro, soaring cello and violin section, slow build to heavy distorted guitars, big drums in the chorus, male and female duet, female lead in verses: light airy soprano, soft breathy and intimate, sweet bell-like tone, male vocals: warm low voice turning raspy and gritty in the chorus, close harmonies on the final chorus, emotional, hopeful, quiet verses, explosive chorus, cinematic strings swell, polished modern rock mix
 ```
 
-**E3. Mais pesado, com ponte gritada (530)**
+**E3. Mais pesado, com ponte gritada (527)**
 ```
-Brazilian Portuguese vocals, heavy symphonic alternative metal, 160 BPM half-time feel, staccato strings, industrial electronic pulses, drop B palm-muted guitars, half-time breakdown, male and female duet, male lead: aggressive raspy gritty male vocals, distorted belts, short harsh screamed lines in the bridge, distorted vocal effect in breakdown, female co-lead: light clear soprano singing the melodic pre-chorus, call and response between voices, anthemic chorus with both voices, dark, defiant, tight modern metal production
-```
-
-**E4. Rock eletrônico de rádio (468)**
-```
-Brazilian Portuguese vocals, electronic hard rock, modern rock radio, 126 BPM, synth arpeggios blended with live drums, distorted guitar riffs, orchestral string stabs, male and female duet, male lead: raspy gritty male rock vocals, female co-lead: bright clear soprano, sweet and airy, verse 1 male, pre-chorus female, chorus both voices, catchy shout-along hook in the first 15 seconds, uplifting fight song, energetic, glossy polished production, wide stereo synths
+Brazilian Portuguese vocals, heavy symphonic alternative metal, 160 BPM half-time feel, staccato strings, industrial electronic pulses, drop B palm-muted guitars, half-time breakdown, male and female duet, male lead: aggressive raspy gritty baritone, distorted belts, short harsh screamed lines in the bridge, distorted vocal effect in breakdown, female co-lead: light clear soprano singing the melodic pre-chorus, call and response between voices, anthemic chorus with both voices, dark, defiant, tight modern metal production
 ```
 
-**E5. Épico orquestral, abertura de show (469)**
+**E4. Rock eletrônico de rádio (472)**
 ```
-Brazilian Portuguese vocals, cinematic orchestral hard rock, 120 BPM, full string orchestra, choir pads, heavy drop-tuned guitars, thunderous tom-heavy drums, electronic pulse under the verses, male and female duet, male lead: powerful raspy male vocals with distorted edge, female co-lead: pure clear light soprano, gentle breathy intro and outro, epic call and response bridge, massive final chorus with both voices and choir, triumphant, dramatic, wide cinematic mix
+Brazilian Portuguese vocals, electronic hard rock, modern rock radio, 126 BPM, synth arpeggios blended with live drums, distorted guitar riffs, orchestral string stabs, male and female duet, male lead: raspy gritty baritone rock vocals, female co-lead: bright clear soprano, sweet and airy, verse 1 male, pre-chorus female, chorus both voices, catchy shout-along hook in the first 15 seconds, uplifting fight song, energetic, glossy polished production, wide stereo synths
+```
+
+**E5. Épico orquestral, abertura de show (480)**
+```
+Brazilian Portuguese vocals, cinematic orchestral hard rock, 120 BPM, full string orchestra, choir pads, heavy drop-tuned guitars, thunderous tom-heavy drums, electronic pulse under the verses, male and female duet, male lead: powerful raspy male vocals with distorted edge, female co-lead: pure clear light soprano, gentle and breathy in the intro and outro, epic call and response bridge, massive final chorus with both voices and choir, triumphant, dramatic, wide cinematic mix
 ```
 
 Se as vozes saírem embaralhadas, teste a variação com apelidos: troque o trecho das vozes por `Singer A: male, raspy gritty rock vocals. Singer B: female, light airy soprano, sweet bell-like voice.` e use `[Singer A]` e `[Singer B]` nas marcações da letra.
@@ -91,10 +93,10 @@ O molde vem do que o Skillet faz mais vezes:
 13. **Fim:** ela sozinha, delicada.
 
 Regras de formatação:
-- uma marcação por linha, com linha em branco entre as seções;
+- uma marcação por linha, com linha em branco entre as seções, e curta: de 2 a 5 palavras, uma mudança por colchete;
 - marque também a intro e o fim, que é onde o Suno mais erra quem canta;
 - dê uma estrofe inteira a cada voz antes de começar a trocar por linha;
-- nas trocas por linha, use frases curtas, de 6 a 8 sílabas;
+- nas trocas por linha, use frases curtas (até 6 sílabas segundo um guia, de 7 a 9 segundo outro) e com a **mesma contagem de sílabas dos dois lados**;
 - os dois cantam juntos só onde a letra é a mesma;
 - `[End]` vai depois do `[Outro]`, para a música não continuar sozinha.
 
@@ -102,7 +104,7 @@ Regras de formatação:
 
 ## 6. Português no Suno
 
-O rock é o estilo em que o Suno mais escorrega para sotaque de Portugal ou troca palavras ("girando" virou "dirando" num relato). Não há controle de sotaque regional. O que tem mais de uma fonte:
+Segundo uma fonte brasileira, o rock é o estilo em que o sotaque estrangeiro mais aparece. Usuários relatam sotaque de Portugal ou de Angola e palavras trocadas ("girando" virou "dirando"), mas em modelos antigos. Não há controle de sotaque regional. Truques relatados (PISTA; os dois primeiros têm mais de uma fonte):
 - `Brazilian Portuguese vocals` como **primeira** coisa do estilo, e `English vocals` no Exclude;
 - escreva como se canta (`tá`, `pra`, `cê`) e mantenha sempre a mesma grafia;
 - palavra que sai errada: troque por outra, não insista;
@@ -118,87 +120,90 @@ Regras de prosódia para escrever a letra (frente 04):
 
 ---
 
-## 7. Letra-piloto: "Sinal Vital"
+## 7. Letra-piloto: "Rasgando o Breu"
 
-Original, rascunho para o primeiro teste. É o arquétipo "acordar vivo" com cena brasileira: um quarto de UTI. Ele está em coma e luta por dentro; ela é a voz que ele ouve do lado de fora. Fé implícita, como decidido pelo Rafael: ela pode ser a pessoa amada ou Deus. Use com o prompt E1.
+Original, rascunho para o primeiro teste. É o arquétipo "acordar vivo" com cena brasileira: um quarto de UTI. Ele está desacordado e luta por dentro; ela é a voz que ele ouve de fora. Fé implícita, como decidido pelo Rafael: ela pode ser a pessoa amada ou Deus, e a letra não diz qual. Use com o prompt E1.
+
+O título é provisório. Antes de lançar, confira se título e gancho não lembram música do Skillet: a primeira versão desta letra se chamava "Sinal Vital", tradução de *Vital Signs*, coletânea da banda de 2014, e foi trocada por isso. "Bate, Coração" também ficou de fora como título, porque é o nome de um sucesso da Elba Ramalho.
 
 ```
-[Intro - Female Vocal, soft, piano and strings]
-Eu tô aqui do lado de fora
+[Intro - Female Vocal, soft]
+Eu tô aqui, do outro lado
 Ouve a minha voz
 
-[Verse 1 - Male Vocal, low and gritty]
+[Verse 1 - Male Vocal]
 Luz branca no teto, um bipe sem fim
-O corpo parado e a guerra em mim
-Me chamam de longe, não sei de onde vem
-A linha tá reta e eu não sou ninguém
+Meu corpo é uma casa trancada pra mim
+Me chamam de longe, um eco sem voz
+A linha tá reta e me deixa a sós
 
-[Pre-Chorus - Female Vocal, light airy]
-Se você me ouvir (me ouvir)
+[Pre-Chorus - Female Vocal]
+Se ainda há calor (calor)
 Aperta a minha mão
 Não solta, não
 
-[Chorus - Duet, both voices, male lead]
-Tem sinal vital! (sinal vital)
-Bate, coração
-Ninguém apaga a luz
-Ninguém me põe no chão
+[Chorus - Both]
+Bate, coração! (bate, coração)
+Ainda não é o fim
+Eu ouço a sua voz
+Rasgando o breu em mim
 
 [Post-Chorus - Male Vocal, shouted]
-Ei! Eu ainda tô aqui!
+Ei! Acorda! Já!
 
 [Verse 2 - Male Vocal]
 Eu vi o breu de perto
 [Female Vocal]
-E eu fiquei no corredor
+E eu não saí de lá
 [Male Vocal]
-Ouvi meu nome no escuro
+Ouvi meu nome ao longe
 [Female Vocal]
-Era eu, era o amor
+Fui eu quem te chamou
 [Male Vocal]
 O peso é demais
 [Female Vocal]
-Me dá a metade, vem
+Me dá metade, vem
 
-[Pre-Chorus - Female Vocal, light airy]
-Se você me ouvir (me ouvir)
+[Pre-Chorus - Female Vocal]
+Se ainda há calor (calor)
 Aperta a minha mão
 Não solta, não
 
-[Chorus - Duet, both voices, male lead]
-Tem sinal vital! (sinal vital)
-Bate, coração
-Ninguém apaga a luz
-Ninguém me põe no chão
+[Chorus - Both]
+Bate, coração! (bate, coração)
+Ainda não é o fim
+Eu ouço a sua voz
+Rasgando o breu em mim
 
-[Bridge - Male Vocal, harsh screamed]
+[Bridge - Male Vocal, screamed]
 Hoje não!
-[Female Vocal, soft whisper]
+[Female Vocal, whisper]
 Respira
-[Male Vocal, harsh screamed]
+[Male Vocal, screamed]
 Hoje não!
-[Female Vocal, soft whisper]
+[Female Vocal, whisper]
 Volta pra mim
 
-[Breakdown - half-time, heavy guitars, distorted vocal effect]
+[Breakdown - Male Vocal, growl]
+Hoje não
 
 [Pre-Chorus - Female Vocal]
-Se você me ouvir (me ouvir)
+Se ainda há calor (calor)
 Aperta a minha mão
 
-[Final Chorus - Duet, both voices, female harmony above]
-Tem sinal vitaaal! (sinal vital)
-Bate, coração
-Ninguém apaga a luz
-Ninguém me põe no chão
+[Final Chorus - Both, harmony]
+Bate, coração! (bate, coração)
+Ainda não é o fiiim
+Eu ouço a sua voz
+Rasgando o breu em mim
 
-[Outro - Female Vocal, soft, strings only]
+[Outro - Female Vocal, soft]
 Bate, coração
 
 [End]
 ```
 
-O que testar com ela: se o pré-refrão sai com a voz dela; se a troca por linha do verso 2 e da ponte respeita as marcações; se "vital", "coração" e "chão" saem com sotaque brasileiro; se o grito da ponte fica rasgado ou amaciado.
+O que testar com ela: se o pré-refrão sai com a voz dela; se a troca por linha do verso 2 e da ponte respeita as marcações; se "coração", "fim" e "breu" saem com sotaque brasileiro; se o grito da ponte fica rasgado ou amaciado. No verso 2, as linhas dele têm 6 ou 7 sílabas e as dela, 6; se o Suno trocar a voz no meio da frase, iguale as contagens.
 
 ---
 
@@ -211,7 +216,7 @@ O que testar com ela: se o pré-refrão sai com a voz dela; se a troca por linha
 5. **Baixar pelo botão oficial.** É esse download que dá o uso comercial (20 por mês no Pro). Baixar música do plano grátis, gravar a tela ou o som não vale.
 6. **Separar os stems** (Auto Split, até 12 faixas) e tirar o playback sem voz.
 7. **Gravar as vozes reais** de vocês por cima do instrumental, usando a voz do Suno só como guia de melodia e divisão. A voz do Suno sai da mixagem final.
-8. **Distribuir.** Spotify, DistroKid e outros aceitam música feita com IA nas regras normais. Confirme as regras da distribuidora que escolher.
+8. **Distribuir.** Segundo um levantamento de terceiro (PISTA, fonte única), Spotify e DistroKid aceitam música com IA desde que não se passe por outra pessoa, não seja spam e os direitos sejam seus. Algumas plataformas limitam ou cortam a monetização de faixa 100% IA. Confirme as regras da distribuidora antes de subir.
 
 **Tom da música:** o Suno não obedece tom de forma confiável pelo prompt. Se o refrão ficar alto demais para a sua voz grave, ou baixo demais para ela, transponha na DAW ou gere de novo. Os refrões do Skillet sobem até Lá4–Dó5 na voz masculina.
 
@@ -221,12 +226,12 @@ O que testar com ela: se o pré-refrão sai com a voz dela; se a troca por linha
 
 ## 9. Direitos e cuidados para lançar
 
-- **Plano pago e download oficial** são as duas condições para uso comercial. Música feita no plano grátis é do Suno e não vira sua se você assinar depois.
-- **A letra é de vocês** em qualquer plano. Para o instrumental, o Suno cede o que tem, mas não garante que exista direito autoral sobre ele.
+- **Plano pago e download oficial** são as duas condições para uso comercial. Música feita no plano grátis é do Suno; assinar depois pode dar direito retroativo em alguns casos, mas não é garantido.
+- **A letra é de vocês** em qualquer plano, mas tudo o que vocês enviam ao Suno (letra, áudio, voz) entra numa licença mundial, perpétua e irrevogável para ele usar, inclusive no treino. Para o instrumental, o Suno cede o que tem, mas não garante que exista direito autoral sobre ele.
 - **Não remova a marca d'água nem os metadados do Suno.** Fere os termos, e há sites que vendem esse serviço.
 - **Voices (subir a própria voz):** o que se envia entra numa licença perpétua do Suno, inclusive para treino. Se a cantora quiser usar, a voz tem de ser criada na conta dela, e ela precisa saber disso antes. Não existe jeito legítimo de usar a voz da Sandy.
 - **As músicas que vocês gerarem podem entrar no treino do Suno** (o próprio Suno admitiu em 22/09/2026).
-- **Gravadoras:** Warner, BMG e Believe fizeram acordo com o Suno; Universal e Sony continuam processando. Não há relato de usuário processado, mas as regras das plataformas mudam rápido.
+- **Indústria:** Warner e BMG (gravadora e editora) e a distribuidora Believe fizeram acordo com o Suno; Universal e Sony continuam processando. Não achamos relato de usuário processado, mas as regras das plataformas mudam rápido.
 - **Regravar com as vozes reais** é o que mais protege o projeto: tira a música da categoria "totalmente IA" e fortalece a autoria (SUPOSIÇÃO). Se houver dinheiro envolvido, vale consultar um advogado.
 
 ---
@@ -235,5 +240,5 @@ O que testar com ela: se o pré-refrão sai com a voz dela; se a troca por linha
 
 - `[A PREENCHER]` Vocês vão subir as próprias vozes no Suno (Voices) ou só regravar depois?
 - `[verificar no app]` Se Voices está disponível no Brasil; se Exclude e os controles aparecem no Pro; a escala do Variety.
-- `[medir]` Rodar E1 com "Sinal Vital": quantas gerações até um dueto limpo, palavras erradas, sotaque.
+- `[medir]` Rodar E1 com "Rasgando o Breu": quantas gerações até um dueto limpo, palavras erradas, sotaque.
 - `[assistir]` Vídeo "Atualização Suno v6.1: o que mudou (eu testei na prática)", do canal RecNow Music IA (15/12/2026), com testes de português e dueto. Estava bloqueado para nós.
