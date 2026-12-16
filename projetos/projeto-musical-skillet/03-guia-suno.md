@@ -65,12 +65,12 @@ Brazilian Portuguese vocals, heavy symphonic alternative metal, 160 BPM half-tim
 Brazilian Portuguese vocals, electronic hard rock, modern rock radio, 126 BPM, synth arpeggios blended with live drums, distorted guitar riffs, orchestral string stabs, male and female duet, male lead: raspy gritty baritone rock vocals, female co-lead: bright clear soprano, sweet and airy, verse 1 male, pre-chorus female, chorus both voices, catchy shout-along hook in the first 15 seconds, uplifting fight song, energetic, glossy polished production, wide stereo synths
 ```
 
-**E5. Épico orquestral, abertura de show (480)**
+**E5. Épico orquestral, abertura de show (477)**
 ```
-Brazilian Portuguese vocals, cinematic orchestral hard rock, 120 BPM, full string orchestra, choir pads, heavy drop-tuned guitars, thunderous tom-heavy drums, electronic pulse under the verses, male and female duet, male lead: powerful raspy male vocals with distorted edge, female co-lead: pure clear light soprano, gentle and breathy in the intro and outro, epic call and response bridge, massive final chorus with both voices and choir, triumphant, dramatic, wide cinematic mix
+Brazilian Portuguese vocals, cinematic orchestral hard rock, 120 BPM, full string orchestra, choir pads, heavy drop-tuned guitars, thunderous tom-heavy drums, electronic pulse under the verses, male and female duet, male lead: powerful raspy baritone with distorted edge, female co-lead: pure clear light soprano, gentle and breathy in the intro and outro, epic call and response bridge, massive final chorus with both voices and choir, triumphant, dramatic, wide cinematic mix
 ```
 
-Se as vozes saírem embaralhadas, teste a variação com apelidos: troque o trecho das vozes por `Singer A: male, raspy gritty rock vocals. Singer B: female, light airy soprano, sweet bell-like voice.` e use `[Singer A]` e `[Singer B]` nas marcações da letra.
+Se as vozes saírem embaralhadas, teste a variação com apelidos: troque o trecho das vozes por `Singer A: male, raspy gritty baritone rock vocals. Singer B: female, light airy soprano, sweet bell-like voice.` e use `[Singer A]` e `[Singer B]` nas marcações da letra.
 
 ---
 
@@ -109,7 +109,7 @@ Segundo uma fonte brasileira, o rock é o estilo em que o sotaque estrangeiro ma
 - escreva como se canta (`tá`, `pra`, `cê`) e mantenha sempre a mesma grafia;
 - palavra que sai errada: troque por outra, não insista;
 - siglas e números por extenso;
-- vogal esticada (`vitaaal`) só no refrão final, com moderação.
+- vogal esticada (`fiiim`) só no refrão final, com moderação.
 
 Regras de prosódia para escrever a letra (frente 04):
 - **tônica no tempo forte:** leia o verso batendo palma no tempo 1;
@@ -203,7 +203,9 @@ Bate, coração
 [End]
 ```
 
-O que testar com ela: se o pré-refrão sai com a voz dela; se a troca por linha do verso 2 e da ponte respeita as marcações; se "coração", "fim" e "breu" saem com sotaque brasileiro; se o grito da ponte fica rasgado ou amaciado. No verso 2, as linhas dele têm 6 ou 7 sílabas e as dela, 6; se o Suno trocar a voz no meio da frase, iguale as contagens.
+"Bate, coração" no refrão é expressão comum, mas é também o título de um sucesso da Elba Ramalho. Serve para o teste; antes de lançar, decida se mantém ou troca o gancho.
+
+O que testar com ela: se o pré-refrão sai com a voz dela; se a troca por linha do verso 2 e da ponte respeita as marcações; se "coração", "fim" e "breu" saem com sotaque brasileiro; se o grito da ponte fica rasgado ou amaciado. No verso 2, as linhas dele têm de 5 a 7 sílabas e as dela, 6; se o Suno trocar a voz no meio da frase, iguale as contagens.
 
 ---
 

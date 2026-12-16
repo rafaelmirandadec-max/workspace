@@ -159,3 +159,42 @@ A frente conta o John sozinho no verso em 4 músicas e a marcação "ambos" em 7
    - Teste no app do E1 com e sem "baritone" (A1).
    - As pendências que as peças já listam (grau de fé, Voices, temas sensíveis) continuam abertas e não mudam este parecer.
 4. **Próxima fase recomendada:** o autor das peças aplica B1 a B3. O copywriter ajusta, de preferência, os versos do A8 e os A1 a A3. Depois, nova leitura rápida do revisor, só dos trechos alterados, antes de enviar ao Rafael e ao Drive.
+
+---
+
+## Releitura (16/12/2026)
+
+Reli só os trechos alterados nas duas peças e a nota de correção na frente 04.
+
+**Veredito: liberado com avisos.** Os três bloqueios caíram.
+
+**Bloqueios**
+- **B1 caiu.** A letra-piloto agora se chama "Rasgando o Breu". O guia explica por que "Sinal Vital" saiu, e a frente 04 traz a correção. O gancho "Eu ainda tô aqui" foi trocado por "Ei! Acorda! Já!".
+- **B2 caiu.** A seção 9 agora registra a licença perpétua sobre a letra, o áudio e a voz. O direito retroativo aparece como "não é garantido", e o passo 8 marca a distribuição como PISTA e lista as três condições. O texto diz "Não achamos relato", e a Believe aparece como distribuidora.
+- **B3 caiu.** As cinco marcas foram corrigidas. A10 a A15 também foram aplicados no dossiê, e a pergunta sobre citar o Skillet foi para as pendências.
+
+**Letra nova: cumpre as regras do guia**
+- Todo final gritado cai em oxítona ou monossílabo: coração, fim, voz, mim, já, não.
+- Não há ênclise nem jargão de culto.
+- O breakdown agora tem texto ("Hoje não").
+- O pré-refrão saiu do "i" fechado.
+- Os versos fracos foram trocados, e "Meu corpo é uma casa trancada pra mim" é a melhor imagem da letra.
+- Sem o "corredor", a voz feminina volta a poder ser a pessoa amada ou Deus.
+
+**A letra nova lembra o Skillet?** Não achei frase nem título do Skillet na letra nova. O que sobra são ecos de arquétipo, aceitáveis:
+- "Acorda!" no lugar do gancho pós-refrão, num tema de coma, lembra o "waking up" de "Awake and Alive".
+- "Ainda não é o fim" junto com "Hoje não" repete o molde de negação de "Not Gonna Die".
+
+Esta conferência partiu dos títulos e dos ganchos citados nas frentes. Não abri as letras originais.
+
+**Avisos que ficam (nenhum impede a entrega)**
+- **"Bate, coração!" é o gancho do refrão e a última frase da música.** O guia tirou a expressão do título por ser um sucesso da Elba Ramalho, mas a associação continua no gancho. Para o teste, tudo bem. Antes de lançar, decidir se vale manter.
+- **A contagem de sílabas do verso 2 está um pouco errada.** O guia diz que as linhas dele têm 6 ou 7 sílabas, mas "O peso é demais" tem 5 e responde a "Me dá metade, vem", que tem 6.
+- **Sobras da versão anterior no guia.**
+  - Na seção 6, o exemplo de vogal esticada ainda é "vitaaal", da letra antiga; na letra nova seria "fiiim".
+  - O E5 e a variação "Singer A" continuam sem registro na voz masculina.
+- **Não aplicados, como combinado:**
+  - A5: Exclude como aposta, limite de 1.000 caracteres como PISTA, Lá4–Dó5 como PISTA.
+  - A9: explicar o que são DAW e stems.
+
+**Contagens dos prompts:** conferidas de novo. Dão 550, 502, 527, 472 e 480 caracteres, todas iguais às declaradas e abaixo de 1.000, sem nome de artista.
