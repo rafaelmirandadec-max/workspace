@@ -112,7 +112,7 @@ Polêmicas ligadas à fé (post de 2019 sobre "desconstrução", fala sobre o Gr
 1. **Som:** fase 2006–2016, com cordas, riff em afinação baixa, refrão de estádio e camada eletrônica discreta.
 2. **Divisão de vozes:** verso dele, pré-refrão dela, refrão dos dois, grito dele depois do refrão, ponte dele rasgada com resposta dela, fim dela. Uma ou outra música pode ser liderada por ela.
 3. **Drive em doses:** rouquidão como base e grito só em ponte e frase-título.
-4. **Letras:** cena concreta e brasileira (UTI, enchente, ligação de madrugada) dentro do arco escuro → saída. Fé no subtexto, sem jargão de igreja. Fim de verso gritado em oxítona ou monossílabo.
+4. **Letras:** cena concreta e brasileira (UTI, enchente, ligação de madrugada) dentro do arco escuro → saída. Fé no subtexto, sem jargão de igreja (decisão do Rafael, 16/12/2026). Fim de verso gritado em oxítona ou monossílabo.
 5. **Original, não versão.** Nada de traduzir Skillet como carro-chefe; versão só com autorização da editora.
 6. **Transparência sobre a IA:** "escrito e cantado por nós; a IA é o nosso estúdio". Mostrar o bastidor das gravações reais.
 7. **Composto para o uso:** gancho nos primeiros 15 segundos, refrão que caiba num corte de 30 segundos e versão instrumental para quem faz edits.
@@ -122,7 +122,6 @@ Polêmicas ligadas à fé (post de 2019 sobre "desconstrução", fala sobre o Gr
 
 ## Pendências
 
-- `[A PREENCHER]` Grau de fé nas letras: implícita (como o Skillet), explícita (gospel) ou sem fé. Muda os arquétipos, o vocabulário e o público. O guia supõe **implícita**.
 - `[A PREENCHER]` Temas sensíveis que ficam de fora (suicídio, automutilação, luto). Sem resposta, os arquétipos "a voz no escuro" e "luto" ficam como opção.
 - `[A PREENCHER]` Vocês vão gravar as próprias vozes no Suno (recurso Voices) ou usar as vozes geradas e regravar depois? Se a cantora subir a voz, ela aceita uma licença perpétua do Suno sobre a voz dela.
 - `[ouvir]` Se a dobra do refrão é em oitava ou harmonia; a divisão de Lions, Comatose, Whispers in the Dark e outras não mapeadas (Genius e wiki de fãs bloquearam).

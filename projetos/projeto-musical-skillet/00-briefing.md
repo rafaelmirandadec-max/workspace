@@ -25,3 +25,4 @@ Projeto pessoal do Rafael: criar músicas no Suno com som e letras inspirados no
 ## Decisões do Rafael (16/12/2026)
 - Plano do Suno: **Pro**.
 - Objetivo: **lançar no Spotify** (uso comercial; baixar pelo botão oficial; regravar com as vozes reais).
+- Fé nas letras: **implícita**, como o Skillet (Deus como "você", sem jargão de igreja).

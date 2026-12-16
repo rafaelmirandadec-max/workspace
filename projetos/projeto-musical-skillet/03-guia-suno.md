@@ -120,7 +120,7 @@ Regras de prosódia para escrever a letra (frente 04):
 
 ## 7. Letra-piloto: "Sinal Vital"
 
-Original, rascunho para o primeiro teste. É o arquétipo "acordar vivo" com cena brasileira: um quarto de UTI. Ele está em coma e luta por dentro; ela é a voz que ele ouve do lado de fora. Fé implícita: ela pode ser a pessoa amada ou Deus. Use com o prompt E1.
+Original, rascunho para o primeiro teste. É o arquétipo "acordar vivo" com cena brasileira: um quarto de UTI. Ele está em coma e luta por dentro; ela é a voz que ele ouve do lado de fora. Fé implícita, como decidido pelo Rafael: ela pode ser a pessoa amada ou Deus. Use com o prompt E1.
 
 ```
 [Intro - Female Vocal, soft, piano and strings]
@@ -233,7 +233,6 @@ O que testar com ela: se o pré-refrão sai com a voz dela; se a troca por linha
 
 ## Pendências
 
-- `[A PREENCHER]` Grau de fé nas letras. Este guia supõe fé implícita, como o Skillet.
 - `[A PREENCHER]` Vocês vão subir as próprias vozes no Suno (Voices) ou só regravar depois?
 - `[verificar no app]` Se Voices está disponível no Brasil; se Exclude e os controles aparecem no Pro; a escala do Variety.
 - `[medir]` Rodar E1 com "Sinal Vital": quantas gerações até um dueto limpo, palavras erradas, sotaque.
