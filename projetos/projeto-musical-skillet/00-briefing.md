@@ -26,3 +26,4 @@ Projeto pessoal do Rafael: criar músicas no Suno com som e letras inspirados no
 - Plano do Suno: **Pro**.
 - Objetivo: **lançar no Spotify** (uso comercial; baixar pelo botão oficial; regravar com as vozes reais).
 - Fé nas letras: **implícita**, como o Skillet (Deus como "você", sem jargão de igreja).
+- Vozes no Suno: **geradas pelo Suno** (sem Voices); as vozes reais do Rafael e da cantora entram na regravação.

@@ -1,6 +1,6 @@
 # Guia prático — músicas no estilo Skillet, em português, no Suno
 
-Versão 1, 16/12/2026. Feito para o **plano Pro** e para **lançar no Spotify**, decisões do Rafael de 16/12/2026. Base: `02-dossie-skillet.md` e as frentes 02 a 05 de `01-pesquisa/`. Revisado em 16/12/2026 (`revisoes/2026-12-16-dossie-e-guia.md`).
+Versão 2, 16/12/2026. Feito para o **plano Pro**, para **lançar no Spotify** e para **usar as vozes geradas pelo Suno** como guia, regravadas depois por vocês (decisões do Rafael de 16/12/2026). Base: `02-dossie-skillet.md` e as frentes 02 a 05 de `01-pesquisa/`. Revisado em 16/12/2026 (`revisoes/2026-12-16-dossie-e-guia.md`).
 
 **Nada aqui foi testado no app ainda.** Os prompts seguem o que a pesquisa achou, mas o modelo atual (v6.1) saiu em 14/12/2026 e ainda não há teste independente dele em português nem em dueto. Trate a primeira rodada como teste e anote o que funcionou (seção 8).
 
@@ -231,7 +231,7 @@ O que testar com ela: se o pré-refrão sai com a voz dela; se a troca por linha
 - **Plano pago e download oficial** são as duas condições para uso comercial. Música feita no plano grátis é do Suno; assinar depois pode dar direito retroativo em alguns casos, mas não é garantido.
 - **A letra é de vocês** em qualquer plano, mas tudo o que vocês enviam ao Suno (letra, áudio, voz) entra numa licença mundial, perpétua e irrevogável para ele usar, inclusive no treino. Para o instrumental, o Suno cede o que tem, mas não garante que exista direito autoral sobre ele.
 - **Não remova a marca d'água nem os metadados do Suno.** Fere os termos, e há sites que vendem esse serviço.
-- **Voices (subir a própria voz):** o que se envia entra numa licença perpétua do Suno, inclusive para treino. Se a cantora quiser usar, a voz tem de ser criada na conta dela, e ela precisa saber disso antes. Não existe jeito legítimo de usar a voz da Sandy.
+- **Voices (subir a própria voz):** vocês decidiram não usar; as vozes do Suno servem só de guia. Se mudarem de ideia: o que se envia entra numa licença perpétua do Suno, inclusive para treino, e a voz da cantora teria de ser criada na conta dela. Não existe jeito legítimo de usar a voz da Sandy.
 - **As músicas que vocês gerarem podem entrar no treino do Suno** (o próprio Suno admitiu em 22/09/2026).
 - **Indústria:** Warner e BMG (gravadora e editora) e a distribuidora Believe fizeram acordo com o Suno; Universal e Sony continuam processando. Não achamos relato de usuário processado, mas as regras das plataformas mudam rápido.
 - **Regravar com as vozes reais** é o que mais protege o projeto: tira a música da categoria "totalmente IA" e fortalece a autoria (SUPOSIÇÃO). Se houver dinheiro envolvido, vale consultar um advogado.
@@ -240,7 +240,6 @@ O que testar com ela: se o pré-refrão sai com a voz dela; se a troca por linha
 
 ## Pendências
 
-- `[A PREENCHER]` Vocês vão subir as próprias vozes no Suno (Voices) ou só regravar depois?
-- `[verificar no app]` Se Voices está disponível no Brasil; se Exclude e os controles aparecem no Pro; a escala do Variety.
+- `[verificar no app]` Se Exclude e os controles aparecem no Pro; a escala do Variety.
 - `[medir]` Rodar E1 com "Rasgando o Breu": quantas gerações até um dueto limpo, palavras erradas, sotaque.
 - `[assistir]` Vídeo "Atualização Suno v6.1: o que mudou (eu testei na prática)", do canal RecNow Music IA (15/12/2026), com testes de português e dueto. Estava bloqueado para nós.

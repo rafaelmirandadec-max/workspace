@@ -120,7 +120,6 @@ Leitura da tabela (SUPOSIÇÃO): as rápidas têm dois "motores". Um de pegada r
 ## Pendências
 
 - `[A PREENCHER]` Temas sensíveis que ficam de fora (suicídio, automutilação, luto). Sem resposta, os arquétipos "a voz no escuro" e "luto" ficam como opção.
-- `[A PREENCHER]` Vocês vão gravar as próprias vozes no Suno (recurso Voices) ou usar as vozes geradas e regravar depois? Se a cantora subir a voz, ela aceita uma licença perpétua do Suno sobre a voz dela.
 - `[A PREENCHER]` O nome Skillet pode aparecer como referência no texto de divulgação (nunca no título)?
 - `[ouvir]` Se a dobra do refrão é em oitava ou harmonia; a divisão de Lions, Comatose, Whispers in the Dark e outras não mapeadas (Genius e wiki de fãs bloquearam).
 - `[medir]` Parcela de ouvintes brasileiros do Skillet no Spotify; tom real de Hero.
