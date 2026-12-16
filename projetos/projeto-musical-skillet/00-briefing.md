@@ -21,3 +21,7 @@ Projeto pessoal do Rafael: criar músicas no Suno com som e letras inspirados no
 - `01-pesquisa/` — frentes de pesquisa (researcher).
 - `02-dossie-skillet.md` — análise consolidada.
 - `03-guia-suno.md` — guia prático de prompts, estrutura e divisão de vozes.
+
+## Decisões do Rafael (16/12/2026)
+- Plano do Suno: **Pro**.
+- Objetivo: **lançar no Spotify** (uso comercial; baixar pelo botão oficial; regravar com as vozes reais).
