@@ -28,3 +28,4 @@ Projeto pessoal do Rafael: criar músicas no Suno com som e letras inspirados no
 - Fé nas letras: **implícita**, como o Skillet (Deus como "você", sem jargão de igreja).
 - Vozes no Suno: **geradas pelo Suno** (sem Voices); as vozes reais do Rafael e da cantora entram na regravação.
 - Divulgação: **pode citar o Skillet como referência** no texto (nunca no título da música nem no prompt do Suno).
+- Temas pesados (suicídio, automutilação, luto): **podem entrar, com cuidado** — sem descrever método, com a esperança vencendo, como o Skillet faz.

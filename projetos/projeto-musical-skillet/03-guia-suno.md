@@ -1,6 +1,6 @@
 # Guia prático — músicas no estilo Skillet, em português, no Suno
 
-Versão 2, 16/12/2026. Feito para o **plano Pro**, para **lançar no Spotify** e para **usar as vozes geradas pelo Suno** como guia, regravadas depois por vocês (decisões do Rafael de 16/12/2026). Base: `02-dossie-skillet.md` e as frentes 02 a 05 de `01-pesquisa/`. Revisado em 16/12/2026 (`revisoes/2026-12-16-dossie-e-guia.md`).
+Versão 3, 16/12/2026. Feito para o **plano Pro**, para **lançar no Spotify** e para **usar as vozes geradas pelo Suno** como guia, regravadas depois por vocês (decisões do Rafael de 16/12/2026). Base: `02-dossie-skillet.md` e as frentes 02 a 05 de `01-pesquisa/`. Revisado em 16/12/2026 (`revisoes/2026-12-16-dossie-e-guia.md`).
 
 **Nada aqui foi testado no app ainda.** Os prompts seguem o que a pesquisa achou, mas o modelo atual (v6.1) saiu em 14/12/2026 e ainda não há teste independente dele em português nem em dueto. Trate a primeira rodada como teste e anote o que funcionou (seção 8).
 
@@ -117,6 +117,13 @@ Regras de prosódia para escrever a letra (frente 04):
 - **vogal aberta nas notas longas:** já, fé, pé, só, voz, céu;
 - **evite** ênclise de hinário ("levanta-te", "salva-me"), jargão de culto ("unção", "vitória", "guerreiro") e rima de infinitivo (viver/vencer/esquecer);
 - **"esta noite" é longo:** use "hoje", "agora", "já".
+
+Temas pesados (suicídio, automutilação, luto) podem entrar, decisão do Rafael. Para tratar com cuidado, como o Skillet faz em "The Last Night" (SUPOSIÇÃO de método, apoiada na frente 04):
+- nunca descreva método, ferimento ou cena de ato;
+- a dor fica no verso, e a saída chega no refrão ou na ponte: a música termina com alguém que fica;
+- a voz dela pode ser quem segura do outro lado (ligação, mão, porta), como no arquétipo "Fica na Linha";
+- na divulgação dessas faixas, inclua o CVV (188, ligação gratuita, 24 horas) na descrição e nos posts;
+- a moderação do Suno pode bloquear palavras explícitas; use imagem em vez de termo clínico.
 
 ---
 
