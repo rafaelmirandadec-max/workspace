@@ -29,3 +29,4 @@ Projeto pessoal do Rafael: criar músicas no Suno com som e letras inspirados no
 - Vozes no Suno: **geradas pelo Suno** (sem Voices); as vozes reais do Rafael e da cantora entram na regravação.
 - Divulgação: **pode citar o Skillet como referência** no texto (nunca no título da música nem no prompt do Suno).
 - Temas pesados (suicídio, automutilação, luto): **podem entrar, com cuidado** — sem descrever método, com a esperança vencendo, como o Skillet faz.
+- Atualização: o Rafael subiu a própria voz no Suno (Voices) para a voz masculina; a feminina continua gerada.
