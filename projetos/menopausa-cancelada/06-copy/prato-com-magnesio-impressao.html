@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Prato com Magnésio</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;background:#e9e3e6}
+body{font:10.2pt/1.42 Figtree,Arial,sans-serif;color:#2a1426;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;padding:13mm 14mm 11mm;margin:0 auto 8mm;background:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column}
+@media print{body{background:#fff}.page{margin:0;break-after:page}}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;margin:0;line-height:1.05}
+h1{font-size:34pt;color:#3a1736}
+h2{font-size:19pt;color:#3a1736;margin-bottom:2.5mm}
+p{margin:0 0 1.6mm}
+.top{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #3a1736;padding-bottom:2.5mm;margin-bottom:3.5mm}
+.tag{font-size:8.5pt;font-weight:700;color:#b8325a}
+.side{font-size:9pt;color:#6e5568;text-align:right}
+.sig{font-family:"Instrument Serif",Georgia,serif;font-size:15pt;color:#b8325a;white-space:nowrap}
+.foot{margin-top:auto;padding-top:2mm;font-size:7.5pt;color:#8a7084;display:flex;justify-content:space-between}
+/* capa */
+.hero{background:#3a1736;color:#fbeef2;border-radius:6mm;padding:9mm 9mm 8mm;margin-bottom:5mm}
+.hero h1{color:#fff;font-size:42pt}
+.hero .sub{font-size:12pt;color:#f3a6b8;margin-top:2mm}
+.note{background:#f8eef1;border-radius:4mm;padding:4.5mm 6mm;margin-bottom:5mm;font-size:10.8pt}
+.day{display:grid;grid-template-columns:repeat(7,1fr);gap:2mm;margin-bottom:5mm}
+.day div{border:1.2px solid #ead9df;border-radius:3.5mm;padding:2.5mm 2mm;text-align:center;font-size:8.6pt;line-height:1.25}
+.day b{display:block;font-family:"Instrument Serif",Georgia,serif;font-size:18pt;font-weight:400;color:#b8325a;line-height:1}
+.day span{display:block;font-weight:700;color:#3a1736;margin:1mm 0 .6mm;font-size:8pt}
+.fine{font-size:8.6pt;color:#6e5568}
+/* receita */
+.rec{border:1.2px solid #ead9df;border-radius:5mm;padding:4mm 5mm;margin-bottom:3.2mm;display:grid;grid-template-columns:1fr 1.3fr;gap:2.5mm 6mm}
+.rec header{grid-column:1/-1;display:flex;gap:4mm;align-items:center}.rec header>div:nth-child(2){flex:1}
+.rec .n{font-family:"Instrument Serif",Georgia,serif;font-size:30pt;line-height:.8;color:#b8325a}
+.rec .when{font-size:8.3pt;font-weight:700;color:#b8325a}
+.rec h3{font-size:16pt;color:#3a1736}
+.rec .meta{font-size:8.6pt;color:#6e5568;margin-top:.6mm}
+.photo{width:38mm;height:16mm;flex:none;border:1.2px dashed #c9a8b6;border-radius:3mm;display:grid;place-items:center;text-align:center;font-size:7pt;line-height:1.2;color:#a58a99;padding:1.5mm;background:#fcf7f9}
+.rec h4{margin:0 0 1mm;font-size:9pt;font-weight:700;color:#3a1736}
+.rec ul,.rec ol{margin:0;padding-left:4.2mm;font-size:9pt;line-height:1.3}
+.rec li{margin-bottom:.4mm}
+.tip{background:#f8eef1;border-radius:2.5mm;padding:1.6mm 2.6mm;font-size:8.6pt;margin-top:1.6mm}
+.tip b{color:#b8325a}
+.mg{font-size:8.2pt;color:#6e5568;margin-top:1.5mm}
+/* lista */
+.shop{display:grid;grid-template-columns:1fr 1fr;gap:3mm 6mm;border:2px solid #3a1736;border-radius:5mm;padding:5mm 6mm;margin-bottom:4mm}
+.shop h2{grid-column:1/-1;margin:0}
+.shop div{font-size:9.4pt}
+.shop b{display:block;color:#b8325a;font-size:8.6pt;margin-bottom:1mm}
+.ck{display:flex;gap:1.8mm;align-items:center;margin-bottom:1mm}
+.ck i{width:3.4mm;height:3.4mm;border:1.1px solid #2a1426;border-radius:.8mm;flex:none}
+.care{background:#3a1736;color:#fbeef2;border-radius:5mm;padding:4.5mm 6mm;font-size:9.4pt}
+.care h2{color:#f3a6b8;font-size:16pt}
+.care ul{margin:0;padding-left:4.5mm}.care li{margin-bottom:1.2mm}
+.fill{background:#fff6d6;border:1px dashed #c9a24a;border-radius:2mm;padding:1.5mm 2.5mm;font-size:8.6pt;color:#6b4e00}
+</style>
+</head>
+<body>
+
+<section class="page">
+ <div class="hero">
+  <div class="tag" style="color:#f3a6b8">MENOPAUSA CANCELADA · MAGNÉSIO ESSENCIAL</div>
+  <h1>Prato com Magnésio</h1>
+  <div class="sub">7 receitas de 5 minutos, da cozinha da Gi</div>
+ </div>
+ <div class="note">
+  <h2>Não é dieta. É prato.</h2>
+  <p>Minha linda, você já me ouviu falar: o brócolis de hoje não é o brócolis da sua avó. A terra é adubada sem magnésio, a comida vem mais pobre, e muito do que sobra se perde no processamento.</p>
+  <p>Isso não quer dizer que você vai ter que virar outra pessoa na cozinha. Quer dizer que dá pra trocar o que vai no prato por coisas que ainda carregam bastante magnésio, sem gastar mais tempo.</p>
+  <p>Aqui estão 7 receitas que eu faço na minha casa. Todas ficam prontas em 5 minutos. Nenhuma pede balança. E nenhuma substitui o seu pote: a comida ajuda, o pote completa o que o prato de hoje não entrega.</p>
+  <p style="margin:0">Começa por uma. A que mais combina com o seu dia. 💜</p>
+  <div class="sig">— Gi</div>
+ </div>
+ <h2>Uma receita para cada momento do dia</h2>
+ <div class="day" id="day"></div>
+<div style="flex:1;min-height:40mm;border:1.2px dashed #c9a8b6;border-radius:5mm;background:#fcf7f9;display:grid;place-items:center;color:#a58a99;font-size:9pt;margin-bottom:4mm;text-align:center">[FOTO: a Giovanna na cozinha dela, com os ingredientes na bancada]</div>
+ <p class="fine">Cada receita conversa com um dos seus 5 destinos e com o Ritual da Madrugada. Os números de magnésio são aproximados e servem para comparar: o que importa é o prato inteiro, todo dia.</p>
+ <div class="foot"><span>Prato com Magnésio · 1</span><span>Menopausa Cancelada</span></div>
+</section>
+
+<section class="page" id="p2"><div class="top"><div><div class="tag">PRATO COM MAGNÉSIO</div><h1 style="font-size:24pt">Manhã e tarde</h1></div><div class="side">Receitas 1 a 3</div></div></section>
+<section class="page" id="p3"><div class="top"><div><div class="tag">PRATO COM MAGNÉSIO</div><h1 style="font-size:24pt">Almoço, lanche e jantar</h1></div><div class="side">Receitas 4 a 6</div></div></section>
+
+<section class="page" id="p4">
+ <div class="top"><div><div class="tag">PRATO COM MAGNÉSIO</div><h1 style="font-size:24pt">Antes de dormir</h1></div><div class="side">Receita 7 e lista de compras</div></div>
+ <div id="r7"></div>
+ <div class="shop" id="shop"></div>
+ <div class="care"><h2>Cuidados</h2><ul>
+  <li><b>Alergia a castanhas ou amendoim:</b> troque pelas sementes (abóbora, girassol, chia), que têm tanto ou mais magnésio.</li>
+  <li><b>Doença renal, diabetes ou dieta orientada por médico:</b> mostre estas receitas para quem te acompanha antes de mudar o seu prato.</li>
+  <li><b>Intestino sensível:</b> chia, grão-de-bico e feijão têm muita fibra. Vá aos poucos e beba água.</li></ul></div>
+ <div class="foot"><span>Prato com Magnésio · 4</span><span>Menopausa Cancelada</span></div>
+</section>
+
+<script>
+{
+const R=[
+["Café da manhã","Mingau de cacau com banana","A tarde","5 min (2 no micro-ondas)",
+ ["3 colheres (sopa) de aveia em flocos","1 xícara de leite (ou bebida vegetal)","1 colher (sopa) de cacau em pó 100%","1 banana madura","1 colher (chá) de chia","canela a gosto"],
+ ["Numa tigela que vai ao micro-ondas, misture a aveia, o leite e o cacau.","Leve por 1 minuto, mexa, e leve mais 1 minuto.","Amasse metade da banana dentro e corte a outra metade em rodelas por cima.","Finalize com a chia e a canela."],
+ "o cacau fica no café da manhã, não à noite. Ele tem um estimulante parecido com o do café, e a gente quer a madrugada quietinha.","cacau, aveia, banana e chia"],
+["Lanche da manhã","Mix da gaveta","A cabeça","5 min, uma vez por semana",
+ ["1 xícara de sementes de abóbora sem sal","1 xícara de castanha-de-caju","1/2 xícara de amêndoas","7 castanhas-do-pará","1/2 xícara de uva-passa ou damasco picado"],
+ ["Misture tudo num pote de vidro.","Separe em 7 saquinhos, um punhado em cada (umas 3 colheres de sopa).","Deixe na bolsa, na gaveta do trabalho ou do lado da cafeteira."],
+ "uma castanha-do-pará por dia basta; por isso só vão 7. Se só puder comprar uma coisa desta lista, compra a semente de abóbora.","semente de abóbora, castanha-de-caju e amêndoa"],
+["Lanche da tarde","Iogurte das 15h","A tarde","2 min",
+ ["1 pote de iogurte natural integral (170 g)","1 colher (sopa) de chia","1 colher (sopa) de sementes de abóbora","1/2 banana ou um punhado de morangos","1 fio de mel (opcional)"],
+ ["Misture a chia no iogurte.","Coloque a fruta picada e as sementes por cima.","Se quiser, um fio de mel."],
+ "deixe a chia no iogurte desde o almoço: às 15h ela já virou um creminho, mais gostoso e mais fácil de comer.","chia, semente de abóbora, iogurte e banana"],
+["Almoço","Salada morna de grão-de-bico e espinafre","A panturrilha e a barriga","5 min",
+ ["1 xícara de grão-de-bico cozido (pode ser de lata)","2 punhados de espinafre (ou couve picadinha)","1 dente de alho picado","azeite, sal e suco de 1/2 limão","1 colher (sopa) de gergelim"],
+ ["Numa frigideira com um fio de azeite, doure o alho por 30 segundos.","Junte o espinafre e mexa até murchar, uns 2 minutos.","Acrescente o grão-de-bico só para esquentar.","Desligue, tempere com sal e limão e jogue o gergelim."],
+ "serve como prato principal ou ao lado do arroz e de um ovo. Grão-de-bico congelado em porções deixa a salada pronta em 3 minutos.","espinafre, grão-de-bico e gergelim"],
+["Lanche ou café","Torrada de abacate com sementes","O peito","4 min",
+ ["1 fatia grande de pão integral","1/2 abacate pequeno","suco de 1/2 limão, sal e pimenta-do-reino","1 colher (sopa) de sementes de abóbora"],
+ ["Toste o pão.","Amasse o abacate com o limão, o sal e a pimenta.","Espalhe na torrada e jogue as sementes por cima."],
+ "o resto do abacate dura até amanhã guardado com o caroço e um pouco de limão por cima, embrulhado em plástico.","semente de abóbora, pão integral e abacate"],
+["Jantar leve","Caldinho de feijão-preto com couve","A madrugada","5 min",
+ ["1 concha grande de feijão-preto cozido, com caldo","1 dente de alho","1 folha de couve cortada bem fininha","1 fio de azeite e cheiro-verde"],
+ ["Bata o feijão com o caldo no liquidificador (ou amasse com o garfo).","Doure o alho no azeite por 30 segundos e junte o feijão.","Deixe ferver 2 minutos; se engrossar, um pouco de água.","Desligue e coloque a couve e o cheiro-verde."],
+ "é o feijão de todo dia em outra roupa. Quentinho, leve, 2 horas antes de deitar, como no Ritual.","feijão-preto e couve"],
+["Antes de dormir","Banana com pasta de amendoim e canela","A madrugada","2 min",
+ ["1 banana","1 colher (sopa) de pasta de amendoim integral","canela a gosto"],
+ ["Corte a banana em rodelas num pratinho.","Coloque a pasta de amendoim por cima e polvilhe canela."],
+ "pequena de propósito: é para tirar a fome, não para virar ceia. Come sentada, sem tela, e depois vai escovar os dentes.","pasta de amendoim e banana"]];
+const card=(r,i)=>`<article class="rec"><header><div class="n">${i+1}</div><div><div class="when">${r[0].toUpperCase()} · PARA ${r[2].toUpperCase()}</div><h3>${r[1]}</h3><div class="meta">⏱ ${r[3]}</div></div><div class="photo">[FOTO DO PRATO]<br>cozinha da Gi, de cima, luz natural</div></header>
+<div><h4>Ingredientes</h4><ul>${r[4].map(x=>`<li>${x}</li>`).join('')}</ul></div>
+<div><h4>Preparo</h4><ol>${r[5].map(x=>`<li>${x}</li>`).join('')}</ol><div class="tip"><b>Dica da Gi:</b> ${r[6]}</div><div class="mg">Onde está o magnésio: ${r[7]}.</div></div></article>`;
+const add=(id,a,b)=>{const p=document.getElementById(id);p.insertAdjacentHTML('beforeend',R.slice(a,b).map((r,k)=>card(r,a+k)).join('')+`<div class="foot"><span>Prato com Magnésio · ${id.slice(1)}</span><span>Menopausa Cancelada</span></div>`)};
+add('p2',0,3);add('p3',3,6);
+document.getElementById('r7').innerHTML=card(R[6],6);
+document.getElementById('day').innerHTML=R.map((r,i)=>`<div><b>${i+1}</b><span>${r[0]}</span>${r[1]}</div>`).join('');
+const S=[["Sementes e castanhas",["sementes de abóbora","chia","gergelim","castanha-de-caju","amêndoas","castanha-do-pará","pasta de amendoim integral"]],
+["Grãos",["aveia em flocos","grão-de-bico","feijão-preto","pão integral"]],
+["Hortifruti",["banana","abacate","espinafre","couve","limão","alho","cheiro-verde","morango (opcional)"]],
+["Geladeira e despensa",["iogurte natural integral","leite ou bebida vegetal","cacau em pó 100%","canela","azeite","uva-passa ou damasco","mel (opcional)"]]];
+document.getElementById('shop').innerHTML='<h2>Lista de compras da semana</h2>'+S.map(([t,l])=>`<div><b>${t.toUpperCase()}</b>${l.map(x=>`<span class="ck"><i></i>${x}</span>`).join('')}</div>`).join('');
+}
+</script>
+</body>
+</html>
