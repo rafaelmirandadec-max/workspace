@@ -1,0 +1,160 @@
+<title>Narrativa da madrugada</title>
+<meta name="claude:search" content="Página visual com a narrativa mínima de uma campanha para mulheres na menopausa: contexto, dois conflitos, fundo do poço e topo da montanha, desenhados como uma curva que desce da madrugada até o amanhecer. Cada etapa traz a cena, frases reais do público e onde entra na campanha. Parece um roteiro de storytelling ou jornada da cliente.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf8f6,#13112a);--ink:light-dark(#1d1a33,#ece9f6);--soft:light-dark(#5b5672,#b4aecb);
+--card:light-dark(#ffffff,#1d1a3a);--line:light-dark(#e7e1ea,#2e2a52);
+--night:#1b1840;--night2:#2b2763;--dawn:#f2a541;--blush:light-dark(#f7e3dd,#3a2741);--rose:light-dark(#b23a48,#f08a96)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:linear-gradient(115deg,var(--night) 0%,var(--night2) 55%,#6b3f63 85%,#c9744e 100%);color:#f4f1ff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 3rem)}
+.hero h1{font-size:clamp(34px,5vw,54px);max-width:17ch}
+.hero p{max-width:60ch;color:#d9d4f2;font-size:17px;margin:16px 0 0}
+.note{display:inline-block;margin-top:18px;font-size:13px;color:#e9e4ff;border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:6px 14px}
+.arc{margin-top:28px;width:100%;height:auto;display:block}
+.arc text{font-family:Inter,sans-serif}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:10px}
+.lead{color:var(--soft);max-width:65ch;margin:0 0 28px}
+.prod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.prod div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.prod b{display:block;font-size:13px;color:var(--soft);font-weight:600;margin-bottom:6px}
+.prod .big{background:var(--night);color:#f4f1ff;border-color:var(--night)}
+.prod .big b{color:var(--dawn)}
+.prod p{margin:0}
+.punch{font-family:Newsreader,serif;font-size:clamp(22px,2.6vw,28px);margin:26px 0 0;max-width:40ch}
+.steps{display:grid;gap:20px}
+.step{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,32px)}
+.tag{font-size:13px;font-weight:600;color:var(--soft)}
+.num{font-family:Newsreader,serif;font-size:44px;line-height:1;color:var(--dawn);margin-top:6px}
+.step h3{font-size:clamp(24px,2.8vw,32px);margin-bottom:12px}
+.step p{margin:0 0 12px;max-width:68ch}
+.quotes{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.quotes span{background:var(--blush);border-radius:10px;padding:6px 12px;font-size:14px}
+.where{font-size:14px;color:var(--soft);border-top:1px solid var(--line);padding-top:12px;margin-top:6px}
+.where b{color:var(--ink)}
+.low{background:var(--night);color:#ece9f6;border-color:var(--night)}
+.low .tag,.low .where{color:#b4aecb}.low .where b{color:#fff}.low .where{border-color:#3a3570}
+.low .quotes span{background:#2e2a5e;color:#ece9f6}
+.exit{background:var(--dawn);color:#1b1840;border-radius:14px;padding:16px 18px;font-family:Newsreader,serif;font-size:clamp(19px,2.2vw,23px);line-height:1.35;margin:16px 0}
+.top{background:linear-gradient(160deg,#fff4e4,#ffe1c2);border-color:#f3c99a;color:#2a1d10}
+:root[data-theme=dark] .top{background:linear-gradient(160deg,#3a2a1c,#4a3020);border-color:#6b4a2a;color:#fbeedd}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .top{background:linear-gradient(160deg,#3a2a1c,#4a3020);border-color:#6b4a2a;color:#fbeedd}}
+.top .tag,.top .where{color:inherit;opacity:.75}.top .where{border-color:rgba(0,0,0,.12)}
+.q{font-family:Newsreader,serif;font-size:clamp(22px,2.6vw,28px);margin:14px 0}
+.map{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:200px minmax(0,1fr);gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.row b{font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips i{font-style:normal;font-size:13px;border-radius:99px;padding:4px 10px;background:var(--blush)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.box h3{font-size:22px;margin-bottom:8px}
+.box p,.box li{margin:0 0 8px}
+.box ul{padding-left:18px;margin:0}
+.legend{font-size:13px;color:var(--soft);margin-top:14px}
+footer{font-size:13px;color:var(--soft)}
+.arcbox{overflow-x:auto;margin-top:28px}.arcbox .arc{margin-top:0}
+@media(max-width:720px){.arcbox .arc{min-width:640px}.prod,.two{grid-template-columns:minmax(0,1fr)}.step{grid-template-columns:minmax(0,1fr);gap:8px}.row{grid-template-columns:minmax(0,1fr);gap:6px}.num{font-size:34px}}
+</style>
+
+<section class="band hero"><div class="wrap">
+<h1>Ela acha que o problema é ela. A história mostra que não é.</h1>
+<p>A narrativa mínima da Menopausa Cancelada para a mulher que chega pela noite em claro e pela cabeça que falha. Cinco movimentos, da madrugada das 2h40 ao amanhecer das 6h10.</p>
+<span class="note">Rascunho para o Rafael reescrever com a própria voz</span>
+<div class="arcbox"><svg class="arc" viewBox="0 0 1000 400" role="img" aria-label="Curva da narrativa: começa no contexto, desce pelos dois conflitos até o fundo do poço e sobe ao topo da montanha">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#9d97d8"/><stop offset=".65" stop-color="#e58a8a"/><stop offset="1" stop-color="#f2a541"/></linearGradient>
+<radialGradient id="sun"><stop offset="0" stop-color="#ffe2a8"/><stop offset="1" stop-color="#f2a541" stop-opacity="0"/></radialGradient></defs>
+<g fill="#fff" opacity=".7"><circle cx="40" cy="40" r="1.6"/><circle cx="120" cy="22" r="1.2"/><circle cx="200" cy="58" r="1.4"/><circle cx="300" cy="30" r="1"/><circle cx="380" cy="64" r="1.3"/><circle cx="470" cy="26" r="1.1"/><circle cx="560" cy="48" r="1"/></g>
+<circle cx="88" cy="58" r="20" fill="#e9e4ff" opacity=".9"/><circle cx="98" cy="52" r="18" fill="#232057"/>
+<circle cx="930" cy="40" r="90" fill="url(#sun)"/><circle cx="930" cy="40" r="26" fill="#ffd27a"/>
+<path d="M70 150 C180 160 230 190 300 205 S440 260 500 280 S620 360 670 352 S820 230 930 90" fill="none" stroke="url(#g)" stroke-width="7" stroke-linecap="round"/>
+<g font-size="15" font-weight="600" fill="#fff">
+<circle cx="70" cy="150" r="10" fill="#9d97d8" stroke="#fff" stroke-width="3"/><text x="70" y="126" text-anchor="middle">Contexto</text><text x="70" y="190" text-anchor="middle" font-weight="400" fill="#cfc9ee" font-size="13">2h40, acordada</text>
+<circle cx="300" cy="205" r="10" fill="#b49bd0" stroke="#fff" stroke-width="3"/><text x="300" y="181" text-anchor="middle">Conflito 1</text><text x="300" y="245" text-anchor="middle" font-weight="400" fill="#cfc9ee" font-size="13">exames normais</text>
+<circle cx="500" cy="280" r="10" fill="#d295b0" stroke="#fff" stroke-width="3"/><text x="500" y="256" text-anchor="middle">Conflito 2</text><text x="500" y="320" text-anchor="middle" font-weight="400" fill="#e6d3e6" font-size="13">resolve um, aparece outro</text>
+<circle cx="670" cy="352" r="12" fill="#e58a8a" stroke="#fff" stroke-width="3"/><text x="770" y="358" text-anchor="start">Fundo do poço</text><text x="770" y="378" text-anchor="start" font-weight="400" fill="#f3dede" font-size="13">"o problema sou eu"</text>
+<circle cx="930" cy="90" r="12" fill="#f2a541" stroke="#fff" stroke-width="3"/><text x="900" y="140" text-anchor="end">Topo da montanha</text><text x="900" y="160" text-anchor="end" font-weight="400" fill="#ffe9c9" font-size="13">6h10, antes do despertador</text>
+</g>
+</svg></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Ninguém quer magnésio</h2>
+<p class="lead">Antes da história, o que o produto é, o que faz e o que ele gera na vida dela. A narrativa vende só o terceiro.</p>
+<div class="prod">
+<div><b>O que é</b><p>Magnésio Essencial: 3 cápsulas por dia, 5 formas, 201 mg, sem óxido. Na marca, lives, Grupo VIP e receitas da Giovanna.</p></div>
+<div><b>O que faz</b><p>Completa o nutriente que falta em 5 lugares do corpo ao mesmo tempo, numa rotina que cabe no dia.</p></div>
+<div class="big"><b>O que gera</b><p>Voltar a ser a mulher que dava conta. Confiar na própria cabeça na frente dos outros. Se reconhecer no espelho.</p></div>
+</div>
+<p class="punch">Ela não quer nem "dormir melhor". Ela quer parar de sentir que está sumindo de si mesma.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>Os cinco movimentos</h2>
+<p class="lead">As frases destacadas são reais, tiradas da validação do avatar (comentários, reclamações e estudos). As cenas que as ligam foram montadas e precisam de validação.</p>
+<div class="steps" id="steps"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>Onde cada movimento entra nos 5 Destinos</h2>
+<p class="lead">A campanha conta a mesma história em pedaços, na ordem em que ela vive.</p>
+<div class="map" id="map"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap two">
+<div class="box"><h3>Depois do topo: o contexto 2.0</h3><p>No topo abrem-se conflitos novos: manter a rotina quando a vida aperta, a terceira semana em que todo mundo larga, os sintomas que mudam com o tempo. É o território da sequência de recompra (dias 1, 7, 21 e 25) e das próximas lives. Não entra na narrativa de venda.</p></div>
+<div class="box"><h3>O que falta validar</h3><ul>
+<li><b>O medo de Alzheimer.</b> A cena da pesquisa de madrugada é suposição. Pergunta no grupo: "Você já ficou com medo de que o esquecimento fosse coisa grave?"</li>
+<li><b>Prova no topo.</b> 2 ou 3 relatos de clientes da Giovanna que voltaram a dormir ou a se reconhecer, com autorização de uso.</li>
+</ul></div>
+</div>
+<footer class="wrap"><p class="legend">Fontes das frases reais: projetos/menopausa-cancelada/02-avatar.md. Texto completo da narrativa: 02-narrativa.md.</p></footer>
+</section>
+
+<script>
+{
+const S=[
+{n:'1',tag:'Contexto',h:'Um dia típico',cls:'',
+p:['São 2h40 e ela está acordada de novo. Dormiu às onze, cansada como se tivesse carregado a casa nas costas, e agora o coração dispara do nada. Joga o lençol para o lado por causa do calor, puxa de volta por causa do frio, e faz a conta de quantas horas faltam para o despertador.',
+'Às 6h acorda como se não tivesse dormido. No trabalho, no meio de uma frase, a palavra some. Alguém completa por ela, com um sorriso educado, e ela sente o rosto esquentar. Às 15h o corpo apaga, e o café não resolve.'],
+q:['"acordo as madrugadas com coração disparado"','"as ideias antes de formular uma frase somem"','"sempre fui uma mulher com muita disposição"','"só de pensar que vai anoitecer e não vou conseguir dormir me dá tristeza"'],
+w:'Anúncios e página de captura: a primeira frase é a madrugada e o branco.'},
+{n:'2',tag:'Conflito 1',h:'A noite ruim aparece na frente dos outros',cls:'',
+p:['O branco deixa de ser um episódio e vira medo: antes de falar, ela já sente a frase escapando. Fala menos em reunião, anota tudo, recusa o que antes fazia de olhos fechados.',
+'Acha que é ansiedade. Vai ao médico, faz exames, e os exames voltam normais. Sai do consultório com um papel dizendo que está tudo bem e um corpo dizendo que não está.'],
+q:['"Fico até com vergonha de tanto que esqueço as coisas"','"fiz um monte de exames só gastei e os médicos dizendo que está tudo normal"','"achei q fosse ansiedade"'],
+w:'Anúncios e página: os exames normais e o "não é ansiedade".'},
+{n:'3',tag:'Conflito 2',h:'Ninguém junta as peças',cls:'',
+p:['Ela trata uma coisa de cada vez. Um remédio para dormir que pesa a manhã, um pote para energia, um chá da vizinha, uma dieta da internet. Melhora o sono, o cansaço continua. Melhora o cansaço, volta a madrugada. Aparece a câimbra. Os potes pela metade se acumulam na gaveta.',
+'O conflito muda de natureza: já não é "isso não funcionou para mim", é "ninguém entende isso". O médico diz que é normal, o marido diz que ela está estranha, a família diz que é da idade. Ela passa a guardar os sintomas para si.'],
+q:['"A dieta dela é boa porém fora da minha realidade"','"nenhum ginecologista fala isso pra gente"','"O meu marido fala que eu tô estranha"'],
+w:'Aquecimento no Grupo VIP: "resolve um, aparece outro" e o "é da idade".'},
+{n:'4',tag:'Fundo do poço',h:'"O problema sou eu"',cls:'low',
+p:['Ela já tentou de tudo, e outras mulheres da idade dela parecem bem. Só sobra uma conclusão, pior que qualquer sintoma: ou ela ficou fraca e velha antes da hora, ou é coisa pior. Uma madrugada, depois de esquecer o nome de alguém que conhece há anos, ela pesquisa no celular se esquecimento aos 50 é Alzheimer.',
+'É aqui que ela agarra qualquer história em que o problema não seja ela.'],
+q:['"Fiquei com muito medo de ser Alzheimer precoce"','"será que estou enlouquecendo?"','"Eu não me reconhecia"','"Eu achava que fosse só comigo!"'],
+exit:'Não é você. Não são 5 problemas, é UM. Não foi falta de força de vontade: foi um corpo que perdeu a mesma coisa em 5 lugares ao mesmo tempo, e ninguém te explicou.',
+w:'Live, primeiros 20 minutos: a Giovanna diz o fundo do poço em voz alta e dá a saída.'},
+{n:'5',tag:'Topo da montanha',h:'Ela voltou a ser ela',cls:'top',
+p:['Acorda e olha o relógio: 6h10, antes do despertador. Dormiu a noite inteira e fica uns minutos na cama só porque pode.',
+'No trabalho, apresenta a reunião sem anotar nada, e a frase vai do começo ao fim. Às 15h não está contando as horas, está fazendo. Em casa, ri da piada do marido, cozinha sem pressa uma receita da Gi e, no espelho do banheiro, pensa uma coisa que não pensava fazia tempo: "essa sou eu". Não voltou a ter 35 anos. Voltou a ser ela.'],
+q:[],ask:'"Como eu chego nessa vida?"',
+w:'Live antes do pitch e página de vendas, com depoimentos reais de clientes.'}
+];
+document.getElementById('steps').innerHTML=S.map(s=>`<article class="step ${s.cls}"><div><div class="tag">${s.tag}</div><div class="num">${s.n}</div></div><div><h3>${s.h}</h3>${s.p.map(x=>`<p>${x}</p>`).join('')}${s.exit?`<div class="exit">${s.exit}</div>`:''}${s.ask?`<p class="q">${s.ask}</p><p style="font-size:14px;opacity:.8">A única pergunta que essa cena precisa deixar.</p>`:''}${s.q.length?`<div class="quotes">${s.q.map(x=>`<span>${x}</span>`).join('')}</div>`:''}<div class="where"><b>Na campanha:</b> ${s.w}</div></div></article>`).join('');
+const M=[
+['Anúncios e página','Contexto + conflito 1',['madrugada','branco no trabalho','exames normais']],
+['Aquecimento no grupo','Conflito 2',['resolve um, aparece outro','potes na gaveta','"é da idade"']],
+['Live, 0 a 20 min','Fundo do poço e a saída',['"será que estou enlouquecendo?"','não é você, é UM']],
+['Live antes do pitch e página de vendas','Topo da montanha',['6h10','"essa sou eu"','depoimentos reais']]
+];
+document.getElementById('map').innerHTML=M.map(m=>`<div class="row"><div><b>${m[0]}</b><div class="tag">${m[1]}</div></div><div class="chips">${m[2].map(c=>`<i>${c}</i>`).join('')}</div></div>`).join('');
+}
+</script>
