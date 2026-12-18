@@ -118,4 +118,4 @@ A imprensa já ensina que o óxido absorve pouco ([NSC Total](https://www.nsctot
 - Garantia: [A PREENCHER]
 - Presente para quem entrar ao vivo: [A PREENCHER]
 - Confirmação na Anvisa do acetiltaurato como fonte permitida: [A PREENCHER]
-- Enquete no grupo: "Você já tomou magnésio? Sentiu diferença?" (ajusta o peso da objeção 1)
+- Enquete no grupo e nos Stories, sem dizer magnésio: "Você já tomou algum suplemento pra sono ou energia? Sentiu diferença?" (ajusta o peso da objeção 1)
