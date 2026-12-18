@@ -49,7 +49,7 @@ Versão 1, 18/12/2026. Copy reescrita a partir das frases enviadas pelo Rafael.
 
 ## A conferir antes de ir ao ar
 
-- **Nome do produto:** a tarja original diz "Mix de Magnésio"; os materiais da campanha dizem "Magnésio Essencial". Usar um só.
+- **Nome do produto:** decidido em 18/12: **Magnésio Essencial** (não "Mix de Magnésio"), na tarja e em todos os materiais.
 - **500 unidades:** o limite é real? Se não houver lote limitado, as frases do lote saem.
 - **Valor de lançamento:** acaba com a live ou na quinta às 23h59, como no padrão do grupo? A frase precisa dizer o prazo certo.
 - **Entrega antes do Ano-Novo:** confirmar com a logística o último dia de pedido que chega em 2026.
