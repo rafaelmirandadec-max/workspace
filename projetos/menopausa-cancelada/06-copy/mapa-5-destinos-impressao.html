@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Mapa dos 5 Destinos</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;background:#e9e3e6}
+body{font:10.5pt/1.42 Figtree,Arial,sans-serif;color:#2a1426;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;padding:13mm 14mm 11mm;margin:0 auto 8mm;background:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column}
+@media print{body{background:#fff}.page{margin:0;break-after:page}}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;margin:0;line-height:1.05}
+h1{font-size:30pt;color:#3a1736}
+h2{font-size:21pt;color:#3a1736;margin-bottom:2.5mm}
+h3{font-size:14pt;color:#3a1736}
+p{margin:0 0 2mm}
+.top{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #3a1736;padding-bottom:3mm;margin-bottom:4mm}
+.top .tag{font-size:8.5pt;font-weight:700;color:#b8325a}
+.top .date{font-size:9.5pt}
+.line{display:inline-block;border-bottom:1px solid #2a1426;width:22mm;height:4mm;vertical-align:-1mm}
+.line.l{width:70mm}.line.s{width:10mm}.line.m{width:42mm}
+.note{background:#f8eef1;border-radius:4mm;padding:3.2mm 5mm;margin-bottom:3mm;font-size:10pt}
+.note .sig{font-family:"Instrument Serif",Georgia,serif;font-size:15pt;color:#b8325a;margin-top:1mm}
+.scale{display:flex;gap:3mm;font-size:9pt;margin-bottom:2.5mm}
+.scale div{flex:1;border:1px solid #ead9df;border-radius:3mm;padding:2mm 3mm}
+.scale b{font-family:"Instrument Serif",Georgia,serif;font-size:15pt;font-weight:400;color:#b8325a;margin-right:1.5mm}
+.dest{border:1.2px solid #ead9df;border-radius:4mm;padding:2mm 4mm 2.2mm;margin-bottom:1.8mm;display:grid;grid-template-columns:52mm 1fr;gap:2mm 5mm;align-items:center}
+.dest h3 small{display:block;font-family:Figtree,sans-serif;font-size:8pt;font-weight:700;color:#b8325a;letter-spacing:.02em}
+.dest ul{margin:0;padding-left:4mm;font-size:9.4pt;line-height:1.35}
+.dots{grid-column:1/-1;display:flex;align-items:center;gap:1.6mm;font-size:8.5pt}
+.dots span{width:6.6mm;height:6.6mm;border:1.2px solid #3a1736;border-radius:50%;display:grid;place-items:center;font-weight:600;color:#3a1736}
+.dots em{font-style:normal;font-weight:700;margin-right:1.5mm;color:#3a1736}
+.dots i{font-style:normal;color:#8a7084;font-size:7.5pt}
+table{border-collapse:collapse;width:100%}
+th,td{border:1px solid #d9c3cc;padding:2mm 2.5mm;text-align:left;vertical-align:middle}
+th{background:#3a1736;color:#fff;font-weight:600;font-size:9pt}
+td.b{width:18mm;text-align:center}
+tr.tot td{font-weight:700;background:#f8eef1}
+.photo{display:grid;grid-template-columns:1fr 70mm;gap:5mm;align-items:start;margin-top:auto}
+.box{border:2px solid #3a1736;border-radius:4mm;padding:4mm}
+.box p{font-size:9.5pt}
+.foot{margin-top:3mm;font-size:7.5pt;color:#8a7084;display:flex;justify-content:space-between}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+.card{border:1.2px solid #ead9df;border-radius:4mm;padding:4mm 5mm;margin-bottom:4mm}
+.card ul{margin:1mm 0 0;padding-left:4.5mm}.card li{margin-bottom:1.3mm}
+.fill{background:#fff6d6;border:1px dashed #c9a24a;border-radius:2mm;padding:2.5mm 3mm;font-size:9pt;color:#6b4e00}
+.warn{background:#3a1736;color:#fbeef2;border-radius:4mm;padding:4mm 5mm;margin-top:auto}
+.warn h3{color:#f3a6b8}
+.diary th,.diary td{font-size:8.8pt;padding:2.2mm 2mm}
+.diary td{height:15mm}
+.diary td.n{font-family:"Instrument Serif",Georgia,serif;font-size:18pt;text-align:center;color:#b8325a;width:11mm}
+.ck{display:inline-block;width:3.4mm;height:3.4mm;border:1.1px solid #2a1426;border-radius:.8mm;vertical-align:-.6mm;margin-right:1mm}
+.opt{display:block;white-space:nowrap;line-height:1.6}
+.faces{font-size:11pt;letter-spacing:1.5mm}
+.q{display:flex;justify-content:space-between;gap:4mm;padding:2.2mm 0;border-bottom:1px solid #ead9df;font-size:10pt}
+.q:last-child{border-bottom:0}
+.paths{display:grid;grid-template-columns:repeat(3,1fr);gap:3.5mm}
+.paths .card{margin:0;font-size:9pt}
+.paths .card h3{font-size:12.5pt;margin-bottom:1.5mm}
+.paths .card:first-child{background:#f8eef1;border-color:#f3a6b8}
+.write{border-bottom:1px solid #2a1426;height:8mm;margin-bottom:2mm}
+.cmp td.b{width:22mm}.cmp td{height:12mm;font-size:10.5pt}
+</style>
+</head>
+<body>
+
+<!-- FOLHA 1 · FRENTE -->
+<section class="page">
+ <div class="top"><div><div class="tag">MENOPAUSA CANCELADA · MAGNÉSIO ESSENCIAL</div><h1>Seu Mapa dos 5 Destinos</h1></div><div class="date">Dia 1 · data <span class="line"></span></div></div>
+ <div class="note">
+  <p><b>Oi, minha linda. Seu pote chegou, e antes da primeira cápsula eu quero que você faça uma coisa comigo.</b></p>
+  <p>A menopausa não te deu 5 problemas. Ela tirou o mesmo nutriente de 5 lugares do seu corpo ao mesmo tempo. Eu chamo esses lugares de destinos. Hoje você vai dar uma nota para cada um. Não é prova, não tem resposta certa: é uma foto de como você está agora, pra daqui a 30 dias a gente comparar.</p>
+  <p style="margin:0">A melhora chega devagar, e quando chega a gente nem lembra mais como estava. Esta folha vai lembrar por você. 💜</p>
+  <div class="sig">— Gi</div>
+ </div>
+ <div class="scale"><div><b>0</b>apagado: me atrapalha todo dia</div><div><b>5</b>vai e volta: tem dia bom e dia ruim</div><div><b>10</b>aceso: como era antes da menopausa</div></div>
+
+ <div id="dests"></div>
+
+ <div class="box" style="margin-top:auto;display:grid;grid-template-columns:52mm 1fr;gap:5mm;align-items:end">
+  <div><h3>Total de hoje</h3><p style="font-size:8.8pt;margin:0 0 2mm">soma das 5 notas, de 0 a 50</p><div class="write" style="margin:0"></div></div>
+  <div><h3>O destino mais apagado em mim hoje</h3><p style="font-size:8.8pt;margin:0 0 2mm">É nele que você vai prestar mais atenção nas próximas semanas.</p><div class="write" style="margin:0"></div></div>
+ </div>
+ <div class="foot"><span>Folha 1 · frente</span><span>Vire a folha: como tomar e o que esperar</span></div>
+</section>
+
+<!-- FOLHA 1 · VERSO -->
+<section class="page">
+ <div class="top"><div><div class="tag">MAPA DOS 5 DESTINOS</div><h1>Antes de começar</h1></div></div>
+ <div class="card"><h2>Como tomar as suas 3 cápsulas</h2><ul>
+  <li class="fill">[A PREENCHER: horário e forma de tomar recomendados pela empresa. Ex.: as 3 juntas à noite, ou 1 no almoço e 2 antes de dormir.]</li>
+  <li>Deixe o pote <b>à vista</b>, perto da escova de dentes ou da cama. Pote na gaveta é pote esquecido.</li>
+  <li>Esqueceu um dia? Não toma dobrado. Segue no dia seguinte, normal.</li>
+  <li>Se você usa algum remédio contínuo, tem problema nos rins ou está em tratamento, mostre o rótulo para o seu médico antes de começar.</li></ul></div>
+ <div class="card"><h2>O que esperar (e o que não esperar)</h2>
+  <p>Eu vou ser sincera com você, porque já te prometeram demais na vida.</p><ul>
+  <li><b>Não é remédio para dormir.</b> Não vai te derrubar na primeira noite.</li>
+  <li><b>A mudança costuma começar pela madrugada e pela tarde</b>, porque é para lá que vai a maior parte da fórmula. A cabeça e o peito costumam vir depois.</li>
+  <li><b>Tem noite boa e noite ruim no caminho.</b> Por isso existe o diário: ele mostra a tendência, não uma noite só.</li></ul>
+  <p class="fill" style="margin-top:2mm">[OPCIONAL, se a empresa tiver o dado: "A maioria das minhas alunas sente a madrugada mudar entre a semana __ e a __."]</p></div>
+ <div class="cols">
+  <div class="card"><h2>Os próximos 30 dias</h2>
+   <div class="q"><b>Dia 1</b><span>Hoje: a sua foto, na frente desta folha.</span></div>
+   <div class="q"><b>Dias 1 a 7</b><span>O diário das madrugadas, 20 segundos por manhã.</span></div>
+   <div class="q"><b>Dia 7</b><span>Eu te chamo no WhatsApp para olhar o diário com você.</span></div>
+   <div class="q"><b>Dia 30</b><span>A nova foto, e a gente compara.</span></div></div>
+  <div class="card" style="background:#f8eef1;border-color:#f3a6b8"><h2>Um combinado</h2><p>Você toma as cápsulas todos os dias e preenche o Mapa no dia 1 e no dia 30.</p><p>Eu acompanho você no caminho e, no dia 30, olho o seu Mapa com você.</p><p class="fill" style="margin:0">[A PREENCHER: regra e prazo da garantia, como aprovados pela empresa.]</p></div>
+ </div>
+ <div class="warn"><h3>Quando procurar o médico</h3><p style="margin:0">Este Mapa acompanha a sua rotina; ele não substitui consulta. Procure o seu médico se o coração disparar com dor no peito ou falta de ar, se o esquecimento estiver piorando rápido ou te colocando em risco, ou se qualquer sintoma piorar depois que você começou.</p></div>
+ <div class="foot"><span>Folha 1 · verso</span><span>Menopausa Cancelada</span></div>
+</section>
+
+<!-- FOLHA 2 · FRENTE -->
+<section class="page">
+ <div class="top"><div><div class="tag">MAPA DOS 5 DESTINOS · DIAS 1 A 7</div><h1>O diário das 7 madrugadas</h1></div></div>
+ <p>Toda manhã, antes de pegar o celular, leva 20 segundos. Marca como foi a noite.</p>
+ <table class="diary"><tr><th>Noite</th><th>Tomei as 3 cápsulas?</th><th>Acordei de madrugada?</th><th>Que horas?</th><th>Voltei a dormir?</th><th>Como acordei</th></tr>
+  <tbody id="diary"></tbody></table>
+ <div class="card" style="margin-top:auto;margin-bottom:0"><h2>No dia 7, olha comigo</h2>
+  <p>No sétimo dia eu te mando uma mensagem no WhatsApp. Antes de me responder, olha o seu diário e conta:</p>
+  <div class="q"><span>Em quantas das 7 noites você tomou as cápsulas?</span><b><span class="line s"></span> de 7</b></div>
+  <div class="q"><span>Teve alguma noite em que você não acordou de madrugada, ou voltou a dormir logo?</span><span><span class="ck"></span>sim &nbsp;<span class="ck"></span>ainda não</span></div>
+  <div class="q"><span>O horário em que você acorda mudou, mesmo que um pouquinho?</span><span><span class="ck"></span>sim &nbsp;<span class="ck"></span>ainda não</span></div>
+  <div class="cols" style="gap:4mm;margin-top:3mm;font-size:9.3pt">
+   <p style="margin:0"><b>Tomou em 6 ou 7 noites?</b> Você está fazendo a parte mais difícil, que é manter. Segue. <b>Ainda não mudou nada?</b> É normal na primeira semana. A gente olha de novo no dia 30.</p>
+   <p style="margin:0"><b>Tomou em menos de 5?</b> Não se culpa. Me conta o que atrapalhou, que a gente ajusta o horário pra caber no seu dia. A receita pode estar certa; o que às vezes não cabe é o dia.</p>
+  </div></div>
+ <div class="foot"><span>Folha 2 · frente</span><span>Vire a folha no dia 30</span></div>
+</section>
+
+<!-- FOLHA 2 · VERSO -->
+<section class="page">
+ <div class="top"><div><div class="tag">MAPA DOS 5 DESTINOS · DIA 30</div><h1>A sua nova foto</h1></div><div class="date">Dia 30 · data <span class="line"></span></div></div>
+ <p>Sem olhar a frente da Folha 1, lê de novo as perguntas de cada destino e dá a nota de hoje. Depois, compara.</p>
+ <table class="cmp"><tr><th>Destino</th><th style="text-align:center">Dia 1</th><th style="text-align:center">Dia 30</th><th style="text-align:center">Diferença</th></tr>
+  <tr><td>🌙 A madrugada</td><td class="b"></td><td class="b"></td><td class="b"></td></tr><tr><td>☀️ A tarde</td><td class="b"></td><td class="b"></td><td class="b"></td></tr><tr><td>🦵 A panturrilha e a barriga</td><td class="b"></td><td class="b"></td><td class="b"></td></tr><tr><td>💓 O peito</td><td class="b"></td><td class="b"></td><td class="b"></td></tr><tr><td>🧠 A cabeça</td><td class="b"></td><td class="b"></td><td class="b"></td></tr>
+  <tr class="tot"><td>Total (de 0 a 50)</td><td class="b"></td><td class="b"></td><td class="b"></td></tr></table>
+ <div class="cols" style="margin-top:5mm">
+  <div><h3>O destino que mais acendeu</h3><div class="write"></div></div>
+  <div><h3>Uma coisa que voltei a fazer</h3><div class="write"></div><p style="font-size:8.8pt;color:#6e5568">Pode ser pequena: acordar antes do despertador, terminar a frase sem a palavra sumir, não precisar do café das 15h.</p></div>
+ </div>
+ <h2 style="margin-top:4mm">E agora? Três caminhos</h2>
+ <div class="paths">
+  <div class="card"><h3>A nota subiu</h3><p>Que alegria, minha linda. 💜 Os destinos acendem devagar, e o que você conquistou se mantém com constância. Seu pote está acabando: eu te mando o link pra continuar.</p><p style="margin:0">Se você topar, me manda uma foto deste Mapa. Com a sua autorização, eu mostro para outras mulheres. Nome e rosto só aparecem se você quiser.</p></div>
+  <div class="card"><h3>Subiu em um, não mexeu em outro</h3><p style="margin:0">É comum. A maior parte da fórmula vai primeiro para a madrugada e para a tarde. Me manda o seu Mapa no WhatsApp que eu olho com você e te digo o que ajustar na rotina.</p></div>
+  <div class="card"><h3>Nada mudou</h3><p>Me manda o seu Mapa do dia 1 e do dia 30. Você tomou, você anotou, você fez a sua parte.</p><p class="fill" style="margin:0">[A PREENCHER: regra e prazo da garantia.]</p></div>
+ </div>
+ <div class="box" style="margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:6mm"><span><b>Fala comigo no WhatsApp:</b> [A PREENCHER: número ou link oficial]</span><span style="font-family:'Instrument Serif',Georgia,serif;font-size:15pt;color:#b8325a">— Gi</span></div>
+ <div class="foot"><span>Folha 2 · verso</span><span>Menopausa Cancelada</span></div>
+</section>
+
+<script>
+{
+const D=[["🌙","Destino 1","A madrugada",["Você acorda no meio da noite e fica olhando o teto?","O calor (ou o frio) te tira da cama?","Você acorda cansada, como se não tivesse dormido?"]],
+["☀️","Destino 2","A tarde",["Lá pelas 15h o corpo apaga?","Você sente o corpo travado, pesado, sem força?","Café já não resolve?"]],
+["🦵","Destino 3","A panturrilha e a barriga",["A câimbra te acorda à noite?","O intestino anda preso ou preguiçoso?","Você sente a barriga inchada no fim do dia?"]],
+["💓","Destino 4","O peito",["O coração dispara do nada, principalmente à noite?","Você anda irritada ou à flor da pele com coisa pequena?","Sente um aperto, uma inquietação que não sabe de onde vem?"]],
+["🧠","Destino 5","A cabeça",["A palavra some no meio da frase?","Você esquece onde deixou as coisas, o nome das pessoas, o que ia fazer?","Sente a cabeça pesada, tensa, sem foco?"]]];
+const dots=[...Array(11).keys()].map(n=>`<span>${n}</span>`).join('');
+document.getElementById('dests').innerHTML=D.map(([e,k,n,q])=>`<div class="dest"><h3><small>${k.toUpperCase()}</small>${e} ${n}</h3><ul>${q.map(x=>`<li>${x}</li>`).join('')}</ul><div class="dots"><em>Nota hoje</em><i>apagado</i>${dots}<i>aceso</i></div></div>`).join('');
+const ck=t=>`<span class="opt"><span class="ck"></span>${t}</span>`;
+document.getElementById('diary').innerHTML=[1,2,3,4,5,6,7].map(n=>`<tr><td class="n">${n}</td><td>${ck('sim')}</td><td>${ck('não')}${ck('sim')}</td><td>___h___</td><td>${ck('logo')}${ck('demorou')}${ck('não voltei')}</td><td class="faces">😴 😐 🙂</td></tr>`).join('');
+}
+</script>
+</body>
+</html>
