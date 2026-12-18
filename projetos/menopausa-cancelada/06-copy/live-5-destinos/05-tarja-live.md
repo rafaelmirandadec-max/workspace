@@ -21,7 +21,7 @@ Versão 1, 18/12/2026. Copy reescrita a partir das frases enviadas pelo Rafael.
 
 ## 2 · Carrinho aberto (depois da revelação)
 
-- ABRIU: MAGNÉSIO ESSENCIAL, 5 FORMAS, 5 DESTINOS, UM POTE SÓ 🔓
+- ABRIU: MIX DE MAGNÉSIO, 5 FORMAS, 5 DESTINOS, UM POTE SÓ 🔓
 - VALOR DE LANÇAMENTO SÓ ATÉ [PRAZO]: TOCA NO BOTÃO AQUI EMBAIXO 👇
 - LOTE DE NATAL: SÓ 500 POTES. ACABOU, SÓ NO ANO QUE VEM 🎄
 - PEDE HOJE E TOMA A PRIMEIRA CÁPSULA AINDA EM 2026 🥂
@@ -49,7 +49,7 @@ Versão 1, 18/12/2026. Copy reescrita a partir das frases enviadas pelo Rafael.
 
 ## A conferir antes de ir ao ar
 
-- **Nome do produto:** decidido em 18/12: **Magnésio Essencial** (não "Mix de Magnésio"), na tarja e em todos os materiais.
+- **Nome do produto:** decidido em 18/12: **Mix de Magnésio**. Os outros materiais da campanha ainda dizem "Magnésio Essencial" e precisam ser atualizados.
 - **500 unidades:** o limite é real? Se não houver lote limitado, as frases do lote saem.
 - **Valor de lançamento:** acaba com a live ou na quinta às 23h59, como no padrão do grupo? A frase precisa dizer o prazo certo.
 - **Entrega antes do Ano-Novo:** confirmar com a logística o último dia de pedido que chega em 2026.
