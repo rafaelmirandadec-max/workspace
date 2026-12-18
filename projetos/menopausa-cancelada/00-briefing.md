@@ -38,6 +38,8 @@ Aberto em 23/11/2026 a partir do trabalho feito com o Rafael entre outubro e nov
 
 Mulher de 40 a 60 anos, na transição ou depois da menopausa, que cuida de todo mundo (trabalho, filhos, mãe idosa), dorme mal e sente que a vontade some ou que "o corpo não acompanha": menos lubrificação, desconforto, dor, medo da próxima vez, evita o parceiro. Já tentou chá, farinha, cápsula e larga na terceira semana. Ouve que "é da idade".
 
+Atualização de 18/12/2026 (avatar-strategist, ver `02-avatar.md`): três perfis definidos (A, libido; B, sono e cabeça, que deve ser testado primeiro; C, sem hormônio). Na voz pública, a dor mais forte é "tudo ao mesmo tempo, e ninguém junta as peças" ("os médicos dizendo que está tudo normal"). O abandono na terceira semana não apareceu fora do público da Giovanna; o que aparece é "fiz direitinho e nada fez efeito". O calorão é o sintoma mais citado e falta nas peças.
+
 ## Bloco 4 — Voz da Giovanna
 
 Fala "mulher", próxima, de cozinha e de rotina. História central: "eu era a nutricionista das mil receitas" (farinha de linhaça de manhã, suco de melancia com beterraba, shot de cúrcuma com limão em jejum, chá antes de dormir) e as seguidoras diziam "Gi, eu tentei, mas não consegui continuar". A lição: "a receita estava certa; o que não cabia era o dia".
