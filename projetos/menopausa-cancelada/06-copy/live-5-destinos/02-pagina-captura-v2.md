@@ -10,7 +10,7 @@ No celular, a ordem é: arte → formulário → cartão. No computador, o formu
 
 - **Título da arte:** Os 5 Destinos da Menopausa
 - **Selo:** AULA AO VIVO · dia [DD/MM] às 19h30
-- **Direção de arte:** a Giovanna sorrindo, no mesmo estilo da arte da Ilha Grega. No lugar da mesa grega, um relógio marcando 3h, ou 5 pontos de luz no contorno de um corpo feminino. Nada de pote, cápsula ou a palavra magnésio na arte.
+- **Direção de arte:** a Giovanna sorrindo, no mesmo estilo da arte da Ilha Grega. No lugar da mesa grega, uma janela de madrugada com o relógio aceso, ou 5 pontos de luz no contorno de um corpo feminino. Nada de pote, cápsula ou a palavra magnésio na arte.
 
 ## 2. Formulário
 
@@ -44,7 +44,7 @@ No celular, a ordem é: arte → formulário → cartão. No computador, o formu
 
 - **"30%"** · a menos desse nutriente nas frutas e verduras de hoje. Comer bem já não basta.
   Frase de impacto: Não é descuido. **É o prato de hoje.**
-- **"1 em 5"** · 1 nutriente, 5 sintomas: o sono das 3h, o cansaço das 15h, a câimbra, o coração disparado e as palavras que somem.
+- **"1 em 5"** · 1 nutriente, 5 sintomas: a madrugada em claro, o cansaço da tarde, a câimbra, o coração disparado e as palavras que somem.
   Frase de impacto: Não são 5 problemas. **É UM.**
 
 ## Por que esta versão
